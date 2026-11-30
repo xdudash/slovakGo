@@ -5,14 +5,14 @@
       "sectionId": "a1-u07",
       "level": "A1",
       "title": "Пів, чверть, без чверті",
-      "topic": "Мій день",
+      "topic": "Про себе й щоденні справи",
       "description": "Розмовний час: štvrť na osem, pol ôsmej, trištvrte na osem — і слова presne, okolo, neskoro.",
-      "order": 63,
+      "order": 5,
       "xpReward": 25,
       "estimatedMinutes": 7,
       "isPublished": true,
       "intro": "Розуміти й називати час у розмовному форматі.",
-      "completionMessage": "Розмовний час підкорено. Далі — дорога на роботу.",
+      "completionMessage": "Розмовний час підкорено. Далі — заперечення: nie som, nie je.",
       "updatedAt": "2026-10-01T00:00:00+02:00",
       "localization": {
         "uiLanguages": [
@@ -23,7 +23,7 @@
       },
       "startScreen": {
         "screenType": "lesson_start",
-        "eyebrow": "A1 · Мій день",
+        "eyebrow": "A1 · Про себе й щоденні справи",
         "title": "Пів, чверть, без чверті",
         "shortDescription": "Розуміти й називати час у розмовному форматі.",
         "outcomes": [
@@ -50,8 +50,8 @@
           "id": "theory-1",
           "screenType": "theory",
           "order": 1,
-          "title": "Чверть і пів",
-          "text": "Словаки рахують до наступної години: 7:15 = «štvrť na osem» (чверть на восьму), 7:30 = «pol ôsmej» (пів восьмої), 7:45 = «trištvrte na osem» (три чверті на восьму).",
+          "title": "Чверть і пів: рахуй до наступної години",
+          "text": "Словаки рахують до наступної години: 7:15 = «štvrť na osem» (чверть на восьму), 7:30 = «pol ôsmej» (пів восьмої), 7:45 = «trištvrte na osem» (три чверті на восьму). «О котрій?» — з «o»: o štvrť na osem, o pol ôsmej. Після pol — родовий (pol deviatej = 8:30), після štvrť / trištvrte na — знахідний (štvrť na deväť = 8:15).",
           "examples": [
             {
               "sk": "štvrť na osem",
@@ -64,34 +64,19 @@
             {
               "sk": "trištvrte na osem",
               "uk": "7:45"
+            },
+            {
+              "sk": "Príď o pol deviatej.",
+              "uk": "Приходь о пів на дев’яту (8:30)."
             }
           ],
-          "shortRule": "Рахуй до наступної години!",
+          "shortRule": "Рахуй до наступної години: pol deviatej = 8:30",
           "button": "Далі →"
         },
         {
           "id": "theory-2",
           "screenType": "theory",
           "order": 2,
-          "title": "О котрій?",
-          "text": "«O štvrť na osem», «o pol ôsmej», «o trištvrte na osem». Пам’ятка: pol + родовий (pol deviatej = 8:30), štvrť / trištvrte na + знахідний (štvrť na deväť = 8:15).",
-          "examples": [
-            {
-              "sk": "Príď o pol deviatej.",
-              "uk": "Приходь о пів на дев’яту (8:30)."
-            },
-            {
-              "sk": "Vlak ide o trištvrte na päť.",
-              "uk": "Поїзд о 4:45."
-            }
-          ],
-          "shortRule": "pol deviatej = 8:30",
-          "button": "Далі →"
-        },
-        {
-          "id": "theory-3",
-          "screenType": "theory",
-          "order": 3,
           "title": "Точність",
           "text": "«Presne o ôsmej» — рівно о восьмій. «Okolo ôsmej» — близько восьмої. «Neskoro» — пізно, «skoro» — рано, «včas» — вчасно.",
           "examples": [
@@ -383,26 +368,6 @@
         {
           "id": "a1-u07-l03-pol-stvrt-ex05",
           "lessonId": "a1-u07-l03-pol-stvrt",
-          "type": "fill_blank",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Допиши.",
-          "sentence": "Prídem ______ piatej. (близько)",
-          "acceptedAnswers": [
-            "okolo"
-          ],
-          "explanation": "okolo piatej.",
-          "order": 5,
-          "wordIds": [
-            "a1-u07-l03-pol-stvrt-w01",
-            "a1-u07-l03-pol-stvrt-w05"
-          ]
-        },
-        {
-          "id": "a1-u07-l03-pol-stvrt-ex06",
-          "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "sentence_order",
           "skill": [
             "grammar"
@@ -411,9 +376,9 @@
           "context": "Скажи, що починаєте рівно о дев’ятій.",
           "tokens": [
             "Začíname",
-            "presne",
-            ".",
             "deviatej",
+            ".",
+            "presne",
             "o"
           ],
           "correctOrder": [
@@ -424,14 +389,14 @@
             "."
           ],
           "explanation": "presne o + порядкове.",
-          "order": 6,
+          "order": 5,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01",
             "a1-u07-l03-pol-stvrt-w04"
           ]
         },
         {
-          "id": "a1-u07-l03-pol-stvrt-ex07",
+          "id": "a1-u07-l03-pol-stvrt-ex06",
           "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "real_schedule",
           "skill": [
@@ -457,13 +422,13 @@
           "options": [
             {
               "id": "a",
-              "sk": "pol siedmej",
-              "correct": false
+              "sk": "trištvrte na sedem",
+              "correct": true
             },
             {
               "id": "b",
-              "sk": "trištvrte na sedem",
-              "correct": true
+              "sk": "pol siedmej",
+              "correct": false
             },
             {
               "id": "c",
@@ -472,7 +437,7 @@
             }
           ],
           "explanation": "6:45 = trištvrte na sedem.",
-          "order": 7,
+          "order": 6,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01",
             "a1-u07-l03-pol-stvrt-w02",
@@ -480,7 +445,7 @@
           ]
         },
         {
-          "id": "a1-u07-l03-pol-stvrt-ex08",
+          "id": "a1-u07-l03-pol-stvrt-ex07",
           "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "dropdown_blank",
           "skill": [
@@ -494,9 +459,9 @@
             {
               "blankId": "b1",
               "options": [
+                "presne",
                 "neskoro",
-                "skoro",
-                "presne"
+                "skoro"
               ],
               "correct": "neskoro"
             },
@@ -505,7 +470,7 @@
             }
           ],
           "explanation": "neskoro — пізно.",
-          "order": 8,
+          "order": 7,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01",
             "a1-u07-l03-pol-stvrt-w04",
@@ -513,7 +478,7 @@
           ]
         },
         {
-          "id": "a1-u07-l03-pol-stvrt-ex09",
+          "id": "a1-u07-l03-pol-stvrt-ex08",
           "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "drag_to_category",
           "skill": [
@@ -532,24 +497,24 @@
           ],
           "items": [
             {
-              "sk": "štvrť na osem",
-              "category": "c1"
-            },
-            {
-              "sk": "trištvrte na osem",
-              "category": "c2"
-            },
-            {
               "sk": "štvrť na deväť",
               "category": "c1"
             },
             {
               "sk": "trištvrte na deväť",
               "category": "c2"
+            },
+            {
+              "sk": "štvrť na osem",
+              "category": "c1"
+            },
+            {
+              "sk": "trištvrte na osem",
+              "category": "c2"
             }
           ],
           "explanation": "štvrť — :15, trištvrte — :45.",
-          "order": 9,
+          "order": 8,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01",
             "a1-u07-l03-pol-stvrt-w02",
@@ -557,7 +522,7 @@
           ]
         },
         {
-          "id": "a1-u07-l03-pol-stvrt-ex10",
+          "id": "a1-u07-l03-pol-stvrt-ex09",
           "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "dialogue_choose_reply",
           "skill": [
@@ -573,8 +538,8 @@
           "options": [
             {
               "id": "a",
-              "sk": "Pol šiesta.",
-              "correct": false
+              "sk": "O pol šiestej, pred kinom.",
+              "correct": true
             },
             {
               "id": "b",
@@ -583,18 +548,18 @@
             },
             {
               "id": "c",
-              "sk": "O pol šiestej, pred kinom.",
-              "correct": true
+              "sk": "Pol šiesta.",
+              "correct": false
             }
           ],
           "explanation": "o pol + родовий.",
-          "order": 10,
+          "order": 9,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01"
           ]
         },
         {
-          "id": "a1-u07-l03-pol-stvrt-ex11",
+          "id": "a1-u07-l03-pol-stvrt-ex10",
           "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "natural_phrase",
           "skill": [
@@ -606,13 +571,13 @@
           "options": [
             {
               "id": "a",
-              "sk": "Prídem až okolo siedmej.",
-              "correct": true
+              "sk": "Neskoro o sedem.",
+              "correct": false
             },
             {
               "id": "b",
-              "sk": "Prídem presne sedem.",
-              "correct": false
+              "sk": "Prídem až okolo siedmej.",
+              "correct": true
             },
             {
               "id": "c",
@@ -621,12 +586,12 @@
             },
             {
               "id": "d",
-              "sk": "Neskoro o sedem.",
+              "sk": "Prídem presne sedem.",
               "correct": false
             }
           ],
           "explanation": "okolo + родовий.",
-          "order": 11,
+          "order": 10,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01",
             "a1-u07-l03-pol-stvrt-w04",
@@ -635,7 +600,7 @@
           ]
         },
         {
-          "id": "a1-u07-l03-pol-stvrt-ex12",
+          "id": "a1-u07-l03-pol-stvrt-ex11",
           "lessonId": "a1-u07-l03-pol-stvrt",
           "type": "multiple_select",
           "skill": [
@@ -645,30 +610,50 @@
           "options": [
             {
               "id": "a",
-              "sk": "pol ôsmej",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "sk": "štvrť na deväť",
-              "correct": false
-            },
-            {
-              "id": "c",
               "sk": "pol deviatej",
               "correct": true
             },
             {
-              "id": "d",
+              "id": "b",
               "sk": "osem tridsať",
               "correct": true
+            },
+            {
+              "id": "c",
+              "sk": "pol ôsmej",
+              "correct": false
+            },
+            {
+              "id": "d",
+              "sk": "štvrť na deväť",
+              "correct": false
             }
           ],
           "explanation": "8:30 — pol deviatej або osem tridsať.",
-          "order": 12,
+          "order": 11,
           "wordIds": [
             "a1-u07-l03-pol-stvrt-w01",
             "a1-u07-l03-pol-stvrt-w02"
+          ]
+        },
+        {
+          "id": "a1-u07-l03-pol-stvrt-ex12",
+          "lessonId": "a1-u07-l03-pol-stvrt",
+          "type": "fill_blank",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Допиши.",
+          "sentence": "Prídem ______ piatej. (близько)",
+          "acceptedAnswers": [
+            "okolo"
+          ],
+          "explanation": "okolo piatej.",
+          "order": 12,
+          "wordIds": [
+            "a1-u07-l03-pol-stvrt-w01",
+            "a1-u07-l03-pol-stvrt-w05"
           ]
         }
       ],
@@ -752,12 +737,12 @@
           }
         ],
         "passRequirement": "3/4",
-        "successMessage": "Ситуацію вирішено! Розмовний час підкорено. Далі — дорога на роботу."
+        "successMessage": "Ситуацію вирішено! Розмовний час підкорено. Далі — заперечення: nie som, nie je."
       },
       "resultScreen": {
         "screenType": "lesson_result",
         "title": "Урок завершено!",
-        "text": "Розмовний час підкорено. Далі — дорога на роботу.",
+        "text": "Розмовний час підкорено. Далі — заперечення: nie som, nie je.",
         "nowYouKnow": [
           "štvrť na… (:15), pol… (:30), trištvrte na… (:45)",
           "pol + родовий",
@@ -774,8 +759,8 @@
           "Повторити помилки"
         ],
         "nextLesson": {
-          "id": "a1-u07-l04-cesta-do-prace",
-          "title": "Дорога на роботу"
+          "id": "a1-u01-l04-zapor-nie-som",
+          "title": "Заперечення: nie som"
         }
       }
     }

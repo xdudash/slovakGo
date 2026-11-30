@@ -103,7 +103,7 @@ R: Bolí ma / ho / ju; Syna bolí… ;; od včera, od rána, už tri dni ;; pich
 desc: Візит до сімейного лікаря: ambulancia, pacient, preukaz poistenca, vyšetrenie; k lekárovi чи u lekára; команди лікаря.
 goal: Пройти прийом у лікаря: показати документ, пояснити проблему й зрозуміти вказівки.
 out: розрізняти ísť k lekárovi / byť u lekára ;; показувати preukaz poistenca ;; відповідати на Čo vás trápi? ;; розуміти команди Dýchajte zhlboka, Vyzlečte sa
-done: Ти впораєшся на прийомі. Далі — як записатися до лікаря.
+done: Ти впораєшся на прийомі. Далі — аптека: форми ліків.
 T: K lekárovi, u lekára || Рух до людини — «k» + давальний: «Idem k lekárovi» (до лікаря), «k zubárovi», «k doktorke». Місце — «u» + родовий: «Som u lekára» (у лікаря). «Všeobecný lekár» — сімейний лікар: спершу йдуть до нього, а до спеціаліста — з направленням («výmenný lístok»). || Zajtra idem k lekárovi. = Завтра я йду до лікаря. ;; Bola som u zubára. = Я була в стоматолога. || k + давальний / u + родовий
 T: V ambulancii || «Ambulancia» — кабінет лікаря, амбулаторія. Медсестра просить «preukaz poistenca» — картку медичного страхування, її показують при кожному візиті. Лікар питає: «Čo vás trápi?» — що вас турбує? «Odkedy máte ťažkosti?» — відколи у вас проблеми? || Váš preukaz poistenca, prosím. = Вашу картку страхування, будь ласка. ;; Čo vás trápi? = Що вас турбує? || preukaz poistenca = картка медичного страхування
 T: Pokyny lekára || Лікар говорить наказовим способом на «vy»: «Vyzlečte sa do pása» — роздягніться до пояса. «Dýchajte zhlboka» — дихайте глибоко. «Nedýchajte» — не дихайте. «Otvorte ústa» — відкрийте рот. «Ľahnite si» — ляжте. «Oblečte sa» — одягніться. || Otvorte ústa a povedzte „á“. = Відкрийте рот і скажіть «а». || vyzlečte sa, dýchajte, ľahnite si
@@ -152,10 +152,9 @@ R: ísť k lekárovi / byť u lekára ;; preukaz poistenca, ambulancia, vyšetre
 desc: Як записатися до лікаря телефоном: objednať sa, voľný termín, ordinačné hodiny, akútne prípady, odber krvi nalačno; як скасувати візит.
 goal: Записатися до лікаря, зрозуміти години прийому й за потреби скасувати візит.
 out: казати Chcel(a) by som sa objednať ;; розуміти ordinačné hodiny ;; розуміти akútne prípady і nalačno ;; скасовувати: Musím zrušiť termín
-done: Ти вмієш записатися до лікаря. Далі — аптека детальніше.
+done: Ти вмієш записатися до лікаря. Далі — професії з byť: Som murár, Pracujem ako…
 T: Objednať sa || «Objednať» — замовити (піцу), а «objednať sa» — записатися (до лікаря, до перукаря): «Chcel by som sa objednať k pani doktorke Novákovej». «Máte voľný termín?» — у вас є вільний час? «Najbližší termín je v stredu o deviatej» — найближчий вільний запис у середу о дев’ятій. || Chcela by som sa objednať na vyšetrenie. = Я хотіла б записатися на огляд. ;; Máte voľný termín tento týždeň? = У вас є вільний запис цього тижня? || objednať sa = записатися
-T: Ordinačné hodiny || «Ordinačné hodiny» — години прийому. Часто бачиш: «7:00 – 10:00 akútni pacienti» — пацієнти з гострими станами (без запису), «10:00 – 13:00 objednaní pacienti» — пацієнти за записом. «Ordinovať» — приймати пацієнтів. || Pani doktorka ordinuje v pondelok od siedmej. = Лікарка приймає в понеділок із сьомої. ;; S akútnymi ťažkosťami príďte ráno. = З гострими проблемами приходьте зранку. || ordinačné hodiny = години прийому
-T: Odber krvi a zrušenie || «Odber krvi» — забір крові (аналіз). «Príďte nalačno» — приходьте натщесерце (зранку нічого не їжте). Якщо не можете прийти: «Musím zrušiť termín» — мушу скасувати запис, «Môžem sa preobjednať?» — можу перезаписатися? || Na odber krvi príďte nalačno. = На забір крові приходьте натщесерце. ;; Prepáčte, musím zrušiť zajtrajší termín. = Вибачте, мушу скасувати завтрашній запис. || nalačno = натщесерце
+T: Години прийому, аналізи, скасування || «Ordinačné hodiny» — години прийому, «ordinovať» — приймати пацієнтів. Часто бачиш: «7:00 – 10:00 akútni pacienti» — з гострими станами, без запису; «10:00 – 13:00 objednaní pacienti» — за записом. «Odber krvi» — забір крові: «Príďte nalačno» — приходьте натщесерце (зранку нічого не їжте). Не можеш прийти? «Musím zrušiť termín» — мушу скасувати запис; «Môžem sa preobjednať?» — можу перезаписатися? || Pani doktorka ordinuje v pondelok od siedmej. = Лікарка приймає в понеділок із сьомої. ;; Na odber krvi príďte nalačno. = На забір крові приходьте натщесерце. ;; Prepáčte, musím zrušiť zajtrajší termín. = Вибачте, мушу скасувати завтрашній запис. || ordinačné hodiny · nalačno = натщесерце · zrušiť termín
 mis: Chcem objednať k lekárovi. => Chcem sa objednať k lekárovi. ;; Musím zrušiť termína. => Musím zrušiť termín.
 W: objednať sa | записатися (на прийом) | об’єднат са | Musím sa objednať k zubárovi. | Мені треба записатися до стоматолога.
 W: ordinačné hodiny | години прийому (лікаря) | ордіначне: годіни | Ordinačné hodiny sú na dverách. | Години прийому написані на дверях.
@@ -174,8 +173,6 @@ X msg: Прочитай SMS. | Ambulancia MUDr. Kováčovej | Pripomíname Vám 
 = nalačno — натщесерце.
 X tf: - | - | «Nalačno» означає, що зранку перед аналізом не можна їсти. | T
 = nalačno — натщесерце.
-X fb: Допиши. | Prepáčte, musím ___ zajtrajší termín. (скасувати) | zrušiť |
-= zrušiť termín — скасувати запис.
 X so: - | Скажи (ти — жінка), що хочеш записатися на огляд. | Chcela by som sa objednať na vyšetrenie.
 = chcela by som sa objednať — ввічливе прохання.
 X fe: - | Chcela by som [si>sa] objednať na odber krvi.
@@ -190,6 +187,8 @@ X cat: Запис чи скасування? | Objednanie: voľný termín, obje
 = Фрази для запису й для скасування.
 X ms: Обери, що кажуть, щоб записатися. | - | *Chcel by som sa objednať. ;; *Máte voľný termín? ;; *Kedy ordinuje pani doktorka? ;; Musím zrušiť termín. ;; Chcel by som si objednať pizzu.
 = Перші три — про запис.
+X fb: Допиши. | Prepáčte, musím ___ zajtrajší termín. (скасувати) | zrušiť |
+= zrušiť termín — скасувати запис.
 F: Телефон в амбулаторію || У тебе вже тиждень кашель, і ти (жінка) телефонуєш, щоб записатися.
 S: Медсестра: «Ambulancia, dobrý deň.» | *Dobrý deň, chcela by som sa objednať. ;; Dobrý deň, chcela by som objednať. ;; Dobrý deň, objednať sa chcem by.
 S: «Najbližší termín je v piatok o 7:30, na odber krvi. Príďte nalačno.» Що треба зробити? | *прийти в п’ятницю о 7:30, не снідаючи ;; прийти в п’ятницю о 7:30 після сніданку ;; прийти сьогодні ввечері

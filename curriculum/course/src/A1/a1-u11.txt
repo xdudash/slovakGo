@@ -48,7 +48,7 @@ R: ísť (зараз) / chodiť (регулярно) ;; jazdiť, šoférovať ;;
 desc: Транспорт в орудному відмінку: autobusom, vlakom, električkou, autom — і слова MHD, linka, prestúpiť, konečná.
 goal: Сказати, чим ти їдеш, і розуміти маршрут із пересадкою.
 out: казати autobusom, električkou, autom ;; розуміти MHD і linka ;; казати Musím prestúpiť ;; розуміти konečná
-done: Ти пересуваєшся містом упевнено. Далі — квитки й розклад.
+done: Ти пересуваєшся містом упевнено. Далі — на вокзалі.
 T: Чим? — орудний || Чоловічий і середній рід: -om: autobus → autobusom, vlak → vlakom, auto → autom, metro → metrom. Жіночий: -ou: električka → električkou, loď → loďou. «Pešo» — пішки. || Idem do práce vlakom. = Я їду на роботу потягом. ;; Deti chodia do školy električkou. = Діти їздять до школи трамваєм. || -om / -ou
 T: MHD і лінії || «MHD» (mestská hromadná doprava) — міський громадський транспорт. «Linka» — маршрут: «linka 9». «Spoj» — рейс, сполучення. «Dopravný prostriedok» — транспортний засіб. || Linka 39 ide na letisko. = Маршрут 39 їде в аеропорт. || MHD, linka
 T: Пересадка || «Prestúpiť» — пересісти: «Na Hlavnej stanici prestúpite na električku 4». «Prestup» — пересадка. «Konečná» — кінцева зупинка. || Musím raz prestúpiť. = Мені треба один раз пересісти. ;; Vystúpte na konečnej. = Вийдіть на кінцевій. || prestúpiť, konečná
@@ -91,10 +91,9 @@ R: autobusom, vlakom, autom, električkou ;; MHD, linka, spoj ;; prestúpiť, ko
 desc: Розклад і квитки: cestovný poriadok, odchod, príchod, nástupište, jednosmerný, spiatočný.
 goal: Прочитати розклад і купити потрібний квиток.
 out: читати cestovný poriadok ;; розрізняти odchod і príchod ;; купувати jednosmerný / spiatočný lístok ;; розуміти nástupište
-done: Розклади тобі зрозумілі. Далі — на вокзалі.
+done: Розклади тобі зрозумілі. Далі — питання з byť: Si…? Je…? Ste…?
 T: Розклад || «Cestovný poriadok» — розклад. «Odchod» — відправлення, «príchod» — прибуття. «Nástupište» — платформа (перон). «Premáva v pracovné dni» — курсує в робочі дні. || Odchod o 7:15 z nástupišťa 3. = Відправлення о 7:15 з платформи 3. || odchod / príchod
-T: Квитки || «Jednosmerný lístok» — квиток в один бік, «spiatočný» — туди й назад. «Zľavnený lístok» — пільговий (студенти, пенсіонери, діти). «Cestovný lístok» — проїзний квиток. || Spiatočný do Žiliny, prosím. = Туди й назад до Жиліни, будь ласка. || jednosmerný / spiatočný
-T: Студенти й діти || Діти до 6 років — безкоштовно; студенти й пенсіонери — часто безкоштовно або зі знижкою у вагонах ZSSK (потрібна реєстрація). «Preukaz na zľavu» — посвідчення на знижку. || Mám nárok na zľavu? = Я маю право на знижку? || nárok na zľavu
+T: Квитки й знижки || «Cestovný lístok» — проїзний квиток: «jednosmerný» — в один бік, «spiatočný» — туди й назад. «Zľavnený lístok» — пільговий: діти до 6 років їздять безкоштовно, студенти й пенсіонери в поїздах ZSSK — часто безкоштовно або зі знижкою (потрібна реєстрація). Спитати можна так: «Mám nárok na zľavu?» || Spiatočný do Žiliny, prosím. = Туди й назад до Жиліни, будь ласка. ;; Mám nárok na zľavu? = Я маю право на знижку? || jednosmerný / spiatočný · nárok na zľavu
 W: cestovný poriadok | розклад руху | цестовні: поріадок | Pozriem sa na cestovný poriadok. | Подивлюся в розклад.
 W: odchod | відправлення | одход | Odchod vlaku je o 8:20. | Відправлення поїзда о 8:20.
 W: príchod | прибуття | прі:ход | Príchod do Košíc o 13:05. | Прибуття в Кошиці о 13:05.
@@ -110,8 +109,6 @@ X sc~: Що означає «Premáva len v pracovné dni»? | - | *курсує
 = pracovné dni — будні.
 X tf: - | - | «Príchod» — це відправлення. | F
 = príchod — прибуття; odchod — відправлення.
-X fb: Допиши. | Vlak stojí na ___ dva. (платформі) | nástupišti |
-= na nástupišti.
 X so: - | Попроси квиток в один бік. | Jednosmerný lístok, prosím.
 = Jednosmerný lístok.
 X fe: - | Odchod [vlak>vlaku] je o ôsmej.
@@ -124,6 +121,8 @@ X cat: Відправлення чи прибуття? | Odchod: z Bratislavy 7:
 = Два напрямки руху.
 X ms: Обери види квитків. | - | *jednosmerný ;; *spiatočný ;; *zľavnený ;; nástupište ;; príchod
 = Квитки.
+X fb: Допиши. | Vlak stojí na ___ dva. (платформі) | nástupišti |
+= na nástupišti.
 F: Поїздка до Попраду || Ти купуєш квиток у касі на вокзалі.
 S: Ти просиш квиток туди й назад до Попраду. | *Spiatočný lístok do Popradu, prosím. ;; Spiatočný do Poprad. ;; Lístok Poprad spiatočná.
 S: «Kedy sa vraciate?» (у неділю) | *V nedeľu. ;; Nedeľa. ;; Na nedeľu je.

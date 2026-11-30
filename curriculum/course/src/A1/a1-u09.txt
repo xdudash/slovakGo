@@ -136,7 +136,7 @@ R: tovar, značka ;; nájsť, Kde nájdem…? ;; vypredané, na sklade, dostupn�
 desc: Діалог на касі: nákupná taška, samoobslužná pokladňa, vernostná karta, zaplatiť, terminál.
 goal: Пройти касу без стресу й зрозуміти питання касира.
 out: розуміти Máte vernostnú kartu? ;; відповідати про пакет: Tašku nepotrebujem ;; користуватися samoobslužná pokladňa ;; розуміти інструкції терміналу
-done: Каса пройдена! Далі — способи оплати.
+done: Каса пройдена! Далі — акції й знижки.
 T: Питання касира || «Máte vernostnú kartu?» — у вас є картка лояльності? «Potrebujete tašku?» — потрібен пакет? «Bloček?» — чек? Відповіді: «Nie, ďakujem», «Áno, jednu tašku». || Tašku nepotrebujem, mám svoju. = Пакет не потрібен, маю свій. || vernostná karta, taška
 T: Каса самообслуговування || «Samoobslužná pokladňa» — каса самообслуговування. Екрани: «Naskenujte tovar» (відскануйте товар), «Položte tovar do priestoru» (покладіть товар), «Zvoľte spôsob platby» (оберіть спосіб оплати). || Naskenujte čiarový kód. = Відскануйте штрихкод. || naskenujte, položte, zvoľte
 T: Пакети || Пакети платні: «Taška stojí 15 centov». «Papierová / plastová taška». Багато хто носить «nákupnú tašku» (еко-сумку). || Jednu papierovú tašku, prosím. = Один паперовий пакет, будь ласка. || taška = пакет / сумка
@@ -180,10 +180,9 @@ R: nákupná taška, vernostná karta ;; samoobslužná pokladňa: naskenujte, p
 desc: Як платити: platobná karta, PIN, bezkontaktne, hotovosť, mince, vydať — і що робити, якщо картка не проходить.
 goal: Розплатитися будь-яким способом і вирішити проблему з оплатою.
 out: казати Platím kartou / v hotovosti ;; розуміти Zadajte PIN ;; розуміти bezkontaktne ;; реагувати: Karta neprešla
-done: Оплата без проблем. Далі — акції й знижки.
-T: Картка || «Platobná karta» — платіжна картка. «Bezkontaktne» — безконтактно. «Zadajte PIN» — введіть PIN. «Mobilom» — телефоном. || Môžem platiť mobilom? = Можна оплатити телефоном? ;; Zadajte PIN a potvrďte. = Введіть PIN і підтвердьте. || bezkontaktne / PIN
+done: Оплата без проблем. Далі — my, vy, oni і ввічливе «vy ste».
+T: Картка, і якщо вона не пройшла || «Platobná karta» — платіжна картка. «Bezkontaktne» — безконтактно, «mobilom» — телефоном. «Zadajte PIN» — введіть PIN. Якщо оплата не пройшла, касирка скаже «Karta neprešla» — картка не пройшла. Відповідь: «Skúsim znova» (спробую знову) або «Skúsim inú» (спробую іншу). || Môžem platiť mobilom? = Можна оплатити телефоном? ;; Zadajte PIN a potvrďte. = Введіть PIN і підтвердьте. ;; Prepáčte, karta neprešla. Skúsim inú. = Вибачте, картка не пройшла. Спробую іншу. || bezkontaktne · PIN · neprešla = не пройшла
 T: Готівка || «Hotovosť» — готівка, «bankovka» — банкнота, «mince» — монети. «Vydať» — дати решту: «Vydám vám päť eur». «Máte drobné?» (вже знаєш). || Nemám drobné, len päťdesiat eur. = Не маю дрібних, лише 50 євро. ;; Vydajte mi, prosím, v minciach. = Дайте решту монетами. || vydať = дати решту
-T: Проблема || «Karta neprešla» — оплата карткою не пройшла. «Skúste znova» — спробуйте знову. «Platba bola zamietnutá» — платіж відхилено. || Prepáčte, karta neprešla. Skúsim inú. = Вибачте, картка не пройшла. Спробую іншу. || neprešla = не пройшла
 W: platobná karta | платіжна картка | платобна: карта | Zabudol som platobnú kartu. | Я забув платіжну картку.
 W: PIN | PIN-код | пін | Zadajte PIN. | Введіть PIN.
 W: bezkontaktne | безконтактно | безконтактне | Platím bezkontaktne. | Я плачу безконтактно.
@@ -199,12 +198,10 @@ X dr: - | Pokladníčka: Karta neprešla. | *Prepáčte, skúsim to znova. ;; Ka
 = Спробуєш знову.
 X tf: - | - | «Zadajte PIN» означає «Введіть PIN». | T
 = zadať — ввести.
-X fb: Допиши. | Mám len ___. (готівка) | hotovosť |
-= hotovosť.
 X so: - | Запитай, чи можна оплатити телефоном. | Môžem platiť mobilom?
 = platiť + mobilom.
 X fe: - | Zabudol som [platobný>platobnú] kartu.
-= karta — platobnú.
+= Забув що? — platobnú kartu: тут -á → -ú, -a → -u, як у «Kávu, prosím».
 X cat: Картка чи готівка? | Karta: PIN, terminál, bezkontaktne ;; Hotovosť: mince, bankovka, výdavok
 = Способи оплати.
 X np: Ти даєш 50 € за покупку на 3 €. | *Prepáčte, mám len päťdesiat eur. Môžete vydať? ;; Päťdesiat, vydať. ;; Mám päťdesiat drobné. ;; Vydajte päťdesiat mince.
@@ -213,6 +210,8 @@ X hm: Продавець на ринку каже: «Kartou nie, len hotovosť.�
 = len hotovosť — лише готівка.
 X ms: Обери способи оплати. | - | *kartou ;; *v hotovosti ;; *mobilom ;; vernostnou kartou ;; košíkom
 = Способи оплати.
+X fb: Допиши. | Mám len ___. (готівка) | hotovosť |
+= hotovosť.
 F: Проблема з оплатою || Ти купуєш продукти на 47 €, і картка не проходить.
 S: Касирка: «Karta neprešla.» | *Skúsim to ešte raz. ;; Karta je hotovosť. ;; Neprešla, ďakujem.
 S: Знову ні. Що скажеш? | *Môžem platiť v hotovosti? ;; Môžem platiť košíkom? ;; Hotovosť je karta?

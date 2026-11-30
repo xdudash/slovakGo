@@ -5,14 +5,14 @@
       "sectionId": "a1-u01",
       "level": "A1",
       "title": "Заперечення: nie som",
-      "topic": "Я і ти: дієслово byť",
+      "topic": "Про себе й щоденні справи",
       "description": "Заперечення дієслова byť: nie som, nie si, nie je… — пишеться окремо (на відміну від інших дієслів).",
-      "order": 4,
+      "order": 6,
       "xpReward": 25,
       "estimatedMinutes": 8,
       "isPublished": true,
       "intro": "Заперечувати з byť і правильно писати «nie som».",
-      "completionMessage": "Ти вмієш заперечувати. Далі — питання з byť.",
+      "completionMessage": "Ти вмієш заперечувати. Далі — квитки й розклад поїздів.",
       "updatedAt": "2026-10-01T00:00:00+02:00",
       "localization": {
         "uiLanguages": [
@@ -23,7 +23,7 @@
       },
       "startScreen": {
         "screenType": "lesson_start",
-        "eyebrow": "A1 · Я і ти: дієслово byť",
+        "eyebrow": "A1 · Про себе й щоденні справи",
         "title": "Заперечення: nie som",
         "shortDescription": "Заперечувати з byť і правильно писати «nie som».",
         "outcomes": [
@@ -50,7 +50,7 @@
           "screenType": "theory",
           "order": 1,
           "title": "Nie + byť",
-          "text": "Заперечення byť: nie som, nie si, nie je, nie sme, nie ste, nie sú. Увага: тут «nie» пишеться ОКРЕМО. З іншими дієсловами — разом: nemám, nechcem.",
+          "text": "Заперечення byť: nie som, nie si, nie je, nie sme, nie ste, nie sú. Увага: тут «nie» пишеться ОКРЕМО. З іншими дієсловами — разом: nemám, nechcem. «Nie» стоїть перед формою byť: «Dnes nie som v práci», а коротка відповідь — «Nie, nie som».",
           "examples": [
             {
               "sk": "Nie som doma.",
@@ -59,9 +59,23 @@
             {
               "sk": "To nie je pravda.",
               "uk": "Це неправда."
+            },
+            {
+              "sk": "Peter tu nie je.",
+              "uk": "Петера тут немає."
             }
           ],
           "shortRule": "nie som — окремо; nemám — разом",
+          "commonMistakes": [
+            {
+              "mistake": "Nesom doma.",
+              "correct": "Nie som doma."
+            },
+            {
+              "mistake": "Ja nie mám čas.",
+              "correct": "Ja nemám čas."
+            }
+          ],
           "button": "Далі →"
         },
         {
@@ -81,35 +95,6 @@
             }
           ],
           "shortRule": "nie…, ale…",
-          "button": "Далі →"
-        },
-        {
-          "id": "theory-3",
-          "screenType": "theory",
-          "order": 3,
-          "title": "Порядок слів",
-          "text": "У запереченні «nie» стоїть перед формою byť: «Dnes nie som v práci». Але в коротких реченнях часто: «Nie, nie som».",
-          "examples": [
-            {
-              "sk": "Dnes nie som v práci.",
-              "uk": "Сьогодні я не на роботі."
-            },
-            {
-              "sk": "Peter tu nie je.",
-              "uk": "Петера тут немає."
-            }
-          ],
-          "shortRule": "nie + som / je…",
-          "commonMistakes": [
-            {
-              "mistake": "Nesom doma.",
-              "correct": "Nie som doma."
-            },
-            {
-              "mistake": "Ja nie mám čas.",
-              "correct": "Ja nemám čas."
-            }
-          ],
           "button": "Далі →"
         }
       ],
@@ -292,46 +277,6 @@
         {
           "id": "a1-u01-l04-zapor-nie-som-ex03",
           "lessonId": "a1-u01-l04-zapor-nie-som",
-          "type": "transformation",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Зроби речення заперечним.",
-          "source": "Som chorý.",
-          "acceptedAnswers": [
-            "Nie som chorý.",
-            "Nie som chorý"
-          ],
-          "explanation": "Som → Nie som.",
-          "order": 3,
-          "wordIds": [
-            "a1-u01-l04-zapor-nie-som-w05"
-          ]
-        },
-        {
-          "id": "a1-u01-l04-zapor-nie-som-ex04",
-          "lessonId": "a1-u01-l04-zapor-nie-som",
-          "type": "transformation",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Зроби речення заперечним.",
-          "source": "Peter je doma.",
-          "acceptedAnswers": [
-            "Peter nie je doma.",
-            "Peter nie je doma"
-          ],
-          "explanation": "je → nie je.",
-          "order": 4,
-          "wordIds": [
-            "a1-u01-l04-zapor-nie-som-w01"
-          ]
-        },
-        {
-          "id": "a1-u01-l04-zapor-nie-som-ex05",
-          "lessonId": "a1-u01-l04-zapor-nie-som",
           "type": "single_choice",
           "skill": [
             "vocabulary",
@@ -356,10 +301,23 @@
             }
           ],
           "explanation": "nie je pravda — неправда.",
-          "order": 5
+          "order": 3
         },
         {
-          "id": "a1-u01-l04-zapor-nie-som-ex06",
+          "id": "a1-u01-l04-zapor-nie-som-ex04",
+          "lessonId": "a1-u01-l04-zapor-nie-som",
+          "type": "true_false",
+          "skill": [
+            "reading"
+          ],
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "statement": "«Nesom» — правильна форма заперечення.",
+          "correctAnswer": false,
+          "explanation": "Правильно: nie som.",
+          "order": 4
+        },
+        {
+          "id": "a1-u01-l04-zapor-nie-som-ex05",
           "lessonId": "a1-u01-l04-zapor-nie-som",
           "type": "dialogue_choose_reply",
           "skill": [
@@ -380,20 +338,20 @@
             },
             {
               "id": "b",
-              "sk": "Nie, nie som Rus, som Ukrajinec.",
-              "correct": true
+              "sk": "Nie, som nie Rus.",
+              "correct": false
             },
             {
               "id": "c",
-              "sk": "Nie, som nie Rus.",
-              "correct": false
+              "sk": "Nie, nie som Rus, som Ukrajinec.",
+              "correct": true
             }
           ],
           "explanation": "Nie som…, som…",
-          "order": 6
+          "order": 5
         },
         {
-          "id": "a1-u01-l04-zapor-nie-som-ex07",
+          "id": "a1-u01-l04-zapor-nie-som-ex06",
           "lessonId": "a1-u01-l04-zapor-nie-som",
           "type": "find_error",
           "skill": [
@@ -404,13 +362,13 @@
           "errorToken": "nieje",
           "correctToken": "nie je",
           "explanation": "nie je — два слова.",
-          "order": 7,
+          "order": 6,
           "wordIds": [
             "a1-u01-l04-zapor-nie-som-w01"
           ]
         },
         {
-          "id": "a1-u01-l04-zapor-nie-som-ex08",
+          "id": "a1-u01-l04-zapor-nie-som-ex07",
           "lessonId": "a1-u01-l04-zapor-nie-som",
           "type": "drag_to_category",
           "skill": [
@@ -429,38 +387,38 @@
           ],
           "items": [
             {
-              "sk": "nie sú",
-              "category": "c1"
-            },
-            {
-              "sk": "nie je",
-              "category": "c1"
-            },
-            {
-              "sk": "neviem",
+              "sk": "nemám",
               "category": "c2"
-            },
-            {
-              "sk": "nie som",
-              "category": "c1"
             },
             {
               "sk": "nechcem",
               "category": "c2"
             },
             {
-              "sk": "nemám",
+              "sk": "nie je",
+              "category": "c1"
+            },
+            {
+              "sk": "nie sú",
+              "category": "c1"
+            },
+            {
+              "sk": "nie som",
+              "category": "c1"
+            },
+            {
+              "sk": "neviem",
               "category": "c2"
             }
           ],
           "explanation": "Тільки byť має окреме nie.",
-          "order": 8,
+          "order": 7,
           "wordIds": [
             "a1-u01-l04-zapor-nie-som-w01"
           ]
         },
         {
-          "id": "a1-u01-l04-zapor-nie-som-ex09",
+          "id": "a1-u01-l04-zapor-nie-som-ex08",
           "lessonId": "a1-u01-l04-zapor-nie-som",
           "type": "sentence_order",
           "skill": [
@@ -470,12 +428,12 @@
           "context": "Скажи, що ти не хворий, а втомлений.",
           "tokens": [
             "chorý",
+            "som",
+            ".",
             "Nie",
             "unavený",
-            ".",
             "som",
-            ",",
-            "som"
+            ","
           ],
           "correctOrder": [
             "Nie",
@@ -487,13 +445,129 @@
             "."
           ],
           "explanation": "nie som…, som…",
-          "order": 9,
+          "order": 8,
           "wordIds": [
             "a1-u01-l04-zapor-nie-som-w05"
           ]
         },
         {
+          "id": "a1-u01-l04-zapor-nie-som-ex09",
+          "lessonId": "a1-u01-l04-zapor-nie-som",
+          "type": "natural_phrase",
+          "skill": [
+            "natural_language",
+            "pragmatics"
+          ],
+          "instruction": "Яка фраза звучить найприродніше в цій ситуації?",
+          "situation": "Тебе плутають із колегою.",
+          "options": [
+            {
+              "id": "a",
+              "sk": "Prepáčte, nesom Ivan.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "sk": "Prepáčte, nie som Ivan, som Oleh.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "sk": "Ivan nie, áno.",
+              "correct": false
+            },
+            {
+              "id": "d",
+              "sk": "Nie Ivan som.",
+              "correct": false
+            }
+          ],
+          "explanation": "Nie som…, som…",
+          "order": 9
+        },
+        {
           "id": "a1-u01-l04-zapor-nie-som-ex10",
+          "lessonId": "a1-u01-l04-zapor-nie-som",
+          "type": "multiple_select",
+          "skill": [
+            "vocabulary"
+          ],
+          "instruction": "Обери правильні речення.",
+          "options": [
+            {
+              "id": "a",
+              "sk": "Nemám čas.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "sk": "Nie mám čas.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "sk": "Nesom doma.",
+              "correct": false
+            },
+            {
+              "id": "d",
+              "sk": "Dnes tu nie je.",
+              "correct": true
+            },
+            {
+              "id": "e",
+              "sk": "Nie som doma.",
+              "correct": true
+            }
+          ],
+          "explanation": "nie som (окремо), nemám (разом).",
+          "order": 10,
+          "wordIds": [
+            "a1-u01-l04-zapor-nie-som-w01"
+          ]
+        },
+        {
+          "id": "a1-u01-l04-zapor-nie-som-ex11",
+          "lessonId": "a1-u01-l04-zapor-nie-som",
+          "type": "transformation",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Зроби речення заперечним.",
+          "source": "Som chorý.",
+          "acceptedAnswers": [
+            "Nie som chorý.",
+            "Nie som chorý"
+          ],
+          "explanation": "Som → Nie som.",
+          "order": 11,
+          "wordIds": [
+            "a1-u01-l04-zapor-nie-som-w05"
+          ]
+        },
+        {
+          "id": "a1-u01-l04-zapor-nie-som-ex12",
+          "lessonId": "a1-u01-l04-zapor-nie-som",
+          "type": "transformation",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Зроби речення заперечним.",
+          "source": "Peter je doma.",
+          "acceptedAnswers": [
+            "Peter nie je doma.",
+            "Peter nie je doma"
+          ],
+          "explanation": "je → nie je.",
+          "order": 12,
+          "wordIds": [
+            "a1-u01-l04-zapor-nie-som-w01"
+          ]
+        },
+        {
+          "id": "a1-u01-l04-zapor-nie-som-ex13",
           "lessonId": "a1-u01-l04-zapor-nie-som",
           "type": "fill_blank",
           "skill": [
@@ -507,95 +581,6 @@
           ],
           "hint": "Два слова.",
           "explanation": "nie je — немає.",
-          "order": 10,
-          "wordIds": [
-            "a1-u01-l04-zapor-nie-som-w01"
-          ]
-        },
-        {
-          "id": "a1-u01-l04-zapor-nie-som-ex11",
-          "lessonId": "a1-u01-l04-zapor-nie-som",
-          "type": "true_false",
-          "skill": [
-            "reading"
-          ],
-          "instruction": "Прочитай і виріши: правда чи неправда.",
-          "statement": "«Nesom» — правильна форма заперечення.",
-          "correctAnswer": false,
-          "explanation": "Правильно: nie som.",
-          "order": 11
-        },
-        {
-          "id": "a1-u01-l04-zapor-nie-som-ex12",
-          "lessonId": "a1-u01-l04-zapor-nie-som",
-          "type": "natural_phrase",
-          "skill": [
-            "natural_language",
-            "pragmatics"
-          ],
-          "instruction": "Яка фраза звучить найприродніше в цій ситуації?",
-          "situation": "Тебе плутають із колегою.",
-          "options": [
-            {
-              "id": "a",
-              "sk": "Nie Ivan som.",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "sk": "Prepáčte, nie som Ivan, som Oleh.",
-              "correct": true
-            },
-            {
-              "id": "c",
-              "sk": "Prepáčte, nesom Ivan.",
-              "correct": false
-            },
-            {
-              "id": "d",
-              "sk": "Ivan nie, áno.",
-              "correct": false
-            }
-          ],
-          "explanation": "Nie som…, som…",
-          "order": 12
-        },
-        {
-          "id": "a1-u01-l04-zapor-nie-som-ex13",
-          "lessonId": "a1-u01-l04-zapor-nie-som",
-          "type": "multiple_select",
-          "skill": [
-            "vocabulary"
-          ],
-          "instruction": "Обери правильні речення.",
-          "options": [
-            {
-              "id": "a",
-              "sk": "Dnes tu nie je.",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "sk": "Nemám čas.",
-              "correct": true
-            },
-            {
-              "id": "c",
-              "sk": "Nesom doma.",
-              "correct": false
-            },
-            {
-              "id": "d",
-              "sk": "Nie som doma.",
-              "correct": true
-            },
-            {
-              "id": "e",
-              "sk": "Nie mám čas.",
-              "correct": false
-            }
-          ],
-          "explanation": "nie som (окремо), nemám (разом).",
           "order": 13,
           "wordIds": [
             "a1-u01-l04-zapor-nie-som-w01"
@@ -682,12 +667,12 @@
           }
         ],
         "passRequirement": "3/4",
-        "successMessage": "Ситуацію вирішено! Ти вмієш заперечувати. Далі — питання з byť."
+        "successMessage": "Ситуацію вирішено! Ти вмієш заперечувати. Далі — квитки й розклад поїздів."
       },
       "resultScreen": {
         "screenType": "lesson_result",
         "title": "Урок завершено!",
-        "text": "Ти вмієш заперечувати. Далі — питання з byť.",
+        "text": "Ти вмієш заперечувати. Далі — квитки й розклад поїздів.",
         "nowYouKnow": [
           "nie som, nie si, nie je… — окремо",
           "nemám, nechcem — разом",
@@ -704,8 +689,8 @@
           "Повторити помилки"
         ],
         "nextLesson": {
-          "id": "a1-u01-l05-otazky-s-byt",
-          "title": "Питання з byť"
+          "id": "a1-u11-l03-cestovny-poriadok",
+          "title": "Квитки й розклад"
         }
       }
     }
