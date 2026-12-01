@@ -1,7 +1,7 @@
 # SlovakGO — Course Architecture v2 (A0 → C2)
 
 **Status:** canonical plan for the generated course in `lessons/` (sources: `curriculum/course/src`).
-**Size:** 102 units × 10 lessons + 1 A0 opening lesson (unit a0-u00) = **1021 lessons**.
+**Size:** 102 units × 10 lessons + 2 opening lessons (units a0-u00, a1-u00) = **1022 lessons**.
 **Learner:** Ukrainian speaker living/moving to Slovakia; support language Ukrainian, target Slovak.
 **Principle:** every unit is a real-life domain + a grammar/function spine. Lesson 10 of each unit
 is an integrative review (new vocabulary limited to 4–6 items).
@@ -16,7 +16,7 @@ is an integrative review (new vocabulary limited to 4–6 items).
 | `topic` = unit topic, unless `curriculum/course/order.txt` sets a path group | `PathScreen` groups consecutive lessons by `topic` and locks topic groups, so interleaved lessons share one group topic. |
 | Path order = unit/lesson order, unless listed in `order.txt` | `lessonService.byLevel` sorts by `order`; `isLessonUnlocked` needs the previous lesson by `order`; `shared/access.ts previewLessons` makes the **first 10 lessons by `order`** the free preview. Lesson ids never change when the order does. |
 | Ukrainian only (`localization.uiLanguages: ["uk"]`) | Contract: learner-facing support language is Ukrainian. |
-| Exercise density | A0 12–13, A1–A2 13–15, B1+ 14–16 exercises + 4-step final situation. **Exception: opening lessons** (`format: opening`, currently a0-u00-l01) are 4–5-minute lessons with 1 theory screen, 6–8 exercises and a 3-step final situation (2/3 to pass). The first 10 A0 lessons show at most 2 theory screens. |
+| Exercise density | A0 12–13, A1–A2 13–15, B1+ 14–16 exercises + 4-step final situation. **Exception: opening lessons** (`format: opening`, currently a0-u00-l01 and a1-u00-l01) are 4–5-minute lessons with 1 theory screen, 6–8 exercises and a 3-step final situation (2/3 to pass). The first 10 lessons of A0 and of A1 show at most 2 theory screens, with free-typing exercises at the end. |
 | `estimatedMinutes` from content | Per-mechanic seconds + reading time (see `curriculum/course/AUTHORING.md`); the old flat formula claimed 19–21 min for every A0 lesson. |
 
 ## Level map
@@ -24,7 +24,7 @@ is an integrative review (new vocabulary limited to 4–6 items).
 | Level | Units | Lessons | Focus |
 |---|---|---|---|
 | A0 | 6 + opening | 61 | survival phrases first, sounds & reading woven in, numbers, first needs |
-| A1 | 18 | 180 | be/have, gender, present tense, accusative/locative basics, daily life, past & future intro |
+| A1 | 18 + opening | 181 | self-introduction first, be/have, gender, present tense, accusative/locative basics, daily life, past & future intro |
 | A2 | 20 | 200 | all cases in practice, aspect intro, imperative, conditional, bureaucracy & services |
 | B1 | 20 | 200 | work, housing, health, complaints; relative/conditional clauses, reported speech, passive |
 | B2 | 18 | 180 | formal writing, argument, law & economy, participles, word formation, phraseology |
@@ -61,6 +61,26 @@ and a0-u02 are interleaved by `curriculum/course/order.txt` (ids unchanged); a0-
 - **a0-u06 Перші потреби** — základné potraviny; farby; rodina (základ); telo a bolesť; dnes / zajtra / včera; počasie (základ); v kaviarni (základ); v lekárni (základ); tiesňové volanie 112; підсумок A0.
 
 ### A1 — Базовий рівень
+**Path order (practical start).** Learners who choose «Уже знаю трохи словацької» start at A1, and the
+first 10 lessons are the free preview. A1 therefore opens with a short self-introduction and
+interleaves the core byť lessons with practical A1 lessons whose prerequisites are A0 plus the
+lessons before them (`curriculum/course/order.txt`, ids unchanged); the rest follows in unit order.
+
+| # | Lesson | Path group |
+|---|---|---|
+| 1 | a1-u00-l01 Коротко про себе: звідки, де, як довго (opening; owns Ako dlho ste na Slovensku?, pol roka, Kde pracujete?, s rodinou, sám / sama) | Про себе й щоденні справи |
+| 2 | a1-u01-l01 Ja som, ty si | 〃 |
+| 3 | a1-u09-l05 Способи оплати | 〃 |
+| 4 | a1-u01-l03 My, vy, oni + ввічливе vy ste | 〃 |
+| 5 | a1-u07-l03 Пів, чверть, без чверті | 〃 |
+| 6 | a1-u01-l04 Заперечення: nie som | 〃 |
+| 7 | a1-u11-l03 Квитки й розклад | 〃 |
+| 8 | a1-u01-l05 Питання з byť | 〃 |
+| 9 | a1-u15-l04 Запис до лікаря | 〃 |
+| 10 | a1-u01-l07 Професії з byť | 〃 |
+| 11– | a1-u01-l02, l06, l08, l09, l10, then a1-u02… in unit order (moved lessons skipped) | unit topics |
+
+- **a1-u00 Про себе** — один стартовий урок-самопрезентація (format: opening): Som z…, Bývam v…, Pracujem…, Som tu už…, na Slovensku; фінал — перший день на новій роботі.
 - **a1-u01 Я і ти: byť** — ja som / ty si; on, ona, ono; my, vy, oni; zápor nie som; otázky je…?; kto je to / čo je to; povolania s byť; vlastnosti s byť; tu / tam / doma; підсумок.
 - **a1-u02 Родина: mať і присвійні** — mať; môj / moja / moje; tvoj, jeho, jej; náš, váš, ich; rodičia a súrodenci; širšia rodina; vek; manželstvo a vzťahy; opis rodiny; підсумок.
 - **a1-u03 Рід і число іменників** — rod mužský; ženský; stredný; ten / tá / to; množné číslo muž. neživ.; žen. a stred.; muž. živ.; toto / tamto; nepravidelné tvary; підсумок.

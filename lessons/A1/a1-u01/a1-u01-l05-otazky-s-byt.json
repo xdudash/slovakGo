@@ -5,14 +5,14 @@
       "sectionId": "a1-u01",
       "level": "A1",
       "title": "Питання з byť",
-      "topic": "Я і ти: дієслово byť",
+      "topic": "Про себе й щоденні справи",
       "description": "Питання «так / ні» з byť та короткі відповіді: Si doma? — Áno, som. / Nie, nie som.",
-      "order": 5,
+      "order": 8,
       "xpReward": 25,
       "estimatedMinutes": 8,
       "isPublished": true,
       "intro": "Ставити питання з byť і давати короткі відповіді.",
-      "completionMessage": "Ти вже питаєш і відповідаєш. Далі — Kto je to? Čo je to?",
+      "completionMessage": "Ти вже питаєш і відповідаєш. Далі — як записатися до лікаря.",
       "updatedAt": "2026-10-01T00:00:00+02:00",
       "localization": {
         "uiLanguages": [
@@ -23,7 +23,7 @@
       },
       "startScreen": {
         "screenType": "lesson_start",
-        "eyebrow": "A1 · Я і ти: дієслово byť",
+        "eyebrow": "A1 · Про себе й щоденні справи",
         "title": "Питання з byť",
         "shortDescription": "Ставити питання з byť і давати короткі відповіді.",
         "outcomes": [
@@ -49,28 +49,13 @@
           "id": "theory-1",
           "screenType": "theory",
           "order": 1,
-          "title": "Питання без питального слова",
-          "text": "Найпростіше — підвищити інтонацію: «Si doma?» Дієслово часто стоїть на початку: «Je to ďaleko?», «Sú deti v škole?».",
+          "title": "Питання й короткі відповіді",
+          "text": "Найпростіше — підвищити інтонацію: «Si doma?» Дієслово часто стоїть на початку: «Je to ďaleko?», «Sú deti v škole?». Відповідають дієсловом: «Si unavený? — Áno, som.» / «Nie, nie som.» Не кажи лише «Áno, je» про себе!",
           "examples": [
             {
               "sk": "Ste z Ukrajiny?",
               "uk": "Ви з України?"
             },
-            {
-              "sk": "Je pani Malá v kancelárii?",
-              "uk": "Пані Мала в кабінеті?"
-            }
-          ],
-          "shortRule": "Si…? Je…? Ste…?",
-          "button": "Далі →"
-        },
-        {
-          "id": "theory-2",
-          "screenType": "theory",
-          "order": 2,
-          "title": "Короткі відповіді",
-          "text": "Відповідають дієсловом: «Si unavený? — Áno, som.» / «Nie, nie som.» Не кажи лише «Áno, je» про себе!",
-          "examples": [
             {
               "sk": "Je to drahé? — Áno, je.",
               "uk": "Це дорого? — Так."
@@ -80,13 +65,13 @@
               "uk": "Ви тут новий? — Ні."
             }
           ],
-          "shortRule": "Áno, som. / Nie, nie som.",
+          "shortRule": "Si…? Je…? Ste…? — Áno, som. / Nie, nie som.",
           "button": "Далі →"
         },
         {
-          "id": "theory-3",
+          "id": "theory-2",
           "screenType": "theory",
-          "order": 3,
+          "order": 2,
           "title": "Však? — чи не так?",
           "text": "У кінці твердження «však?» робить його питанням-підтвердженням: «Je to dobré, však?» — це добре, чи не так? Розмовно: «…, nie?»",
           "examples": [
@@ -227,146 +212,6 @@
         {
           "id": "a1-u01-l05-otazky-s-byt-ex01",
           "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "sentence_order",
-          "skill": [
-            "grammar"
-          ],
-          "instruction": "Розстав слова в правильному порядку.",
-          "context": "Запитай, чи цей стіл вільний.",
-          "tokens": [
-            "tento",
-            "Je",
-            "voľný",
-            "?",
-            "stôl"
-          ],
-          "correctOrder": [
-            "Je",
-            "tento",
-            "stôl",
-            "voľný",
-            "?"
-          ],
-          "explanation": "Je + підмет + прикметник?",
-          "order": 1,
-          "wordIds": [
-            "a1-u01-l05-otazky-s-byt-w05"
-          ]
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex02",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "dialogue_choose_reply",
-          "skill": [
-            "dialogue"
-          ],
-          "instruction": "Обери природну відповідь.",
-          "dialogue": [
-            {
-              "speaker": "Čašník",
-              "sk": "Ste pripravení objednať?"
-            }
-          ],
-          "options": [
-            {
-              "id": "a",
-              "sk": "Áno, je.",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "sk": "Áno, sme.",
-              "correct": true
-            },
-            {
-              "id": "c",
-              "sk": "Áno, som pripravený je.",
-              "correct": false
-            }
-          ],
-          "explanation": "Відповідь дієсловом: sme.",
-          "order": 2
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex03",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "dropdown_blank",
-          "skill": [
-            "grammar"
-          ],
-          "instruction": "Обери коротку відповідь.",
-          "sentenceParts": [
-            {
-              "text": "Si unavená? — Nie, "
-            },
-            {
-              "blankId": "b1",
-              "options": [
-                "nie je",
-                "nie si",
-                "nie som"
-              ],
-              "correct": "nie som"
-            },
-            {
-              "text": "."
-            }
-          ],
-          "explanation": "Про себе — nie som.",
-          "order": 3
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex04",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "single_choice",
-          "skill": [
-            "vocabulary",
-            "grammar"
-          ],
-          "instruction": "Що означає «Je zima, však?»?",
-          "options": [
-            {
-              "id": "a",
-              "text": "Холодно, правда ж?",
-              "correct": true
-            },
-            {
-              "id": "b",
-              "text": "Чи зима зараз?",
-              "correct": false
-            },
-            {
-              "id": "c",
-              "text": "Холодно, але…",
-              "correct": false
-            }
-          ],
-          "explanation": "však? — чи не так?",
-          "order": 4
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex05",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "transformation",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Перетвори на питання.",
-          "source": "Obed je hotový.",
-          "acceptedAnswers": [
-            "Je obed hotový?",
-            "Je obed hotový"
-          ],
-          "explanation": "Je на початок + знак питання.",
-          "order": 5,
-          "wordIds": [
-            "a1-u01-l05-otazky-s-byt-w03"
-          ]
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex06",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
           "type": "matching",
           "skill": [
             "vocabulary"
@@ -390,10 +235,130 @@
               "right": "Nie, nie sú."
             }
           ],
-          "order": 6
+          "order": 1
         },
         {
-          "id": "a1-u01-l05-otazky-s-byt-ex07",
+          "id": "a1-u01-l05-otazky-s-byt-ex02",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "sentence_order",
+          "skill": [
+            "grammar"
+          ],
+          "instruction": "Розстав слова в правильному порядку.",
+          "context": "Запитай, чи цей стіл вільний.",
+          "tokens": [
+            "stôl",
+            "Je",
+            "voľný",
+            "?",
+            "tento"
+          ],
+          "correctOrder": [
+            "Je",
+            "tento",
+            "stôl",
+            "voľný",
+            "?"
+          ],
+          "explanation": "Je + підмет + прикметник?",
+          "order": 2,
+          "wordIds": [
+            "a1-u01-l05-otazky-s-byt-w05"
+          ]
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex03",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "dialogue_choose_reply",
+          "skill": [
+            "dialogue"
+          ],
+          "instruction": "Обери природну відповідь.",
+          "dialogue": [
+            {
+              "speaker": "Čašník",
+              "sk": "Ste pripravení objednať?"
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "sk": "Áno, sme.",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "sk": "Áno, som pripravený je.",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "sk": "Áno, je.",
+              "correct": false
+            }
+          ],
+          "explanation": "Відповідь дієсловом: sme.",
+          "order": 3
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex04",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "dropdown_blank",
+          "skill": [
+            "grammar"
+          ],
+          "instruction": "Обери коротку відповідь.",
+          "sentenceParts": [
+            {
+              "text": "Si unavená? — Nie, "
+            },
+            {
+              "blankId": "b1",
+              "options": [
+                "nie som",
+                "nie si",
+                "nie je"
+              ],
+              "correct": "nie som"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "explanation": "Про себе — nie som.",
+          "order": 4
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex05",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "single_choice",
+          "skill": [
+            "vocabulary",
+            "grammar"
+          ],
+          "instruction": "Що означає «Je zima, však?»?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Холодно, правда ж?",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "text": "Холодно, але…",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "text": "Чи зима зараз?",
+              "correct": false
+            }
+          ],
+          "explanation": "však? — чи не так?",
+          "order": 5
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex06",
           "lessonId": "a1-u01-l05-otazky-s-byt",
           "type": "true_false",
           "skill": [
@@ -403,33 +368,13 @@
           "statement": "На питання «Si istý?» можна відповісти «Áno, som.»",
           "correctAnswer": true,
           "explanation": "Так, коротка відповідь із som.",
-          "order": 7,
+          "order": 6,
           "wordIds": [
             "a1-u01-l05-otazky-s-byt-w04"
           ]
         },
         {
-          "id": "a1-u01-l05-otazky-s-byt-ex08",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "fill_blank",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Допиши відповідь.",
-          "sentence": "Je ten stôl voľný? — Áno, ______.",
-          "acceptedAnswers": [
-            "je"
-          ],
-          "hint": "Про стіл — je.",
-          "explanation": "Áno, je.",
-          "order": 8,
-          "wordIds": [
-            "a1-u01-l05-otazky-s-byt-w05"
-          ]
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex09",
+          "id": "a1-u01-l05-otazky-s-byt-ex07",
           "lessonId": "a1-u01-l05-otazky-s-byt",
           "type": "natural_phrase",
           "skill": [
@@ -441,53 +386,33 @@
           "options": [
             {
               "id": "a",
-              "sk": "Prepáčte, som voľný?",
-              "correct": false
-            },
-            {
-              "id": "b",
               "sk": "Voľný stôl si?",
               "correct": false
             },
             {
+              "id": "b",
+              "sk": "Prepáčte, som voľný?",
+              "correct": false
+            },
+            {
               "id": "c",
-              "sk": "Prepáčte, je tento stôl voľný?",
-              "correct": true
+              "sk": "Stôl je, áno?",
+              "correct": false
             },
             {
               "id": "d",
-              "sk": "Stôl je, áno?",
-              "correct": false
+              "sk": "Prepáčte, je tento stôl voľný?",
+              "correct": true
             }
           ],
           "explanation": "Je tento stôl voľný?",
-          "order": 9,
+          "order": 7,
           "wordIds": [
             "a1-u01-l05-otazky-s-byt-w05"
           ]
         },
         {
-          "id": "a1-u01-l05-otazky-s-byt-ex10",
-          "lessonId": "a1-u01-l05-otazky-s-byt",
-          "type": "correct_error",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Виправ відповідь.",
-          "sentence": "Si nový? — Áno, si.",
-          "acceptedAnswers": [
-            "Áno, som.",
-            "Áno, som"
-          ],
-          "explanation": "Про себе — som.",
-          "order": 10,
-          "wordIds": [
-            "a1-u01-l05-otazky-s-byt-w02"
-          ]
-        },
-        {
-          "id": "a1-u01-l05-otazky-s-byt-ex11",
+          "id": "a1-u01-l05-otazky-s-byt-ex08",
           "lessonId": "a1-u01-l05-otazky-s-byt",
           "type": "drag_to_category",
           "skill": [
@@ -514,30 +439,30 @@
               "category": "c2"
             },
             {
-              "sk": "Ste hotoví?",
-              "category": "c1"
-            },
-            {
               "sk": "Som doma.",
               "category": "c2"
             },
             {
-              "sk": "Je to drahé?",
+              "sk": "Ste hotoví?",
               "category": "c1"
             },
             {
               "sk": "Sme hotoví.",
               "category": "c2"
+            },
+            {
+              "sk": "Je to drahé?",
+              "category": "c1"
             }
           ],
           "explanation": "Знак питання й інтонація.",
-          "order": 11,
+          "order": 8,
           "wordIds": [
             "a1-u01-l05-otazky-s-byt-w03"
           ]
         },
         {
-          "id": "a1-u01-l05-otazky-s-byt-ex12",
+          "id": "a1-u01-l05-otazky-s-byt-ex09",
           "lessonId": "a1-u01-l05-otazky-s-byt",
           "type": "sentence_builder",
           "skill": [
@@ -547,20 +472,20 @@
           "instruction": "Склади речення зі слів.",
           "context": "Запитай, чи друг упевнений.",
           "tokens": [
+            "?",
             "si",
-            "istý",
             "Si",
-            "?"
+            "istý"
           ],
           "correctSentence": "Si si istý?",
           "explanation": "Si si istý? — двічі si (byť + зворотне).",
-          "order": 12,
+          "order": 9,
           "wordIds": [
             "a1-u01-l05-otazky-s-byt-w04"
           ]
         },
         {
-          "id": "a1-u01-l05-otazky-s-byt-ex13",
+          "id": "a1-u01-l05-otazky-s-byt-ex10",
           "lessonId": "a1-u01-l05-otazky-s-byt",
           "type": "multiple_select",
           "skill": [
@@ -575,22 +500,82 @@
             },
             {
               "id": "b",
-              "sk": "Nie, nie sú.",
-              "correct": false
-            },
-            {
-              "id": "c",
               "sk": "Áno, sme.",
               "correct": true
             },
             {
-              "id": "d",
+              "id": "c",
               "sk": "Áno, ste.",
+              "correct": false
+            },
+            {
+              "id": "d",
+              "sk": "Nie, nie sú.",
               "correct": false
             }
           ],
           "explanation": "Ви двоє → ми: sme.",
-          "order": 13
+          "order": 10
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex11",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "transformation",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Перетвори на питання.",
+          "source": "Obed je hotový.",
+          "acceptedAnswers": [
+            "Je obed hotový?",
+            "Je obed hotový"
+          ],
+          "explanation": "Je на початок + знак питання.",
+          "order": 11,
+          "wordIds": [
+            "a1-u01-l05-otazky-s-byt-w03"
+          ]
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex12",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "fill_blank",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Допиши відповідь.",
+          "sentence": "Je ten stôl voľný? — Áno, ______.",
+          "acceptedAnswers": [
+            "je"
+          ],
+          "hint": "Про стіл — je.",
+          "explanation": "Áno, je.",
+          "order": 12,
+          "wordIds": [
+            "a1-u01-l05-otazky-s-byt-w05"
+          ]
+        },
+        {
+          "id": "a1-u01-l05-otazky-s-byt-ex13",
+          "lessonId": "a1-u01-l05-otazky-s-byt",
+          "type": "correct_error",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Виправ відповідь.",
+          "sentence": "Si nový? — Áno, si.",
+          "acceptedAnswers": [
+            "Áno, som.",
+            "Áno, som"
+          ],
+          "explanation": "Про себе — som.",
+          "order": 13,
+          "wordIds": [
+            "a1-u01-l05-otazky-s-byt-w02"
+          ]
         }
       ],
       "finalSituation": {
@@ -673,12 +658,12 @@
           }
         ],
         "passRequirement": "3/4",
-        "successMessage": "Ситуацію вирішено! Ти вже питаєш і відповідаєш. Далі — Kto je to? Čo je to?"
+        "successMessage": "Ситуацію вирішено! Ти вже питаєш і відповідаєш. Далі — як записатися до лікаря."
       },
       "resultScreen": {
         "screenType": "lesson_result",
         "title": "Урок завершено!",
-        "text": "Ти вже питаєш і відповідаєш. Далі — Kto je to? Čo je to?",
+        "text": "Ти вже питаєш і відповідаєш. Далі — як записатися до лікаря.",
         "nowYouKnow": [
           "Si…? Je…? Ste…?",
           "Áno, som. / Nie, nie som.",
@@ -695,8 +680,8 @@
           "Повторити помилки"
         ],
         "nextLesson": {
-          "id": "a1-u01-l06-kto-co-je-to",
-          "title": "Хто це? Що це?"
+          "id": "a1-u15-l04-objednanie",
+          "title": "Запис до лікаря"
         }
       }
     }

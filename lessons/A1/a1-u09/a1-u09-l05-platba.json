@@ -5,14 +5,14 @@
       "sectionId": "a1-u09",
       "level": "A1",
       "title": "Способи оплати",
-      "topic": "Магазин і покупки",
+      "topic": "Про себе й щоденні справи",
       "description": "Як платити: platobná karta, PIN, bezkontaktne, hotovosť, mince, vydať — і що робити, якщо картка не проходить.",
-      "order": 85,
+      "order": 3,
       "xpReward": 25,
       "estimatedMinutes": 7,
       "isPublished": true,
       "intro": "Розплатитися будь-яким способом і вирішити проблему з оплатою.",
-      "completionMessage": "Оплата без проблем. Далі — акції й знижки.",
+      "completionMessage": "Оплата без проблем. Далі — my, vy, oni і ввічливе «vy ste».",
       "updatedAt": "2026-10-01T00:00:00+02:00",
       "localization": {
         "uiLanguages": [
@@ -23,7 +23,7 @@
       },
       "startScreen": {
         "screenType": "lesson_start",
-        "eyebrow": "A1 · Магазин і покупки",
+        "eyebrow": "A1 · Про себе й щоденні справи",
         "title": "Способи оплати",
         "shortDescription": "Розплатитися будь-яким способом і вирішити проблему з оплатою.",
         "outcomes": [
@@ -50,8 +50,8 @@
           "id": "theory-1",
           "screenType": "theory",
           "order": 1,
-          "title": "Картка",
-          "text": "«Platobná karta» — платіжна картка. «Bezkontaktne» — безконтактно. «Zadajte PIN» — введіть PIN. «Mobilom» — телефоном.",
+          "title": "Картка, і якщо вона не пройшла",
+          "text": "«Platobná karta» — платіжна картка. «Bezkontaktne» — безконтактно, «mobilom» — телефоном. «Zadajte PIN» — введіть PIN. Якщо оплата не пройшла, касирка скаже «Karta neprešla» — картка не пройшла. Відповідь: «Skúsim znova» (спробую знову) або «Skúsim inú» (спробую іншу).",
           "examples": [
             {
               "sk": "Môžem platiť mobilom?",
@@ -60,9 +60,13 @@
             {
               "sk": "Zadajte PIN a potvrďte.",
               "uk": "Введіть PIN і підтвердьте."
+            },
+            {
+              "sk": "Prepáčte, karta neprešla. Skúsim inú.",
+              "uk": "Вибачте, картка не пройшла. Спробую іншу."
             }
           ],
-          "shortRule": "bezkontaktne / PIN",
+          "shortRule": "bezkontaktne · PIN · neprešla = не пройшла",
           "button": "Далі →"
         },
         {
@@ -82,21 +86,6 @@
             }
           ],
           "shortRule": "vydať = дати решту",
-          "button": "Далі →"
-        },
-        {
-          "id": "theory-3",
-          "screenType": "theory",
-          "order": 3,
-          "title": "Проблема",
-          "text": "«Karta neprešla» — оплата карткою не пройшла. «Skúste znova» — спробуйте знову. «Platba bola zamietnutá» — платіж відхилено.",
-          "examples": [
-            {
-              "sk": "Prepáčte, karta neprešla. Skúsim inú.",
-              "uk": "Вибачте, картка не пройшла. Спробую іншу."
-            }
-          ],
-          "shortRule": "neprešla = не пройшла",
           "button": "Далі →"
         }
       ],
@@ -398,25 +387,6 @@
         {
           "id": "a1-u09-l05-platba-ex06",
           "lessonId": "a1-u09-l05-platba",
-          "type": "fill_blank",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Допиши.",
-          "sentence": "Mám len ______. (готівка)",
-          "acceptedAnswers": [
-            "hotovosť"
-          ],
-          "explanation": "hotovosť.",
-          "order": 6,
-          "wordIds": [
-            "a1-u09-l05-platba-w04"
-          ]
-        },
-        {
-          "id": "a1-u09-l05-platba-ex07",
-          "lessonId": "a1-u09-l05-platba",
           "type": "sentence_order",
           "skill": [
             "grammar"
@@ -424,10 +394,10 @@
           "instruction": "Розстав слова в правильному порядку.",
           "context": "Запитай, чи можна оплатити телефоном.",
           "tokens": [
-            "Môžem",
+            "platiť",
             "?",
             "mobilom",
-            "platiť"
+            "Môžem"
           ],
           "correctOrder": [
             "Môžem",
@@ -436,10 +406,10 @@
             "?"
           ],
           "explanation": "platiť + mobilom.",
-          "order": 7
+          "order": 6
         },
         {
-          "id": "a1-u09-l05-platba-ex08",
+          "id": "a1-u09-l05-platba-ex07",
           "lessonId": "a1-u09-l05-platba",
           "type": "find_error",
           "skill": [
@@ -449,14 +419,14 @@
           "sentence": "Zabudol som platobný kartu.",
           "errorToken": "platobný",
           "correctToken": "platobnú",
-          "explanation": "karta — platobnú.",
-          "order": 8,
+          "explanation": "Забув що? — platobnú kartu: тут -á → -ú, -a → -u, як у «Kávu, prosím».",
+          "order": 7,
           "wordIds": [
             "a1-u09-l05-platba-w01"
           ]
         },
         {
-          "id": "a1-u09-l05-platba-ex09",
+          "id": "a1-u09-l05-platba-ex08",
           "lessonId": "a1-u09-l05-platba",
           "type": "drag_to_category",
           "skill": [
@@ -483,6 +453,10 @@
               "category": "c1"
             },
             {
+              "sk": "PIN",
+              "category": "c1"
+            },
+            {
               "sk": "mince",
               "category": "c2"
             },
@@ -493,14 +467,10 @@
             {
               "sk": "bankovka",
               "category": "c2"
-            },
-            {
-              "sk": "PIN",
-              "category": "c1"
             }
           ],
           "explanation": "Способи оплати.",
-          "order": 9,
+          "order": 8,
           "wordIds": [
             "a1-u09-l05-platba-w01",
             "a1-u09-l05-platba-w02",
@@ -510,7 +480,7 @@
           ]
         },
         {
-          "id": "a1-u09-l05-platba-ex10",
+          "id": "a1-u09-l05-platba-ex09",
           "lessonId": "a1-u09-l05-platba",
           "type": "natural_phrase",
           "skill": [
@@ -522,17 +492,17 @@
           "options": [
             {
               "id": "a",
-              "sk": "Vydajte päťdesiat mince.",
+              "sk": "Päťdesiat, vydať.",
               "correct": false
             },
             {
               "id": "b",
-              "sk": "Mám päťdesiat drobné.",
+              "sk": "Vydajte päťdesiat mince.",
               "correct": false
             },
             {
               "id": "c",
-              "sk": "Päťdesiat, vydať.",
+              "sk": "Mám päťdesiat drobné.",
               "correct": false
             },
             {
@@ -542,14 +512,14 @@
             }
           ],
           "explanation": "Попередження + прохання.",
-          "order": 10,
+          "order": 9,
           "wordIds": [
             "a1-u09-l05-platba-w05",
             "a1-u09-l05-platba-w06"
           ]
         },
         {
-          "id": "a1-u09-l05-platba-ex11",
+          "id": "a1-u09-l05-platba-ex10",
           "lessonId": "a1-u09-l05-platba",
           "type": "hidden_meaning",
           "skill": [
@@ -561,8 +531,8 @@
           "options": [
             {
               "id": "a",
-              "text": "він приймає лише готівку",
-              "correct": true
+              "text": "готівки в нього немає",
+              "correct": false
             },
             {
               "id": "b",
@@ -571,19 +541,19 @@
             },
             {
               "id": "c",
-              "text": "готівки в нього немає",
-              "correct": false
+              "text": "він приймає лише готівку",
+              "correct": true
             }
           ],
           "explanation": "len hotovosť — лише готівка.",
-          "order": 11,
+          "order": 10,
           "wordIds": [
             "a1-u09-l05-platba-w01",
             "a1-u09-l05-platba-w04"
           ]
         },
         {
-          "id": "a1-u09-l05-platba-ex12",
+          "id": "a1-u09-l05-platba-ex11",
           "lessonId": "a1-u09-l05-platba",
           "type": "multiple_select",
           "skill": [
@@ -593,13 +563,13 @@
           "options": [
             {
               "id": "a",
-              "sk": "vernostnou kartou",
-              "correct": false
+              "sk": "v hotovosti",
+              "correct": true
             },
             {
               "id": "b",
-              "sk": "košíkom",
-              "correct": false
+              "sk": "mobilom",
+              "correct": true
             },
             {
               "id": "c",
@@ -608,19 +578,38 @@
             },
             {
               "id": "d",
-              "sk": "v hotovosti",
-              "correct": true
+              "sk": "vernostnou kartou",
+              "correct": false
             },
             {
               "id": "e",
-              "sk": "mobilom",
-              "correct": true
+              "sk": "košíkom",
+              "correct": false
             }
           ],
           "explanation": "Способи оплати.",
-          "order": 12,
+          "order": 11,
           "wordIds": [
             "a1-u09-l05-platba-w01",
+            "a1-u09-l05-platba-w04"
+          ]
+        },
+        {
+          "id": "a1-u09-l05-platba-ex12",
+          "lessonId": "a1-u09-l05-platba",
+          "type": "fill_blank",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Допиши.",
+          "sentence": "Mám len ______. (готівка)",
+          "acceptedAnswers": [
+            "hotovosť"
+          ],
+          "explanation": "hotovosť.",
+          "order": 12,
+          "wordIds": [
             "a1-u09-l05-platba-w04"
           ]
         }
@@ -705,12 +694,12 @@
           }
         ],
         "passRequirement": "3/4",
-        "successMessage": "Ситуацію вирішено! Оплата без проблем. Далі — акції й знижки."
+        "successMessage": "Ситуацію вирішено! Оплата без проблем. Далі — my, vy, oni і ввічливе «vy ste»."
       },
       "resultScreen": {
         "screenType": "lesson_result",
         "title": "Урок завершено!",
-        "text": "Оплата без проблем. Далі — акції й знижки.",
+        "text": "Оплата без проблем. Далі — my, vy, oni і ввічливе «vy ste».",
         "nowYouKnow": [
           "platobná karta, PIN, bezkontaktne, mobilom",
           "hotovosť, mince, bankovka, vydať",
@@ -726,8 +715,8 @@
           "Повторити помилки"
         ],
         "nextLesson": {
-          "id": "a1-u09-l06-akcie-zlavy",
-          "title": "Акції й знижки"
+          "id": "a1-u01-l03-my-vy-oni",
+          "title": "My, vy, oni — множина"
         }
       }
     }

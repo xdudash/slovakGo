@@ -5,14 +5,14 @@
       "sectionId": "a1-u01",
       "level": "A1",
       "title": "My, vy, oni — множина",
-      "topic": "Я і ти: дієслово byť",
+      "topic": "Про себе й щоденні справи",
       "description": "Множина дієслова byť: my sme, vy ste, oni sú — і ввічливе «vy ste».",
-      "order": 3,
+      "order": 4,
       "xpReward": 25,
       "estimatedMinutes": 8,
       "isPublished": true,
       "intro": "Відмінювати byť у множині й використовувати «vy ste» для ввічливості.",
-      "completionMessage": "Повна таблиця byť твоя! Далі — заперечення.",
+      "completionMessage": "Повна таблиця byť твоя! Далі — котра година розмовно: pol, štvrť.",
       "updatedAt": "2026-10-01T00:00:00+02:00",
       "localization": {
         "uiLanguages": [
@@ -23,7 +23,7 @@
       },
       "startScreen": {
         "screenType": "lesson_start",
-        "eyebrow": "A1 · Я і ти: дієслово byť",
+        "eyebrow": "A1 · Про себе й щоденні справи",
         "title": "My, vy, oni — множина",
         "shortDescription": "Відмінювати byť у множині й використовувати «vy ste» для ввічливості.",
         "outcomes": [
@@ -50,8 +50,8 @@
           "id": "theory-1",
           "screenType": "theory",
           "order": 1,
-          "title": "Множина",
-          "text": "my sme (ми є), vy ste (ви є), oni sú (вони є). «Sme z Ukrajiny» — ми з України. «Ste tu nový?» — ви тут новий?",
+          "title": "Множина й повна таблиця",
+          "text": "my sme (ми є), vy ste (ви є), oni sú (вони є). «Sme z Ukrajiny» — ми з України. Разом з одниною це вся таблиця: ja som, ty si, on / ona / ono je, my sme, vy ste, oni sú. Це найважливіша таблиця рівня A1 — повтори її вголос.",
           "examples": [
             {
               "sk": "My sme rodina.",
@@ -60,9 +60,13 @@
             {
               "sk": "Oni sú v práci.",
               "uk": "Вони на роботі."
+            },
+            {
+              "sk": "Kde je Peter? — Je doma.",
+              "uk": "Де Петер? — Удома."
             }
           ],
-          "shortRule": "sme, ste, sú",
+          "shortRule": "som, si, je, sme, ste, sú",
           "button": "Далі →"
         },
         {
@@ -82,25 +86,6 @@
             }
           ],
           "shortRule": "Vy ste — ввічливе «ви»",
-          "button": "Далі →"
-        },
-        {
-          "id": "theory-3",
-          "screenType": "theory",
-          "order": 3,
-          "title": "Повна таблиця",
-          "text": "ja som, ty si, on/ona/ono je, my sme, vy ste, oni sú. Це найважливіша таблиця рівня A1 — повтори її вголос.",
-          "examples": [
-            {
-              "sk": "Sme tu.",
-              "uk": "Ми тут."
-            },
-            {
-              "sk": "Sú doma.",
-              "uk": "Вони вдома."
-            }
-          ],
-          "shortRule": "som, si, je, sme, ste, sú",
           "button": "Далі →"
         }
       ],
@@ -353,6 +338,24 @@
         {
           "id": "a1-u01-l03-my-vy-oni-ex04",
           "lessonId": "a1-u01-l03-my-vy-oni",
+          "type": "true_false",
+          "skill": [
+            "reading"
+          ],
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "statement": "«Vy ste» можна сказати одній людині з ввічливості.",
+          "correctAnswer": true,
+          "explanation": "Так, vykanie: Vy ste…",
+          "order": 4,
+          "wordIds": [
+            "a1-u01-l03-my-vy-oni-w01",
+            "a1-u01-l03-my-vy-oni-w02",
+            "a1-u01-l03-my-vy-oni-w03"
+          ]
+        },
+        {
+          "id": "a1-u01-l03-my-vy-oni-ex05",
+          "lessonId": "a1-u01-l03-my-vy-oni",
           "type": "dropdown_blank",
           "skill": [
             "grammar"
@@ -365,9 +368,9 @@
             {
               "blankId": "b1",
               "options": [
+                "je",
                 "si",
-                "ste",
-                "je"
+                "ste"
               ],
               "correct": "ste"
             },
@@ -376,24 +379,6 @@
             }
           ],
           "explanation": "Ввічливо — vy ste.",
-          "order": 4,
-          "wordIds": [
-            "a1-u01-l03-my-vy-oni-w01",
-            "a1-u01-l03-my-vy-oni-w02",
-            "a1-u01-l03-my-vy-oni-w03"
-          ]
-        },
-        {
-          "id": "a1-u01-l03-my-vy-oni-ex05",
-          "lessonId": "a1-u01-l03-my-vy-oni",
-          "type": "true_false",
-          "skill": [
-            "reading"
-          ],
-          "instruction": "Прочитай і виріши: правда чи неправда.",
-          "statement": "«Vy ste» можна сказати одній людині з ввічливості.",
-          "correctAnswer": true,
-          "explanation": "Так, vykanie: Vy ste…",
           "order": 5,
           "wordIds": [
             "a1-u01-l03-my-vy-oni-w01",
@@ -404,84 +389,93 @@
         {
           "id": "a1-u01-l03-my-vy-oni-ex06",
           "lessonId": "a1-u01-l03-my-vy-oni",
-          "type": "fill_blank",
+          "type": "drag_to_category",
           "skill": [
-            "grammar",
-            "writing"
+            "vocabulary"
           ],
-          "instruction": "Допиши.",
-          "sentence": "Oni ______ na dovolenke v Chorvátsku.",
-          "acceptedAnswers": [
-            "sú"
+          "instruction": "Однина чи множина?",
+          "categories": [
+            {
+              "id": "c1",
+              "title": "Однина"
+            },
+            {
+              "id": "c2",
+              "title": "Множина"
+            }
           ],
-          "hint": "Вони — sú.",
-          "explanation": "oni sú.",
+          "items": [
+            {
+              "sk": "si",
+              "category": "c1"
+            },
+            {
+              "sk": "je",
+              "category": "c1"
+            },
+            {
+              "sk": "sú",
+              "category": "c2"
+            },
+            {
+              "sk": "ste",
+              "category": "c2"
+            },
+            {
+              "sk": "som",
+              "category": "c1"
+            },
+            {
+              "sk": "sme",
+              "category": "c2"
+            }
+          ],
+          "explanation": "Шість форм byť.",
           "order": 6,
           "wordIds": [
             "a1-u01-l03-my-vy-oni-w01",
             "a1-u01-l03-my-vy-oni-w02",
-            "a1-u01-l03-my-vy-oni-w03",
-            "a1-u01-l03-my-vy-oni-w06"
+            "a1-u01-l03-my-vy-oni-w03"
           ]
         },
         {
           "id": "a1-u01-l03-my-vy-oni-ex07",
           "lessonId": "a1-u01-l03-my-vy-oni",
-          "type": "cloze_text",
+          "type": "dialogue_choose_reply",
           "skill": [
-            "grammar",
-            "reading"
+            "dialogue"
           ],
-          "instruction": "Заповни пропуски в тексті.",
-          "textParts": [
+          "instruction": "Обери природну відповідь.",
+          "dialogue": [
             {
-              "text": "Ja "
-            },
-            {
-              "blankId": "b1",
-              "acceptedAnswers": [
-                "som"
-              ]
-            },
-            {
-              "text": " z Odesy. Ty "
-            },
-            {
-              "blankId": "b2",
-              "acceptedAnswers": [
-                "si"
-              ]
-            },
-            {
-              "text": " zo Lvova? My "
-            },
-            {
-              "blankId": "b3",
-              "acceptedAnswers": [
-                "sme"
-              ]
-            },
-            {
-              "text": " kolegovia. Oni "
-            },
-            {
-              "blankId": "b4",
-              "acceptedAnswers": [
-                "sú"
-              ]
-            },
-            {
-              "text": " v kancelárii."
+              "speaker": "Úradník",
+              "sk": "Ste tu s rodinou?"
             }
           ],
-          "hint": "Повна таблиця byť.",
-          "explanation": "som, si, sme, sú.",
+          "options": [
+            {
+              "id": "a",
+              "sk": "Áno, sú tu spolu.",
+              "correct": false
+            },
+            {
+              "id": "b",
+              "sk": "Áno, sme tu spolu.",
+              "correct": true
+            },
+            {
+              "id": "c",
+              "sk": "Áno, si tu.",
+              "correct": false
+            }
+          ],
+          "explanation": "Про себе й родину — sme.",
           "order": 7,
           "wordIds": [
             "a1-u01-l03-my-vy-oni-w01",
             "a1-u01-l03-my-vy-oni-w02",
             "a1-u01-l03-my-vy-oni-w03",
-            "a1-u01-l03-my-vy-oni-w05"
+            "a1-u01-l03-my-vy-oni-w04"
           ]
         },
         {
@@ -538,48 +532,22 @@
         {
           "id": "a1-u01-l03-my-vy-oni-ex10",
           "lessonId": "a1-u01-l03-my-vy-oni",
-          "type": "drag_to_category",
+          "type": "sentence_builder",
           "skill": [
-            "vocabulary"
+            "grammar",
+            "writing"
           ],
-          "instruction": "Однина чи множина?",
-          "categories": [
-            {
-              "id": "c1",
-              "title": "Однина"
-            },
-            {
-              "id": "c2",
-              "title": "Множина"
-            }
+          "instruction": "Склади речення зі слів.",
+          "context": "Запитай колег, чи вони вже на роботі.",
+          "tokens": [
+            "Ste",
+            "práci",
+            "už",
+            "v",
+            "?"
           ],
-          "items": [
-            {
-              "sk": "som",
-              "category": "c1"
-            },
-            {
-              "sk": "sme",
-              "category": "c2"
-            },
-            {
-              "sk": "si",
-              "category": "c1"
-            },
-            {
-              "sk": "je",
-              "category": "c1"
-            },
-            {
-              "sk": "ste",
-              "category": "c2"
-            },
-            {
-              "sk": "sú",
-              "category": "c2"
-            }
-          ],
-          "explanation": "Шість форм byť.",
+          "correctSentence": "Ste už v práci?",
+          "explanation": "Ste + už + v práci.",
           "order": 10,
           "wordIds": [
             "a1-u01-l03-my-vy-oni-w01",
@@ -590,72 +558,6 @@
         {
           "id": "a1-u01-l03-my-vy-oni-ex11",
           "lessonId": "a1-u01-l03-my-vy-oni",
-          "type": "dialogue_choose_reply",
-          "skill": [
-            "dialogue"
-          ],
-          "instruction": "Обери природну відповідь.",
-          "dialogue": [
-            {
-              "speaker": "Úradník",
-              "sk": "Ste tu s rodinou?"
-            }
-          ],
-          "options": [
-            {
-              "id": "a",
-              "sk": "Áno, si tu.",
-              "correct": false
-            },
-            {
-              "id": "b",
-              "sk": "Áno, sú tu spolu.",
-              "correct": false
-            },
-            {
-              "id": "c",
-              "sk": "Áno, sme tu spolu.",
-              "correct": true
-            }
-          ],
-          "explanation": "Про себе й родину — sme.",
-          "order": 11,
-          "wordIds": [
-            "a1-u01-l03-my-vy-oni-w01",
-            "a1-u01-l03-my-vy-oni-w02",
-            "a1-u01-l03-my-vy-oni-w03",
-            "a1-u01-l03-my-vy-oni-w04"
-          ]
-        },
-        {
-          "id": "a1-u01-l03-my-vy-oni-ex12",
-          "lessonId": "a1-u01-l03-my-vy-oni",
-          "type": "sentence_builder",
-          "skill": [
-            "grammar",
-            "writing"
-          ],
-          "instruction": "Склади речення зі слів.",
-          "context": "Запитай колег, чи вони вже на роботі.",
-          "tokens": [
-            "v",
-            "?",
-            "Ste",
-            "už",
-            "práci"
-          ],
-          "correctSentence": "Ste už v práci?",
-          "explanation": "Ste + už + v práci.",
-          "order": 12,
-          "wordIds": [
-            "a1-u01-l03-my-vy-oni-w01",
-            "a1-u01-l03-my-vy-oni-w02",
-            "a1-u01-l03-my-vy-oni-w03"
-          ]
-        },
-        {
-          "id": "a1-u01-l03-my-vy-oni-ex13",
-          "lessonId": "a1-u01-l03-my-vy-oni",
           "type": "multiple_select",
           "skill": [
             "vocabulary"
@@ -664,8 +566,8 @@
           "options": [
             {
               "id": "a",
-              "sk": "Vy ste milá.",
-              "correct": true
+              "sk": "My sú doma.",
+              "correct": false
             },
             {
               "id": "b",
@@ -674,26 +576,109 @@
             },
             {
               "id": "c",
-              "sk": "My sme doma.",
+              "sk": "Vy ste milá.",
               "correct": true
             },
             {
               "id": "d",
-              "sk": "My sú doma.",
-              "correct": false
+              "sk": "Oni sú z Nitry.",
+              "correct": true
             },
             {
               "id": "e",
-              "sk": "Oni sú z Nitry.",
+              "sk": "My sme doma.",
               "correct": true
             }
           ],
           "explanation": "sme / ste / sú.",
-          "order": 13,
+          "order": 11,
           "wordIds": [
             "a1-u01-l03-my-vy-oni-w01",
             "a1-u01-l03-my-vy-oni-w02",
             "a1-u01-l03-my-vy-oni-w03"
+          ]
+        },
+        {
+          "id": "a1-u01-l03-my-vy-oni-ex12",
+          "lessonId": "a1-u01-l03-my-vy-oni",
+          "type": "fill_blank",
+          "skill": [
+            "grammar",
+            "writing"
+          ],
+          "instruction": "Допиши.",
+          "sentence": "Oni ______ na dovolenke v Chorvátsku.",
+          "acceptedAnswers": [
+            "sú"
+          ],
+          "hint": "Вони — sú.",
+          "explanation": "oni sú.",
+          "order": 12,
+          "wordIds": [
+            "a1-u01-l03-my-vy-oni-w01",
+            "a1-u01-l03-my-vy-oni-w02",
+            "a1-u01-l03-my-vy-oni-w03",
+            "a1-u01-l03-my-vy-oni-w06"
+          ]
+        },
+        {
+          "id": "a1-u01-l03-my-vy-oni-ex13",
+          "lessonId": "a1-u01-l03-my-vy-oni",
+          "type": "cloze_text",
+          "skill": [
+            "grammar",
+            "reading"
+          ],
+          "instruction": "Заповни пропуски в тексті.",
+          "textParts": [
+            {
+              "text": "Ja "
+            },
+            {
+              "blankId": "b1",
+              "acceptedAnswers": [
+                "som"
+              ]
+            },
+            {
+              "text": " z Odesy. Ty "
+            },
+            {
+              "blankId": "b2",
+              "acceptedAnswers": [
+                "si"
+              ]
+            },
+            {
+              "text": " zo Lvova? My "
+            },
+            {
+              "blankId": "b3",
+              "acceptedAnswers": [
+                "sme"
+              ]
+            },
+            {
+              "text": " kolegovia. Oni "
+            },
+            {
+              "blankId": "b4",
+              "acceptedAnswers": [
+                "sú"
+              ]
+            },
+            {
+              "text": " v kancelárii."
+            }
+          ],
+          "hint": "Повна таблиця byť.",
+          "explanation": "som, si, sme, sú.",
+          "order": 13,
+          "wordIds": [
+            "a1-u01-l03-my-vy-oni-w01",
+            "a1-u01-l03-my-vy-oni-w02",
+            "a1-u01-l03-my-vy-oni-w03",
+            "a1-u01-l03-my-vy-oni-w05"
           ]
         }
       ],
@@ -777,12 +762,12 @@
           }
         ],
         "passRequirement": "3/4",
-        "successMessage": "Ситуацію вирішено! Повна таблиця byť твоя! Далі — заперечення."
+        "successMessage": "Ситуацію вирішено! Повна таблиця byť твоя! Далі — котра година розмовно: pol, štvrť."
       },
       "resultScreen": {
         "screenType": "lesson_result",
         "title": "Урок завершено!",
-        "text": "Повна таблиця byť твоя! Далі — заперечення.",
+        "text": "Повна таблиця byť твоя! Далі — котра година розмовно: pol, štvrť.",
         "nowYouKnow": [
           "my sme, vy ste, oni sú",
           "vy ste — ввічливо",
@@ -798,8 +783,8 @@
           "Повторити помилки"
         ],
         "nextLesson": {
-          "id": "a1-u01-l04-zapor-nie-som",
-          "title": "Заперечення: nie som"
+          "id": "a1-u07-l03-pol-stvrt",
+          "title": "Пів, чверть, без чверті"
         }
       }
     }
