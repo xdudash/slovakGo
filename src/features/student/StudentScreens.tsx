@@ -244,6 +244,14 @@ function PathScreen() {
     return draft?.phase === "exercise" && draft.index > 0 && current && draft.index < current.exercises.length ? draft : null;
   }, [user?.id, current]);
 
+  // Fetch the next lesson's content while the learner looks at the path, so
+  // tapping it opens the lesson at once instead of a loading skeleton.
+  const currentId = current?.id;
+  const currentDeferred = Boolean(current?.contentDeferred);
+  useEffect(() => {
+    if (currentId && currentDeferred) void useAppStore.getState().ensureLessonContent(currentId);
+  }, [currentId, currentDeferred]);
+
   if (!user || !progress) return <PageSkeleton />;
 
   const today = todayKey();

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Exercise, Lesson } from "../../../types";
 import { useLessonLocale } from "../../../hooks/useLessonLocale";
 
@@ -10,7 +10,15 @@ interface Props {
   disabled?: boolean;
 }
 
-/** Covers matching, collocation (text pairs) and image_match (word ↔ picture). */
+type Side = "left" | "right";
+
+/**
+ * Covers matching, collocation (text pairs) and image_match (word ↔ picture).
+ *
+ * Each pick is checked at once: a right pair locks green, a wrong one shakes
+ * red and is released. Green therefore always means "correct", never just
+ * "paired", and the answer only ever holds correct pairs (`i|i`).
+ */
 export function MatchingExercise({ exercise, lesson, answer, setAnswer, disabled }: Props) {
   const { tx, asset } = useLessonLocale(lesson);
   const isImageMatch = exercise.type === "image_match";
@@ -30,39 +38,42 @@ export function MatchingExercise({ exercise, lesson, answer, setAnswer, disabled
     }
     return idx;
   });
-  const [selectedLeft, setSelectedLeft] = useState<number | null>(null);
+  const [selected, setSelected] = useState<{ side: Side; idx: number } | null>(null);
+  const [wrong, setWrong] = useState<{ left: number; right: number } | null>(null);
+  const wrongTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  useEffect(() => () => clearTimeout(wrongTimer.current), []);
 
   const chosen = Array.isArray(answer) ? answer : [];
-  const pairMap = new Map<number, number>(
-    chosen.map((entry) => {
-      const [leftIdx, rightIdx] = entry.split("|").map(Number);
-      return [leftIdx, rightIdx];
-    })
+  const solved = new Set(
+    chosen
+      .map((entry) => entry.split("|"))
+      .filter(([l, r]) => l === r)
+      .map(([l]) => Number(l))
   );
-  const matchedRight = new Set(pairMap.values());
 
-  function removeLeftPair(leftIdx: number): string[] {
-    return chosen.filter((entry) => Number(entry.split("|")[0]) !== leftIdx);
-  }
-
-  function pickLeft(idx: number) {
-    if (disabled) return;
-    if (pairMap.has(idx)) {
-      setAnswer(removeLeftPair(idx));
+  function pick(side: Side, idx: number) {
+    if (disabled || wrong || solved.has(idx)) return;
+    if (!selected || selected.side === side) {
+      setSelected(selected?.side === side && selected.idx === idx ? null : { side, idx });
+      return;
     }
-    setSelectedLeft((prev) => (prev === idx ? null : idx));
+    const leftIdx = side === "left" ? idx : selected.idx;
+    const rightIdx = side === "right" ? idx : selected.idx;
+    setSelected(null);
+    if (leftIdx === rightIdx) {
+      setAnswer([...chosen.filter((entry) => Number(entry.split("|")[0]) !== leftIdx), `${leftIdx}|${rightIdx}`]);
+      return;
+    }
+    setWrong({ left: leftIdx, right: rightIdx });
+    clearTimeout(wrongTimer.current);
+    wrongTimer.current = setTimeout(() => setWrong(null), 550);
   }
 
-  function pickRight(idx: number) {
-    if (disabled || selectedLeft == null) return;
-
-    // A right-side item belongs to only one pair. If it was already paired,
-    // remove the old pair before assigning it to the currently selected left.
-    const withoutLeft = removeLeftPair(selectedLeft);
-    const next = withoutLeft.filter((entry) => Number(entry.split("|")[1]) !== idx);
-    next.push(`${selectedLeft}|${idx}`);
-    setAnswer(next);
-    setSelectedLeft(null);
+  function stateClass(side: Side, idx: number): string {
+    if (solved.has(idx)) return " matched";
+    if (wrong && wrong[side] === idx) return " wrong";
+    if (selected?.side === side && selected.idx === idx) return " active";
+    return "";
   }
 
   return (
@@ -72,9 +83,9 @@ export function MatchingExercise({ exercise, lesson, answer, setAnswer, disabled
           <button
             key={idx}
             type="button"
-            className={`match-item${pairMap.has(idx) ? " matched" : selectedLeft === idx ? " active" : ""}`}
-            onClick={() => pickLeft(idx)}
-            disabled={disabled}
+            className={`match-item${stateClass("left", idx)}`}
+            onClick={() => pick("left", idx)}
+            disabled={disabled || solved.has(idx)}
           >
             {label}
           </button>
@@ -87,9 +98,9 @@ export function MatchingExercise({ exercise, lesson, answer, setAnswer, disabled
             <button
               key={idx}
               type="button"
-              className={`match-item${matchedRight.has(idx) ? " matched" : ""}`}
-              onClick={() => pickRight(idx)}
-              disabled={disabled || selectedLeft == null}
+              className={`match-item${stateClass("right", idx)}`}
+              onClick={() => pick("right", idx)}
+              disabled={disabled || solved.has(idx)}
             >
               {isImageMatch
                 ? (img ? <img src={img.src} alt={img.alt ?? ""} loading="lazy" className="match-item-image" /> : rightRaw[idx])

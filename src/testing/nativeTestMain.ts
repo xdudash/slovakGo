@@ -23,6 +23,12 @@ data.userWords[user.id] = data.userWords['user-student'] ?? [];
 data.users = [user];
 localStorage.setItem('slovakgo.guest-lang', lang);
 localStorage.setItem('slovakgo.current-user', user.id);
+// VITE_FIXTURE_FLOW=lesson: open the real first A0 lesson (new exercise formats).
+if (flow === 'lesson') {
+  const file = (await import('../../lessons/A0/a0-u00/a0-u00-l01-prve-frazy.json')).default as unknown as { lessons: typeof data.lessons };
+  const real = { ...file.lessons[0], isPublished: true };
+  data.lessons = [real, ...data.lessons.filter(l => l.id !== real.id)];
+}
 useAppStore.setState({ data, currentUserId: user.id });
 document.documentElement.dataset.uiTest = 'native-ui-fixture';
 const originalFetch = window.fetch.bind(window);
@@ -56,5 +62,5 @@ if (cap?.nativePromise) {
     ] })
     : nativePromise(plugin, method, options);
 }
-window.history.replaceState(null, '', flow === 'onboarding' ? '/onboarding' : flow === 'first-lesson' ? '/app/plus?from=first-lesson' : '/app/path');
+window.history.replaceState(null, '', flow === 'onboarding' ? '/onboarding' : flow === 'first-lesson' ? '/app/plus?from=first-lesson' : flow === 'lesson' ? '/app/lesson/a0-u00-l01-prve-frazy' : '/app/path');
 await import('../main');
