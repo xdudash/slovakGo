@@ -49,6 +49,7 @@ interface AppStore {
 
 const sessionKey = "slovakgo.current-user";
 const defaultSettings = { language: "uk" as const, notificationsEnabled: true, soundEnabled: true, hapticsEnabled: true };
+const lessonContentRequests = new Map<string, Promise<Lesson | null>>();
 
 type RemoteState = {
   user: User;
@@ -325,17 +326,27 @@ export const useAppStore = create<AppStore>((set, get) => ({
   async ensureLessonContent(lessonId) {
     const current = get().data.lessons.find((l) => l.id === lessonId);
     if (current && !current.contentDeferred) return current;
-    try {
-      const response = await apiClient.getLesson(lessonId);
-      const lesson = { ...(response.lesson as Lesson), contentDeferred: false, contentLoaded: true };
-      const lessons = get().data.lessons.some((l) => l.id === lessonId)
-        ? get().data.lessons.map((l) => (l.id === lessonId ? lesson : l))
-        : [...get().data.lessons, lesson];
-      set({ data: { ...get().data, lessons } });
-      return lesson;
-    } catch {
-      return null;
-    }
+    // The path screen prefetches the next lesson; a tap during that fetch
+    // shares the same request instead of starting a second one.
+    const inFlight = lessonContentRequests.get(lessonId);
+    if (inFlight) return inFlight;
+    const request = (async () => {
+      try {
+        const response = await apiClient.getLesson(lessonId);
+        const lesson = { ...(response.lesson as Lesson), contentDeferred: false, contentLoaded: true };
+        const lessons = get().data.lessons.some((l) => l.id === lessonId)
+          ? get().data.lessons.map((l) => (l.id === lessonId ? lesson : l))
+          : [...get().data.lessons, lesson];
+        set({ data: { ...get().data, lessons } });
+        return lesson;
+      } catch {
+        return null;
+      } finally {
+        lessonContentRequests.delete(lessonId);
+      }
+    })();
+    lessonContentRequests.set(lessonId, request);
+    return request;
   },
 
   logout() {

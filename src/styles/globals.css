@@ -1126,8 +1126,8 @@ textarea:focus,
   box-shadow: 0 2px 0 var(--border), 0 4px 10px rgba(33, 25, 70, 0.05);
   transition: border-color 140ms, box-shadow 140ms, transform 120ms;
 }
-.option:hover {
-  border-color: var(--accent-soft);
+@media (hover: hover) {
+  .option:hover { border-color: var(--accent-soft); }
 }
 .option.active {
   border-color: var(--yellow);
@@ -5970,10 +5970,14 @@ textarea:focus,
   cursor: pointer;
   transition: border-color 140ms, box-shadow 140ms, background 160ms, transform 120ms var(--x-ease);
 }
-.option:hover:not(:disabled) {
-  border-color: var(--x-edge-accent);
-  box-shadow: 0 2px 0 var(--x-edge-accent), 0 8px 18px -6px rgba(111, 87, 232, 0.22);
-  transform: translateY(-1px);
+/* Touch screens keep :hover on the last tapped tile, which then looks
+   selected after it was released; only real pointers get the hover lift. */
+@media (hover: hover) {
+  .option:hover:not(:disabled) {
+    border-color: var(--x-edge-accent);
+    box-shadow: 0 2px 0 var(--x-edge-accent), 0 8px 18px -6px rgba(111, 87, 232, 0.22);
+    transform: translateY(-1px);
+  }
 }
 .option:active:not(:disabled) { transform: translateY(1px) scale(0.995); }
 
@@ -6212,7 +6216,7 @@ textarea:focus,
   box-shadow: 0 2px 0 var(--x-edge), 0 5px 12px -6px rgba(33, 25, 70, 0.2);
   transition: border-color 150ms, background 160ms, box-shadow 150ms, transform 130ms var(--x-ease), opacity 200ms;
 }
-.match-item:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--x-edge-accent); }
+@media (hover: hover) { .match-item:hover:not(:disabled) { transform: translateY(-2px); border-color: var(--x-edge-accent); } }
 .match-item:active:not(:disabled) { transform: translateY(1px); box-shadow: 0 0 0 var(--x-edge); }
 .match-item.active {
   border-color: var(--accent);
