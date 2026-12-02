@@ -125,7 +125,8 @@ html.native-app {
 /* The lesson screen and its sticky button bar already pad for the home
    indicator; padding app-main too made every lesson 34px taller than the
    screen, so it scrolled and the header slid under the status bar. */
-.native-app .app-frame[data-screen=lesson] .app-main { padding-bottom: 0; min-height: 0; }
+.native-app .app-frame[data-screen=lesson] .app-main { padding-bottom: env(safe-area-inset-bottom, 0px); }
+.native-app .app-frame[data-screen=lesson] .app-main:has(> .lesson-screen) { padding-bottom: 0; min-height: 0; }
 /* When a long exercise or the answer feedback does need scrolling, the
    back button and progress stay pinned under the status bar. */
 .native-app .app-frame--student .lesson-screen > .lesson-top {
