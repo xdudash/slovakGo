@@ -49,6 +49,8 @@ interface AppStore {
 
 const sessionKey = "slovakgo.current-user";
 const defaultSettings = { language: "uk" as const, notificationsEnabled: true, soundEnabled: true, hapticsEnabled: true };
+/** A queued change older than this was held back (offline), so its sync is worth confirming. */
+const SYNC_TOAST_AFTER_MS = 30_000;
 const lessonContentRequests = new Map<string, Promise<Lesson | null>>();
 
 type RemoteState = {
@@ -644,8 +646,14 @@ export const useAppStore = create<AppStore>((set, get) => ({
       syncQueue: latest.syncQueue.filter((mutation) => !removedIds.has(mutation.id)),
     });
     const now = new Date().toISOString();
-    set({ data, syncMessage: "synced", lastSyncedAt: now });
-    setTimeout(() => set({ syncMessage: undefined }), 3000);
+    // Routine saves sync within seconds and need no toast (it used to pop up on
+    // every few taps). Only confirm when work that waited offline went through.
+    const oldestDrained = Math.min(...snapshot.syncQueue
+      .filter((mutation) => removedIds.has(mutation.id))
+      .map((mutation) => Date.parse(mutation.createdAt) || Date.now()));
+    const waitedOffline = Date.now() - oldestDrained > SYNC_TOAST_AFTER_MS;
+    set({ data, lastSyncedAt: now, ...(waitedOffline ? { syncMessage: "synced" } : {}) });
+    if (waitedOffline) setTimeout(() => set({ syncMessage: undefined }), 3000);
     if (!get().data.syncQueue.some(m => m.userId === currentUserId)) await get().refreshUser();
   },
 
