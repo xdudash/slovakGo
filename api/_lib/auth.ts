@@ -215,7 +215,7 @@ export async function handleDeleteAccount(req: VercelRequest, res: VercelRespons
   if (!uid) return;
   const email = String(body.email ?? body.confirmEmail ?? "").toLowerCase().trim();
   const row   = await queryOne("SELECT email FROM users WHERE id = ? LIMIT 1", [uid]);
-  if (!row || String(row.email) !== email) return fail(res, "Email не співпадає", 422);
+  if (!row || String(row.email).toLowerCase().trim() !== email) return fail(res, "Email не співпадає", 422);
 
   try {
     await cancelBillingForDeletedUser(uid);
@@ -232,19 +232,29 @@ export async function handleDeleteAccount(req: VercelRequest, res: VercelRespons
     return fail(res, "Не вдалося відключити вхід через Apple. Спробуй ще раз або звернися в підтримку.", 502);
   }
 
-  await exec("DELETE FROM user_words WHERE user_id = ?", [uid]);
-  await exec("DELETE FROM progress WHERE user_id = ?", [uid]);
-  await exec("DELETE FROM fcm_tokens WHERE user_id = ?", [uid]);
-  const { ensureNativePushTable } = await import('./nativePush');
-  await ensureNativePushTable();
-  await exec('DELETE FROM native_push_tokens WHERE user_id = ?', [uid]);
-  await exec("DELETE FROM sync_log WHERE user_id = ?", [uid]);
+  // Side tables are created lazily by the features that use them, so an older
+  // database may not have every one. A missing table holds nothing to delete and
+  // must not block the deletion (it used to fail with a 500).
   const { deleteAppleSubscriptions } = await import("./apple");
-  await deleteAppleSubscriptions(uid);
-  await ensureActivity();
-  await ensureEmailPreferences();
-  await exec("DELETE FROM activity_sessions WHERE user_id = ?", [uid]);
-  await exec("DELETE FROM email_preferences WHERE user_id = ?", [uid]);
+  const { ensureNativePushTable } = await import("./nativePush");
+  const cleanups: Array<[string, () => Promise<unknown>]> = [
+    ["user_words",          () => exec("DELETE FROM user_words WHERE user_id = ?", [uid])],
+    ["progress",            () => exec("DELETE FROM progress WHERE user_id = ?", [uid])],
+    ["fcm_tokens",          () => exec("DELETE FROM fcm_tokens WHERE user_id = ?", [uid])],
+    ["native_push_tokens",  async () => { await ensureNativePushTable(); await exec("DELETE FROM native_push_tokens WHERE user_id = ?", [uid]); }],
+    ["sync_log",            () => exec("DELETE FROM sync_log WHERE user_id = ?", [uid])],
+    ["password_resets",     () => exec("DELETE FROM password_resets WHERE user_id = ?", [uid])],
+    ["apple_subscriptions", () => deleteAppleSubscriptions(uid)],
+    ["activity_sessions",   async () => { await ensureActivity(); await exec("DELETE FROM activity_sessions WHERE user_id = ?", [uid]); }],
+    ["email_preferences",   async () => { await ensureEmailPreferences(); await exec("DELETE FROM email_preferences WHERE user_id = ?", [uid]); }],
+  ];
+  for (const [table, run] of cleanups) {
+    try { await run(); } catch (err) {
+      if (/no such table/i.test(String((err as Error)?.message ?? err))) continue;
+      console.error(`[account-delete] cleanup of ${table} failed:`, err);
+      throw err;
+    }
+  }
   await exec("DELETE FROM users WHERE id = ?", [uid]);
 
   clearCookie(res);

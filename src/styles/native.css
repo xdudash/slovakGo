@@ -520,3 +520,12 @@ html.native-app {
 .reminder-prime-time.is-selected { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
 .reminder-prime-time:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
 .native-app .next-lesson-resume { color: var(--accent); }
+
+/* Lesson result: keep the main "Continue" button on screen; the summary above can be long. */
+.native-app .lesson-result-primary {
+  position: sticky; bottom: 0; z-index: 5;
+  display: grid;
+  margin-inline: -4px; padding: 14px 4px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: linear-gradient(to bottom, transparent, var(--bg) 14px);
+}
+.native-app .lesson-result-actions { padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }

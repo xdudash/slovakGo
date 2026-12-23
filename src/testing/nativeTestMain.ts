@@ -24,9 +24,15 @@ data.users = [user];
 localStorage.setItem('slovakgo.guest-lang', lang);
 localStorage.setItem('slovakgo.current-user', user.id);
 // VITE_FIXTURE_FLOW=lesson: open the real first A0 lesson (new exercise formats).
-if (flow === 'lesson') {
-  const file = (await import('../../lessons/A0/a0-u00/a0-u00-l01-prve-frazy.json')).default as unknown as { lessons: typeof data.lessons };
-  const real = { ...file.lessons[0], isPublished: true };
+// VITE_FIXTURE_FLOW=lesson2: the second lesson a new learner meets (Dobrý deň or Ahoj).
+const fixtureLessonId = flow === 'lesson2' ? 'a0-u02-l01-dobry-den-ahoj' : 'a0-u00-l01-prve-frazy';
+if (flow === 'lesson' || flow === 'lesson2') {
+  const file = (flow === 'lesson2'
+    ? (await import('../../lessons/A0/a0-u02/a0-u02-l01-dobry-den-ahoj.json')).default
+    : (await import('../../lessons/A0/a0-u00/a0-u00-l01-prve-frazy.json')).default) as unknown as { lessons: typeof data.lessons };
+  const full = { ...file.lessons[0], isPublished: true };
+  // VITE_FIXTURE_SHORT=1: one exercise and no final dialogue, to reach the result screen fast.
+  const real = import.meta.env.VITE_FIXTURE_SHORT ? { ...full, exercises: full.exercises.slice(0, 1), finalSituation: undefined } : full;
   data.lessons = [real, ...data.lessons.filter(l => l.id !== real.id)];
 }
 useAppStore.setState({ data, currentUserId: user.id });
@@ -62,5 +68,5 @@ if (cap?.nativePromise) {
     ] })
     : nativePromise(plugin, method, options);
 }
-window.history.replaceState(null, '', flow === 'onboarding' ? '/onboarding' : flow === 'first-lesson' ? '/app/plus?from=first-lesson' : flow === 'lesson' ? '/app/lesson/a0-u00-l01-prve-frazy' : '/app/path');
+window.history.replaceState(null, '', flow === 'onboarding' ? '/onboarding' : flow === 'first-lesson' ? '/app/plus?from=first-lesson' : flow === 'lesson' || flow === 'lesson2' ? `/app/lesson/${fixtureLessonId}` : '/app/path');
 await import('../main');

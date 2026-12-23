@@ -87,6 +87,13 @@ SlovakGO — React/Vite PWA (уроки словацкого для украин
    ```
    Обычный archive с automatic development signing сейчас требует зарегистрированное устройство (у World Work их 0). Проверенный путь без устройства: добавить к команде archive `DEVELOPMENT_TEAM=6TU82NKL53 CODE_SIGNING_ALLOWED=NO`, затем подписать при `xcodebuild -exportArchive` с `method=app-store-connect`, `signingStyle=automatic`, `teamID=6TU82NKL53`, `destination=export` или `upload`. Экспорт IPA успешно проверен.
 
+   **Обязательно перед экспортом: подписать архив с entitlements.** `exportArchive` берёт entitlements из подписи архива, а у архива с `CODE_SIGNING_ALLOWED=NO` её нет. Без этого шага сборка проходит загрузку и ревью, но в ней нет Sign in with Apple и push: так сломался вход через Apple во всей версии 1.0.3 (сборка 10).
+   ```sh
+   codesign --force --sign - --entitlements ios/App/App/Release.entitlements \
+     ios-build/SlovakGO-N.xcarchive/Products/Applications/App.app
+   ```
+   Проверка до загрузки: экспортировать с `destination=export`, распаковать `App.ipa` и убедиться, что `codesign -d --entitlements - Payload/App.app` показывает `com.apple.developer.applesignin` и `aps-environment`. Только потом загружать (`destination=upload`).
+
    Затем загрузить через Xcode Organizer (Distribute App → App Store Connect) или `xcodebuild -exportArchive` с `method app-store-connect` и `destination upload`. Перед каждой новой загрузкой увеличивать `CURRENT_PROJECT_VERSION` (build number; уже загружен 1, `MARKETING_VERSION` 1.0).
 5. **Тест покупки** (после пункта 1 у владельца и деплоя): TestFlight на iPhone, sandbox Apple ID, купить Plus. Проверить, что сервер выдал доступ (`users.apple_status`), что работает «Восстановить покупки» и что второй аккаунт получает 409.
 6. **Отправка:** на странице версии 1.0 выбрать сборку, в In-App Purchases and Subscriptions добавить обе подписки, Add for Review → Submit.

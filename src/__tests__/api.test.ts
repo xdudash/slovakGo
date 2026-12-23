@@ -1805,3 +1805,34 @@ describe("weekly league rewards", () => {
     expect(JSON.parse(String(rows.rows[0].league_j))).toEqual([{ weekId: finished, rank: 1, crowns: 100 }]);
   });
 });
+
+describe("POST /auth/delete", () => {
+  it("deletes an email account that has used the app", async () => {
+    await resetRateLimit();
+    const reg = await call("POST", ["auth", "register"], { body: { email: "delete-me@example.com", password: "Secret123", name: "Del", goal: "A1" } });
+    expect(reg.status).toBe(201);
+    const uid = String((reg.body.user as Record<string, unknown>).id);
+    const cookie = await makeCookie(uid);
+    await call("GET", ["progress"], { cookie });
+    await call("GET", ["leaderboard"], { cookie });
+    const del = await call("POST", ["auth", "delete"], { cookie, body: { email: "delete-me@example.com" } });
+    expect(del.body).toEqual({ ok: true });
+    expect(del.status).toBe(200);
+  });
+
+  it("still deletes when an optional side table was never created", async () => {
+    await resetRateLimit();
+    const reg = await call("POST", ["auth", "register"], { body: { email: "Delete-Two@example.com", password: "Secret123", name: "Del", goal: "A1" } });
+    const uid = String((reg.body.user as Record<string, unknown>).id);
+    const db = createClient({ url: `file:${TEST_DB}` });
+    await db.execute("ALTER TABLE fcm_tokens RENAME TO fcm_tokens_hidden");
+    try {
+      const del = await call("POST", ["auth", "delete"], { cookie: await makeCookie(uid), body: { email: "delete-two@example.com" } });
+      expect(del.status).toBe(200);
+      const left = await db.execute({ sql: "SELECT COUNT(*) AS n FROM users WHERE id = ?", args: [uid] });
+      expect(Number(left.rows[0].n)).toBe(0);
+    } finally {
+      await db.execute("ALTER TABLE fcm_tokens_hidden RENAME TO fcm_tokens");
+    }
+  });
+});

@@ -1464,10 +1464,13 @@ function LessonPlayer() {
             </div>
           )}
           {progress.completedLessons.length === 1 && <ReminderOptIn />}
-          <div className="lesson-result-actions">
+          {/* The main button is a direct child of the screen so it can stay pinned to the bottom while the summary scrolls. */}
+          <div className="lesson-result-primary">
             <Button autoFocus onClick={() => navigate(completionDestination)}>
               {opensTrialAfterLesson ? `${t("student.lesson.open_full_access")} →` : lesson.resultScreen.buttons?.[0] ?? t("student.lesson.continue")}
             </Button>
+          </div>
+          <div className="lesson-result-actions">
             <Button variant="secondary" onClick={() => { setAttemptsRemaining(LESSON_ATTEMPTS); setAnswer(""); setFeedback(null); setIndex(0); setTheoryIndex(0); setRecords([]); setFinalAnswer(""); setFinalFeedback(null); setFinalStepIndex(0); setFinalStepResults([]); setFinalStepAnswers([]); setFinalAttemptFailed(false); setCompletionData(null); setPhase(lesson.startScreen || hasLegacyIntro ? "start" : theories.length > 0 ? "theory" : "wordsScreen" in lesson && lesson.wordsScreen ? "words" : "exercise"); }}>{lesson.resultScreen.buttons?.[1] ?? t("student.lesson.repeat_lesson")}</Button>
             {completionData.wrong.length > 0 && <Button variant="ghost" onClick={() => navigate("/app/practice")}>{lesson.resultScreen.mistakesMessage ?? lesson.resultScreen.buttons?.[2] ?? t("student.lesson.practice_mistakes")}</Button>}
           </div>
@@ -2062,7 +2065,6 @@ function LeaderboardScreen() {
   const { data, user, progress } = useStudentData();
   const { t, lang } = useT();
   const weekSeconds = useWeekTimer();
-  const [tab, setTab] = useState<"all" | "ua" | "history">("all");
   const [flashIds, setFlashIds] = useState<Map<string, "up" | "down">>(new Map());
   const prevWeekIdRef = useRef<string | null>(null);
   const [serverEntries, setServerEntries] = useState<LeaderboardEntry[] | null>(null);
@@ -2100,12 +2102,11 @@ function LeaderboardScreen() {
   const leagueProgress = leaderboardService.progressInLeague(userXp);
 
   const { podiumOrder, rest } = useMemo(() => {
-    const f = tab === "ua" ? entries.filter((e) => e.country === "UA") : entries;
-    const t3 = f.slice(0, 3);
+    const t3 = entries.slice(0, 3);
     const po = [t3[1], t3[0], t3[2]].filter((e): e is LeaderboardEntry => !!e);
-    const r = f.slice(3);
+    const r = entries.slice(3);
     return { podiumOrder: po, rest: r };
-  }, [tab, entries]);
+  }, [entries]);
 
   function leaderRow(entry: LeaderboardEntry, showLeagueChange = true) {
     const flash = flashIds.get(entry.userId);
@@ -2151,64 +2152,23 @@ function LeaderboardScreen() {
         <p className="league-crowns-hint"><CrownIcon size={14} /> {rewardsCopy[rewardsLang(lang)].leagueHint}</p>
       </Card>
 
-      {/* Tabs */}
-      <div className="leader-tabs">
-        {(["all", "ua", "history"] as const).map((key) => (
-          <button key={key} className={`chip${tab === key ? " chip--active" : ""}`} onClick={() => setTab(key)}>
-            {t(`student.leaderboard.tab_${key}`)}
-          </button>
+      {/* Podium top 3 */}
+      <div className="podium">
+        {podiumOrder.map((entry) => (
+          <Card key={entry.userId} className={`podium-card rank-${entry.rank}${entry.userId === user?.id ? " me" : ""}`}>
+            <div className={`podium-medal medal--${entry.rank === 1 ? "gold" : entry.rank === 2 ? "silver" : "bronze"}`}><Medal size={22} /></div>
+            <UserAvatar className="podium-avatar" name={entry.name} avatar={entry.avatar} photo={entry.photo} frame={entry.frame} size={44} />
+            <strong className="podium-name">{entry.name}</strong>
+            <span className="podium-xp">{entry.xpWeekly} XP</span>
+            {entry.leagueChange && (
+              <span className={`league-change league-change--${entry.leagueChange}`}>{t(`student.leaderboard.${entry.leagueChange}`)}</span>
+            )}
+          </Card>
         ))}
       </div>
 
-      {tab === "history" ? (
-        <>
-          {data.leaderboard.history && data.leaderboard.history.length > 0
-            ? [...data.leaderboard.history].reverse().map((snapshot) => (
-              <details key={snapshot.weekId} className="history-week">
-                <summary className="history-week-summary">
-                  {snapshot.weekId} · {t("student.app.participants").replace("{n}", String(snapshot.entries.length))}
-                </summary>
-                <Card>
-                  {snapshot.entries.slice(0, 5).map((entry) => (
-                    <div className={`leader-row${entry.userId === user?.id ? " me" : ""}`} key={entry.userId}>
-                      <span className="leader-rank">{entry.rank}</span>
-                      <UserAvatar className="leader-avatar" name={entry.name} avatar={entry.avatar} photo={entry.photo} frame={entry.frame} size={36} />
-                      <span className="leader-name">{entry.name}</span>
-                      <span className="leader-xp">{entry.xpWeekly} XP</span>
-                      {entry.movement && (
-                        <span className={`leader-movement movement--${entry.movement}`}>
-                          {entry.movement === "up" ? "↑" : entry.movement === "down" ? "↓" : "→"}
-                        </span>
-                      )}
-                    </div>
-                  ))}
-                </Card>
-              </details>
-            ))
-            : <EmptyState companion title={t("student.leaderboard.history_empty_title")} text={t("student.leaderboard.history_empty_text")} />
-          }
-        </>
-      ) : (
-        <>
-          {/* Podium top 3 */}
-          <div className="podium">
-            {podiumOrder.map((entry) => (
-              <Card key={entry.userId} className={`podium-card rank-${entry.rank}${entry.userId === user?.id ? " me" : ""}`}>
-                <div className={`podium-medal medal--${entry.rank === 1 ? "gold" : entry.rank === 2 ? "silver" : "bronze"}`}><Medal size={22} /></div>
-                <UserAvatar className="podium-avatar" name={entry.name} avatar={entry.avatar} photo={entry.photo} frame={entry.frame} size={44} />
-                <strong className="podium-name">{entry.name}</strong>
-                <span className="podium-xp">{entry.xpWeekly} XP</span>
-                {entry.leagueChange && (
-                  <span className={`league-change league-change--${entry.leagueChange}`}>{t(`student.leaderboard.${entry.leagueChange}`)}</span>
-                )}
-              </Card>
-            ))}
-          </div>
-
-          {/* List 4+ */}
-          {rest.length > 0 && <Card>{rest.map((entry) => leaderRow(entry))}</Card>}
-        </>
-      )}
+      {/* List 4+ */}
+      {rest.length > 0 && <Card>{rest.map((entry) => leaderRow(entry))}</Card>}
     </main>
   );
 }
