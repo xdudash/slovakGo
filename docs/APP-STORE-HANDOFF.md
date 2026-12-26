@@ -100,7 +100,7 @@ SlovakGO — React/Vite PWA (уроки словацкого для украин
 
 ### Meta (Facebook) SDK в iOS — перед первой версией с ним
 - Код: `ios/App/App/MetaPlugin.swift`, `src/services/nativeMeta.ts`. SDK (`facebook-ios-sdk`, продукт FacebookCore) подключён через Swift Package в проекте App. App ID `1421965162989263` в `Info.plist`.
-- **Нужен Client Token** (Meta for Developers → SlovakGO → Settings → Advanced) в `FacebookClientToken` в `Info.plist`. Пока он пустой, SDK не запускается и запроса на отслеживание нет: сборка безопасна, но ничего не измеряет.
+- Client Token (Meta for Developers → SlovakGO → App settings → Advanced → Security) стоит в `FacebookClientToken` в `Info.plist` с 1.0.5. Он не секретный: лежит внутри приложения у всех. Если поле пустое, SDK не запускается и запроса на отслеживание нет.
 - Ничего не уходит в Meta до ответа «Allow» на системный запрос отслеживания (как согласие на cookie на сайте). Запрос показывается один раз: новым людям после онбординга, остальным после следующего урока. События до ответа ждут в телефоне и удаляются при отказе. Покупки, пробные периоды и продления SDK пишет сам из StoreKit.
 - **Только владелец, до отправки на ревью:** в App Privacy отметить, что приложение отслеживает (Tracking: Yes) — идентификаторы устройства и данные о покупках используются для рекламы третьей стороны (Meta). Без этого Apple отклонит сборку с запросом отслеживания.
 
