@@ -23,6 +23,7 @@ void initNativeRuntime(() => {
 if (isNativeApp) {
   void import('./services/appStoreBilling').then(({ initAppStoreTransactions }) => initAppStoreTransactions(() => void useAppStore.getState().refreshUser()));
   void import('./services/nativeNotificationCoordinator').then(({ initNativeNotificationSync }) => initNativeNotificationSync());
+  void import('./services/nativeMeta').then(({ syncNativeMeta }) => syncNativeMeta());
 }
 
 createRoot(document.getElementById("root")!).render(

@@ -37,6 +37,7 @@ export type FunnelEvent =
 import { getAttribution } from "./attribution";
 import { API_BASE_URL } from "./apiClient";
 import { trackMeta } from "../../shared/metaPixel";
+import { askTrackingOnce, trackNativeMeta } from "./nativeMeta";
 import { selectCurrentUser, useAppStore } from "../store/useAppStore";
 import { isNativeApp } from "./platform";
 
@@ -83,11 +84,17 @@ export function track(name: FunnelEvent, props: Record<string, unknown> = {}): v
       const state = useAppStore.getState();
       const user = selectCurrentUser(state.data, state.currentUserId);
       if (user?.role === "student") {
-        if (name === "register") trackMeta("CompleteRegistration", { content_name: "SlovakGO account", status: true }, `registration:${user.id}`);
-        if (name === "paywall_view") trackMeta("ViewContent", { content_name: "SlovakGO Plus", content_category: "subscription" });
-        if (name === "onboarding_done") trackMeta("OnboardingComplete", {}, `onboarding:${user.id}`, true);
-        if (name === "lesson_complete" && props.first === true) trackMeta("FirstLessonComplete", {}, `first-lesson:${user.id}`, true);
-        if (name === "section_complete") trackMeta("FreeSectionComplete", {}, `free-section:${user.id}`, true);
+        // iOS: Meta App Events via the SDK. Web: Meta Pixel (both wait for the person's consent).
+        const trackAd: typeof trackMeta = isNativeApp
+          ? (event, params, onceKey) => { trackNativeMeta(event, params, onceKey); return true; }
+          : trackMeta;
+        if (name === "register") trackAd("CompleteRegistration", { content_name: "SlovakGO account", status: true }, `registration:${user.id}`);
+        if (name === "paywall_view") trackAd("ViewContent", { content_name: "SlovakGO Plus", content_category: "subscription" });
+        if (name === "onboarding_done") trackAd("OnboardingComplete", {}, `onboarding:${user.id}`, true);
+        if (name === "lesson_complete" && props.first === true) trackAd("FirstLessonComplete", {}, `first-lesson:${user.id}`, true);
+        if (name === "section_complete") trackAd("FreeSectionComplete", {}, `free-section:${user.id}`, true);
+        // New people are asked after onboarding; people who onboarded before 1.0.5, after their next lesson.
+        if (isNativeApp && (name === "onboarding_done" || name === "lesson_complete")) void askTrackingOnce();
       }
     }
     // Every event says where it happened, so iOS and web funnels can be told apart.

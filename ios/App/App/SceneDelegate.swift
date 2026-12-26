@@ -31,6 +31,7 @@ class NativeViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         bridge?.registerPluginInstance(StorePlugin())
         bridge?.registerPluginInstance(AppleSignInPlugin())
+        bridge?.registerPluginInstance(MetaPlugin())
     }
 
     override func viewDidLoad() {
