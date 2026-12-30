@@ -12,11 +12,11 @@ import { CrownIcon } from "./UserAvatar";
 function ChestArt({ open }: { open: boolean }) {
   return (
     <svg className={`chest-art${open ? " is-open" : ""}`} width="56" height="52" viewBox="0 0 56 52" aria-hidden="true">
-      <rect x="6" y="22" width="44" height="26" rx="5" fill="#8A6CFF" />
-      <rect x="6" y="22" width="44" height="6" fill="#6f57e8" />
+      <rect x="6" y="22" width="44" height="26" rx="5" fill="var(--chest, #8A6CFF)" />
+      <rect x="6" y="22" width="44" height="6" fill="var(--brand)" />
       <g className="chest-lid">
-        <path d="M6 22c0-9 6-15 22-15s22 6 22 15H6Z" fill="#A08BFF" />
-        <rect x="6" y="18" width="44" height="5" fill="#6f57e8" />
+        <path d="M6 22c0-9 6-15 22-15s22 6 22 15H6Z" fill="var(--chest-lid, #A08BFF)" />
+        <rect x="6" y="18" width="44" height="5" fill="var(--brand)" />
       </g>
       <rect x="24" y="24" width="8" height="10" rx="2" fill="#FFD21F" stroke="#E0A800" />
       {open && <circle cx="28" cy="16" r="7" fill="#FFD21F" opacity="0.85" className="chest-glow" />}

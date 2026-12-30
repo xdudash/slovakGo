@@ -1,0 +1,111 @@
+import { brandCopy } from "../brand";
+import { getGuestLanguage } from "../services/guestLanguage";
+import type { Locale } from "../types";
+
+/** Short texts shown before or outside the screens that use src/locales: errors, sharing, loading. */
+const uk = {
+  loadingPath: "Готуємо твій навчальний шлях…",
+  opening: "Відкриваємо SlovakGO…",
+  loading: "Завантаження…",
+  fix: "Виправити",
+  passwordRule: "Пароль: щонайменше 8 символів, велика й мала літера та цифра.",
+  marketing: "Хочу отримувати поради, нагадування та новини SlovakGO поштою. Згода добровільна, відписка — у кожному листі.",
+  student: "Студент",
+  enterEmail: "Введіть email",
+  wrongLogin: "Невірний email або пароль",
+  serverDown: "Сервер недоступний. Перевір з'єднання.",
+  progressFailed: "Не вдалося завантажити прогрес. Спробуй увійти ще раз.",
+  enterName: "Введіть ім'я",
+  badEmail: "Введіть коректний email",
+  weakPassword: "Пароль має містити мінімум 8 символів, велику та малу літеру і цифру",
+  emailTaken: "Email вже зареєстрований",
+  checkData: "Перевір введені дані",
+  registerFailed: "Не вдалося зареєструватися. Перевір з'єднання.",
+  emailTypo: "Перевір email: схоже, в адресі помилка.",
+  emailSuggestion: (s: string) => `Схоже, адреса набрана з помилкою. Можливо, ${s}?`,
+  emailDisposable: "Тимчасові поштові скриньки не підтримуються. Вкажи свою постійну пошту.",
+  dialogueDone: "Діалог пройдено правильно.",
+  draft: "чернетка",
+  inThisLesson: "в цьому уроці",
+  thisWeek: "цього тижня",
+  streakLine: (n: number) => `Серія: ${n} днів`,
+  correctLine: (n: number, total: number) => `${n}/${total} правильно`,
+  weekTimer: (d: number, h: number, m: number) => `${d} д ${h} год ${m} хв`,
+  certificate: "Сертифікат",
+  certifies: "Цей сертифікат підтверджує, що",
+  finishedLevel: "успішно завершив(ла) рівень",
+  broken: "Щось пішло не так",
+  reload: "Перезавантажити",
+  tryAgain: "Спробувати знову",
+};
+type Misc = typeof uk;
+
+const copy: Record<Locale, Misc> = {
+  uk,
+  ru: {
+    loadingPath: "Готовим твой учебный путь…", opening: "Открываем SlovakGO…", loading: "Загрузка…", fix: "Исправить",
+    passwordRule: "Пароль: минимум 8 символов, большая и маленькая буква и цифра.",
+    marketing: "Хочу получать советы, напоминания и новости SlovakGO на почту. Согласие добровольное, отписка — в каждом письме.",
+    student: "Студент", enterEmail: "Введи email", wrongLogin: "Неверный email или пароль", serverDown: "Сервер недоступен. Проверь соединение.",
+    progressFailed: "Не удалось загрузить прогресс. Попробуй войти ещё раз.", enterName: "Введи имя", badEmail: "Введи правильный email",
+    weakPassword: "Пароль должен содержать минимум 8 символов, большую и маленькую букву и цифру", emailTaken: "Этот email уже зарегистрирован",
+    checkData: "Проверь введённые данные", registerFailed: "Не удалось зарегистрироваться. Проверь соединение.",
+    emailTypo: "Проверь email: похоже, в адресе ошибка.", emailSuggestion: (s) => `Похоже, в адресе опечатка. Может быть, ${s}?`,
+    emailDisposable: "Временные почтовые ящики не поддерживаются. Укажи свою постоянную почту.",
+    dialogueDone: "Диалог пройден правильно.", draft: "черновик", inThisLesson: "за этот урок", thisWeek: "за эту неделю",
+    streakLine: (n) => `Серия: ${n} дн.`, correctLine: (n, total) => `${n}/${total} правильно`, weekTimer: (d, h, m) => `${d} д ${h} ч ${m} мин`,
+    certificate: "Сертификат", certifies: "Этот сертификат подтверждает, что", finishedLevel: "успешно завершил(а) уровень",
+    broken: "Что-то пошло не так", reload: "Перезагрузить", tryAgain: "Попробовать снова",
+  },
+  sk: {
+    loadingPath: "Pripravujeme tvoju cestu učením…", opening: "Otvárame SlovakGO…", loading: "Načítavame…", fix: "Opraviť",
+    passwordRule: "Heslo: aspoň 8 znakov, veľké a malé písmeno a číslica.",
+    marketing: "Chcem dostávať tipy, pripomienky a novinky SlovakGO e-mailom. Súhlas je dobrovoľný, odhlásenie je v každom e-maile.",
+    student: "Študent", enterEmail: "Zadaj e-mail", wrongLogin: "Nesprávny e-mail alebo heslo", serverDown: "Server je nedostupný. Skontroluj pripojenie.",
+    progressFailed: "Pokrok sa nepodarilo načítať. Skús sa prihlásiť znova.", enterName: "Zadaj meno", badEmail: "Zadaj správny e-mail",
+    weakPassword: "Heslo musí mať aspoň 8 znakov, veľké a malé písmeno a číslicu", emailTaken: "Tento e-mail je už zaregistrovaný",
+    checkData: "Skontroluj zadané údaje", registerFailed: "Registrácia sa nepodarila. Skontroluj pripojenie.",
+    emailTypo: "Skontroluj e-mail: v adrese je asi chyba.", emailSuggestion: (s) => `V adrese je asi preklep. Nemyslíš ${s}?`,
+    emailDisposable: "Dočasné e-mailové schránky nepodporujeme. Zadaj svoj stály e-mail.",
+    dialogueDone: "Dialóg je správne.", draft: "koncept", inThisLesson: "v tejto lekcii", thisWeek: "tento týždeň",
+    streakLine: (n) => `Séria: ${n} dní`, correctLine: (n, total) => `${n}/${total} správne`, weekTimer: (d, h, m) => `${d} d ${h} h ${m} min`,
+    certificate: "Certifikát", certifies: "Tento certifikát potvrdzuje, že", finishedLevel: "úspešne dokončil(a) úroveň",
+    broken: "Niečo sa pokazilo", reload: "Načítať znova", tryAgain: "Skúsiť znova",
+  },
+  en: {
+    loadingPath: "Preparing your learning path…", opening: "Opening SlovakGO…", loading: "Loading…", fix: "Fix it",
+    passwordRule: "Password: at least 8 characters with an uppercase letter, a lowercase letter and a digit.",
+    marketing: "I want to receive tips, reminders and news from SlovakGO by email. This is optional; every email has an unsubscribe link.",
+    student: "Student", enterEmail: "Enter your email", wrongLogin: "Wrong email or password", serverDown: "The server is unavailable. Check your connection.",
+    progressFailed: "Couldn’t load your progress. Please sign in again.", enterName: "Enter your name", badEmail: "Enter a valid email",
+    weakPassword: "The password needs at least 8 characters, an uppercase letter, a lowercase letter and a digit", emailTaken: "This email is already registered",
+    checkData: "Check what you entered", registerFailed: "Couldn’t sign you up. Check your connection.",
+    emailTypo: "Check your email: there seems to be a mistake in it.", emailSuggestion: (s) => `This looks like a typo. Did you mean ${s}?`,
+    emailDisposable: "Temporary mailboxes are not supported. Use your permanent email.",
+    dialogueDone: "You completed the dialogue correctly.", draft: "draft", inThisLesson: "in this lesson", thisWeek: "this week",
+    streakLine: (n) => `Streak: ${n} days`, correctLine: (n, total) => `${n}/${total} correct`, weekTimer: (d, h, m) => `${d} d ${h} h ${m} min`,
+    certificate: "Certificate", certifies: "This certifies that", finishedLevel: "has successfully completed level",
+    broken: "Something went wrong", reload: "Reload", tryAgain: "Try again",
+  },
+  vi: {
+    loadingPath: "Đang chuẩn bị lộ trình học của bạn…", opening: "Đang mở SlovakGO…", loading: "Đang tải…", fix: "Sửa",
+    passwordRule: "Mật khẩu: ít nhất 8 ký tự, có chữ hoa, chữ thường và chữ số.",
+    marketing: "Tôi muốn nhận mẹo học, lời nhắc và tin tức của SlovakGO qua email. Không bắt buộc; email nào cũng có liên kết hủy đăng ký.",
+    student: "Học viên", enterEmail: "Hãy nhập email", wrongLogin: "Sai email hoặc mật khẩu", serverDown: "Không kết nối được máy chủ. Hãy kiểm tra mạng.",
+    progressFailed: "Không tải được tiến độ. Hãy đăng nhập lại.", enterName: "Hãy nhập tên", badEmail: "Hãy nhập đúng email",
+    weakPassword: "Mật khẩu cần ít nhất 8 ký tự, có chữ hoa, chữ thường và chữ số", emailTaken: "Email này đã được đăng ký",
+    checkData: "Hãy kiểm tra lại thông tin", registerFailed: "Không đăng ký được. Hãy kiểm tra mạng.",
+    emailTypo: "Hãy kiểm tra email: có vẻ địa chỉ bị sai.", emailSuggestion: (s) => `Có vẻ bạn gõ nhầm. Có phải là ${s} không?`,
+    emailDisposable: "Không dùng được hộp thư tạm thời. Hãy nhập email bạn thường dùng.",
+    dialogueDone: "Bạn đã hoàn thành đúng hội thoại.", draft: "bản nháp", inThisLesson: "trong bài này", thisWeek: "trong tuần này",
+    streakLine: (n) => `Chuỗi: ${n} ngày`, correctLine: (n, total) => `Đúng ${n}/${total}`, weekTimer: (d, h, m) => `${d} ngày ${h} giờ ${m} phút`,
+    certificate: "Chứng nhận", certifies: "Chứng nhận", finishedLevel: "đã hoàn thành trình độ",
+    broken: "Đã có lỗi xảy ra", reload: "Tải lại", tryAgain: "Thử lại",
+  },
+};
+
+/** `lang` defaults to the language chosen on this device, for code outside React. */
+export function misc(lang: string = getGuestLanguage()): Misc {
+  const known = (lang in copy ? lang : "uk") as Locale;
+  return brandCopy(copy[known], known);
+}

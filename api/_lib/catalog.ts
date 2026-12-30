@@ -70,5 +70,5 @@ export function leanShell(lesson: CatalogLesson, lang: LessonLang | undefined, w
   const { words, ...rest } = lesson;
   delete rest.localization;
   const shell = (lang ? localizeLesson(rest, lang) : rest) as CatalogLesson;
-  return { ...shell, words: withWords && lang ? localizeLesson({ words }, lang).words.map(slimWord) : [], wordsCount: words.length };
+  return { ...shell, words: withWords && lang ? localizeLesson({ topic: lesson.topic, words }, lang).words.map(slimWord) : [], wordsCount: words.length };
 }

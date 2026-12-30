@@ -8,7 +8,7 @@ import { track } from "../services/analytics";
 import { selectCurrentUser, useAppStore } from "../store/useAppStore";
 import { CrownIcon, UserAvatar } from "./UserAvatar";
 
-type Lang = "uk" | "ru" | "sk" | "en";
+type Lang = "uk" | "ru" | "sk" | "en" | "vi";
 
 const copy: Record<Lang, {
   wallet: string; balance: string; earn: string; earnLesson: string; earnPerfect: string; earnDay: string; earnPractice: string; plusBonus: string;
@@ -47,6 +47,14 @@ const copy: Record<Lang, {
     framesTitle: "Avatar frames", framesText: "Shown on your profile and the leaderboard.", wear: "Wear", worn: "Worn", plusOnly: "Plus", short: (n) => `${n} more`,
     names: { simple: "Simple", lime: "Lime", violet: "Violet", ice: "Ice", gold: "Gold", fire: "Fire", comet: "Comet" },
     rarity: { common: "Common", rare: "Rare", epic: "Epic", legendary: "Legendary" },
+  },
+  vi: {
+    wallet: "Vương miện của tôi", balance: "vương miện trong ví", earn: "Cách kiếm thêm",
+    earnLesson: "Học xong bài mới", earnPerfect: "Bài không có lỗi sai", earnDay: "Buổi học đầu tiên trong ngày", earnPractice: "Luyện từ", plusBonus: "Có Plus được thêm 50% vương miện",
+    freezeTitle: "Đóng băng chuỗi", freezeText: "Nghỉ một ngày mà không mất chuỗi.", freezeHave: (n) => `Đang có ${n} / ${MAX_FREEZES}`, buy: "Mua", full: "Tối đa",
+    framesTitle: "Khung ảnh đại diện", framesText: "Hiện trong hồ sơ và bảng xếp hạng.", wear: "Dùng", worn: "Đang dùng", plusOnly: "Plus", short: (n) => `Còn thiếu ${n}`,
+    names: { simple: "Đơn giản", lime: "Chanh", violet: "Tím", ice: "Băng", gold: "Vàng", fire: "Lửa", comet: "Sao chổi" },
+    rarity: { common: "Thường", rare: "Hiếm", epic: "Quý", legendary: "Huyền thoại" },
   },
 };
 

@@ -1,7 +1,7 @@
 import type { AppId } from "../../shared/apps";
 export type UserRole = "student" | "teacher" | "admin";
 export type UserLevel = "A0" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
-export type Locale = "uk" | "ru" | "sk" | "en";
+export type Locale = "uk" | "ru" | "sk" | "en" | "vi";
 /** Either a plain legacy string, or a per-locale map for newer multilingual lesson content. */
 export type LocalizedText = string | Partial<Record<Locale, string>>;
 /**
@@ -11,7 +11,7 @@ export type LocalizedText = string | Partial<Record<Locale, string>>;
 export type SubscriptionStatus = "free" | "trial" | "plus" | "past_due" | "expired" | "cancelled";
 
 export interface UserSettings {
-  language: "uk" | "ru" | "sk" | "en";
+  language: Locale;
   notificationsEnabled: boolean;
   soundEnabled: boolean;
   hapticsEnabled: boolean;

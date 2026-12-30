@@ -1,4 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from "react";
+import { misc } from "../locales/misc";
 import { apiClient } from "../services/apiClient";
 
 interface Props { children: ReactNode; }
@@ -39,21 +40,21 @@ export class ErrorBoundary extends Component<Props, State> {
         <div className="error-boundary">
           <div className="error-boundary-card">
             <div className="error-boundary-icon">⚠</div>
-            <h2>Щось пішло не так</h2>
+            <h2>{misc().broken}</h2>
             <p className="error-boundary-msg">{this.state.error.message}</p>
             <button
               type="button"
               className="btn btn-primary"
               onClick={() => window.location.reload()}
             >
-              Перезавантажити
+              {misc().reload}
             </button>
             <button
               type="button"
               className="btn btn-ghost"
               onClick={() => this.setState({ error: null })}
             >
-              Спробувати знову
+              {misc().tryAgain}
             </button>
           </div>
         </div>

@@ -1,4 +1,10 @@
-export function downloadCertificate(name: string, level: string): void {
+import { brand, brandName } from "../brand";
+import { misc } from "../locales/misc";
+
+const dateLocales: Record<string, string> = { uk: "uk-UA", ru: "ru-RU", sk: "sk-SK", en: "en-IE", vi: "vi-VN" };
+
+export function downloadCertificate(name: string, level: string, lang: string): void {
+  const text = misc(lang);
   const W = 800, H = 560;
   const canvas = document.createElement("canvas");
   canvas.width = W;
@@ -36,17 +42,17 @@ export function downloadCertificate(name: string, level: string): void {
   ctx.fillStyle = "#7c3aed";
   ctx.font = "bold 18px sans-serif";
   ctx.textAlign = "center";
-  ctx.fillText("SlovakGO", W / 2, 78);
+  ctx.fillText(brandName(lang), W / 2, 78);
 
   // Certificate title
   ctx.fillStyle = "#4c1d95";
   ctx.font = "bold 38px serif";
-  ctx.fillText("Сертифікат", W / 2, 155);
+  ctx.fillText(text.certificate, W / 2, 155);
 
   // Subtitle
   ctx.fillStyle = "#6b7280";
   ctx.font = "16px sans-serif";
-  ctx.fillText("Цей сертифікат підтверджує, що", W / 2, 205);
+  ctx.fillText(text.certifies, W / 2, 205);
 
   // Name
   ctx.fillStyle = "#1a1a2e";
@@ -64,7 +70,7 @@ export function downloadCertificate(name: string, level: string): void {
   // Achievement text
   ctx.fillStyle = "#6b7280";
   ctx.font = "16px sans-serif";
-  ctx.fillText("успішно завершив(ла) рівень", W / 2, 322);
+  ctx.fillText(text.finishedLevel, W / 2, 322);
 
   // Level badge
   ctx.fillStyle = "#7c3aed";
@@ -76,7 +82,7 @@ export function downloadCertificate(name: string, level: string): void {
   ctx.fillText(level, W / 2, 378);
 
   // Date
-  const dateStr = new Date().toLocaleDateString("uk-UA", { year: "numeric", month: "long", day: "numeric" });
+  const dateStr = new Date().toLocaleDateString(dateLocales[lang] ?? "uk-UA", { year: "numeric", month: "long", day: "numeric" });
   ctx.fillStyle = "#9ca3af";
   ctx.font = "13px sans-serif";
   ctx.fillText(dateStr, W / 2, 455);
@@ -84,11 +90,11 @@ export function downloadCertificate(name: string, level: string): void {
   // Footer
   ctx.fillStyle = "#c4b5fd";
   ctx.font = "12px sans-serif";
-  ctx.fillText("slovakgo.sk", W / 2, 510);
+  ctx.fillText(brand.site, W / 2, 510);
 
   const dataUrl = canvas.toDataURL("image/png");
   const a = document.createElement("a");
   a.href = dataUrl;
-  a.download = `SlovakGO_Certificate_${level}.png`;
+  a.download = `${brand.file}_Certificate_${level}.png`;
   a.click();
 }
