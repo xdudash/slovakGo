@@ -38,7 +38,7 @@ const navConfig = {
 
 const adminReturnKey = "slovakgo.admin-return";
 
-export function AppShell({ role, children }: { role: UserRole; children?: ReactNode }) {
+export function AppShell({ role, children, sidebar }: { role: UserRole; children?: ReactNode; sidebar?: ReactNode }) {
   const { t, lang } = useT();
   const items = navConfig[role];
   const syncMessage = useAppStore((s) => s.syncMessage);
@@ -100,6 +100,7 @@ export function AppShell({ role, children }: { role: UserRole; children?: ReactN
           <div className="nav-brand">
             <img src="/brand-avatar-v1.webp" alt="SlovakGO" className="nav-logo" width={36} height={36} /><span className="nav-wordmark">Slovak<b>GO</b></span>
           </div>
+          {sidebar}
           {items.map((item) => {
             const Icon = item.icon;
             return (

@@ -1,3 +1,4 @@
+import type { AppId } from "../../shared/apps";
 export type UserRole = "student" | "teacher" | "admin";
 export type UserLevel = "A0" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 export type Locale = "uk" | "ru" | "sk" | "en";
@@ -26,6 +27,8 @@ export interface User {
   email: string;
   role: UserRole;
   avatar?: string;
+  /** Language app the account belongs to (shared/apps). */
+  app?: AppId;
   /** Worn avatar frame id (see shared/economy FRAMES). */
   frame?: string | null;
   level: UserLevel;

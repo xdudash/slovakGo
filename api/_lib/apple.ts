@@ -5,13 +5,14 @@ import {
   type JWSRenewalInfoDecodedPayload, type JWSTransactionDecodedPayload,
 } from "@apple/app-store-server-library";
 import { APPLE_ROOT_CA_G3 } from "./appleRootCa";
-import { ensureSubscriptionColumns, exec, fail, logEvent, nowIso, query, queryOne, requireUid, respond, rowToUser } from "./core";
+import { APP_IDS, APPS, DEFAULT_APP, type AppId } from "./apps";
+import { ensureSubscriptionColumns, exec, fail, logEvent, nowIso, query, queryOne, requireUid, respond, rowToUser, userApp } from "./core";
 
-export const APPLE_BUNDLE_ID = "sk.slovakgo.app";
-/** App Store Connect → App Information → Apple ID. Public; APPLE_APP_ID overrides it. */
-export const APPLE_APP_ID = 6830364262;
-/** Must match the auto-renewable subscriptions created in App Store Connect. */
-export const APPLE_PRODUCT_IDS = ["sk.slovakgo.app.plus.monthly", "sk.slovakgo.app.plus.yearly"] as const;
+/** Apple ID of the app record: shared/apps.ts, or APPLE_APP_ID (SlovakGO) / APPLE_APP_ID_CS and so on. */
+function appleAppId(app: AppId): number | undefined {
+  const override = process.env[app === DEFAULT_APP ? "APPLE_APP_ID" : `APPLE_APP_ID_${app.toUpperCase()}`];
+  return Number(override ?? "") || APPS[app].apple.appId || undefined;
+}
 
 export type AppleEntitlement = { status: "plus" | "trial" | "expired"; expiresAt: string | null };
 
@@ -30,16 +31,17 @@ export function appleEntitlement(tx: JWSTransactionDecodedPayload, renewal?: JWS
 
 // ─── Signature verification ──────────────────────────────────────────────────
 const verifiers = new Map<string, SignedDataVerifier>();
-function verifierFor(environment: string): SignedDataVerifier {
+function verifierFor(environment: string, app: AppId): SignedDataVerifier {
   if (environment !== Environment.PRODUCTION && environment !== Environment.SANDBOX) {
     // Xcode StoreKit-configuration purchases are signed locally and can never be verified.
     throw new AppleVerificationError(`Unverifiable environment: ${environment || "unknown"}`);
   }
-  let verifier = verifiers.get(environment);
+  let verifier = verifiers.get(`${app}:${environment}`);
   if (!verifier) {
-    const appAppleId = Number(process.env.APPLE_APP_ID ?? "") || APPLE_APP_ID;
-    verifier = new SignedDataVerifier([Buffer.from(APPLE_ROOT_CA_G3, "base64")], true, environment as Environment, APPLE_BUNDLE_ID, appAppleId);
-    verifiers.set(environment, verifier);
+    const appAppleId = appleAppId(app);
+    if (environment === Environment.PRODUCTION && !appAppleId) throw new AppleVerificationError(`Apple app id is not configured for ${app}`);
+    verifier = new SignedDataVerifier([Buffer.from(APPLE_ROOT_CA_G3, "base64")], true, environment as Environment, APPS[app].apple.bundleId, appAppleId);
+    verifiers.set(`${app}:${environment}`, verifier);
   }
   return verifier;
 }
@@ -50,8 +52,8 @@ function claimedEnvironment(jws: string, path: (payload: Record<string, unknown>
     return String(path(payload) ?? "");
   } catch { return ""; }
 }
-export async function verifyAppleTransaction(jws: string): Promise<JWSTransactionDecodedPayload> {
-  return verifierFor(claimedEnvironment(jws)).verifyAndDecodeTransaction(jws);
+export async function verifyAppleTransaction(jws: string, app: AppId): Promise<JWSTransactionDecodedPayload> {
+  return verifierFor(claimedEnvironment(jws), app).verifyAndDecodeTransaction(jws);
 }
 
 // ─── Storage ─────────────────────────────────────────────────────────────────
@@ -73,10 +75,10 @@ export class AppleVerificationError extends Error {}
  * the first account it was linked to: a second account on the same Apple ID gets
  * AppleOwnershipError instead of free Plus.
  */
-async function applyTransaction(uid: string, tx: JWSTransactionDecodedPayload, renewal?: JWSRenewalInfoDecodedPayload | null): Promise<AppleEntitlement> {
+async function applyTransaction(uid: string, app: AppId, tx: JWSTransactionDecodedPayload, renewal?: JWSRenewalInfoDecodedPayload | null): Promise<AppleEntitlement> {
   const originalId = String(tx.originalTransactionId ?? "");
-  if (!originalId || tx.bundleId !== APPLE_BUNDLE_ID || !APPLE_PRODUCT_IDS.includes(tx.productId as typeof APPLE_PRODUCT_IDS[number])) {
-    throw new AppleVerificationError("Transaction is not a SlovakGO subscription");
+  if (!originalId || tx.bundleId !== APPS[app].apple.bundleId || !APPS[app].apple.productIds.includes(String(tx.productId))) {
+    throw new AppleVerificationError(`Transaction is not a ${APPS[app].name} subscription`);
   }
   const existing = await queryOne("SELECT user_id, signed_at FROM apple_subscriptions WHERE original_transaction_id = ? LIMIT 1", [originalId]);
   if (existing && String(existing.user_id) !== uid) throw new AppleOwnershipError("Apple subscription belongs to another account");
@@ -122,7 +124,7 @@ export async function handleAppleAccount(req: VercelRequest, res: VercelResponse
     await exec("UPDATE users SET apple_account_token = ? WHERE id = ? AND apple_account_token IS NULL", [randomUUID(), uid]);
     row = await queryOne("SELECT apple_account_token FROM users WHERE id = ? LIMIT 1", [uid]);
   }
-  respond(res, { appAccountToken: String(row?.apple_account_token ?? ""), productIds: APPLE_PRODUCT_IDS });
+  respond(res, { appAccountToken: String(row?.apple_account_token ?? ""), productIds: APPS[await userApp(uid)].apple.productIds });
 }
 
 /** POST /billing/apple/transactions — signed transactions from a purchase or "Restore purchases". */
@@ -133,25 +135,26 @@ export async function handleAppleTransactions(req: VercelRequest, res: VercelRes
     return fail(res, "Invalid transactions", 422);
   }
   await ensureAppleTables();
+  const app = await userApp(uid);
   const userRow = await queryOne("SELECT apple_account_token FROM users WHERE id = ? LIMIT 1", [uid]);
   const accepted: string[] = [];
   for (const jws of signed as string[]) {
     let tx: JWSTransactionDecodedPayload;
-    try { tx = await verifyAppleTransaction(jws); } catch (err) {
+    try { tx = await verifyAppleTransaction(jws, app); } catch (err) {
       console.error("[apple] Rejected transaction:", err);
       return fail(res, "Не вдалося підтвердити покупку App Store", 422);
     }
     // A purchase made from another SlovakGO account carries that account's token.
     if (tx.appAccountToken && userRow?.apple_account_token && tx.appAccountToken !== String(userRow.apple_account_token)) {
       const owner = await queryOne("SELECT id FROM users WHERE apple_account_token = ? LIMIT 1", [tx.appAccountToken]);
-      if (owner) return fail(res, "Ця підписка App Store вже прив’язана до іншого акаунта SlovakGO", 409);
+      if (owner) return fail(res, `Ця підписка App Store вже прив’язана до іншого акаунта ${APPS[app].name}`, 409);
     }
     try {
-      const entitlement = await applyTransaction(uid, tx);
+      const entitlement = await applyTransaction(uid, app, tx);
       if (entitlement.status !== "expired") await logEvent(uid, entitlement.status === "trial" ? "trial_start" : "paid", { source: "app_store", productId: tx.productId });
       accepted.push(String(tx.transactionId ?? ""));
     } catch (err) {
-      if (err instanceof AppleOwnershipError) return fail(res, "Ця підписка App Store вже прив’язана до іншого акаунта SlovakGO", 409);
+      if (err instanceof AppleOwnershipError) return fail(res, `Ця підписка App Store вже прив’язана до іншого акаунта ${APPS[app].name}`, 409);
       if (err instanceof AppleVerificationError || err instanceof VerificationException) return fail(res, "Не вдалося підтвердити покупку App Store", 422);
       throw err;
     }
@@ -169,9 +172,13 @@ export async function handleAppleNotification(_req: VercelRequest, res: VercelRe
   const signedPayload = typeof body?.signedPayload === "string" ? body.signedPayload : "";
   if (!signedPayload) return fail(res, "Missing signedPayload", 400);
   const environment = claimedEnvironment(signedPayload, (p) => (p.data as Record<string, unknown> | undefined)?.environment ?? (p.summary as Record<string, unknown> | undefined)?.environment);
+  // All apps may share this URL: the claimed bundle picks the verifier, which then checks it.
+  const bundleId = claimedEnvironment(signedPayload, (p) => (p.data as Record<string, unknown> | undefined)?.bundleId ?? (p.summary as Record<string, unknown> | undefined)?.bundleId);
+  const app = bundleId ? APP_IDS.find(id => APPS[id].apple.bundleId === bundleId) : DEFAULT_APP;
+  if (!app) return fail(res, "Unknown app", 400);
   let notification;
   try {
-    notification = await verifierFor(environment).verifyAndDecodeNotification(signedPayload);
+    notification = await verifierFor(environment, app).verifyAndDecodeNotification(signedPayload);
   } catch (err) {
     console.error("[apple] Invalid notification:", err);
     return fail(res, "Invalid notification", 400);
@@ -180,7 +187,7 @@ export async function handleAppleNotification(_req: VercelRequest, res: VercelRe
   const data = notification.data;
   if (notification.notificationType === NotificationTypeV2.TEST || !data?.signedTransactionInfo) return respond(res, { ok: true });
 
-  const verifier = verifierFor(String(data.environment ?? environment));
+  const verifier = verifierFor(String(data.environment ?? environment), app);
   const tx = await verifier.verifyAndDecodeTransaction(data.signedTransactionInfo);
   const renewal = data.signedRenewalInfo ? await verifier.verifyAndDecodeRenewalInfo(data.signedRenewalInfo) : null;
   const linked = await queryOne("SELECT user_id FROM apple_subscriptions WHERE original_transaction_id = ? LIMIT 1", [String(tx.originalTransactionId ?? "")]);
@@ -189,8 +196,9 @@ export async function handleAppleNotification(_req: VercelRequest, res: VercelRe
   if (!owner) return respond(res, { ok: true });
 
   const uid = String(owner.user_id);
+  if (await userApp(uid) !== app) return respond(res, { ok: true });
   const before = await queryOne("SELECT status FROM apple_subscriptions WHERE original_transaction_id = ? LIMIT 1", [String(tx.originalTransactionId ?? "")]);
-  const entitlement = await applyTransaction(uid, tx, renewal);
+  const entitlement = await applyTransaction(uid, app, tx, renewal);
   if (notification.notificationType === NotificationTypeV2.DID_RENEW) await logEvent(uid, "paid", { source: "app_store", productId: tx.productId });
   if (entitlement.status === "expired" && before?.status !== "expired") await logEvent(uid, "churn", { reason: `app_store_${String(notification.notificationType).toLowerCase()}` });
   respond(res, { ok: true });

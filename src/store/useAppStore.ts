@@ -1,3 +1,5 @@
+import type { AppId } from "../../shared/apps";
+import { getAdminLessonApp } from "../services/adminScope";
 import { create } from "zustand";
 import { accessService } from "../services/accessService";
 import { leaderboardService } from "../services/leaderboardService";
@@ -81,6 +83,16 @@ async function recoverSyncForUser(data: AppData, userId: string): Promise<AppDat
 
 function isAdminPreview(): boolean {
   return Boolean(localStorage.getItem("slovakgo.admin-return"));
+}
+
+/**
+ * Whose lessons to load. Admins see the app picked in the panel, and the learner's
+ * own app while previewing them; everyone else gets their app from the server.
+ */
+function catalogApp(data: AppData, userId: string): AppId | undefined {
+  const user = data.users.find((u) => u.id === userId);
+  if (isAdminPreview()) return user?.app;
+  return user?.role === "admin" ? getAdminLessonApp() : undefined;
 }
 
 function nextLessonId(lessons: Lesson[], completed: string[], level: UserLevel): string | undefined {
@@ -306,7 +318,10 @@ export const useAppStore = create<AppStore>((set, get) => ({
       const currentVersion = isCachedLessonCatalogComplete(storedVersion, currentData, role)
         ? storedVersion
         : undefined;
-      const response = await apiClient.lessonsPull(currentVersion);
+      const app = catalogApp(currentData, currentUserId);
+      const response = await apiClient.lessonsPull(currentVersion, app);
+      // The admin switched apps (or left the preview) while this request was in flight.
+      if (get().currentUserId !== currentUserId || catalogApp(get().data, currentUserId) !== app) return;
       if (response.unchanged) return;
       const incoming = response.lessons as Lesson[] | undefined;
       if (incoming === undefined) return;
@@ -553,7 +568,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
     let lessons = get().data.lessons;
     lessons = lessons.some((item) => item.id === lesson.id) ? lessons.map((item) => (item.id === lesson.id ? lesson : item)) : [...lessons, lesson];
     let data = { ...get().data, lessons };
-    data = withSync(data, currentUserId, "lesson.upsert", { lesson });
+    data = withSync(data, currentUserId, "lesson.upsert", { lesson, app: catalogApp(data, currentUserId) });
     save(data);
     set({ data });
     get().drainSync().catch(() => undefined);
@@ -605,6 +620,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
       localStorage.setItem(adminReturnKey, current);
       localStorage.setItem(sessionKey, userId);
       set({ data, currentUserId: userId });
+      void get().refreshLessons();
       return true;
     } catch {
       return false;
@@ -618,6 +634,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
     localStorage.setItem(sessionKey, adminId);
     localStorage.removeItem(adminReturnKey);
     set({ currentUserId: adminId });
+    void get().refreshLessons();
   },
 
   async drainSync() {

@@ -1,4 +1,7 @@
 import type { Progress, SyncMutation, User, UserWord } from "../types";
+import { APP_HEADER, type AppId } from "../../shared/apps";
+import { getAdminLessonApp, getAdminScope } from "./adminScope";
+import { CURRENT_APP } from "./currentApp";
 import { isNativeApp, PUBLIC_APP_ORIGIN } from "./platform";
 
 const configuredBase = import.meta.env.VITE_API_BASE_URL as string | undefined;
@@ -19,6 +22,7 @@ export async function apiRequest<T>(path: string, init: RequestInit = {}, timeou
   const headers = new Headers(init.headers);
   headers.set("Content-Type", "application/json");
   headers.set("X-Requested-With", "XMLHttpRequest");
+  headers.set(APP_HEADER, CURRENT_APP);
 
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -96,12 +100,14 @@ export const apiClient = {
     return apiRequest<{ ok: boolean; lesson: unknown }>(`/lessons/${encodeURIComponent(id)}`, {}, 20_000);
   },
 
-  exportLessonsPage(offset: number) {
-    return apiRequest<{ ok: boolean; lessons: unknown[]; total: number; next: number }>(`/admin/lessons/export?offset=${offset}&limit=100`, {}, 30_000);
+  exportLessonsPage(offset: number, app?: AppId) {
+    return apiRequest<{ ok: boolean; lessons: unknown[]; total: number; next: number }>(`/admin/lessons/export?offset=${offset}&limit=100${app ? `&app=${app}` : ""}`, {}, 30_000);
   },
 
-  lessonsPull(version?: string) {
-    const query = version ? `?version=${encodeURIComponent(version)}` : "";
+  /** `app` opens another app's catalog; the server honours it for teachers and admins only. */
+  lessonsPull(version?: string, app?: AppId) {
+    const params = new URLSearchParams({ ...(version ? { version } : {}), ...(app ? { app } : {}) }).toString();
+    const query = params ? `?${params}` : "";
     return apiRequest<{ ok: boolean; unchanged: boolean; version: string; lessons?: unknown[] }>(`/lessons${query}`, {}, 20_000);
   },
 
@@ -157,7 +163,7 @@ export const apiClient = {
   broadcastPush(title: string, body: string, target: string) {
     return apiRequest<{ ok: boolean; sent: number }>("/admin/notify", {
       method: "POST",
-      body: JSON.stringify({ title, body, target })
+      body: JSON.stringify({ title, body, target, app: getAdminScope() })
     });
   },
 
@@ -169,7 +175,7 @@ export const apiClient = {
   },
 
   getAdminErrors(limit = 50) {
-    return apiRequest<{ ok: boolean; errors: Array<{ id: string; userId: string | null; message: string; stack: string | null; url: string | null; userAgent: string | null; ip: string | null; createdAt: string }>; total: number }>(`/admin/errors?limit=${limit}`);
+    return apiRequest<{ ok: boolean; errors: Array<{ id: string; app: AppId; userId: string | null; message: string; stack: string | null; url: string | null; userAgent: string | null; ip: string | null; createdAt: string }>; total: number }>(`/admin/errors?limit=${limit}&app=${getAdminScope()}`);
   },
 
   forgotPassword(email: string) {
@@ -256,11 +262,16 @@ export const apiClient = {
       };
       levels: Record<string, number>;
       dailyRegistrations: Array<{ date: string; count: number }>;
-    }>("/admin/stats");
+    }>(`/admin/stats?app=${getAdminScope()}`);
+  },
+
+  /** One line per language app, for the comparison on the admin overview. */
+  getAdminApps() {
+    return apiRequest<{ ok: boolean; apps: Array<{ app: AppId; users: number; active7d: number; plus: number; lessons: number; published: number }> }>("/admin/apps");
   },
 
   getAdminUsers(opts: { search?: string; role?: string; sub?: string; activity?: string; progress?: string; marketing?: string; offset?: number; limit?: number } = {}) {
-    const p = new URLSearchParams();
+    const p = new URLSearchParams({ app: getAdminScope() });
     if (opts.search) p.set("search", opts.search);
     if (opts.role)   p.set("role",   opts.role);
     if (opts.sub)    p.set("sub",    opts.sub);
@@ -272,7 +283,7 @@ export const apiClient = {
       ok: boolean;
       total: number;
       users: Array<{
-        id: string; email: string; name: string; avatar: string | null;
+        id: string; app: AppId; email: string; name: string; avatar: string | null;
         role: string; level: string; country: string;
         subscriptionStatus: string; billingProvider: "app_store" | "stripe" | null; isBlocked: boolean;
         createdAt: string; lastSeenAt: string | null;
@@ -283,12 +294,12 @@ export const apiClient = {
   },
 
   async exportAdminUsers(opts: Record<string, string> = {}) {
-    const params = new URLSearchParams({ ...opts, format: "csv" });
+    const params = new URLSearchParams({ ...opts, app: getAdminScope(), format: "csv" });
     const response = await fetch(`${API_BASE_URL}/admin/users?${params}`, { credentials: "include", cache: "no-store" });
     if (!response.ok) throw new Error("Не вдалося експортувати користувачів");
     const url = URL.createObjectURL(await response.blob());
     const link = document.createElement("a"); link.href = url;
-    link.download = `users-${new Date().toISOString().slice(0, 10)}.csv`; link.click();
+    link.download = `users-${getAdminScope()}-${new Date().toISOString().slice(0, 10)}.csv`; link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   },
   getAdminUser(id: string) {
@@ -317,14 +328,14 @@ export const apiClient = {
     }>("/leaderboard");
   },
 
-  getCoursePlan() {
-    return apiRequest<{ ok: boolean; plan: CoursePlan }>("/admin/course", {}, 55_000);
+  getCoursePlan(app: AppId) {
+    return apiRequest<{ ok: boolean; plan: CoursePlan }>(`/admin/course?app=${app}`, {}, 55_000);
   },
 
-  courseStep(body: { step: "backup" } | { step: "upsert"; offset: number; limit?: number } | { step: "cleanup" }) {
+  courseStep(app: AppId, body: { step: "backup" } | { step: "upsert"; offset: number; limit?: number } | { step: "cleanup" }) {
     return apiRequest<{ ok: boolean; backupId?: string; lessons?: number; written?: number; next?: number; total?: number; done?: boolean; deleted?: number }>("/admin/course", {
       method: "POST",
-      body: JSON.stringify(body),
+      body: JSON.stringify({ ...body, app }),
     }, 55_000);
   },
 
@@ -336,7 +347,7 @@ export const apiClient = {
       errors: Array<{ id: string; error: string }>;
     }>("/admin/lessons/import", {
       method: "POST",
-      body: JSON.stringify({ lessons, mode })
+      body: JSON.stringify({ lessons, mode, app: getAdminLessonApp() })
     });
   },
 
@@ -349,10 +360,10 @@ export const apiClient = {
 };
 
 /** Every lesson in full, fetched page by page (admin/teacher export and backups). */
-export async function fetchAllLessons(): Promise<unknown[]> {
+export async function fetchAllLessons(app?: AppId): Promise<unknown[]> {
   const all: unknown[] = [];
   for (let offset = 0; ; ) {
-    const page = await apiClient.exportLessonsPage(offset);
+    const page = await apiClient.exportLessonsPage(offset, app);
     all.push(...page.lessons);
     if (!page.lessons.length || page.next >= page.total) break;
     offset = page.next;

@@ -15,6 +15,7 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { createClient, type InValue } from "@libsql/client";
 import { createSign } from "crypto";
+import { ensureAppColumns } from "../_lib/apps";
 
 type Arg = InValue;
 
@@ -210,11 +211,13 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   );
   const today = new Date().toISOString().slice(0, 10);
 
+  await ensureAppColumns();
+  // Web push exists only for SlovakGO; the other apps are iPhone-only.
   // Users who haven't practiced and haven't been reminded today
   const candidates = await query(
     `SELECT u.id, u.settings_j, p.streak_days, p.last_prac
      FROM users u JOIN progress p ON p.user_id = u.id
-     WHERE u.is_blocked = 0
+     WHERE u.is_blocked = 0 AND u.app = 'sk'
        AND (p.last_prac     IS NULL OR p.last_prac     != ?)
        AND (p.last_reminder_date IS NULL OR p.last_reminder_date != ?)`,
     [today, today]

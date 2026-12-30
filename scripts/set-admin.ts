@@ -26,7 +26,7 @@ async function run() {
   
   // Check if user exists
   const res = await db.execute({
-    sql: "SELECT id, name_text, role FROM users WHERE email = ? LIMIT 1",
+    sql: "SELECT id, name_text, role FROM users WHERE email = ? AND app = 'sk' LIMIT 1",
     args: [email]
   });
 
@@ -40,7 +40,7 @@ async function run() {
 
   // Update role to admin
   await db.execute({
-    sql: "UPDATE users SET role = 'admin', updated_at = ? WHERE email = ?",
+    sql: "UPDATE users SET role = 'admin', updated_at = ? WHERE email = ? AND app = 'sk'",
     args: [new Date().toISOString(), email]
   });
 

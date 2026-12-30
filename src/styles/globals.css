@@ -7588,3 +7588,68 @@ textarea:focus,
 .crown-discount { display: flex; align-items: center; gap: 6px; margin: -4px 0 0; padding: 8px 12px; border-radius: 12px; background: rgba(255, 90, 46, 0.1); color: #c2410c; font-weight: 800; font-size: 0.85rem; }
 .frame-old-price { margin-right: 4px; opacity: 0.55; font-weight: 700; }
 .native-app :is(.daily-chest-tasks li, .daily-chest-head strong) { color: var(--fg); }
+
+/* ── Admin: language app switcher ─────────────────── */
+.app-badge {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 4px;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+.app-badge--all { background: #211946; }
+.app-badge--sk { background: #6f57e8; }
+.app-badge--cs { background: #0b63b8; }
+.app-badge--pl { background: #b8234a; }
+.app-badge--de { background: #7a5200; }
+
+.admin-app-switcher button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  border: 1.5px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--fg);
+  font-size: 0.86rem;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+.admin-app-switcher button[aria-pressed="true"] { background: var(--accent-soft); font-weight: 800; }
+.admin-app-switcher--sidebar { display: none; }
+.admin-app-switcher--top {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 14px 16px 0;
+}
+.admin-app-switcher--top button {
+  flex: none;
+  padding: 0 12px 0 8px;
+  border-color: var(--border);
+  background: var(--surface);
+}
+@media (min-width: 760px) {
+  .admin-app-switcher--top { display: none; }
+  .admin-app-switcher--sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 10px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .admin-app-switcher--sidebar button { padding: 0 10px; }
+}
+.admin-apps-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.admin-apps-table th, .admin-apps-table td { padding: 10px 8px; text-align: right; border-bottom: 1px solid var(--border); }
+.admin-apps-table :is(th, td):first-child { text-align: left; }
+.admin-apps-table thead th { color: var(--muted); font-size: 0.76rem; font-weight: 600; }
+.admin-apps-table tbody tr:last-child > * { border-bottom: 0; }

@@ -1,3 +1,4 @@
+import { ensureAppColumns } from "../_lib/apps";
 import { ensureActivity } from "../_lib/activity";
 import { randomUUID } from "node:crypto";
 import { ensureEmailPreferences, unsubscribeUrl } from "../_lib/emailPreferences";
@@ -136,6 +137,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   await exec("CREATE TABLE IF NOT EXISTS lifecycle_runs (id TEXT PRIMARY KEY, started_at TEXT NOT NULL, finished_at TEXT, sent INTEGER NOT NULL DEFAULT 0, failed INTEGER NOT NULL DEFAULT 0)");
   const runId = randomUUID();
   await exec("INSERT INTO lifecycle_runs(id, started_at) VALUES (?, ?)", [runId, nowIso()]);
+  await ensureAppColumns();
   await ensureEmailPreferences();
   await ensureActivity();
   await exec(
@@ -148,6 +150,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
   );
 
   const now = Date.now();
+  // These emails teach Slovak phrases and link to the web app, so they are SlovakGO-only.
   // Only the first 8 days matter for this schedule — keep the scan small.
   const since = new Date(now - 9 * 86_400_000).toISOString().replace(/\.\d{3}Z$/, "Z");
   const rows = await query(
@@ -155,7 +158,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
             p.completed_j, p.last_prac, p.streak_days, p.xp_total,
             (SELECT MAX(last_active_at) FROM activity_sessions WHERE user_id=u.id) AS last_active_at
      FROM users u JOIN progress p ON p.user_id = u.id JOIN email_preferences ep ON ep.user_id = u.id
-     WHERE ep.marketing_consent = 1 AND u.is_blocked = 0 AND u.role = 'student' AND u.created_at >= ?`,
+     WHERE ep.marketing_consent = 1 AND u.is_blocked = 0 AND u.app = 'sk' AND u.role = 'student' AND u.created_at >= ?`,
     [since]
   );
 
