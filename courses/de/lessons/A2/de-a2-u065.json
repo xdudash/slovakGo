@@ -1,0 +1,1339 @@
+{
+ "id": "de-a2-u065",
+ "lessons": [
+  {
+   "title": "Рецепт",
+   "goal": "Розібратися з рецептом.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Nach Rezept",
+     "uk": "згідно з рецептом",
+     "say": "нах рецепт",
+     "exCs": "Hallo, nach Rezept.",
+     "exUk": "Привіт, згідно з рецептом."
+    },
+    {
+     "cs": "Schritt für Schritt",
+     "uk": "крок за кроком",
+     "say": "шріт фюр шріт",
+     "exCs": "Guten Tag, Schritt für Schritt.",
+     "exUk": "Добрий день, крок за кроком."
+    },
+    {
+     "cs": "Alle Zutaten",
+     "uk": "інгредієнти",
+     "say": "але цутатен",
+     "exCs": "Entschuldigung, alle Zutaten.",
+     "exUk": "Вибачте, інгредієнти."
+    },
+    {
+     "cs": "Backpulver",
+     "uk": "розпушувач",
+     "say": "бакпульфер",
+     "exCs": "Danke, Backpulver.",
+     "exUk": "Дякую, розпушувач."
+    },
+    {
+     "cs": "Hefewürfel",
+     "uk": "дріжджі",
+     "say": "гефевюрфель",
+     "exCs": "Hallo, Hefewürfel.",
+     "exUk": "Привіт, дріжджі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти читаєш рецепт. Що кажеш?",
+     "right": "Nach Rezept.",
+     "wrong": [
+      "Hefewürfel.",
+      "Alle Zutaten."
+     ],
+     "why": "Nach Rezept — згідно з рецептом."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "згідно з рецептом",
+       "Nach Rezept"
+      ],
+      [
+       "крок за кроком",
+       "Schritt für Schritt"
+      ],
+      [
+       "інгредієнти",
+       "Alle Zutaten"
+      ],
+      [
+       "розпушувач",
+       "Backpulver"
+      ],
+      [
+       "дріжджі",
+       "Hefewürfel"
+      ]
+     ],
+     "why": "Це слова про рецепт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Alle Zutaten. Hefewürfel. Der Kaffee ist hier.",
+     "statement": "Це про рецепт.",
+     "answer": true,
+     "why": "Hefewürfel — дріжджі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Wie machen wir das?"
+      ],
+      [
+       "Ти",
+       "Nach Rezept. Schritt für Schritt."
+      ]
+     ],
+     "right": "Ви готуєте за рецептом крок за кроком.",
+     "wrong": [
+      "Ви готуєте без рецепта.",
+      "Ви не готуєте."
+     ],
+     "why": "Schritt für Schritt — крок за кроком."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кроком» без діакритики.",
+     "sentence": "Guten Tag, Schritt für ___.",
+     "answers": [
+      "Schritt"
+     ],
+     "hint": "Починається на S, сім літер.",
+     "why": "Schritt — кроком."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Розпушувач.",
+     "sentence": "Hallo, [Backpulver|Hefewürfel].",
+     "why": "Backpulver — розпушувач."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Інгредієнти.",
+     "right": "Entschuldigung, alle Zutaten.",
+     "wrong": [
+      "Entschuldigung, alle Zutaten sind ist.",
+      "Ist Entschuldigung alle Zutaten."
+     ],
+     "why": "Alle Zutaten — інгредієнти."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, розпушувач». Почни зі слова «Danke».",
+     "sentence": "Danke, das Backpulver ist hier.",
+     "why": "Backpulver — розпушувач."
+    }
+   ]
+  },
+  {
+   "title": "Скільки чого",
+   "goal": "Відміряти продукти.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Prise"
+   ],
+   "words": [
+    {
+     "cs": "Eine Tasse Mehl",
+     "uk": "горня борошна",
+     "say": "айне тассе мель",
+     "exCs": "Guten Tag, eine Tasse Mehl.",
+     "exUk": "Добрий день, горня борошна."
+    },
+    {
+     "cs": "Löffel Zucker",
+     "uk": "ложка цукру",
+     "say": "льофель цукер",
+     "exCs": "Hallo, Löffel Zucker.",
+     "exUk": "Привіт, ложка цукру."
+    },
+    {
+     "cs": "Prise Salz",
+     "uk": "дрібка солі",
+     "say": "пріце сальц",
+     "exCs": "Entschuldigung, Prise Salz.",
+     "exUk": "Вибачте, дрібка солі."
+    },
+    {
+     "cs": "Ich gebe Salz dazu",
+     "uk": "додам солі",
+     "say": "іх ґебе сальц дацу",
+     "exCs": "Danke, ich gebe Salz dazu.",
+     "exUk": "Дякую, додам солі."
+    },
+    {
+     "cs": "Wir rühren um",
+     "uk": "розмішуємо",
+     "say": "вір рюрен ум",
+     "exCs": "Hallo, wir rühren um.",
+     "exUk": "Привіт, розмішуємо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Рецепт просить борошно. Що кажеш?",
+     "right": "Eine Tasse Mehl.",
+     "wrong": [
+      "Prise Salz.",
+      "Wir rühren um."
+     ],
+     "why": "Eine Tasse Mehl — горня борошна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eine Tasse Mehl. Löffel Zucker. Der Kaffee ist hier.",
+     "statement": "Це про кількість.",
+     "answer": true,
+     "why": "Löffel Zucker — ложка цукру."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was gibst du dazu?"
+      ],
+      [
+       "Ти",
+       "Prise Salz. Ich gebe Salz dazu und wir rühren um."
+      ]
+     ],
+     "right": "Ти додаєш дрібку солі й розмішуєш.",
+     "wrong": [
+      "Ти додаєш цукор.",
+      "Ти нічого не додаєш."
+     ],
+     "why": "Ich gebe Salz dazu — додам солі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «солі» без діакритики.",
+     "sentence": "Hallo, Prise ___.",
+     "answers": [
+      "Salz"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Salz — солі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Розмішуємо.",
+     "sentence": "Guten Tag, [wir rühren um|ich gebe Salz dazu].",
+     "why": "Wir rühren um — розмішуємо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Дрібка солі.",
+     "right": "Entschuldigung, Prise Salz.",
+     "wrong": [
+      "Entschuldigung, Salz Prise ist.",
+      "Ist Entschuldigung Prise Salz."
+     ],
+     "why": "Prise Salz — дрібка солі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ложка цукру». Почни зі слова «Hallo».",
+     "sentence": "Hallo, der Löffel Zucker ist hier.",
+     "why": "Löffel Zucker — ложка цукру."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "горня борошна",
+       "Eine Tasse Mehl"
+      ],
+      [
+       "ложка цукру",
+       "Löffel Zucker"
+      ],
+      [
+       "дрібка солі",
+       "Prise Salz"
+      ],
+      [
+       "додам солі",
+       "Ich gebe Salz dazu"
+      ],
+      [
+       "розмішуємо",
+       "Wir rühren um"
+      ]
+     ],
+     "why": "Це слова про кількість."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: рецепт",
+   "goal": "Повторити фрази з рецепта.",
+   "repeat": [
+    "Nach Rezept",
+    "Schritt für Schritt",
+    "Alle Zutaten",
+    "Backpulver",
+    "Eine Tasse Mehl",
+    "Löffel Zucker",
+    "Prise Salz",
+    "Ich gebe Salz dazu"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "згідно з рецептом",
+       "Nach Rezept"
+      ],
+      [
+       "інгредієнти",
+       "Alle Zutaten"
+      ],
+      [
+       "розпушувач",
+       "Backpulver"
+      ],
+      [
+       "горня борошна",
+       "Eine Tasse Mehl"
+      ],
+      [
+       "дрібка солі",
+       "Prise Salz"
+      ]
+     ],
+     "why": "Це фрази з рецепта."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo. Nach Rezept.",
+      "Mama: Eine Tasse Mehl.",
+      "Du: Löffel Zucker.",
+      "Mama: Prise Salz."
+     ],
+     "why": "Спершу борошно, потім цукор і сіль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «додам солі»?",
+     "right": "Ich gebe Salz dazu",
+     "wrong": [
+      "Eine Tasse Mehl heute",
+      "Schritt für Schritt sofort"
+     ],
+     "why": "Ich gebe Salz dazu — додам солі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, alle Zutaten. Backpulver.",
+     "statement": "Це про рецепт.",
+     "answer": true,
+     "why": "Backpulver — розпушувач."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [Löffel Zucker|Schritt für Schritt].",
+     "why": "Löffel Zucker — ложка цукру."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «борошна» без діакритики.",
+     "sentence": "Hallo, eine Tasse ___.",
+     "answers": [
+      "Mehl"
+     ],
+     "hint": "Починається на M, чотири літери.",
+     "why": "Mehl — борошна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Крок за кроком.",
+     "right": "Guten Tag, Schritt für Schritt.",
+     "wrong": [
+      "Guten Tag, für Schritt Schritt ist.",
+      "Ist guten Tag Schritt für Schritt."
+     ],
+     "why": "Schritt für Schritt — крок за кроком."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, згідно з рецептом». Почни зі слова «Danke».",
+     "sentence": "Danke, nach Rezept ist es leicht.",
+     "why": "Nach Rezept — згідно з рецептом."
+    }
+   ]
+  },
+  {
+   "title": "Тісто й овочі",
+   "goal": "Підготувати продукти до готування.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Was machst du"
+   ],
+   "words": [
+    {
+     "cs": "Ich rolle den Teig aus",
+     "uk": "розкачаю тісто",
+     "say": "іх ролле ден тайґ аус",
+     "exCs": "Guten Tag, ich rolle den Teig aus.",
+     "exUk": "Добрий день, розкачаю тісто."
+    },
+    {
+     "cs": "Wir vermengen alles",
+     "uk": "змішаємо",
+     "say": "вір фермененґен алес",
+     "exCs": "Hallo, wir vermengen alles.",
+     "exUk": "Привіт, змішаємо."
+    },
+    {
+     "cs": "Ich schneide in Stücke",
+     "uk": "наріжу",
+     "say": "іх шнайде ін штюке",
+     "exCs": "Entschuldigung, ich schneide in Stücke.",
+     "exUk": "Вибачте, наріжу."
+    },
+    {
+     "cs": "Ich reibe es",
+     "uk": "натру",
+     "say": "іх райбе ес",
+     "exCs": "Danke, ich reibe es.",
+     "exUk": "Дякую, натру."
+    },
+    {
+     "cs": "Ich schäle es",
+     "uk": "почищу",
+     "say": "іх шеле ес",
+     "exCs": "Hallo, ich schäle es.",
+     "exUk": "Привіт, почищу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти готуєш тісто. Що кажеш?",
+     "right": "Ich rolle den Teig aus.",
+     "wrong": [
+      "Wir vermengen alles.",
+      "Ich schäle es."
+     ],
+     "why": "Ich rolle den Teig aus — розкачаю тісто."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Was machst du?"
+      ],
+      [
+       "Ти",
+       "Ich schäle es und schneide in Stücke. Wir vermengen alles."
+      ]
+     ],
+     "right": "Ти чистиш, нарізаєш і змішуєш.",
+     "wrong": [
+      "Ти нічого не робиш.",
+      "Ти миєш посуд."
+     ],
+     "why": "Wir vermengen alles — змішаємо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тісто» без діакритики.",
+     "sentence": "Hallo, ich rolle den ___ aus.",
+     "answers": [
+      "Teig"
+     ],
+     "hint": "Починається на T, чотири літери.",
+     "why": "Teig — тісто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Наріжу.",
+     "sentence": "Guten Tag, [ich schneide in Stücke|ich reibe es].",
+     "why": "Ich schneide in Stücke — наріжу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Почищу.",
+     "right": "Entschuldigung, ich schäle es.",
+     "wrong": [
+      "Entschuldigung, ist ich schäle es ist.",
+      "Ist Entschuldigung ich schäle es."
+     ],
+     "why": "Ich schäle es — почищу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, змішаємо». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wir vermengen Mehl mit Wasser.",
+     "why": "Wir vermengen alles — змішаємо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розкачаю тісто",
+       "Ich rolle den Teig aus"
+      ],
+      [
+       "змішаємо",
+       "Wir vermengen alles"
+      ],
+      [
+       "наріжу",
+       "Ich schneide in Stücke"
+      ],
+      [
+       "натру",
+       "Ich reibe es"
+      ],
+      [
+       "почищу",
+       "Ich schäle es"
+      ]
+     ],
+     "why": "Це слова про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich schneide in Stücke. Ich reibe es. Ich schäle es. Der Kaffee ist hier.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Ich reibe es — натру."
+    }
+   ]
+  },
+  {
+   "title": "Варити й смажити",
+   "goal": "Назвати способи готування.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich koche es gar",
+     "uk": "звару",
+     "say": "іх кохе ес ґар",
+     "exCs": "Guten Tag, ich koche es gar.",
+     "exUk": "Добрий день, звару."
+    },
+    {
+     "cs": "Ich brate es an",
+     "uk": "засмажу",
+     "say": "іх брате ес ан",
+     "exCs": "Hallo, ich brate es an.",
+     "exUk": "Привіт, засмажу."
+    },
+    {
+     "cs": "Ich backe es",
+     "uk": "спечу",
+     "say": "іх бакке ес",
+     "exCs": "Entschuldigung, ich backe es.",
+     "exUk": "Вибачте, спечу."
+    },
+    {
+     "cs": "Ich schmecke ab",
+     "uk": "приправлю",
+     "say": "іх шмеке аб",
+     "exCs": "Danke, ich schmecke ab.",
+     "exUk": "Дякую, приправлю."
+    },
+    {
+     "cs": "Wir gießen Wasser dazu",
+     "uk": "додамо води",
+     "say": "вір гісен ваззер дацу",
+     "exCs": "Hallo, wir gießen Wasser dazu.",
+     "exUk": "Привіт, додамо води."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що будеш смажити. Що кажеш?",
+     "right": "Ich brate es an.",
+     "wrong": [
+      "Ich koche es gar.",
+      "Ich backe es."
+     ],
+     "why": "Ich brate es an — засмажу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «води» без діакритики.",
+     "sentence": "Entschuldigung, wir gießen ___ dazu.",
+     "answers": [
+      "Wasser"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Wasser — води у фразі «wir gießen Wasser dazu»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Спечу.",
+     "sentence": "Guten Tag, [ich backe es|ich brate es an].",
+     "why": "Ich backe es — спечу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Звару.",
+     "right": "Hallo, ich koche es gar.",
+     "wrong": [
+      "Hallo, ist ich koche es gar ist.",
+      "Ist hallo ich koche es gar."
+     ],
+     "why": "Ich koche es gar — звару."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, приправлю». Почни зі слова «Danke».",
+     "sentence": "Danke, ich schmecke die Suppe ab.",
+     "why": "Ich schmecke ab — приправлю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "звару",
+       "Ich koche es gar"
+      ],
+      [
+       "засмажу",
+       "Ich brate es an"
+      ],
+      [
+       "спечу",
+       "Ich backe es"
+      ],
+      [
+       "приправлю",
+       "Ich schmecke ab"
+      ],
+      [
+       "додамо води",
+       "Wir gießen Wasser dazu"
+      ]
+     ],
+     "why": "Це слова про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich koche es gar. Ich backe es. Der Kaffee ist hier.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Ich backe es — спечу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Тато",
+       "Was wird daraus?"
+      ],
+      [
+       "Ти",
+       "Ich koche es gar und schmecke ab. Wir gießen Wasser dazu."
+      ]
+     ],
+     "right": "Ти звариш і приправиш, додавши води.",
+     "wrong": [
+      "Ти засмажиш.",
+      "Ти спечеш."
+     ],
+     "why": "Ich schmecke ab — приправлю."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на кухні",
+   "goal": "Закріпити розмову на кухні.",
+   "repeat": [
+    "Nach Rezept",
+    "Eine Tasse Mehl",
+    "Ich gebe Salz dazu",
+    "Ich rolle den Teig aus",
+    "Ich schneide in Stücke",
+    "Ich brate es an",
+    "Ich backe es",
+    "Mehl"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Mama: Nach Rezept. Eine Tasse Mehl.",
+      "Du: Ich gebe Salz dazu.",
+      "Mama: Ich rolle den Teig aus.",
+      "Du: Ich schneide in Stücke und koche es gar."
+     ],
+     "why": "Спершу борошно, потім тісто."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Was jetzt?"
+      ],
+      [
+       "Du",
+       "Nach Rezept: ich brate es an oder backe es."
+      ]
+     ],
+     "right": "Ти готуєш за рецептом.",
+     "wrong": [
+      "Ти не знаєш рецепту.",
+      "Ти йдеш у магазин."
+     ],
+     "why": "Nach Rezept — згідно з рецептом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, спечу». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich backe morgen einen Kuchen.",
+     "why": "Ich backe es — спечу."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Рецепт",
+       "Nach Rezept."
+      ],
+      [
+       "Борошно",
+       "Eine Tasse Mehl."
+      ],
+      [
+       "Сіль",
+       "Ich gebe Salz dazu."
+      ],
+      [
+       "Смажити",
+       "Ich brate es an."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Додам солі.",
+     "right": "Guten Tag, ich gebe Salz dazu.",
+     "wrong": [
+      "Guten Tag, Salz gebe ich dazu ist.",
+      "Ist guten Tag ich gebe Salz dazu."
+     ],
+     "why": "Ich gebe Salz dazu — додам солі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, eine Tasse Mehl. Ich schneide in Stücke.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Eine Tasse Mehl — горня борошна."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «розкачаю тісто»?",
+     "right": "Ich rolle den Teig aus",
+     "wrong": [
+      "Ich gebe heute Salz dazu",
+      "Ich koche es sofort gar"
+     ],
+     "why": "Ich rolle den Teig aus — розкачаю тісто."
+    }
+   ]
+  },
+  {
+   "title": "Духовка і плита",
+   "goal": "Описати, що готується.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Den Ofen vorheizen",
+     "uk": "розігрійте духовку",
+     "say": "ден офен форгайцен",
+     "exCs": "Guten Tag, den Ofen vorheizen.",
+     "exUk": "Добрий день, розігрійте духовку."
+    },
+    {
+     "cs": "Es backt",
+     "uk": "випікається",
+     "say": "ез бакт",
+     "exCs": "Hallo, es backt.",
+     "exUk": "Привіт, випікається."
+    },
+    {
+     "cs": "Es kocht",
+     "uk": "вариться",
+     "say": "ес кохт",
+     "exCs": "Entschuldigung, es kocht.",
+     "exUk": "Вибачте, вариться."
+    },
+    {
+     "cs": "Es brät",
+     "uk": "смажиться",
+     "say": "ес брет",
+     "exCs": "Danke, es brät.",
+     "exUk": "Дякую, смажиться."
+    },
+    {
+     "cs": "Wir warten ab",
+     "uk": "чекаємо",
+     "say": "вір вартен аб",
+     "exCs": "Hallo, wir warten ab.",
+     "exUk": "Привіт, чекаємо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пиріг у духовці. Що кажеш?",
+     "right": "Es backt.",
+     "wrong": [
+      "Es kocht.",
+      "Es brät."
+     ],
+     "why": "Es backt — випікається."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Чекаємо.",
+     "sentence": "Hallo, [wir warten ab|es backt].",
+     "why": "Wir warten ab — чекаємо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розігрійте духовку.",
+     "right": "Entschuldigung, den Ofen vorheizen.",
+     "wrong": [
+      "Entschuldigung, vorheizen den Ofen ist.",
+      "Ist Entschuldigung den Ofen vorheizen."
+     ],
+     "why": "Den Ofen vorheizen — розігрійте духовку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, смажиться». Почни зі слова «Danke».",
+     "sentence": "Danke, es brät schon eine Weile.",
+     "why": "Es brät — смажиться."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розігрійте духовку",
+       "Den Ofen vorheizen"
+      ],
+      [
+       "випікається",
+       "Es backt"
+      ],
+      [
+       "вариться",
+       "Es kocht"
+      ],
+      [
+       "смажиться",
+       "Es brät"
+      ],
+      [
+       "чекаємо",
+       "Wir warten ab"
+      ]
+     ],
+     "why": "Це слова про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Es backt. Es kocht. Der Kaffee ist hier.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Es kocht — вариться."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was ist los?"
+      ],
+      [
+       "Du",
+       "Das Schnitzel brät. Wir warten ab."
+      ]
+     ],
+     "right": "Шніцель смажиться, ви чекаєте.",
+     "wrong": [
+      "Пиріг випікається.",
+      "Суп вариться."
+     ],
+     "why": "Es brät — смажиться."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вариться» без діакритики.",
+     "sentence": "Guten Tag, es ___.",
+     "answers": [
+      "kocht"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "Kocht — варить."
+    }
+   ]
+  },
+  {
+   "title": "Кухонне приладдя",
+   "goal": "Назвати приладдя для випічки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Papier"
+   ],
+   "words": [
+    {
+     "cs": "Backpapier",
+     "uk": "пергамент для випічки",
+     "say": "бакпапір",
+     "exCs": "Guten Tag, Backpapier.",
+     "exUk": "Добрий день, пергамент для випічки."
+    },
+    {
+     "cs": "Blech für den Ofen",
+     "uk": "деко",
+     "say": "блех фюр ден офен",
+     "exCs": "Hallo, Blech für den Ofen.",
+     "exUk": "Привіт, деко."
+    },
+    {
+     "cs": "Messbecher",
+     "uk": "мірна склянка",
+     "say": "мессбехер",
+     "exCs": "Entschuldigung, Messbecher.",
+     "exUk": "Вибачте, мірна склянка."
+    },
+    {
+     "cs": "Ich verbrenne mich nicht",
+     "uk": "не обпечуся",
+     "say": "іх фербренне міх ніхт",
+     "exCs": "Danke, ich verbrenne mich nicht.",
+     "exUk": "Дякую, не обпечуся."
+    },
+    {
+     "cs": "Gleich fertig",
+     "uk": "скоро буде готово",
+     "say": "ґлайх фертіх",
+     "exCs": "Hallo, gleich fertig.",
+     "exUk": "Привіт, скоро буде готово."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш пергамент для випічки. Що кажеш?",
+     "right": "Backpapier.",
+     "wrong": [
+      "Blech für den Ofen.",
+      "Messbecher."
+     ],
+     "why": "Backpapier — пергамент для випічки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мірна склянка.",
+     "right": "Entschuldigung, Messbecher.",
+     "wrong": [
+      "Entschuldigung, ist Messbecher ist.",
+      "Ist Entschuldigung Messbecher."
+     ],
+     "why": "Messbecher — мірна склянка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, деко». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das Blech für den Ofen ist im Schrank.",
+     "why": "Blech für den Ofen — деко."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пергамент для випічки",
+       "Backpapier"
+      ],
+      [
+       "деко",
+       "Blech für den Ofen"
+      ],
+      [
+       "мірна склянка",
+       "Messbecher"
+      ],
+      [
+       "не обпечуся",
+       "Ich verbrenne mich nicht"
+      ],
+      [
+       "скоро буде готово",
+       "Gleich fertig"
+      ]
+     ],
+     "why": "Це слова про кухню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Blech für den Ofen. Messbecher. Der Kaffee ist hier.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Messbecher — мірна склянка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Hast du alles?"
+      ],
+      [
+       "Du",
+       "Backpapier und Blech für den Ofen. Gleich fertig."
+      ]
+     ],
+     "right": "Папір і деко є, скоро буде готово.",
+     "wrong": [
+      "Нічого немає.",
+      "Ще довго чекати."
+     ],
+     "why": "Gleich fertig — скоро буде готово."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «папір» без діакритики.",
+     "sentence": "Hallo, Back___.",
+     "answers": [
+      "Papier"
+     ],
+     "hint": "Починається на P, шість літер.",
+     "why": "Papier — папір."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Не обпечуся.",
+     "sentence": "Guten Tag, [ich verbrenne mich nicht|Blech für den Ofen].",
+     "why": "Ich verbrenne mich nicht — не обпечуся."
+    }
+   ]
+  },
+  {
+   "title": "З життя: рецепт у повідомленні",
+   "goal": "Прочитати рецепт у повідомленні.",
+   "repeat": [
+    "Nach Rezept",
+    "Eine Tasse Mehl",
+    "Wir gießen Wasser dazu",
+    "Den Ofen vorheizen",
+    "Es backt",
+    "Backpapier",
+    "Gleich fertig",
+    "Ich verbrenne mich nicht"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запис у кулінарному блокноті.",
+     "title": "Kuchen",
+     "fields": [
+      [
+       "Schritt eins",
+       "eine Tasse Mehl"
+      ],
+      [
+       "Schritt zwei",
+       "wir gießen Wasser dazu"
+      ],
+      [
+       "Schritt drei",
+       "es backt"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "короткий рецепт пирога",
+     "wrong": [
+      "список покупок для супермаркету",
+      "оголошення про розпродаж посуду"
+     ],
+     "why": "Eine Tasse Mehl, wir gießen Wasser dazu, es backt: короткий рецепт пирога."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Oma (SMS)",
+     "body": "Hallo! Gib eine Tasse Mehl dazu und wir gießen Wasser dazu. Den Ofen vorheizen. Backpapier findest du in der Schublade. Gleich fertig.",
+     "question": "Що в SMS?",
+     "right": "бабуся пояснює, як зробити пиріг",
+     "wrong": [
+      "бабуся просить купити тістечка в крамниці",
+      "бабуся пише, що кухня закрита"
+     ],
+     "why": "Den Ofen vorheizen — розігрійте духовку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Messbecher»?",
+     "right": "мірна склянка",
+     "wrong": [
+      "деко",
+      "дріжджі"
+     ],
+     "why": "Messbecher — мірна склянка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "випікається",
+       "Es backt"
+      ],
+      [
+       "деко",
+       "Blech für den Ofen"
+      ],
+      [
+       "горня борошна",
+       "Eine Tasse Mehl"
+      ],
+      [
+       "додамо води",
+       "Wir gießen Wasser dazu"
+      ]
+     ],
+     "why": "Це слова про кухню."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Не обпечуся.",
+     "right": "Hallo, ich verbrenne mich nicht.",
+     "wrong": [
+      "Hallo, mich verbrenne ich nicht ist.",
+      "Ist hallo ich verbrenne mich nicht."
+     ],
+     "why": "Ich verbrenne mich nicht — не обпечуся."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Hallo! Danke, Oma. Nach Rezept gebe ich Salz dazu. Es backt und ich verbrenne mich nicht. Gleich fertig.",
+     "question": "Що в SMS?",
+     "right": "ти готуєш за рецептом і дякуєш",
+     "wrong": [
+      "ти скасовуєш пиріг і просиш піцу",
+      "ти скаржишся, що не знайшов духовку"
+     ],
+     "why": "Nach Rezept — згідно з рецептом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, es backt. Gleich fertig.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Gleich fertig — скоро буде готово."
+    }
+   ]
+  },
+  {
+   "title": "Гра: день на кухні",
+   "goal": "Закріпити фрази про готування у грі.",
+   "repeat": [
+    "Nach Rezept",
+    "Eine Tasse Mehl",
+    "Wir gießen Wasser dazu",
+    "Den Ofen vorheizen",
+    "Es backt",
+    "Backpapier",
+    "Gleich fertig",
+    "Ich verbrenne mich nicht"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт-кухар. З’єднай.",
+     "pairs": [
+      [
+       "згідно з рецептом",
+       "Nach Rezept"
+      ],
+      [
+       "горня борошна",
+       "Eine Tasse Mehl"
+      ],
+      [
+       "додамо води",
+       "Wir gießen Wasser dazu"
+      ],
+      [
+       "випікається",
+       "Es backt"
+      ],
+      [
+       "пергамент для випічки",
+       "Backpapier"
+      ]
+     ],
+     "why": "Це фрази кухаря."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Nach Rezept.",
+      "Du: Eine Tasse Mehl. Wir gießen Wasser dazu.",
+      "Katze: Den Ofen vorheizen.",
+      "Du: Es backt. Ich verbrenne mich nicht. Gleich fertig."
+     ],
+     "why": "Спершу рецепт, потім духовка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «скоро буде готово»?",
+     "right": "Gleich fertig",
+     "wrong": [
+      "Es backt heute",
+      "Nach Rezept sofort"
+     ],
+     "why": "Gleich fertig — скоро буде готово."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, wir gießen Wasser dazu. Es backt.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Wir gießen Wasser dazu — додамо води."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розігрійте духовку.",
+     "right": "Guten Tag, den Ofen vorheizen.",
+     "wrong": [
+      "Guten Tag, vorheizen den Ofen ist.",
+      "Ist guten Tag den Ofen vorheizen."
+     ],
+     "why": "Den Ofen vorheizen — розігрійте духовку."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Gießen dazu} Wasser.",
+      "{Backt} mich an.",
+      "{Fertig} gleich."
+     ],
+     "extra": [
+      "kocht"
+     ],
+     "why": "Це фрази про готування."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не обпечуся». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich verbrenne mich am Ofen nicht.",
+     "why": "Ich verbrenne mich nicht — не обпечуся."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Закінчи фразу словом «мить».",
+     "sentence": "Guten Tag, ___ fertig.",
+     "answers": [
+      "Moment"
+     ],
+     "hint": "Починається на M, шість літер.",
+     "why": "Gleich — мить, хвилинка."
+    }
+   ]
+  }
+ ]
+}

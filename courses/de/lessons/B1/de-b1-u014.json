@@ -1,0 +1,1339 @@
+{
+ "id": "de-b1-u014",
+ "lessons": [
+  {
+   "title": "Кухня й посуд",
+   "goal": "Розповісти про посуд і прибирання на кухні.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Geschirrspülmaschine",
+     "uk": "посудомийка",
+     "say": "ґешірршпюльмашіне",
+     "exCs": "Hallo, zu Hause gibt es eine Geschirrspülmaschine.",
+     "exUk": "Привіт, удома в нас посудомийка."
+    },
+    {
+     "cs": "Das Geschirr abwaschen",
+     "uk": "помити посуд",
+     "say": "дас ґешір абвашен",
+     "exCs": "Guten Tag, ich muss das Geschirr abwaschen.",
+     "exUk": "Добрий день, мушу помити посуд."
+    },
+    {
+     "cs": "Die Küche aufräumen",
+     "uk": "прибрати кухню",
+     "say": "ді кюхе ауфройман",
+     "exCs": "Entschuldigung, ich will die Küche aufräumen.",
+     "exUk": "Вибачте, хочу прибрати кухню."
+    },
+    {
+     "cs": "Geschirr im Spülbecken",
+     "uk": "посуд у мийці",
+     "say": "ґешір ім шпюльбекен",
+     "exCs": "Danke, das Geschirr im Spülbecken ist schmutzig.",
+     "exUk": "Дякую, посуд у мийці брудний."
+    },
+    {
+     "cs": "Nach dem Abendessen aufräumen",
+     "uk": "прибрати після вечері",
+     "say": "нах дем абендессен ауфройман",
+     "exCs": "Hallo, ich muss nach dem Abendessen aufräumen.",
+     "exUk": "Привіт, мушу прибрати після вечері."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вдома є посудомийка. Що кажеш?",
+     "right": "Zu Hause gibt es eine Geschirrspülmaschine.",
+     "wrong": [
+      "Ich will die Küche aufräumen.",
+      "Ich muss das Geschirr abwaschen."
+     ],
+     "why": "Geschirrspülmaschine — посудомийка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "посудомийка",
+       "Geschirrspülmaschine"
+      ],
+      [
+       "помити посуд",
+       "Das Geschirr abwaschen"
+      ],
+      [
+       "прибрати кухню",
+       "Die Küche aufräumen"
+      ],
+      [
+       "посуд у мийці",
+       "Geschirr im Spülbecken"
+      ],
+      [
+       "прибрати після вечері",
+       "Nach dem Abendessen aufräumen"
+      ]
+     ],
+     "why": "Це про кухню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das Geschirr abwaschen. Geschirrspülmaschine. Der Kaffee ist hier.",
+     "statement": "Це про посуд.",
+     "answer": true,
+     "why": "Das Geschirr abwaschen — помити посуд."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Після обіду.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was jetzt?"
+      ],
+      [
+       "Du",
+       "Ich will die Küche aufräumen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш прибрати кухню.",
+     "wrong": [
+      "Ти кажеш, що йдеш у кіно.",
+      "Ти кажеш, що вже спиш."
+     ],
+     "why": "Die Küche aufräumen — прибрати кухню."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «посуд» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Danke, das Geschirr im ___ ist schmutzig.",
+     "answers": [
+      "Spuelbecken"
+     ],
+     "hint": "Починається на S, 11 літер.",
+     "why": "Geschirr im Spülbecken — посуд у мийці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Прибрати після вечері.",
+     "sentence": "Hallo, ich muss [nach dem Abendessen aufräumen|das Geschirr abwaschen].",
+     "why": "Nach dem Abendessen aufräumen — прибрати після вечері."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Помити посуд.",
+     "right": "Guten Tag, das Geschirr abwaschen.",
+     "wrong": [
+      "Guten Tag, Geschirr abwaschen ist.",
+      "Ist guten Tag das Geschirr abwaschen."
+     ],
+     "why": "Das Geschirr abwaschen — помити посуд."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу прибрати кухню». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich will die Küche aufräumen.",
+     "why": "Die Küche aufräumen — прибрати кухню."
+    }
+   ]
+  },
+  {
+   "title": "Закупи на кухню",
+   "goal": "Скласти список продуктів.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "besorgen"
+   ],
+   "words": [
+    {
+     "cs": "Lebensmittel besorgen",
+     "uk": "купити продукти",
+     "say": "лебенсміттель безорґен",
+     "exCs": "Hallo, ich muss Lebensmittel besorgen.",
+     "exUk": "Привіт, мушу купити продукти."
+    },
+    {
+     "cs": "Liste fürs Einkaufen",
+     "uk": "список продуктів",
+     "say": "лісте фюрс айнкауфен",
+     "exCs": "Guten Tag, ich habe eine Liste fürs Einkaufen.",
+     "exUk": "Добрий день, у мене список продуктів."
+    },
+    {
+     "cs": "Es ist noch Milch da",
+     "uk": "молоко ще є",
+     "say": "ес іст нох мільх да",
+     "exCs": "Entschuldigung, es ist noch Milch da.",
+     "exUk": "Вибачте, молоко ще є."
+    },
+    {
+     "cs": "Die Eier sind aus",
+     "uk": "яйця закінчилися",
+     "say": "ді айєр зінт аус",
+     "exCs": "Danke, die Eier sind aus.",
+     "exUk": "Дякую, яйця закінчилися."
+    },
+    {
+     "cs": "Für die Woche einkaufen",
+     "uk": "закупитися на тиждень",
+     "say": "фюр ді вохе айнкауфен",
+     "exCs": "Hallo, ich will für die Woche einkaufen.",
+     "exUk": "Привіт, хочу закупитися на тиждень."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що треба купити продукти. Що кажеш?",
+     "right": "Ich muss Lebensmittel besorgen.",
+     "wrong": [
+      "Die Eier sind aus.",
+      "Es ist noch Milch da."
+     ],
+     "why": "Lebensmittel besorgen — купити продукти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Liste fürs Einkaufen. Die Eier sind aus. Der Kaffee ist hier.",
+     "statement": "Це про продукти.",
+     "answer": true,
+     "why": "Liste fürs Einkaufen — список продуктів."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля холодильника.",
+     "dialogue": [
+      [
+       "Тато",
+       "Haben wir Eier?"
+      ],
+      [
+       "Du",
+       "Nein, die Eier sind aus."
+      ]
+     ],
+     "right": "Ти кажеш, що яйця закінчилися.",
+     "wrong": [
+      "Ти кажеш, що яєць багато.",
+      "Ти кажеш, що не знаєш."
+     ],
+     "why": "Die Eier sind aus — яйця закінчилися."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «молоко» без діакритики.",
+     "sentence": "Entschuldigung, es ist noch ___ da.",
+     "answers": [
+      "Milch"
+     ],
+     "hint": "Починається на M, п’ять літер.",
+     "why": "Es ist noch Milch da — молоко ще є."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Закупитися на тиждень.",
+     "sentence": "Hallo, ich will [für die Woche einkaufen|Lebensmittel besorgen].",
+     "why": "Für die Woche einkaufen — закупитися на тиждень."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Список продуктів.",
+     "right": "Guten Tag, Liste fürs Einkaufen.",
+     "wrong": [
+      "Guten Tag, Lebensmittel Zettel ist.",
+      "Ist guten Tag Liste fürs Einkaufen."
+     ],
+     "why": "Liste fürs Einkaufen — список продуктів."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, мушу купити продукти». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich muss Lebensmittel besorgen.",
+     "why": "Lebensmittel besorgen — купити продукти."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "купити продукти",
+       "Lebensmittel besorgen"
+      ],
+      [
+       "список продуктів",
+       "Liste fürs Einkaufen"
+      ],
+      [
+       "молоко ще є",
+       "Es ist noch Milch da"
+      ],
+      [
+       "яйця закінчилися",
+       "Die Eier sind aus"
+      ],
+      [
+       "закупитися на тиждень",
+       "Für die Woche einkaufen"
+      ]
+     ],
+     "why": "Це про закупи."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: кухня вдома",
+   "goal": "Повторити слова про кухню й закупи.",
+   "repeat": [
+    "Geschirrspülmaschine",
+    "Das Geschirr abwaschen",
+    "Die Küche aufräumen",
+    "Lebensmittel besorgen",
+    "Liste fürs Einkaufen",
+    "Es ist noch Milch da",
+    "Die Eier sind aus",
+    "Nach dem Abendessen aufräumen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "посудомийка",
+       "Geschirrspülmaschine"
+      ],
+      [
+       "помити посуд",
+       "Das Geschirr abwaschen"
+      ],
+      [
+       "прибрати кухню",
+       "Die Küche aufräumen"
+      ],
+      [
+       "купити продукти",
+       "Lebensmittel besorgen"
+      ],
+      [
+       "яйця закінчилися",
+       "Die Eier sind aus"
+      ]
+     ],
+     "why": "Це слова про дім."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Haben wir Milch?",
+      "Mama: Es ist noch Milch da, aber die Eier sind aus.",
+      "Du: Ich schreibe die Liste fürs Einkaufen.",
+      "Mama: Und dann das Geschirr abwaschen."
+     ],
+     "why": "Спершу ти, потім мама."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «прибрати кухню»?",
+     "right": "Die Küche aufräumen",
+     "wrong": [
+      "Es ist noch Milch da",
+      "Liste fürs Einkaufen"
+     ],
+     "why": "Die Küche aufräumen — прибрати кухню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Geschirrspülmaschine. Nach dem Abendessen aufräumen.",
+     "statement": "Це про дім.",
+     "answer": true,
+     "why": "Nach dem Abendessen aufräumen — прибрати після вечері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Entschuldigung, ich muss [Lebensmittel besorgen|das Geschirr abwaschen].",
+     "why": "Lebensmittel besorgen — купити продукти."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кухня» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, ich will die ___ aufräumen.",
+     "answers": [
+      "Wohnkueche"
+     ],
+     "hint": "Починається на W, 10 літер.",
+     "why": "Die Küche aufräumen — прибрати кухню."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Яйця закінчилися.",
+     "right": "Danke, die Eier sind aus.",
+     "wrong": [
+      "Danke, Eier aus sind.",
+      "Ist danke die Eier sind aus."
+     ],
+     "why": "Die Eier sind aus — яйця закінчилися."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, молоко ще є». Почни зі слова «Danke».",
+     "sentence": "Danke, es ist noch Milch da.",
+     "why": "Es ist noch Milch da — молоко ще є."
+    }
+   ]
+  },
+  {
+   "title": "Холодильник і морозилка",
+   "goal": "Розповісти, що робити з їжею.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Ich muss",
+    "Aufwärmen"
+   ],
+   "words": [
+    {
+     "cs": "Fleisch auftauen",
+     "uk": "розморозити м’ясо",
+     "say": "флайш ауфтауен",
+     "exCs": "Hallo, ich muss Fleisch auftauen.",
+     "exUk": "Привіт, мушу розморозити м’ясо."
+    },
+    {
+     "cs": "Mittagessen aufwärmen",
+     "uk": "розігріти обід",
+     "say": "міттаґессен ауфвермен",
+     "exCs": "Guten Tag, ich will Mittagessen aufwärmen.",
+     "exUk": "Добрий день, хочу розігріти обід."
+    },
+    {
+     "cs": "In die Tiefkühltruhe legen",
+     "uk": "покласти в морозилку",
+     "say": "ін ді тіфкюльтрухе леґен",
+     "exCs": "Entschuldigung, ich will die Suppe in die Tiefkühltruhe legen.",
+     "exUk": "Вибачте, хочу покласти суп у морозилку."
+    },
+    {
+     "cs": "Aus dem Kühlschrank nehmen",
+     "uk": "дістати з холодильника",
+     "say": "аус дем кюльшранк неймен",
+     "exCs": "Danke, ich muss den Käse aus dem Kühlschrank nehmen.",
+     "exUk": "Дякую, мушу дістати сир з холодильника."
+    },
+    {
+     "cs": "Im Kühlschrank verstauen",
+     "uk": "покласти в холодильник",
+     "say": "ім кюльшранк фершатен",
+     "exCs": "Hallo, ich will die Milch im Kühlschrank verstauen.",
+     "exUk": "Привіт, хочу покласти молоко в холодильник."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що розморожуєш м’ясо. Що кажеш?",
+     "right": "Ich muss Fleisch auftauen.",
+     "wrong": [
+      "Ich will Mittagessen aufwärmen.",
+      "Ich will die Suppe in die Tiefkühltruhe legen."
+     ],
+     "why": "Fleisch auftauen — розморозити м’ясо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Тато",
+       "Was gibt es bei dir zum Mittagessen?"
+      ],
+      [
+       "Du",
+       "Ich will Mittagessen aufwärmen."
+      ]
+     ],
+     "right": "Ти кажеш, що розігріваєш обід.",
+     "wrong": [
+      "Ти кажеш, що йдеш на футбол.",
+      "Ти кажеш, що нічого не їси."
+     ],
+     "why": "Mittagessen aufwärmen — розігріти обід."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «м’ясо» без діакритики.",
+     "sentence": "Hallo, ich muss ___ auftauen.",
+     "answers": [
+      "Fleisch"
+     ],
+     "hint": "Починається на F, сім літер.",
+     "why": "Fleisch auftauen — розморозити м’ясо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дістати з холодильника.",
+     "sentence": "Danke, ich muss den Käse [aus dem Kühlschrank nehmen|im Kühlschrank verstauen].",
+     "why": "Aus dem Kühlschrank nehmen — дістати з холодильника."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Покласти в холодильник.",
+     "right": "Hallo, im Kühlschrank verstauen.",
+     "wrong": [
+      "Hallo, in Kühlschrank verstauen ist.",
+      "Ist Hallo im Kühlschrank verstauen."
+     ],
+     "why": "Im Kühlschrank verstauen — покласти в холодильник."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мушу дістати сир з холодильника». Почни зі слова «Danke».",
+     "sentence": "Danke, ich muss den Käse aus dem Kühlschrank nehmen.",
+     "why": "Aus dem Kühlschrank nehmen — дістати з холодильника."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розморозити м’ясо",
+       "Fleisch auftauen"
+      ],
+      [
+       "розігріти обід",
+       "Mittagessen aufwärmen"
+      ],
+      [
+       "покласти в морозилку",
+       "In die Tiefkühltruhe legen"
+      ],
+      [
+       "дістати з холодильника",
+       "Aus dem Kühlschrank nehmen"
+      ],
+      [
+       "покласти в холодильник",
+       "Im Kühlschrank verstauen"
+      ]
+     ],
+     "why": "Це про їжу вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mittagessen aufwärmen. In die Tiefkühltruhe legen. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "In die Tiefkühltruhe legen — покласти в морозилку."
+    }
+   ]
+  },
+  {
+   "title": "Ой, щось пішло не так",
+   "goal": "Розповісти про кухонні невдачі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Die Suppe vergessen",
+     "uk": "забути про суп",
+     "say": "ді зуппе ферґессен",
+     "exCs": "Hallo, ich will die Suppe nicht vergessen.",
+     "exUk": "Привіт, не хочу забути про суп."
+    },
+    {
+     "cs": "Anbrennen lassen",
+     "uk": "підпалити",
+     "say": "анбреннен лаззен",
+     "exCs": "Guten Tag, ich will das Fleisch nicht anbrennen lassen.",
+     "exUk": "Добрий день, не хочу підпалити м’ясо."
+    },
+    {
+     "cs": "Milch verschütten",
+     "uk": "розлити молоко",
+     "say": "мільх фершюттен",
+     "exCs": "Entschuldigung, ich will keine Milch verschütten.",
+     "exUk": "Вибачте, не хочу розлити молоко."
+    },
+    {
+     "cs": "Einen Teller zerbrechen",
+     "uk": "розбити тарілку",
+     "say": "айнен теллер церброхен",
+     "exCs": "Danke, ich will keinen Teller zerbrechen.",
+     "exUk": "Дякую, не хочу розбити тарілку."
+    },
+    {
+     "cs": "Abgelaufenes wegwerfen",
+     "uk": "викинути прострочене",
+     "say": "абґелауфенес веґверфен",
+     "exCs": "Hallo, ich muss abgelaufene Joghurts wegwerfen.",
+     "exUk": "Привіт, мушу викинути прострочені йогурти."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що не хочеш забути про суп. Що кажеш?",
+     "right": "Ich will die Suppe nicht vergessen.",
+     "wrong": [
+      "Ich will keinen Teller zerbrechen.",
+      "Ich will das Fleisch nicht anbrennen lassen."
+     ],
+     "why": "Die Suppe vergessen — забути про суп."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тарілка» без діакритики.",
+     "sentence": "Danke, ich will keinen ___ zerbrechen.",
+     "answers": [
+      "Teller"
+     ],
+     "hint": "Починається на T, шість літер.",
+     "why": "Einen Teller zerbrechen — розбити тарілку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підпалити.",
+     "sentence": "Guten Tag, ich will das Fleisch nicht [anbrennen lassen|zerbrechen].",
+     "why": "Anbrennen lassen — підпалити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Викинути прострочене.",
+     "right": "Hallo, Abgelaufenes wegwerfen.",
+     "wrong": [
+      "Hallo, Abgelaufenes wegwerfen ist.",
+      "Ist Hallo Abgelaufenes wegwerfen."
+     ],
+     "why": "Abgelaufenes wegwerfen — викинути прострочене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не хочу забути про суп». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will die Suppe nicht vergessen.",
+     "why": "Die Suppe vergessen — забути про суп."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "забути про суп",
+       "Die Suppe vergessen"
+      ],
+      [
+       "підпалити",
+       "Anbrennen lassen"
+      ],
+      [
+       "розлити молоко",
+       "Milch verschütten"
+      ],
+      [
+       "розбити тарілку",
+       "Einen Teller zerbrechen"
+      ],
+      [
+       "викинути прострочене",
+       "Abgelaufenes wegwerfen"
+      ]
+     ],
+     "why": "Це про кухонні невдачі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Anbrennen lassen. Einen Teller zerbrechen. Der Kaffee ist hier.",
+     "statement": "Це про кухонні невдачі.",
+     "answer": true,
+     "why": "Einen Teller zerbrechen — розбити тарілку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ой!",
+     "dialogue": [
+      [
+       "Мама",
+       "Was ist passiert?"
+      ],
+      [
+       "Du",
+       "Ups, ich wollte keine Milch verschütten."
+      ]
+     ],
+     "right": "Ти кажеш, що ненароком розлив молоко.",
+     "wrong": [
+      "Ти кажеш, що молоко ціле.",
+      "Ти кажеш, що не п’єш молока."
+     ],
+     "why": "Milch verschütten — розлити молоко."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на кухні вдома",
+   "goal": "Розмовляти про кухню з родиною.",
+   "repeat": [
+    "Das Geschirr abwaschen",
+    "Die Küche aufräumen",
+    "Lebensmittel besorgen",
+    "Die Eier sind aus",
+    "Fleisch auftauen",
+    "Mittagessen aufwärmen",
+    "Im Kühlschrank verstauen",
+    "Milch verschütten"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Mama: Die Eier sind aus.",
+      "Du: Gut, Lebensmittel besorgen.",
+      "Mama: Und Fleisch auftauen.",
+      "Du: Und dann Mittagessen aufwärmen und das Geschirr abwaschen."
+     ],
+     "why": "Спершу мама, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З мамою.",
+     "dialogue": [
+      [
+       "Мама",
+       "Wer räumt die Küche auf?"
+      ],
+      [
+       "Du",
+       "Ich. Und dann das Geschirr abwaschen."
+      ]
+     ],
+     "right": "Ти кажеш, що приберешся й помиєш посуд.",
+     "wrong": [
+      "Ти кажеш, що не хочеш нічого.",
+      "Ти кажеш, що кухні нема."
+     ],
+     "why": "Die Küche aufräumen — прибрати кухню."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу розігріти обід». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich will Mittagessen aufwärmen.",
+     "why": "Mittagessen aufwärmen — розігріти обід."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Яйця закінчилися",
+       "Die Eier sind aus."
+      ],
+      [
+       "Розігріти обід",
+       "Mittagessen aufwärmen."
+      ],
+      [
+       "Прибрати кухню",
+       "Die Küche aufräumen."
+      ],
+      [
+       "Розлити молоко",
+       "Milch verschütten."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Купити продукти.",
+     "right": "Guten Tag, Lebensmittel besorgen.",
+     "wrong": [
+      "Guten Tag, Lebensmittel besorgen ist.",
+      "Ist guten Tag Lebensmittel besorgen."
+     ],
+     "why": "Lebensmittel besorgen — купити продукти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Fleisch auftauen. Die Eier sind aus.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Fleisch auftauen — розморозити м’ясо."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «покласти в холодильник»?",
+     "right": "Im Kühlschrank verstauen",
+     "wrong": [
+      "Mittagessen aufwärmen",
+      "Milch verschütten"
+     ],
+     "why": "Im Kühlschrank verstauen — покласти в холодильник."
+    }
+   ]
+  },
+  {
+   "title": "Вечеря для родини",
+   "goal": "Розповісти, як готуєш для родини.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "kochen"
+   ],
+   "words": [
+    {
+     "cs": "Die Familie satt machen",
+     "uk": "нагодувати родину",
+     "say": "ді фаміліе зат махен",
+     "exCs": "Hallo, ich will die Familie satt machen.",
+     "exUk": "Привіт, хочу нагодувати родину."
+    },
+    {
+     "cs": "In der Küche mithelfen",
+     "uk": "допомагати на кухні",
+     "say": "ін дер кюхе мітхельфен",
+     "exCs": "Guten Tag, ich werde gern in der Küche mithelfen.",
+     "exUk": "Добрий день, із задоволенням допомагатиму на кухні."
+    },
+    {
+     "cs": "Gemeinsames Abendbrot",
+     "uk": "спільна вечеря",
+     "say": "ґемайнзамес абендброт",
+     "exCs": "Entschuldigung, heute ist gemeinsames Abendbrot.",
+     "exUk": "Вибачте, сьогодні спільна вечеря."
+    },
+    {
+     "cs": "Für die Kinder kochen",
+     "uk": "готувати для дітей",
+     "say": "фюр ді кіндер кохен",
+     "exCs": "Danke, ich muss für die Kinder kochen.",
+     "exUk": "Дякую, мушу готувати для дітей."
+    },
+    {
+     "cs": "Mit der Mama kochen",
+     "uk": "готувати з мамою",
+     "say": "міт дер мама кохен",
+     "exCs": "Hallo, ich werde gern mit der Mama kochen.",
+     "exUk": "Привіт, із задоволенням готуватиму з мамою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш нагодувати родину. Що кажеш?",
+     "right": "Ich will die Familie satt machen.",
+     "wrong": [
+      "Ich muss für die Kinder kochen.",
+      "Heute ist gemeinsames Abendbrot."
+     ],
+     "why": "Die Familie satt machen — нагодувати родину."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Готувати для дітей.",
+     "sentence": "Danke, ich muss [für die Kinder kochen|mit der Mama kochen].",
+     "why": "Für die Kinder kochen — готувати для дітей."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Готувати з мамою.",
+     "right": "Hallo, mit der Mama kochen.",
+     "wrong": [
+      "Hallo, mit Mama kochen ist.",
+      "Ist Hallo mit der Mama kochen."
+     ],
+     "why": "Mit der Mama kochen — готувати з мамою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, сьогодні спільна вечеря». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, heute ist gemeinsames Abendbrot.",
+     "why": "Gemeinsames Abendbrot — спільна вечеря."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нагодувати родину",
+       "Die Familie satt machen"
+      ],
+      [
+       "допомагати на кухні",
+       "In der Küche mithelfen"
+      ],
+      [
+       "спільна вечеря",
+       "Gemeinsames Abendbrot"
+      ],
+      [
+       "готувати для дітей",
+       "Für die Kinder kochen"
+      ],
+      [
+       "готувати з мамою",
+       "Mit der Mama kochen"
+      ]
+     ],
+     "why": "Це про родинну вечерю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gemeinsames Abendbrot. Mit der Mama kochen. Der Kaffee ist hier.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Gemeinsames Abendbrot — спільна вечеря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Увечері.",
+     "dialogue": [
+      [
+       "Мама",
+       "Wer hilft mir?"
+      ],
+      [
+       "Du",
+       "Ich werde gern in der Küche mithelfen."
+      ]
+     ],
+     "right": "Ти кажеш, що охоче допоможеш на кухні.",
+     "wrong": [
+      "Ти кажеш, що не вмієш нічого.",
+      "Ти кажеш, що тебе нема вдома."
+     ],
+     "why": "In der Küche mithelfen — допомагати на кухні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «родину» без діакритики.",
+     "sentence": "Hallo, ich will die ___ satt machen.",
+     "answers": [
+      "Familie"
+     ],
+     "hint": "Починається на F, сім літер.",
+     "why": "Die Familie satt machen — нагодувати родину."
+    }
+   ]
+  },
+  {
+   "title": "Улюблене вдома",
+   "goal": "Розповісти про улюблені страви.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Lieblingsessen",
+     "uk": "улюблена страва",
+     "say": "лібліґсессен",
+     "exCs": "Hallo, mein Lieblingsessen ist Suppe.",
+     "exUk": "Привіт, моя улюблена страва — суп."
+    },
+    {
+     "cs": "Omas Rezept",
+     "uk": "бабусин рецепт",
+     "say": "омас рецепт",
+     "exCs": "Guten Tag, ich habe Omas Rezept.",
+     "exUk": "Добрий день, у мене є бабусин рецепт."
+    },
+    {
+     "cs": "Schnelles Abendessen",
+     "uk": "швидка вечеря",
+     "say": "шнелес абендессен",
+     "exCs": "Entschuldigung, heute gibt es ein schnelles Abendessen.",
+     "exUk": "Вибачте, сьогодні буде швидка вечеря."
+    },
+    {
+     "cs": "Essensreste",
+     "uk": "залишки їжі",
+     "say": "ессенсресте",
+     "exCs": "Danke, die Essensreste stelle ich in den Kühlschrank.",
+     "exUk": "Дякую, залишки їжі поставлю в холодильник."
+    },
+    {
+     "cs": "Essen in die Brotdose",
+     "uk": "їжа в контейнері",
+     "say": "ессен ін ді бротдозе",
+     "exCs": "Hallo, ich will Essen in die Brotdose.",
+     "exUk": "Привіт, хочу їжу в контейнері."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе є бабусин рецепт. Що кажеш?",
+     "right": "Ich habe Omas Rezept.",
+     "wrong": [
+      "Heute gibt es ein schnelles Abendessen.",
+      "Die Essensreste stelle ich in den Kühlschrank."
+     ],
+     "why": "Omas Rezept — бабусин рецепт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Улюблена страва.",
+     "right": "Hallo, Lieblingsessen.",
+     "wrong": [
+      "Hallo, Essen Lieblings ist.",
+      "Ist Hallo Lieblingsessen."
+     ],
+     "why": "Lieblingsessen — улюблена страва."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, залишки їжі поставлю в холодильник». Почни зі слова «Danke».",
+     "sentence": "Danke, die Essensreste stelle ich in den Kühlschrank.",
+     "why": "Essensreste — залишки їжі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "улюблена страва",
+       "Lieblingsessen"
+      ],
+      [
+       "бабусин рецепт",
+       "Omas Rezept"
+      ],
+      [
+       "швидка вечеря",
+       "Schnelles Abendessen"
+      ],
+      [
+       "залишки їжі",
+       "Essensreste"
+      ],
+      [
+       "їжа в контейнері",
+       "Essen in die Brotdose"
+      ]
+     ],
+     "why": "Це про їжу вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Lieblingsessen. Essensreste. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Essensreste — залишки їжі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З колегою.",
+     "dialogue": [
+      [
+       "Колега",
+       "Was hast du im Rucksack?"
+      ],
+      [
+       "Du",
+       "Ich will Essen in die Brotdose."
+      ]
+     ],
+     "right": "Ти кажеш, що береш їжу в контейнері.",
+     "wrong": [
+      "Ти кажеш, що нічого не береш.",
+      "Ти кажеш, що йдеш у кіно."
+     ],
+     "why": "Essen in die Brotdose — їжа в контейнері."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «рецепт» без діакритики.",
+     "sentence": "Guten Tag, ich habe Omas ___.",
+     "answers": [
+      "Familienrezept"
+     ],
+     "hint": "Починається на F, 14 літер.",
+     "why": "Omas Rezept — бабусин рецепт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Швидка вечеря.",
+     "sentence": "Entschuldigung, heute gibt es [ein schnelles Abendessen|das Lieblingsessen].",
+     "why": "Schnelles Abendessen — швидка вечеря."
+    }
+   ]
+  },
+  {
+   "title": "З життя: записка вдома",
+   "goal": "Прочитати записку від мами.",
+   "repeat": [
+    "Lebensmittel besorgen",
+    "Die Eier sind aus",
+    "Fleisch auftauen",
+    "Mittagessen aufwärmen",
+    "Im Kühlschrank verstauen",
+    "Das Geschirr abwaschen",
+    "Gemeinsames Abendbrot",
+    "Liste fürs Einkaufen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай записку.",
+     "title": "Zettel am Kühlschrank",
+     "fields": [
+      [
+       "Liste",
+       "Eier, Milch, Brot"
+      ],
+      [
+       "Heute",
+       "Fleisch auftauen, Mittagessen aufwärmen"
+      ],
+      [
+       "Am Abend",
+       "gemeinsames Abendbrot, das Geschirr abwaschen"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "записка від мами про дім",
+     "wrong": [
+      "реклама нового кафе",
+      "розклад уроків у школі"
+     ],
+     "why": "Liste, Mittagessen aufwärmen, das Geschirr abwaschen: записка вдома."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Mama (Nachricht)",
+     "body": "Hallo! Die Eier sind aus. Bitte nach der Schule Lebensmittel besorgen. Und am Abend ist gemeinsames Abendbrot, danach das Geschirr abwaschen.",
+     "question": "Що пише мама?",
+     "right": "що треба купити продукти й помити посуд",
+     "wrong": [
+      "що вечері сьогодні не буде зовсім",
+      "що вона сама купила все й нічого не треба"
+     ],
+     "why": "Lebensmittel besorgen, das Geschirr abwaschen: купити продукти й помити посуд."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Im Kühlschrank verstauen»?",
+     "right": "покласти в холодильник",
+     "wrong": [
+      "викинути на вулицю",
+      "віддати сусіду"
+     ],
+     "why": "Im Kühlschrank verstauen — покласти в холодильник."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "яйця закінчилися",
+       "Die Eier sind aus"
+      ],
+      [
+       "розігріти обід",
+       "Mittagessen aufwärmen"
+      ],
+      [
+       "спільна вечеря",
+       "Gemeinsames Abendbrot"
+      ],
+      [
+       "помити посуд",
+       "Das Geschirr abwaschen"
+      ]
+     ],
+     "why": "Це слова про дім."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розморозити м’ясо.",
+     "right": "Entschuldigung, Fleisch auftauen.",
+     "wrong": [
+      "Entschuldigung, Fleisch auftauen ist.",
+      "Ist Entschuldigung Fleisch auftauen."
+     ],
+     "why": "Fleisch auftauen — розморозити м’ясо."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Hallo! Gut, Lebensmittel besorgen kann ich. Eier, Milch und Brot. Am Abend werde ich in der Küche mithelfen.",
+     "question": "Що відповідаєш ти?",
+     "right": "що купиш продукти й допоможеш увечері",
+     "wrong": [
+      "що нічого не купиш, бо немає грошей",
+      "що вже купив усе вчора й не прийдеш"
+     ],
+     "why": "Lebensmittel besorgen, in der Küche mithelfen: купиш продукти й допоможеш."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Liste fürs Einkaufen. Die Eier sind aus. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Liste fürs Einkaufen — список продуктів."
+    }
+   ]
+  },
+  {
+   "title": "Гра: кухня вдома",
+   "goal": "Закріпити слова про кухню вдома в грі.",
+   "repeat": [
+    "Geschirrspülmaschine",
+    "Das Geschirr abwaschen",
+    "Es ist noch Milch da",
+    "Fleisch auftauen",
+    "Anbrennen lassen",
+    "Gemeinsames Abendbrot",
+    "Omas Rezept",
+    "Essen in die Brotdose"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "посудомийка",
+       "Geschirrspülmaschine"
+      ],
+      [
+       "молоко ще є",
+       "Es ist noch Milch da"
+      ],
+      [
+       "підпалити",
+       "Anbrennen lassen"
+      ],
+      [
+       "спільна вечеря",
+       "Gemeinsames Abendbrot"
+      ],
+      [
+       "бабусин рецепт",
+       "Omas Rezept"
+      ]
+     ],
+     "why": "Це слова про кухню."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Was isst du unterwegs?",
+      "Du: Essen in die Brotdose.",
+      "Freund: Und zu Hause?",
+      "Du: Omas Rezept und gemeinsames Abendbrot."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «розморозити м’ясо»?",
+     "right": "Fleisch auftauen",
+     "wrong": [
+      "Anbrennen lassen",
+      "Das Geschirr abwaschen"
+     ],
+     "why": "Fleisch auftauen — розморозити м’ясо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, anbrennen lassen. Es ist noch Milch da.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Anbrennen lassen — підпалити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Помити посуд.",
+     "right": "Guten Tag, das Geschirr abwaschen.",
+     "wrong": [
+      "Guten Tag, Geschirr ist abwaschen.",
+      "Ist guten Tag das Geschirr abwaschen."
+     ],
+     "why": "Das Geschirr abwaschen — помити посуд."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{auftauen} Fleisch.",
+      "{abwaschen} Abwasch.",
+      "{Einkaufen gehen} Lebensmittel."
+     ],
+     "extra": [
+      "anbrennen lassen"
+     ],
+     "why": "Це фрази про кухню."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу їжу в контейнері». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will Essen in die Brotdose.",
+     "why": "Essen in die Brotdose — їжа в контейнері."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вечеря» без діакритики.",
+     "sentence": "Hallo, gemeinsames ___.",
+     "answers": [
+      "Abendbrot"
+     ],
+     "hint": "Починається на A, дев’ять літер.",
+     "why": "Gemeinsames Abendbrot — спільна вечеря."
+    }
+   ]
+  }
+ ]
+}

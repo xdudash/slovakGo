@@ -1,0 +1,1342 @@
+{
+ "id": "de-b1-u065",
+ "lessons": [
+  {
+   "title": "Лист другу",
+   "goal": "Почати лист другові.",
+   "repeat": [
+    "Kaffee",
+    "Post",
+    "Liebe",
+    "Ich habe"
+   ],
+   "words": [
+    {
+     "cs": "Lieber Freund",
+     "uk": "любий друже",
+     "say": "лібер фройнд",
+     "exCs": "Lieber Freund, hallo.",
+     "exUk": "Любий друже, привіт."
+    },
+    {
+     "cs": "Liebe Freundin",
+     "uk": "люба подруго",
+     "say": "лібе фройндін",
+     "exCs": "Liebe Freundin, guten Tag.",
+     "exUk": "Люба подруго, добрий день."
+    },
+    {
+     "cs": "Was gibt es bei dir Neues",
+     "uk": "що в тебе нового",
+     "say": "вас ґібт ес бай дір нойес",
+     "exCs": "Hallo, was gibt es bei dir Neues?",
+     "exUk": "Привіт, що в тебе нового?"
+    },
+    {
+     "cs": "Ich habe dir lange nicht geschrieben",
+     "uk": "давно тобі не писав",
+     "say": "іх габе дір ланґе ніхт ґешрібен",
+     "exCs": "Entschuldige, ich habe dir lange nicht geschrieben.",
+     "exUk": "Пробач, давно тобі не писав."
+    },
+    {
+     "cs": "Ein paar Worte über mich",
+     "uk": "кілька слів про мене",
+     "say": "айн паар ворте юбер міх",
+     "exCs": "Hallo, ein paar Worte über mich.",
+     "exUk": "Привіт, кілька слів про мене."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти починаєш лист другові. Що пишеш?",
+     "right": "Lieber Freund.",
+     "wrong": [
+      "Liebe Freundin.",
+      "Ein paar Worte über mich."
+     ],
+     "why": "Lieber Freund — любий друже."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "любий друже",
+       "Lieber Freund"
+      ],
+      [
+       "люба подруго",
+       "Liebe Freundin"
+      ],
+      [
+       "що в тебе нового",
+       "Was gibt es bei dir Neues"
+      ],
+      [
+       "давно тобі не писав",
+       "Ich habe dir lange nicht geschrieben"
+      ],
+      [
+       "кілька слів про мене",
+       "Ein paar Worte über mich"
+      ]
+     ],
+     "why": "Це про початок листа."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Liebe Freundin. Lieber Freund. Der Kaffee ist hier.",
+     "statement": "Це про початок листа.",
+     "answer": true,
+     "why": "Liebe Freundin — люба подруго."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У листі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, hier ist die Post."
+      ],
+      [
+       "Du",
+       "Hallo, was gibt es bei dir Neues?"
+      ]
+     ],
+     "right": "Ти питаєш, що в друга нового.",
+     "wrong": [
+      "Ти кажеш, що друг — це гарна зелена гора.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Was gibt es bei dir Neues — що в тебе нового."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «не писав» без діакритики.",
+     "sentence": "Entschuldige, ich habe dir lange nicht ___.",
+     "answers": [
+      "geschrieben"
+     ],
+     "hint": "Починається на g, 11 літер.",
+     "why": "Ich habe dir lange nicht geschrieben — давно тобі не писав."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Кілька слів про мене.",
+     "sentence": "Hallo, [ein paar Worte über mich|lieber Freund].",
+     "why": "Ein paar Worte über mich — кілька слів про мене."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Кілька слів про мене.",
+     "right": "Hallo, ein paar Worte über mich.",
+     "wrong": [
+      "Hallo, Worte paar mich über ist.",
+      "Ist Hallo ein paar Worte über mich."
+     ],
+     "why": "Ein paar Worte über mich — кілька слів про мене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Пробач, давно тобі не писав». Почни зі слова «Entschuldige».",
+     "sentence": "Entschuldige, ich habe dir lange nicht geschrieben.",
+     "why": "Ich habe dir lange nicht geschrieben — давно тобі не писав."
+    }
+   ]
+  },
+  {
+   "title": "Кінець листа",
+   "goal": "Завершити лист по-дружньому.",
+   "repeat": [
+    "Kaffee",
+    "Wie geht's dir",
+    "Schönen Tag",
+    "Ich schicke dir"
+   ],
+   "words": [
+    {
+     "cs": "Dein Freund",
+     "uk": "твій друг",
+     "say": "дайн фройнд",
+     "exCs": "Hallo, dein Freund.",
+     "exUk": "Привіт, твій друг."
+    },
+    {
+     "cs": "Mit freundlichen Grüßen",
+     "uk": "із вітаннями",
+     "say": "міт фройндліхен ґрюсен",
+     "exCs": "Guten Tag, mit freundlichen Grüßen.",
+     "exUk": "Добрий день, із вітаннями."
+    },
+    {
+     "cs": "Ich wünsche dir einen schönen Tag",
+     "uk": "бажаю тобі гарного дня",
+     "say": "іх вюнше дір айнен шонен таґ",
+     "exCs": "Hallo, ich wünsche dir einen schönen Tag.",
+     "exUk": "Привіт, бажаю тобі гарного дня."
+    },
+    {
+     "cs": "Schreib mir bald",
+     "uk": "напиши мені скоро",
+     "say": "шрайб мір бальт",
+     "exCs": "Hallo, schreib mir bald.",
+     "exUk": "Привіт, напиши мені скоро."
+    },
+    {
+     "cs": "Ich schicke dir Fotos",
+     "uk": "надішлю тобі фото",
+     "say": "іх шіке дір фотос",
+     "exCs": "Hallo, ich schicke dir Fotos.",
+     "exUk": "Привіт, надішлю тобі фото."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти підписуєшся як друг. Що пишеш?",
+     "right": "Dein Freund.",
+     "wrong": [
+      "Mit freundlichen Grüßen.",
+      "Schreib mir bald."
+     ],
+     "why": "Dein Freund — твій друг."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mit freundlichen Grüßen. Dein Freund. Der Kaffee ist hier.",
+     "statement": "Це про кінець листа.",
+     "answer": true,
+     "why": "Mit freundlichen Grüßen — із вітаннями."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У листі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, wie geht's dir?"
+      ],
+      [
+       "Du",
+       "Hallo, ich wünsche dir einen schönen Tag."
+      ]
+     ],
+     "right": "Ти кажеш, що бажаєш гарного дня.",
+     "wrong": [
+      "Ти кажеш, що друг — це дуже смачний торт.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Ich wünsche dir einen schönen Tag — бажаю тобі гарного дня."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «скоро» без діакритики.",
+     "sentence": "Hallo, schreib mir ___.",
+     "answers": [
+      "bald"
+     ],
+     "hint": "Починається на b, чотири літери.",
+     "why": "Schreib mir bald — напиши мені скоро."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Надішлю тобі фото.",
+     "sentence": "Hallo, [ich schicke dir Fotos|dein Freund].",
+     "why": "Ich schicke dir Fotos — надішлю тобі фото."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Надішлю тобі фото.",
+     "right": "Hallo, ich schicke dir Fotos.",
+     "wrong": [
+      "Hallo, dir schicke ich Fotos ist.",
+      "Ist Hallo ich schicke dir Fotos."
+     ],
+     "why": "Ich schicke dir Fotos — надішлю тобі фото."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, твій друг». Почни зі слова «Hallo».",
+     "sentence": "Hallo, dein Freund.",
+     "why": "Dein Freund — твій друг."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "твій друг",
+       "Dein Freund"
+      ],
+      [
+       "із вітаннями",
+       "Mit freundlichen Grüßen"
+      ],
+      [
+       "бажаю тобі гарного дня",
+       "Ich wünsche dir einen schönen Tag"
+      ],
+      [
+       "напиши мені скоро",
+       "Schreib mir bald"
+      ],
+      [
+       "надішлю тобі фото",
+       "Ich schicke dir Fotos"
+      ]
+     ],
+     "why": "Це про кінець листа."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: лист",
+   "goal": "Повторити слова про лист.",
+   "repeat": [
+    "Lieber Freund",
+    "Ich habe dir lange nicht geschrieben",
+    "Was gibt es bei dir Neues",
+    "Ein paar Worte über mich",
+    "Dein Freund",
+    "Mit freundlichen Grüßen",
+    "Schreib mir bald",
+    "Ich schicke dir Fotos"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "любий друже",
+       "Lieber Freund"
+      ],
+      [
+       "що в тебе нового",
+       "Was gibt es bei dir Neues"
+      ],
+      [
+       "твій друг",
+       "Dein Freund"
+      ],
+      [
+       "напиши мені скоро",
+       "Schreib mir bald"
+      ],
+      [
+       "надішлю тобі фото",
+       "Ich schicke dir Fotos"
+      ]
+     ],
+     "why": "Це слова про лист."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Lieber Freund, ich habe dir lange nicht geschrieben.",
+      "Du: Was gibt es bei dir Neues? Ein paar Worte über mich.",
+      "Du: Ich schicke dir Fotos. Schreib mir bald.",
+      "Du: Mit freundlichen Grüßen, dein Freund."
+     ],
+     "why": "Це лист від початку до кінця."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «із вітаннями»?",
+     "right": "Mit freundlichen Grüßen",
+     "wrong": [
+      "Dein Freund",
+      "Ein paar Worte über mich"
+     ],
+     "why": "Mit freundlichen Grüßen — із вітаннями."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Lieber Freund, ich habe dir lange nicht geschrieben. Schreib mir bald.",
+     "statement": "Це про лист.",
+     "answer": true,
+     "why": "Ich habe dir lange nicht geschrieben — давно тобі не писав."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Що в тебе нового?",
+     "sentence": "Hallo, [was gibt es bei dir Neues|mit freundlichen Grüßen]?",
+     "why": "Was gibt es bei dir Neues — що в тебе нового."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «друг» без діакритики.",
+     "sentence": "Hallo, dein ___.",
+     "answers": [
+      "Freund"
+     ],
+     "hint": "Починається на F, шість літер.",
+     "why": "Dein Freund — твій друг."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Давно тобі не писав.",
+     "right": "Entschuldige, ich habe dir lange nicht geschrieben.",
+     "wrong": [
+      "Entschuldige, dir lange nicht geschrieben habe ich ist.",
+      "Ist Entschuldige ich habe dir lange nicht geschrieben."
+     ],
+     "why": "Ich habe dir lange nicht geschrieben — давно тобі не писав."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, напиши мені скоро». Почни зі слова «Hallo».",
+     "sentence": "Hallo, schreib mir bald.",
+     "why": "Schreib mir bald — напиши мені скоро."
+    }
+   ]
+  },
+  {
+   "title": "Запрошуємо",
+   "goal": "Запросити друга.",
+   "repeat": [
+    "Kaffee",
+    "Einladung",
+    "Idee",
+    "Tanzabend"
+   ],
+   "words": [
+    {
+     "cs": "Ich lade dich zur Feier ein",
+     "uk": "запрошую тебе на свято",
+     "say": "іх ладе діх цур файер айн",
+     "exCs": "Hallo, ich lade dich zur Feier ein.",
+     "exUk": "Привіт, запрошую тебе на свято."
+    },
+    {
+     "cs": "Ich lade dich zum Abendessen ein",
+     "uk": "запрошую тебе на вечерю",
+     "say": "іх ладе діх цум абендессен айн",
+     "exCs": "Hallo, ich lade dich zum Abendessen ein.",
+     "exUk": "Привіт, запрошую тебе на вечерю."
+    },
+    {
+     "cs": "Einladung zum Tanzabend",
+     "uk": "запрошення на вечірку",
+     "say": "айнладунг цум танцабенд",
+     "exCs": "Das ist die Einladung zum Tanzabend.",
+     "exUk": "Це запрошення на вечірку."
+    },
+    {
+     "cs": "Komm zu uns",
+     "uk": "приходь до нас",
+     "say": "комм цу унс",
+     "exCs": "Hallo, komm zu uns.",
+     "exUk": "Привіт, приходь до нас."
+    },
+    {
+     "cs": "Ich habe eine Idee für dich",
+     "uk": "маю для тебе ідею",
+     "say": "іх габе айне ідее фюр діх",
+     "exCs": "Hallo, ich habe eine Idee für dich.",
+     "exUk": "Привіт, маю для тебе ідею."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти запрошуєш друга на свято. Що кажеш?",
+     "right": "Ich lade dich zur Feier ein.",
+     "wrong": [
+      "Ich lade dich zum Abendessen ein.",
+      "Komm zu uns."
+     ],
+     "why": "Ich lade dich zur Feier ein — запрошую тебе на свято."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, was ist das?"
+      ],
+      [
+       "Du",
+       "Das ist die Einladung zum Tanzabend."
+      ]
+     ],
+     "right": "Ти кажеш, що це запрошення на вечірку.",
+     "wrong": [
+      "Ти кажеш, що вечірка — це велика жовта риба.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Einladung zum Tanzabend — запрошення на вечірку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «нам» без діакритики.",
+     "sentence": "Hallo, komm zu ___.",
+     "answers": [
+      "uns"
+     ],
+     "hint": "Починається на u, три літери.",
+     "why": "Komm zu uns — приходь до нас."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Маю для тебе ідею.",
+     "sentence": "Hallo, [ich habe eine Idee für dich|ich lade dich zum Abendessen ein].",
+     "why": "Ich habe eine Idee für dich — маю для тебе ідею."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Маю для тебе ідею.",
+     "right": "Hallo, ich habe eine Idee für dich.",
+     "wrong": [
+      "Hallo, für dich habe ich Idee eine ist.",
+      "Ist Hallo ich habe eine Idee für dich."
+     ],
+     "why": "Ich habe eine Idee für dich — маю для тебе ідею."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, запрошую тебе на свято». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich lade dich zur Feier ein.",
+     "why": "Ich lade dich zur Feier ein — запрошую тебе на свято."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "запрошую тебе на свято",
+       "Ich lade dich zur Feier ein"
+      ],
+      [
+       "запрошую тебе на вечерю",
+       "Ich lade dich zum Abendessen ein"
+      ],
+      [
+       "запрошення на вечірку",
+       "Einladung zum Tanzabend"
+      ],
+      [
+       "приходь до нас",
+       "Komm zu uns"
+      ],
+      [
+       "маю для тебе ідею",
+       "Ich habe eine Idee für dich"
+      ]
+     ],
+     "why": "Це про запрошення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich lade dich zum Abendessen ein. Ich lade dich zur Feier ein. Der Kaffee ist hier.",
+     "statement": "Це про запрошення.",
+     "answer": true,
+     "why": "Ich lade dich zum Abendessen ein — запрошую тебе на вечерю."
+    }
+   ]
+  },
+  {
+   "title": "Радість зустрічі",
+   "goal": "Домовитися про час і гостинці.",
+   "repeat": [
+    "Kaffee",
+    "Ich habe eine Idee für dich",
+    "Ich schicke dir",
+    "Ich freue mich"
+   ],
+   "words": [
+    {
+     "cs": "Ich sehe dich gern",
+     "uk": "радий тебе побачити",
+     "say": "іх зее діх ґерн",
+     "exCs": "Hallo, ich sehe dich gern.",
+     "exUk": "Привіт, радий тебе побачити."
+    },
+    {
+     "cs": "Ich freue mich auf dich",
+     "uk": "чекаю на тебе з радістю",
+     "say": "іх фройе міх ауф діх",
+     "exCs": "Hallo, ich freue mich auf dich.",
+     "exUk": "Привіт, чекаю на тебе з радістю."
+    },
+    {
+     "cs": "Wann hast du Zeit",
+     "uk": "коли маєш час",
+     "say": "ван хаст ду цайт",
+     "exCs": "Hallo, wann hast du Zeit?",
+     "exUk": "Привіт, коли маєш час?"
+    },
+    {
+     "cs": "Bring etwas mit",
+     "uk": "принеси щось із собою",
+     "say": "брінґ еттвас міт",
+     "exCs": "Hallo, bring etwas mit.",
+     "exUk": "Привіт, принеси щось із собою."
+    },
+    {
+     "cs": "Ich schicke dir die Adresse",
+     "uk": "надішлю тобі адресу",
+     "say": "іх шіке дір ді адресе",
+     "exCs": "Hallo, ich schicke dir die Adresse.",
+     "exUk": "Привіт, надішлю тобі адресу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти радий побачити друга. Що кажеш?",
+     "right": "Ich sehe dich gern.",
+     "wrong": [
+      "Ich freue mich auf dich.",
+      "Wann hast du Zeit."
+     ],
+     "why": "Ich sehe dich gern — радий тебе побачити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «собою» без діакритики.",
+     "sentence": "Hallo, bring etwas ___.",
+     "answers": [
+      "Mitnehmen"
+     ],
+     "hint": "Починається на M, дев’ять літер.",
+     "why": "Bring etwas mit — принеси щось із собою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Надішлю тобі адресу.",
+     "sentence": "Hallo, [ich schicke dir die Adresse|ich sehe dich gern].",
+     "why": "Ich schicke dir die Adresse — надішлю тобі адресу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Надішлю тобі адресу.",
+     "right": "Hallo, ich schicke dir die Adresse.",
+     "wrong": [
+      "Hallo, dir schicke ich Adresse die ist.",
+      "Ist Hallo ich schicke dir die Adresse."
+     ],
+     "why": "Ich schicke dir die Adresse — надішлю тобі адресу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, чекаю на тебе з радістю». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich freue mich auf dich.",
+     "why": "Ich freue mich auf dich — чекаю на тебе з радістю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "радий тебе побачити",
+       "Ich sehe dich gern"
+      ],
+      [
+       "чекаю на тебе з радістю",
+       "Ich freue mich auf dich"
+      ],
+      [
+       "коли маєш час",
+       "Wann hast du Zeit"
+      ],
+      [
+       "принеси щось із собою",
+       "Bring etwas mit"
+      ],
+      [
+       "надішлю тобі адресу",
+       "Ich schicke dir die Adresse"
+      ]
+     ],
+     "why": "Це про радість зустрічі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich freue mich auf dich. Ich sehe dich gern. Der Kaffee ist hier.",
+     "statement": "Це про зустріч із другом.",
+     "answer": true,
+     "why": "Ich freue mich auf dich — чекаю на тебе з радістю."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich habe eine Idee für dich."
+      ],
+      [
+       "Du",
+       "Hallo, wann hast du Zeit?"
+      ]
+     ],
+     "right": "Ти питаєш, коли друг має час.",
+     "wrong": [
+      "Ти кажеш, що ідея — це маленька червона гора.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Wann hast du Zeit — коли маєш час."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про запрошення",
+   "goal": "Домовитися про вечірку.",
+   "repeat": [
+    "Ich lade dich zur Feier ein",
+    "Ich habe eine Idee für dich",
+    "Wann hast du Zeit",
+    "Ich sehe dich gern",
+    "Ich freue mich auf dich",
+    "Was gibt es bei dir Neues",
+    "Bring etwas mit",
+    "Komm zu uns"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, was gibt es bei dir Neues? Ich habe eine Idee für dich.",
+      "Freund: Wann hast du Zeit?",
+      "Du: Ich lade dich zur Feier ein. Komm zu uns.",
+      "Freund: Ich freue mich auf dich. Ich sehe dich gern."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich habe eine Idee für dich."
+      ],
+      [
+       "Du",
+       "Ich sehe dich gern. Wann hast du Zeit?"
+      ]
+     ],
+     "right": "Ти питаєш, коли друг має час.",
+     "wrong": [
+      "Ти кажеш, що друг — це велика біла хмара.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Wann hast du Zeit — коли маєш час."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, що в тебе нового». Почни зі слова «Hallo».",
+     "sentence": "Hallo, was gibt es bei dir Neues?",
+     "why": "Was gibt es bei dir Neues — що в тебе нового."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Запрошую тебе на свято",
+       "Ich lade dich zur Feier ein."
+      ],
+      [
+       "Маю для тебе ідею",
+       "Ich habe eine Idee für dich."
+      ],
+      [
+       "Приходь до нас",
+       "Komm zu uns."
+      ],
+      [
+       "Радий тебе побачити",
+       "Ich sehe dich gern."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чекаю на тебе з радістю.",
+     "right": "Hallo, ich freue mich auf dich.",
+     "wrong": [
+      "Hallo, auf dich freue ich mich ist.",
+      "Ist Hallo ich freue mich auf dich."
+     ],
+     "why": "Ich freue mich auf dich — чекаю на тебе з радістю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich lade dich zur Feier ein. Bring etwas mit. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Ich lade dich zur Feier ein — запрошую тебе на свято."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «приходь до нас»?",
+     "right": "Komm zu uns",
+     "wrong": [
+      "Wann hast du Zeit",
+      "Ich sehe dich gern"
+     ],
+     "why": "Komm zu uns — приходь до нас."
+    }
+   ]
+  },
+  {
+   "title": "Відповідаємо на запрошення",
+   "goal": "Погодитися або відмовити ввічливо.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "später"
+   ],
+   "words": [
+    {
+     "cs": "Ich bin mit Freude dabei",
+     "uk": "дуже радо прийду",
+     "say": "іх бін міт фройде дабай",
+     "exCs": "Hallo, ich bin mit Freude dabei.",
+     "exUk": "Привіт, дуже радо прийду."
+    },
+    {
+     "cs": "Leider kann ich nicht",
+     "uk": "на жаль не можу",
+     "say": "лайдер кан іх ніхт",
+     "exCs": "Entschuldigung, leider kann ich nicht.",
+     "exUk": "Вибачте, на жаль не можу."
+    },
+    {
+     "cs": "Ich komme später",
+     "uk": "прийду пізніше",
+     "say": "іх комме шпетер",
+     "exCs": "Hallo, ich komme später.",
+     "exUk": "Привіт, прийду пізніше."
+    },
+    {
+     "cs": "Gib mir Bescheid",
+     "uk": "дай мені знати",
+     "say": "ґіб мір бешайт",
+     "exCs": "Hallo, gib mir Bescheid.",
+     "exUk": "Привіт, дай мені знати."
+    },
+    {
+     "cs": "Die Teilnahme bestätigen",
+     "uk": "підтвердити участь",
+     "say": "ді тайльнаме бештетіґен",
+     "exCs": "Guten Tag, ich will die Teilnahme bestätigen.",
+     "exUk": "Добрий день, хочу підтвердити участь."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти радо погоджуєшся. Що кажеш?",
+     "right": "Ich bin mit Freude dabei.",
+     "wrong": [
+      "Leider kann ich nicht.",
+      "Ich komme später."
+     ],
+     "why": "Ich bin mit Freude dabei — дуже радо прийду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підтвердити участь.",
+     "sentence": "Guten Tag, ich will [die Teilnahme bestätigen|später kommen].",
+     "why": "Die Teilnahme bestätigen — підтвердити участь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Підтвердити участь.",
+     "right": "Guten Tag, ich will die Teilnahme bestätigen.",
+     "wrong": [
+      "Guten Tag, ich will Teilnahme die bestätigen ist.",
+      "Ist Guten Tag ich will die Teilnahme bestätigen."
+     ],
+     "why": "Die Teilnahme bestätigen — підтвердити участь."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, на жаль не можу». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, leider kann ich nicht.",
+     "why": "Leider kann ich nicht — на жаль не можу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дуже радо прийду",
+       "Ich bin mit Freude dabei"
+      ],
+      [
+       "на жаль не можу",
+       "Leider kann ich nicht"
+      ],
+      [
+       "прийду пізніше",
+       "Ich komme später"
+      ],
+      [
+       "дай мені знати",
+       "Gib mir Bescheid"
+      ],
+      [
+       "підтвердити участь",
+       "Die Teilnahme bestätigen"
+      ]
+     ],
+     "why": "Це про відповідь на запрошення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Leider kann ich nicht. Ich bin mit Freude dabei. Der Kaffee ist hier.",
+     "statement": "Це про відповідь на запрошення.",
+     "answer": true,
+     "why": "Leider kann ich nicht — на жаль не можу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Guten Tag, wo bist du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich komme später."
+      ]
+     ],
+     "right": "Ти кажеш, що прийдеш пізніше.",
+     "wrong": [
+      "Ти кажеш, що пізніше — це дуже смачний торт.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Ich komme später — прийду пізніше."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «знати» без діакритики.",
+     "sentence": "Hallo, gib mir ___.",
+     "answers": [
+      "Bescheid"
+     ],
+     "hint": "Починається на B, вісім літер.",
+     "why": "Gib mir Bescheid — дай мені знати."
+    }
+   ]
+  },
+  {
+   "title": "Зустрічаємося",
+   "goal": "Домовитися про місце й гостинці.",
+   "repeat": [
+    "Kaffee",
+    "Draußen ist es kalt",
+    "Wir treffen uns",
+    "antworten"
+   ],
+   "words": [
+    {
+     "cs": "Auf die Einladung antworten",
+     "uk": "відповісти на запрошення",
+     "say": "ауф ді айнладунг антвортен",
+     "exCs": "Hallo, ich will auf die Einladung antworten.",
+     "exUk": "Привіт, хочу відповісти на запрошення."
+    },
+    {
+     "cs": "Wir treffen uns am Eingang",
+     "uk": "зустрінемося біля входу",
+     "say": "вір треффен унс ам айнґанґ",
+     "exCs": "Hallo, wir treffen uns am Eingang.",
+     "exUk": "Привіт, зустрінемося біля входу."
+    },
+    {
+     "cs": "Nimm den Mantel mit",
+     "uk": "візьми пальто",
+     "say": "нім ден мантель міт",
+     "exCs": "Hallo, nimm den Mantel mit.",
+     "exUk": "Привіт, візьми пальто."
+    },
+    {
+     "cs": "Ich bringe einen Kuchen",
+     "uk": "принесу торт",
+     "say": "іх брінґе айнен кухен",
+     "exCs": "Hallo, ich bringe einen Kuchen.",
+     "exUk": "Привіт, принесу торт."
+    },
+    {
+     "cs": "Wir sehen uns bald",
+     "uk": "побачимося скоро",
+     "say": "вір зеен унс бальт",
+     "exCs": "Hallo, wir sehen uns bald.",
+     "exUk": "Привіт, побачимося скоро."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш відповісти на запрошення. Що кажеш?",
+     "right": "Ich will auf die Einladung antworten.",
+     "wrong": [
+      "Wir treffen uns am Eingang.",
+      "Ich bringe einen Kuchen."
+     ],
+     "why": "Auf die Einladung antworten — відповісти на запрошення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Побачимося скоро.",
+     "right": "Hallo, wir sehen uns bald.",
+     "wrong": [
+      "Hallo, uns wir sehen bald ist.",
+      "Ist Hallo wir sehen uns bald."
+     ],
+     "why": "Wir sehen uns bald — побачимося скоро."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, принесу торт». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich bringe einen Kuchen.",
+     "why": "Ich bringe einen Kuchen — принесу торт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відповісти на запрошення",
+       "Auf die Einladung antworten"
+      ],
+      [
+       "зустрінемося біля входу",
+       "Wir treffen uns am Eingang"
+      ],
+      [
+       "візьми пальто",
+       "Nimm den Mantel mit"
+      ],
+      [
+       "принесу торт",
+       "Ich bringe einen Kuchen"
+      ],
+      [
+       "побачимося скоро",
+       "Wir sehen uns bald"
+      ]
+     ],
+     "why": "Це про зустріч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Nimm den Mantel mit. Wir treffen uns am Eingang. Der Kaffee ist hier.",
+     "statement": "Це про зустріч із другом.",
+     "answer": true,
+     "why": "Nimm den Mantel mit — візьми пальто."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, draußen ist es kalt."
+      ],
+      [
+       "Du",
+       "Hallo, nimm den Mantel mit."
+      ]
+     ],
+     "right": "Ти кажеш, щоб друг узяв пальто.",
+     "wrong": [
+      "Ти кажеш, що зима — це гарна зелена гора.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Nimm den Mantel mit — візьми пальто."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «торт» без діакритики.",
+     "sentence": "Hallo, ich bringe ___.",
+     "answers": [
+      "Geburtstagstorte"
+     ],
+     "hint": "Починається на G, 16 літер.",
+     "why": "Ich bringe einen Kuchen — принесу торт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Побачимося скоро.",
+     "sentence": "Hallo, [wir sehen uns bald|nimm den Mantel mit].",
+     "why": "Wir sehen uns bald — побачимося скоро."
+    }
+   ]
+  },
+  {
+   "title": "З життя: запрошення в чаті",
+   "goal": "Прочитати запрошення й відповіді.",
+   "repeat": [
+    "Ich habe dir lange nicht geschrieben",
+    "Ich lade dich zur Feier ein",
+    "Ich freue mich auf dich",
+    "Leider kann ich nicht",
+    "Ich bin mit Freude dabei",
+    "Gib mir Bescheid",
+    "Wir treffen uns am Eingang",
+    "Schreib mir bald"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Запрошення від друга",
+     "fields": [
+      [
+       "Ich",
+       "Lieber Freund, ich habe dir lange nicht geschrieben. Schreib mir bald."
+      ],
+      [
+       "Freund",
+       "Ich lade dich zur Feier ein. Ich freue mich auf dich."
+      ],
+      [
+       "Ich",
+       "Ich bin mit Freude dabei. Wir treffen uns am Eingang."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "запрошення на свято",
+     "wrong": [
+      "рецепт борщу для великої родини",
+      "розклад поїздів на ранок у столиці"
+     ],
+     "why": "Ich lade dich zur Feier ein: це запрошення на свято."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Leider kann ich nicht. Gib mir Bescheid.",
+     "question": "Що пише друг?",
+     "right": "що не зможе прийти",
+     "wrong": [
+      "що купив новий диван і два крісла вчора",
+      "що їде в гори з усією родиною"
+     ],
+     "why": "Leider kann ich nicht: на жаль не можу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Leider kann ich nicht»?",
+     "right": "на жаль не можу",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Leider kann ich nicht — на жаль не можу."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "давно тобі не писав",
+       "Ich habe dir lange nicht geschrieben"
+      ],
+      [
+       "чекаю на тебе з радістю",
+       "Ich freue mich auf dich"
+      ],
+      [
+       "дай мені знати",
+       "Gib mir Bescheid"
+      ],
+      [
+       "зустрінемося біля входу",
+       "Wir treffen uns am Eingang"
+      ]
+     ],
+     "why": "Це слова про запрошення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Напиши мені скоро.",
+     "right": "Hallo, schreib mir bald.",
+     "wrong": [
+      "Hallo, mir schreib bald ist.",
+      "Ist Hallo schreib mir bald."
+     ],
+     "why": "Schreib mir bald — напиши мені скоро."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ich (Nachricht)",
+     "body": "Danke! Ich bin mit Freude dabei. Wir treffen uns am Eingang.",
+     "question": "Що відповідаєш ти?",
+     "right": "що прийдеш",
+     "wrong": [
+      "що вже купив нову машину в місті",
+      "що зараз їдеш на концерт з друзями"
+     ],
+     "why": "Ich bin mit Freude dabei: дуже радо прийду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich lade dich zur Feier ein. Ich freue mich auf dich. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Ich lade dich zur Feier ein — запрошую тебе на свято."
+    }
+   ]
+  },
+  {
+   "title": "Гра: лист і запрошення",
+   "goal": "Закріпити слова у грі.",
+   "repeat": [
+    "Lieber Freund",
+    "Einladung zum Tanzabend",
+    "Wann hast du Zeit",
+    "Die Teilnahme bestätigen",
+    "Ich bringe einen Kuchen",
+    "Nimm den Mantel mit",
+    "Wir sehen uns bald",
+    "Ich komme später"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "любий друже",
+       "Lieber Freund"
+      ],
+      [
+       "запрошення на вечірку",
+       "Einladung zum Tanzabend"
+      ],
+      [
+       "коли маєш час",
+       "Wann hast du Zeit"
+      ],
+      [
+       "підтвердити участь",
+       "Die Teilnahme bestätigen"
+      ],
+      [
+       "принесу торт",
+       "Ich bringe einen Kuchen"
+      ]
+     ],
+     "why": "Це слова про запрошення."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, nimm den Mantel mit.",
+      "Freund: Ich komme später.",
+      "Du: Gut, wir sehen uns bald.",
+      "Freund: Ich bringe einen Kuchen."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «принесу торт»?",
+     "right": "Ich bringe einen Kuchen",
+     "wrong": [
+      "Nimm den Mantel mit",
+      "Gib mir Bescheid"
+     ],
+     "why": "Ich bringe einen Kuchen — принесу торт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich komme später. Wir sehen uns bald.",
+     "statement": "Це про зустріч із другом.",
+     "answer": true,
+     "why": "Ich komme später — прийду пізніше."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прийду пізніше.",
+     "right": "Entschuldigung, ich komme später.",
+     "wrong": [
+      "Entschuldigung, später komme ich ist.",
+      "Ist Entschuldigung ich komme später."
+     ],
+     "why": "Ich komme später — прийду пізніше."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Nimm} den Mantel mit.",
+      "{Ich bringe es} Geburtstagstorte.",
+      "{Sehr} gern kommen."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про запрошення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, побачимося скоро». Почни зі слова «Danke».",
+     "sentence": "Danke, wir sehen uns bald.",
+     "why": "Wir sehen uns bald — побачимося скоро."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вечірку» без діакритики.",
+     "sentence": "Hallo, Einladung zum ___.",
+     "answers": [
+      "Tanzabend"
+     ],
+     "hint": "Починається на T, дев’ять літер.",
+     "why": "Einladung zum Tanzabend — запрошення на вечірку."
+    }
+   ]
+  }
+ ]
+}

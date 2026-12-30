@@ -1,0 +1,1332 @@
+{
+ "id": "de-a0-u022",
+ "lessons": [
+  {
+   "title": "Хто це?",
+   "goal": "Спитати, хто це, хто там і хто платить.",
+   "repeat": [
+    "Entschuldigung",
+    "Guten Tag",
+    "Das ist meine Schwester",
+    "Kann ich reinkommen"
+   ],
+   "words": [
+    {
+     "cs": "Wer",
+     "uk": "хто",
+     "say": "вер",
+     "exCs": "Wer ist das?",
+     "exUk": "Хто це?"
+    },
+    {
+     "cs": "Wer ist das",
+     "uk": "хто це",
+     "say": "вер ішт даз",
+     "exCs": "Entschuldigung, wer ist das?",
+     "exUk": "Вибачте, хто це?"
+    },
+    {
+     "cs": "Wer ist da",
+     "uk": "хто там",
+     "say": "вер іст да",
+     "exCs": "Wer ist da, bitte?",
+     "exUk": "Хто там, будь ласка?"
+    },
+    {
+     "cs": "Wer zahlt",
+     "uk": "хто платить",
+     "say": "вер цальт",
+     "exCs": "Entschuldigung, wer zahlt?",
+     "exUk": "Вибачте, хто платить?"
+    },
+    {
+     "cs": "Wer sind Sie",
+     "uk": "хто ви",
+     "say": "вер зінд зі",
+     "exCs": "Guten Tag, wer sind Sie?",
+     "exUk": "Добрий день, хто ви?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хтось стукає у двері. Що питаєш?",
+     "right": "Wer ist da?",
+     "wrong": [
+      "Kann ich reinkommen?",
+      "Ich möchte Kaffee."
+     ],
+     "why": "Wer ist da — хто там."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хто",
+       "Wer"
+      ],
+      [
+       "хто це",
+       "Wer ist das"
+      ],
+      [
+       "хто там",
+       "Wer ist da"
+      ],
+      [
+       "хто платить",
+       "Wer zahlt"
+      ],
+      [
+       "хто ви",
+       "Wer sind Sie"
+      ]
+     ],
+     "why": "Це питання про людей."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wer sind Sie? Guten Tag, ich bin Ihr Nachbar.",
+     "statement": "Людина питає, хто ти.",
+     "answer": true,
+     "why": "Wer sind Sie — хто ви."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, хто це.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wer ist das?"
+      ],
+      [
+       "Nachbar",
+       "Das ist meine Schwester."
+      ]
+     ],
+     "right": "Це сестра сусіда.",
+     "wrong": [
+      "Це лікар.",
+      "Це вчитель."
+     ],
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «хто».",
+     "sentence": "___ ist das?",
+     "answers": [
+      "Wer"
+     ],
+     "hint": "Починається на W, три літери.",
+     "why": "Wer — хто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, хто платить.",
+     "sentence": "Entschuldigung, [wer zahlt|wer sind Sie]?",
+     "why": "Wer zahlt — хто платить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, хто це.",
+     "right": "Wer ist das?",
+     "wrong": [
+      "Wer das ist ist?",
+      "Ist wer ist das?"
+     ],
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хто платить?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wer zahlt?",
+     "why": "Wer zahlt — хто платить."
+    }
+   ]
+  },
+  {
+   "title": "Що ви робите?",
+   "goal": "Спитати, що людина робить, що їй потрібно й що вона візьме.",
+   "repeat": [
+    "Guten Tag",
+    "Freund"
+   ],
+   "words": [
+    {
+     "cs": "Was",
+     "uk": "що",
+     "say": "вас",
+     "exCs": "Was ist hier?",
+     "exUk": "Що тут?"
+    },
+    {
+     "cs": "Was machen Sie",
+     "uk": "що ви робите",
+     "say": "вас махен зі",
+     "exCs": "Guten Tag, was machen Sie?",
+     "exUk": "Добрий день, що ви робите?"
+    },
+    {
+     "cs": "Was macht",
+     "uk": "що робить",
+     "say": "вас махт",
+     "exCs": "Was macht der Nachbar?",
+     "exUk": "Що робить сусід?"
+    },
+    {
+     "cs": "Was brauchen Sie",
+     "uk": "що вам потрібно",
+     "say": "ваз браухен зі",
+     "exCs": "Was brauchen Sie, bitte?",
+     "exUk": "Що вам потрібно, будь ласка?"
+    },
+    {
+     "cs": "Was darf es sein",
+     "uk": "що ви візьмете",
+     "say": "ваз дарф ез зайн",
+     "exCs": "Guten Tag, was darf es sein?",
+     "exUk": "Добрий день, що ви візьмете?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "що",
+       "Was"
+      ],
+      [
+       "що ви робите",
+       "Was machen Sie"
+      ],
+      [
+       "що робить",
+       "Was macht"
+      ],
+      [
+       "що вам потрібно",
+       "Was brauchen Sie"
+      ],
+      [
+       "що ви візьмете",
+       "Was darf es sein"
+      ]
+     ],
+     "why": "Це питання про «що»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти ввічливо питаєш, що людина робить.",
+     "right": "Was machen Sie?",
+     "wrong": [
+      "Was macht?",
+      "Was darf es sein?"
+     ],
+     "why": "Was machen Sie — що ви робите."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag. Was machen Sie? Ich arbeite im Laden.",
+     "statement": "Людина відповідає, що працює в магазині.",
+     "answer": true,
+     "why": "Ich arbeite im Laden — працюю в магазині."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про сусіда.",
+     "dialogue": [
+      [
+       "Du",
+       "Was macht der Nachbar?"
+      ],
+      [
+       "Freund",
+       "Er ist im Büro."
+      ]
+     ],
+     "right": "Сусід в офісі.",
+     "wrong": [
+      "Сусід удома.",
+      "Сусід хворий."
+     ],
+     "why": "Was macht — що робить."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «що».",
+     "sentence": "___ machen Sie?",
+     "answers": [
+      "Was"
+     ],
+     "hint": "Починається на W, три літери.",
+     "why": "Was — що. Це питальне слово."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, що людині потрібно.",
+     "sentence": "[Was brauchen Sie|Was nehmen Sie]?",
+     "why": "Was brauchen Sie — що вам потрібно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, що людина робить.",
+     "right": "Was machen Sie?",
+     "wrong": [
+      "Machen Sie was ist?",
+      "Was ist machen Sie?"
+     ],
+     "why": "Was machen Sie — що ви робите."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Що ви візьмете?». Почни зі слова «Was».",
+     "sentence": "Was darf es sein?",
+     "why": "Was darf es sein — що ви візьмете."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: хто й що",
+   "goal": "Повторити «хто» й «що» в маленьких сценках.",
+   "repeat": [
+    "Wer",
+    "Wer ist das",
+    "Wer zahlt",
+    "Was",
+    "Was machen Sie",
+    "Was brauchen Sie",
+    "Entschuldigung",
+    "bitte"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хто",
+       "Wer"
+      ],
+      [
+       "хто платить",
+       "Wer zahlt"
+      ],
+      [
+       "що",
+       "Was"
+      ],
+      [
+       "що ви робите",
+       "Was machen Sie"
+      ],
+      [
+       "що вам потрібно",
+       "Was brauchen Sie"
+      ]
+     ],
+     "why": "Це питання про людей і дії."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was brauchen Sie?",
+      "Du: Entschuldigung, wer ist das?",
+      "Nachbar: Das ist meine Schwester.",
+      "Du: Danke, bitte."
+     ],
+     "why": "Спершу питання, потім уточнення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «хто платить»?",
+     "right": "Wer zahlt",
+     "wrong": [
+      "Was machen Sie",
+      "Wer ist das"
+     ],
+     "why": "Wer zahlt — хто платить."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, was brauchen Sie? Wer zahlt?",
+     "statement": "Людина питає, що потрібно й хто платить.",
+     "answer": true,
+     "why": "Was brauchen Sie — що вам потрібно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Was|Wer] machen Sie, bitte?",
+     "why": "Was machen Sie — що ви робите."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «хто».",
+     "sentence": "___ zahlt?",
+     "answers": [
+      "Wer"
+     ],
+     "hint": "Починається на W, три літери.",
+     "why": "Wer — хто."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, хто це.",
+     "right": "Wer ist das?",
+     "wrong": [
+      "Wer ist ist das?",
+      "Ist das wer ist?"
+     ],
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, що вам потрібно?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, was brauchen Sie?",
+     "why": "Was brauchen Sie — що вам потрібно."
+    }
+   ]
+  },
+  {
+   "title": "Де й куди",
+   "goal": "Спитати, де щось, де ти і куди йдеш.",
+   "repeat": [
+    "Entschuldigung",
+    "Guten Tag",
+    "Wo ist"
+   ],
+   "words": [
+    {
+     "cs": "wo",
+     "uk": "де",
+     "say": "во",
+     "exCs": "Wo ist die Bäckerei?",
+     "exUk": "Де пекарня?"
+    },
+    {
+     "cs": "Wo ist das",
+     "uk": "де це",
+     "say": "во ішт даз",
+     "exCs": "Entschuldigung, wo ist das?",
+     "exUk": "Вибачте, де це?"
+    },
+    {
+     "cs": "Wo sind Sie",
+     "uk": "де ви",
+     "say": "во зінд зі",
+     "exCs": "Entschuldigung, wo sind Sie?",
+     "exUk": "Вибачте, де ви?"
+    },
+    {
+     "cs": "Wohin",
+     "uk": "куди",
+     "say": "воґін",
+     "exCs": "Wohin gehe ich?",
+     "exUk": "Куди я йду?"
+    },
+    {
+     "cs": "Wohin gehen Sie",
+     "uk": "куди ви йдете",
+     "say": "воґін ґеєн зі",
+     "exCs": "Entschuldigung, wohin gehen Sie?",
+     "exUk": "Вибачте, куди ви йдете?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти не знаєш, де це. Що питаєш?",
+     "right": "Wo ist das?",
+     "wrong": [
+      "Wohin gehen Sie?",
+      "Wo sind Sie?"
+     ],
+     "why": "Wo ist das — де це."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wo sind Sie? Wohin gehen Sie?",
+     "statement": "Людина питає, де ти й куди йдеш.",
+     "answer": true,
+     "why": "Wo sind Sie — де ви."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, куди йде сусід.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Wohin gehen Sie?"
+      ],
+      [
+       "Nachbar",
+       "Ich gehe zur Arbeit."
+      ]
+     ],
+     "right": "Сусід іде на роботу.",
+     "wrong": [
+      "Сусід іде додому.",
+      "Сусід іде до лікаря."
+     ],
+     "why": "Wohin gehen Sie — куди ви йдете."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «де».",
+     "sentence": "___ ist das?",
+     "answers": [
+      "wo"
+     ],
+     "hint": "Починається на w, дві літери.",
+     "why": "Wo — де. Це питальне слово."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, куди йде людина.",
+     "sentence": "Entschuldigung, [wohin|wo] gehen Sie?",
+     "why": "Wohin — куди."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де це.",
+     "right": "Wo ist das?",
+     "wrong": [
+      "Ist wo das?",
+      "Das ist wo?"
+     ],
+     "why": "Wo ist das — де це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, куди ви йдете?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wohin gehen Sie?",
+     "why": "Wohin gehen Sie — куди ви йдете."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "де",
+       "wo"
+      ],
+      [
+       "де це",
+       "Wo ist das"
+      ],
+      [
+       "де ви",
+       "Wo sind Sie"
+      ],
+      [
+       "куди",
+       "Wohin"
+      ],
+      [
+       "куди ви йдете",
+       "Wohin gehen Sie"
+      ]
+     ],
+     "why": "Це питання про місце."
+    }
+   ]
+  },
+  {
+   "title": "Коли почнеться?",
+   "goal": "Спитати, коли починається, закінчується й коли хтось прийде.",
+   "repeat": [
+    "Wann",
+    "Entschuldigung",
+    "morgen"
+   ],
+   "words": [
+    {
+     "cs": "Wann fängt das an",
+     "uk": "коли це починається",
+     "say": "ван фенгт дас ан",
+     "exCs": "Entschuldigung, wann fängt das an?",
+     "exUk": "Вибачте, коли це починається?"
+    },
+    {
+     "cs": "Wann ist das zu Ende",
+     "uk": "коли це закінчується",
+     "say": "ван іст дас цу енде",
+     "exCs": "Entschuldigung, wann ist das zu Ende?",
+     "exUk": "Вибачте, коли це закінчується?"
+    },
+    {
+     "cs": "Wann kommen Sie",
+     "uk": "коли ви прийдете",
+     "say": "ван коммен зі",
+     "exCs": "Entschuldigung, wann kommen Sie?",
+     "exUk": "Вибачте, коли ви прийдете?"
+    },
+    {
+     "cs": "Wann schließen Sie",
+     "uk": "коли ви зачиняєте",
+     "say": "ван шлісен зі",
+     "exCs": "Entschuldigung, wann schließen Sie?",
+     "exUk": "Вибачте, коли ви зачиняєте?"
+    },
+    {
+     "cs": "Wann wird das sein",
+     "uk": "коли це буде",
+     "say": "ван вірд дас зайн",
+     "exCs": "Entschuldigung, wann wird das sein?",
+     "exUk": "Вибачте, коли це буде?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш знати, коли почнеться.",
+     "right": "Wann fängt das an?",
+     "wrong": [
+      "Wann ist das zu Ende?",
+      "Wann kommen Sie?"
+     ],
+     "why": "Wann fängt das an — коли це починається."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, коли прийде сусід.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wann kommen Sie?"
+      ],
+      [
+       "Nachbar",
+       "Morgen um acht."
+      ]
+     ],
+     "right": "Сусід прийде завтра.",
+     "wrong": [
+      "Сусід прийде сьогодні.",
+      "Сусід не прийде."
+     ],
+     "why": "Wann kommen Sie — коли ви прийдете."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «закінчується» без діакритики.",
+     "sentence": "Wann ist das ___?",
+     "answers": [
+      "Ende"
+     ],
+     "hint": "Починається на E, чотири літери.",
+     "why": "Ende — закінчується. Без діакритики Ende."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, коли зачиняють.",
+     "sentence": "Entschuldigung, [wann schließen Sie|wann kommen Sie]?",
+     "why": "Wann schließen Sie — коли ви зачиняєте."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, коли це буде.",
+     "right": "Wann wird das sein?",
+     "wrong": [
+      "Wann ist das wird?",
+      "Wird wann das ist?"
+     ],
+     "why": "Wann wird das sein — коли це буде."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, коли це починається?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wann fängt das an?",
+     "why": "Wann fängt das an — коли це починається."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "коли це починається",
+       "Wann fängt das an"
+      ],
+      [
+       "коли це закінчується",
+       "Wann ist das zu Ende"
+      ],
+      [
+       "коли ви прийдете",
+       "Wann kommen Sie"
+      ],
+      [
+       "коли ви зачиняєте",
+       "Wann schließen Sie"
+      ],
+      [
+       "коли це буде",
+       "Wann wird das sein"
+      ]
+     ],
+     "why": "Це питання про час."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wann fängt das an? Und wann ist das zu Ende?",
+     "statement": "Людина питає, коли починається й закінчується.",
+     "answer": true,
+     "why": "Wann ist das zu Ende — коли це закінчується."
+    }
+   ]
+  },
+  {
+   "title": "Сценка: хто, де, що",
+   "goal": "Закріпити «хто, що, де, куди, коли» в розмові.",
+   "repeat": [
+    "Wer ist das",
+    "Wo ist das",
+    "Wohin gehen Sie",
+    "Was brauchen Sie",
+    "Wann fängt das an",
+    "Entschuldigung",
+    "Danke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, wo ist das?",
+      "Nachbar: Hier. Was brauchen Sie?",
+      "Du: Wann fängt das an?",
+      "Nachbar: Morgen um acht. Danke."
+     ],
+     "why": "Спершу де, потім що, потім коли."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, хто це й куди він іде.",
+     "dialogue": [
+      [
+       "Du",
+       "Wer ist das? Wohin gehen Sie?"
+      ]
+     ],
+     "right": "Das ist mein Nachbar. Er geht nach Hause.",
+     "wrong": [
+      "Es ist abgeschlossen.",
+      "Ich nehme Hähnchen."
+     ],
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де ви?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo sind Sie?",
+     "why": "Wo sind Sie — де ви."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що спитаєш?",
+     "pairs": [
+      [
+       "Хто це",
+       "Wer ist das?"
+      ],
+      [
+       "Де це",
+       "Wo ist das?"
+      ],
+      [
+       "Куди йдеш",
+       "Wohin gehen Sie?"
+      ],
+      [
+       "Коли почнеться",
+       "Wann fängt das an?"
+      ]
+     ],
+     "why": "Кожне питання має своє слово."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, коли закінчується.",
+     "right": "Wann ist das zu Ende?",
+     "wrong": [
+      "Zu Ende das wann ist?",
+      "Wann ist zu Ende das?"
+     ],
+     "why": "Wann ist das zu Ende — коли це закінчується."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wer ist das? Was machen Sie hier?",
+     "statement": "Людина питає, хто це.",
+     "answer": true,
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «куди ви йдете»?",
+     "right": "Wohin gehen Sie",
+     "wrong": [
+      "Wo sind Sie",
+      "Wer ist das"
+     ],
+     "why": "Wohin gehen Sie — куди ви йдете."
+    }
+   ]
+  },
+  {
+   "title": "Скільки?",
+   "goal": "Спитати, скільки це, скільки платити й скільки потрібно.",
+   "repeat": [
+    "Entschuldigung",
+    "bitte",
+    "Zwei Kilo"
+   ],
+   "words": [
+    {
+     "cs": "Wie viel",
+     "uk": "скільки",
+     "say": "ві філь",
+     "exCs": "Wie viel ist das?",
+     "exUk": "Скільки це?"
+    },
+    {
+     "cs": "Wie viel kostet das",
+     "uk": "скільки це",
+     "say": "ві філь костет дас",
+     "exCs": "Entschuldigung, wie viel kostet das?",
+     "exUk": "Вибачте, скільки це?"
+    },
+    {
+     "cs": "Wie viel zahle ich",
+     "uk": "скільки я плачу",
+     "say": "ві філ цахле іх",
+     "exCs": "Entschuldigung, wie viel zahle ich?",
+     "exUk": "Вибачте, скільки я плачу?"
+    },
+    {
+     "cs": "Wie viel möchten Sie",
+     "uk": "скільки ви хочете",
+     "say": "ві філ мхтен зі",
+     "exCs": "Wie viel möchten Sie, bitte?",
+     "exUk": "Скільки ви хочете, будь ласка?"
+    },
+    {
+     "cs": "Wie viel kostet",
+     "uk": "скільки коштує",
+     "say": "ві філь костет",
+     "exCs": "Wie viel kostet der Kaffee?",
+     "exUk": "Скільки коштує кава?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки",
+       "Wie viel"
+      ],
+      [
+       "скільки це",
+       "Wie viel kostet das"
+      ],
+      [
+       "скільки я плачу",
+       "Wie viel zahle ich"
+      ],
+      [
+       "скільки ви хочете",
+       "Wie viel möchten Sie"
+      ],
+      [
+       "скільки коштує",
+       "Wie viel kostet"
+      ]
+     ],
+     "why": "Це питання про кількість і ціну."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, скільки платити.",
+     "right": "Wie viel zahle ich?",
+     "wrong": [
+      "Wie viel möchten Sie?",
+      "Wer zahlt?"
+     ],
+     "why": "Wie viel zahle ich — скільки я плачу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, скільки тобі треба.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Wie viel möchten Sie?"
+      ],
+      [
+       "Du",
+       "Zwei Kilo, bitte."
+      ]
+     ],
+     "right": "Ти хочеш два кілограми.",
+     "wrong": [
+      "Ти хочеш пів кіло.",
+      "Ти питаєш ціну."
+     ],
+     "why": "Wie viel möchten Sie — скільки ви хочете."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wie viel kostet der Kaffee? Wie viel zahle ich?",
+     "statement": "Людина питає ціну й скільки платити.",
+     "answer": true,
+     "why": "Wie viel kostet — скільки коштує."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «скільки».",
+     "sentence": "___ zahle ich?",
+     "answers": [
+      "Wie viel"
+     ],
+     "hint": "Починається на W, вісім літер.",
+     "why": "Wie viel — скільки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш про ціну.",
+     "sentence": "Entschuldigung, [wie viel kostet das|wer ist das]?",
+     "why": "Wie viel kostet das — скільки це."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, скільки платити.",
+     "right": "Wie viel zahle ich?",
+     "wrong": [
+      "Zahle ich wie viel ist?",
+      "Wie viel ist zahle ich?"
+     ],
+     "why": "Wie viel zahle ich — скільки я плачу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, скільки це?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wie viel kostet das?",
+     "why": "Wie viel kostet das — скільки це."
+    }
+   ]
+  },
+  {
+   "title": "Чому й як довго",
+   "goal": "Спитати «чому» й «як довго».",
+   "repeat": [
+    "Entschuldigung",
+    "Kann ich reinkommen",
+    "Wie viel zahle ich",
+    "Sie dürfen nicht"
+   ],
+   "words": [
+    {
+     "cs": "Warum",
+     "uk": "чому",
+     "say": "варум",
+     "exCs": "Warum nicht?",
+     "exUk": "Чому ні?"
+    },
+    {
+     "cs": "Warum nicht",
+     "uk": "чому ні",
+     "say": "варум ніхт",
+     "exCs": "Kann ich reinkommen? Warum nicht?",
+     "exUk": "Можна увійти? Чому ні?"
+    },
+    {
+     "cs": "Warum ja",
+     "uk": "чому так",
+     "say": "варум я",
+     "exCs": "Warum ja? Ich weiß nicht.",
+     "exUk": "Чому так? Не знаю."
+    },
+    {
+     "cs": "wie",
+     "uk": "як",
+     "say": "ві",
+     "exCs": "Wie lange?",
+     "exUk": "Як довго?"
+    },
+    {
+     "cs": "Wie lange",
+     "uk": "як довго",
+     "say": "ві ланґе",
+     "exCs": "Entschuldigung, wie lange?",
+     "exUk": "Вибачте, як довго?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі кажуть: «Ні, не можна». Що питаєш?",
+     "right": "Warum nicht?",
+     "wrong": [
+      "Wie lange?",
+      "Wie viel zahle ich?"
+     ],
+     "why": "Warum nicht — чому ні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «чому» без діакритики.",
+     "sentence": "___ nicht?",
+     "answers": [
+      "Warum"
+     ],
+     "hint": "Починається на W, п’ять літер.",
+     "why": "Warum — чому. Без діакритики Warum."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі кажуть «так», а ти питаєш чому.",
+     "sentence": "[Warum ja|Warum nicht]?",
+     "why": "Warum ja — чому так."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, як довго.",
+     "right": "Wie lange?",
+     "wrong": [
+      "Lange wie ist?",
+      "Ist wie lange?"
+     ],
+     "why": "Wie lange — як довго."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, як довго?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wie lange?",
+     "why": "Wie lange — як довго."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чому",
+       "Warum"
+      ],
+      [
+       "чому ні",
+       "Warum nicht"
+      ],
+      [
+       "чому так",
+       "Warum ja"
+      ],
+      [
+       "як",
+       "wie"
+      ],
+      [
+       "як довго",
+       "Wie lange"
+      ]
+     ],
+     "why": "Це питання про причину й час."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kann ich reinkommen? Nein. Warum nicht? Sie dürfen nicht.",
+     "statement": "Людину не пускають.",
+     "answer": true,
+     "why": "Warum nicht — чому ні."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, як довго чекати.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wie lange?"
+      ],
+      [
+       "Nachbar",
+       "Einen Moment."
+      ]
+     ],
+     "right": "Треба чекати хвилинку.",
+     "wrong": [
+      "Треба чекати годину.",
+      "Чекати не треба."
+     ],
+     "why": "Wie lange — як довго."
+    }
+   ]
+  },
+  {
+   "title": "З життя: розклад, SMS, чат",
+   "goal": "Прочитати розклад, SMS і чат із питаннями «де, коли, скільки».",
+   "repeat": [
+    "Wie viel kostet das",
+    "Danke",
+    "Entschuldigung",
+    "Wer zahlt",
+    "Hallo",
+    "Wann kommen Sie"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Information",
+     "fields": [
+      [
+       "Anfang",
+       "um acht"
+      ],
+      [
+       "Ende",
+       "um fünf"
+      ],
+      [
+       "Wo",
+       "da"
+      ]
+     ],
+     "question": "Коли починається?",
+     "right": "о восьмій",
+     "wrong": [
+      "о п’ятій",
+      "о десятій"
+     ],
+     "why": "Anfang — початок."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від сусіда.",
+     "sender": "Nachbar (SMS)",
+     "body": "Hallo! Wo sind Sie? Wann kommen Sie?",
+     "question": "Що питає сусід?",
+     "right": "де ти й коли прийдеш",
+     "wrong": [
+      "скільки це коштує сьогодні",
+      "хто платить за каву"
+     ],
+     "why": "Wo sind Sie — де ви."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "В оголошенні «Wann ist das zu Ende». Що це?",
+     "right": "коли це закінчується",
+     "wrong": [
+      "де це знаходиться",
+      "скільки це коштує"
+     ],
+     "why": "Wann ist das zu Ende — коли це закінчується."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хто",
+       "Wer"
+      ],
+      [
+       "що",
+       "Was"
+      ],
+      [
+       "де",
+       "wo"
+      ],
+      [
+       "скільки",
+       "Wie viel"
+      ]
+     ],
+     "why": "Це чотири головні питання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, хто платить.",
+     "right": "Wer zahlt?",
+     "wrong": [
+      "Zahlt wer ist?",
+      "Wer ist zahlt?"
+     ],
+     "why": "Wer zahlt — хто платить."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із подругою.",
+     "sender": "Freundin (Chat)",
+     "body": "Hallo! Wie viel kostet das? Kann ich mit Karte bezahlen?",
+     "question": "Що питає подруга?",
+     "right": "скільки коштує й чи можна карткою",
+     "wrong": [
+      "де це й коли почнеться",
+      "хто це й що робить"
+     ],
+     "why": "Was kostet das — скільки це коштує."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wie viel kostet das? Danke.",
+     "statement": "Людина питає ціну.",
+     "answer": true,
+     "why": "Wie viel kostet das — скільки це."
+    }
+   ]
+  },
+  {
+   "title": "Гра: питальні слова",
+   "goal": "Закріпити питальні слова в грі.",
+   "repeat": [
+    "Wer",
+    "Was",
+    "wo",
+    "Wie viel",
+    "Wann",
+    "Wer ist das",
+    "Wo ist das",
+    "Wie viel kostet das",
+    "Entschuldigung",
+    "bitte"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда пошарпав записку. З’єднай.",
+     "pairs": [
+      [
+       "хто",
+       "Wer"
+      ],
+      [
+       "що",
+       "Was"
+      ],
+      [
+       "де",
+       "wo"
+      ],
+      [
+       "скільки",
+       "Wie viel"
+      ],
+      [
+       "чому",
+       "Warum"
+      ]
+     ],
+     "why": "Це питальні слова."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, wo ist das?",
+      "Nachbar: Hier.",
+      "Du: Wie viel kostet das?",
+      "Nachbar: Zwei Kilo, bitte."
+     ],
+     "why": "Спершу де, потім скільки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «коли це закінчується»?",
+     "right": "Wann ist das zu Ende",
+     "wrong": [
+      "Wie viel kostet das",
+      "Wer ist das"
+     ],
+     "why": "Wann ist das zu Ende — коли це закінчується."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wer ist das? Wo sind Sie?",
+     "statement": "Людина питає, хто це.",
+     "answer": true,
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чому ні.",
+     "right": "Warum nicht?",
+     "wrong": [
+      "Nicht warum ist?",
+      "Ist warum nicht?"
+     ],
+     "why": "Warum nicht — чому ні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Wer} ist das?",
+      "{Wie viel} ich zahle?",
+      "{Wo} Sie sind?"
+     ],
+     "extra": [
+      "Wohin"
+     ],
+     "why": "Wer ist das — хто це, wie viel zahle ich — скільки я плачу, wo sind Sie — де ви."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хто це?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wer ist das?",
+     "why": "Wer ist das — хто це."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «скільки».",
+     "sentence": "___ kostet das?",
+     "answers": [
+      "Wie viel"
+     ],
+     "hint": "Починається на W, вісім літер.",
+     "why": "Wie viel — скільки."
+    }
+   ]
+  }
+ ]
+}

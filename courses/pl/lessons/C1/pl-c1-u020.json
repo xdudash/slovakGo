@@ -1,0 +1,1345 @@
+{
+ "id": "pl-c1-u020",
+ "lessons": [
+  {
+   "title": "Маршрути",
+   "goal": "Розповісти про маршрут.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Jedzie do centrum",
+    "przystanek"
+   ],
+   "words": [
+    {
+     "cs": "Metro w centrum",
+     "uk": "метро в центрі",
+     "say": "метро в центрум",
+     "exCs": "Cześć, to jest metro w centrum.",
+     "exUk": "Привіт, це метро в центрі."
+    },
+    {
+     "cs": "Tramwaj numer pięć",
+     "uk": "трамвай номер п’ять",
+     "say": "трамвай нумер пєнчь",
+     "exCs": "Cześć, to jest tramwaj numer pięć.",
+     "exUk": "Привіт, це трамвай номер п’ять."
+    },
+    {
+     "cs": "Autobus na przedmieścia",
+     "uk": "автобус на передмістя",
+     "say": "аутобус на пшедмєщча",
+     "exCs": "Cześć, to jest autobus na przedmieścia.",
+     "exUk": "Привіт, це автобус на передмістя."
+    },
+    {
+     "cs": "Nocna linia",
+     "uk": "нічний маршрут",
+     "say": "ноцна лінья",
+     "exCs": "Cześć, to jest nocna linia.",
+     "exUk": "Привіт, це нічний маршрут."
+    },
+    {
+     "cs": "Przystanek na żądanie",
+     "uk": "зупинка за вимогою",
+     "say": "пшистанек на жондань",
+     "exCs": "Cześć, to jest przystanek na żądanie.",
+     "exUk": "Привіт, це зупинка за вимогою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «метро в центрі»?",
+     "right": "To jest metro w centrum.",
+     "wrong": [
+      "To jest tramwaj numer pięć.",
+      "To jest autobus na przedmieścia."
+     ],
+     "why": "Metro w centrum — метро в центрі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "метро в центрі",
+       "Metro w centrum"
+      ],
+      [
+       "трамвай номер п’ять",
+       "Tramwaj numer pięć"
+      ],
+      [
+       "автобус на передмістя",
+       "Autobus na przedmieścia"
+      ],
+      [
+       "нічний маршрут",
+       "Nocna linia"
+      ],
+      [
+       "зупинка за вимогою",
+       "Przystanek na żądanie"
+      ]
+     ],
+     "why": "Це про маршрут."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tramwaj numer pięć. Autobus na przedmieścia. Kawa jest tutaj.",
+     "statement": "Це про маршрут.",
+     "answer": true,
+     "why": "Autobus na przedmieścia — автобус на передмістя."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Друг",
+       "Dzień dobry, jedzie do centrum?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest autobus na przedmieścia."
+      ]
+     ],
+     "right": "Ти кажеш: «це автобус на передмістя».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Autobus na przedmieścia — автобус на передмістя."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «знамені» без діакритики.",
+     "sentence": "Cześć, to jest nocna ___.",
+     "answers": [
+      "linia"
+     ],
+     "hint": "Починається на l, п’ять літер.",
+     "why": "Nocna linia — нічний маршрут."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зупинка за вимогою.",
+     "sentence": "Cześć, to jest [przystanek na żądanie|tramwaj numer pięć].",
+     "why": "Przystanek na żądanie — зупинка за вимогою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зупинка за вимогою.",
+     "right": "Cześć, to jest przystanek na żądanie.",
+     "wrong": [
+      "Cześć, żądanie na przystanek jest to jest.",
+      "Jest cześć to jest przystanek na żądanie."
+     ],
+     "why": "Przystanek na żądanie — зупинка за вимогою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це трамвай номер п’ять». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest tramwaj numer pięć.",
+     "why": "Tramwaj numer pięć — трамвай номер п’ять."
+    }
+   ]
+  },
+  {
+   "title": "Затримки й квитки",
+   "goal": "Розповісти про затримку.",
+   "repeat": [
+    "kawa",
+    "opóźnienie",
+    "karnet",
+    "przerwa"
+   ],
+   "words": [
+    {
+     "cs": "Opóźnienie kursu",
+     "uk": "запізнення рейсу",
+     "say": "опужнєнє курсу",
+     "exCs": "Cześć, to jest opóźnienie kursu.",
+     "exUk": "Привіт, це запізнення рейсу."
+    },
+    {
+     "cs": "Przerwa na trasie",
+     "uk": "закриття на колії",
+     "say": "пшерва на трасє",
+     "exCs": "Cześć, to jest przerwa na trasie.",
+     "exUk": "Привіт, це закриття на колії."
+    },
+    {
+     "cs": "Miejska sieć przewozów",
+     "uk": "міський громадський транспорт",
+     "say": "мєйска сєть пшевозув",
+     "exCs": "Cześć, to jest miejska sieć przewozów.",
+     "exUk": "Привіт, це міський громадський транспорт."
+    },
+    {
+     "cs": "Karnet miesięczny",
+     "uk": "місячний проїзний",
+     "say": "карнет мєсєнчни",
+     "exCs": "Cześć, to jest karnet miesięczny.",
+     "exUk": "Привіт, це місячний проїзний."
+    },
+    {
+     "cs": "Bilet dla seniorów",
+     "uk": "проїзд для літніх",
+     "say": "білет дла сеніорув",
+     "exCs": "Cześć, to jest bilet dla seniorów.",
+     "exUk": "Привіт, це проїзд для літніх."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «запізнення рейсу»?",
+     "right": "To jest opóźnienie kursu.",
+     "wrong": [
+      "To jest przerwa na trasie.",
+      "To jest miejska sieć przewozów."
+     ],
+     "why": "Opóźnienie kursu — запізнення рейсу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przerwa na trasie. Miejska sieć przewozów. Kawa jest tutaj.",
+     "statement": "Це про затримку.",
+     "answer": true,
+     "why": "Miejska sieć przewozów — міський громадський транспорт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, jest opóźnienie."
+      ],
+      [
+       "Ty",
+       "Cześć, to jest miejska sieć przewozów."
+      ]
+     ],
+     "right": "Ти кажеш: «це міський громадський транспорт».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Miejska sieć przewozów — міський громадський транспорт."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «проїзний» без діакритики.",
+     "sentence": "Cześć, to jest miesięczny ___.",
+     "answers": [
+      "karnet"
+     ],
+     "hint": "Починається на k, шість літер.",
+     "why": "Karnet miesięczny — місячний проїзний."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Проїзд для літніх.",
+     "sentence": "Cześć, to jest [bilet dla seniorów|przerwa na trasie].",
+     "why": "Bilet dla seniorów — проїзд для літніх."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Проїзд для літніх.",
+     "right": "Cześć, to jest bilet dla seniorów.",
+     "wrong": [
+      "Cześć, seniorów dla bilet jest to jest.",
+      "Jest cześć to jest bilet dla seniorów."
+     ],
+     "why": "Bilet dla seniorów — проїзд для літніх."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це закриття на колії». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest przerwa na trasie.",
+     "why": "Przerwa na trasie — закриття на колії."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "запізнення рейсу",
+       "Opóźnienie kursu"
+      ],
+      [
+       "закриття на колії",
+       "Przerwa na trasie"
+      ],
+      [
+       "міський громадський транспорт",
+       "Miejska sieć przewozów"
+      ],
+      [
+       "місячний проїзний",
+       "Karnet miesięczny"
+      ],
+      [
+       "проїзд для літніх",
+       "Bilet dla seniorów"
+      ]
+     ],
+     "why": "Це про затримку."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: маршрути й квитки",
+   "goal": "Повторити слова про транспорт.",
+   "repeat": [
+    "Metro w centrum",
+    "Tramwaj numer pięć",
+    "Autobus na przedmieścia",
+    "Nocna linia",
+    "Opóźnienie kursu",
+    "Przerwa na trasie",
+    "Miejska sieć przewozów",
+    "Bilet dla seniorów"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "метро в центрі",
+       "Metro w centrum"
+      ],
+      [
+       "трамвай номер п’ять",
+       "Tramwaj numer pięć"
+      ],
+      [
+       "автобус на передмістя",
+       "Autobus na przedmieścia"
+      ],
+      [
+       "запізнення рейсу",
+       "Opóźnienie kursu"
+      ],
+      [
+       "закриття на колії",
+       "Przerwa na trasie"
+      ]
+     ],
+     "why": "Це про місто."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, metro w centrum. Tramwaj numer pięć.",
+      "Kolega: Autobus na przedmieścia. Nocna linia.",
+      "Ty: Opóźnienie kursu. Przerwa na trasie.",
+      "Kolega: Miejska sieć przewozów. Bilet dla seniorów."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «міський громадський транспорт»?",
+     "right": "Miejska sieć przewozów",
+     "wrong": [
+      "Tramwaj numer pięć",
+      "Bilet dla seniorów"
+     ],
+     "why": "Miejska sieć przewozów — міський громадський транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Metro w centrum. Tramwaj numer pięć. Kawa jest tutaj.",
+     "statement": "Це про місто.",
+     "answer": true,
+     "why": "Tramwaj numer pięć — трамвай номер п’ять."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Метро в центрі.",
+     "sentence": "Cześć, [metro w centrum|opóźnienie kursu].",
+     "why": "Metro w centrum — метро в центрі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «станція» без діакритики.",
+     "sentence": "Cześć, to jest przerwa na ___.",
+     "answers": [
+      "trasie"
+     ],
+     "hint": "Починається на t, шість літер.",
+     "why": "Metro w centrum — метро в центрі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Метро в центрі.",
+     "right": "Cześć, to jest metro w centrum.",
+     "wrong": [
+      "Cześć, centrum w metro jest to jest.",
+      "Jest cześć to jest metro w centrum."
+     ],
+     "why": "Metro w centrum — метро в центрі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це міський громадський транспорт». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest miejska sieć przewozów.",
+     "why": "Miejska sieć przewozów — міський громадський транспорт."
+    }
+   ]
+  },
+  {
+   "title": "Ремонт і затори",
+   "goal": "Розповісти про ремонт доріг.",
+   "repeat": [
+    "kawa",
+    "objazd",
+    "tramwaj",
+    "tutaj"
+   ],
+   "words": [
+    {
+     "cs": "Objazd z powodu remontu",
+     "uk": "об’їзд через ремонт",
+     "say": "обязд з поводу ремонту",
+     "exCs": "Cześć, to jest objazd z powodu remontu.",
+     "exUk": "Привіт, це об’їзд через ремонт."
+    },
+    {
+     "cs": "Remont drogi",
+     "uk": "ремонт дороги",
+     "say": "ремонт дрогі",
+     "exCs": "Cześć, to jest remont drogi.",
+     "exUk": "Привіт, це ремонт дороги."
+    },
+    {
+     "cs": "Budowa nowego mostu",
+     "uk": "будівництво нового мосту",
+     "say": "будова новеґо мосту",
+     "exCs": "Cześć, to jest budowa nowego mostu.",
+     "exUk": "Привіт, це будівництво нового мосту."
+    },
+    {
+     "cs": "Przepełniony tramwaj",
+     "uk": "переповнений трамвай",
+     "say": "пшепеўньони трамвай",
+     "exCs": "Cześć, to jest przepełniony tramwaj.",
+     "exUk": "Привіт, це переповнений трамвай."
+    },
+    {
+     "cs": "Ruch w porannym szczycie",
+     "uk": "транспорт у ранковий пік",
+     "say": "рух в поранним шчичьчє",
+     "exCs": "Cześć, to jest ruch w porannym szczycie.",
+     "exUk": "Привіт, це транспорт у ранковий пік."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «об’їзд через ремонт»?",
+     "right": "To jest objazd z powodu remontu.",
+     "wrong": [
+      "To jest remont drogi.",
+      "To jest budowa nowego mostu."
+     ],
+     "why": "Objazd z powodu remontu — об’їзд через ремонт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вулиці.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, którędy pojedziemy?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest budowa nowego mostu."
+      ]
+     ],
+     "right": "Ти кажеш: «це будівництво нового мосту».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Budowa nowego mostu — будівництво нового мосту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «трамвай» без діакритики.",
+     "sentence": "Cześć, to jest przepełniony ___.",
+     "answers": [
+      "tramwaj"
+     ],
+     "hint": "Починається на t, сім літер.",
+     "why": "Przepełniony tramwaj — переповнений трамвай."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Транспорт у ранковий пік.",
+     "sentence": "Cześć, to jest [ruch w porannym szczycie|remont drogi].",
+     "why": "Ruch w porannym szczycie — транспорт у ранковий пік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Транспорт у ранковий пік.",
+     "right": "Cześć, to jest ruch w porannym szczycie.",
+     "wrong": [
+      "Cześć, szczycie porannym w ruch jest to jest.",
+      "Jest cześć to jest ruch w porannym szczycie."
+     ],
+     "why": "Ruch w porannym szczycie — транспорт у ранковий пік."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це ремонт дороги». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest remont drogi.",
+     "why": "Remont drogi — ремонт дороги."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "об’їзд через ремонт",
+       "Objazd z powodu remontu"
+      ],
+      [
+       "ремонт дороги",
+       "Remont drogi"
+      ],
+      [
+       "будівництво нового мосту",
+       "Budowa nowego mostu"
+      ],
+      [
+       "переповнений трамвай",
+       "Przepełniony tramwaj"
+      ],
+      [
+       "транспорт у ранковий пік",
+       "Ruch w porannym szczycie"
+      ]
+     ],
+     "why": "Це про дорогу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Remont drogi. Budowa nowego mostu. Kawa jest tutaj.",
+     "statement": "Це про дорогу.",
+     "answer": true,
+     "why": "Budowa nowego mostu — будівництво нового мосту."
+    }
+   ]
+  },
+  {
+   "title": "Нові види транспорту",
+   "goal": "Розповісти про нові види транспорту.",
+   "repeat": [
+    "kawa",
+    "Cześć",
+    "strefa"
+   ],
+   "words": [
+    {
+     "cs": "Rowery miejskie",
+     "uk": "спільні велосипеди",
+     "say": "ревери мєйскє",
+     "exCs": "Cześć, to są rowery miejskie.",
+     "exUk": "Привіт, це спільні велосипеди."
+    },
+    {
+     "cs": "Pas rowerowy",
+     "uk": "велосмуга",
+     "say": "пас реверови",
+     "exCs": "Cześć, to jest pas rowerowy.",
+     "exUk": "Привіт, це велосмуга."
+    },
+    {
+     "cs": "Samochód elektryczny",
+     "uk": "електромобіль",
+     "say": "самохуд електрични",
+     "exCs": "Cześć, to jest samochód elektryczny.",
+     "exUk": "Привіт, це електромобіль."
+    },
+    {
+     "cs": "Stacja ładowania",
+     "uk": "зарядна станція",
+     "say": "стацья уадованя",
+     "exCs": "Cześć, to jest stacja ładowania.",
+     "exUk": "Привіт, це зарядна станція."
+    },
+    {
+     "cs": "Strefa parkingowa",
+     "uk": "паркувальна зона",
+     "say": "стрефа паркінґова",
+     "exCs": "Cześć, to jest strefa parkingowa.",
+     "exUk": "Привіт, це паркувальна зона."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «спільні велосипеди»?",
+     "right": "To są rowery miejskie.",
+     "wrong": [
+      "To jest pas rowerowy.",
+      "To jest samochód elektryczny."
+     ],
+     "why": "Rowery miejskie — спільні велосипеди."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «станція» без діакритики.",
+     "sentence": "Cześć, to jest ___ ładowania.",
+     "answers": [
+      "stacja"
+     ],
+     "hint": "Починається на s, шість літер.",
+     "why": "Stacja ładowania — зарядна станція."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Паркувальна зона.",
+     "sentence": "Cześć, to jest [strefa parkingowa|pas rowerowy].",
+     "why": "Strefa parkingowa — паркувальна зона."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Паркувальна зона.",
+     "right": "Cześć, to jest strefa parkingowa.",
+     "wrong": [
+      "Cześć, strefa parkingowa jest to jest.",
+      "Jest cześć to jest strefa parkingowa."
+     ],
+     "why": "Strefa parkingowa — паркувальна зона."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це велосмуга». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest pas rowerowy.",
+     "why": "Pas rowerowy — велосмуга."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "спільні велосипеди",
+       "Rowery miejskie"
+      ],
+      [
+       "велосмуга",
+       "Pas rowerowy"
+      ],
+      [
+       "електромобіль",
+       "Samochód elektryczny"
+      ],
+      [
+       "зарядна станція",
+       "Stacja ładowania"
+      ],
+      [
+       "паркувальна зона",
+       "Strefa parkingowa"
+      ]
+     ],
+     "why": "Це про транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pas rowerowy. Samochód elektryczny. Kawa jest tutaj.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Samochód elektryczny — електромобіль."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В місті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, jak jeździsz?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest samochód elektryczny."
+      ]
+     ],
+     "right": "Ти кажеш: «це електромобіль».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Samochód elektryczny — електромобіль."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про місто",
+   "goal": "Поговорити з другом про місто.",
+   "repeat": [
+    "Metro w centrum",
+    "Objazd z powodu remontu",
+    "Remont drogi",
+    "Budowa nowego mostu",
+    "Przepełniony tramwaj",
+    "Rowery miejskie",
+    "Pas rowerowy",
+    "Samochód elektryczny"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Cześć, jak jedziesz?",
+      "Ty: Objazd z powodu remontu. Remont drogi.",
+      "Kolega: Budowa nowego mostu? Przepełniony tramwaj?",
+      "Ty: Rowery miejskie. Pas rowerowy.",
+      "Kolega: Samochód elektryczny. Strefa parkingowa."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, co ci poradził?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest remont drogi."
+      ]
+     ],
+     "right": "Ти кажеш: «це ремонт дороги».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Remont drogi — ремонт дороги."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це будівництво нового мосту». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest budowa nowego mostu.",
+     "why": "Budowa nowego mostu — будівництво нового мосту."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Чекаєш на зупинці",
+       "Objazd z powodu remontu"
+      ],
+      [
+       "Дорогу ремонтують",
+       "Rowery miejskie"
+      ],
+      [
+       "Пересідаєш на електрокар",
+       "Pas rowerowy"
+      ],
+      [
+       "Місто змінюється",
+       "Samochód elektryczny"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Електромобіль.",
+     "right": "Cześć, to jest samochód elektryczny.",
+     "wrong": [
+      "Cześć, samochód elektryczny jest to jest.",
+      "Jest cześć to jest samochód elektryczny."
+     ],
+     "why": "Samochód elektryczny — електромобіль."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Remont drogi. Samochód elektryczny. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Samochód elektryczny — електромобіль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «спільні велосипеди»?",
+     "right": "Rowery miejskie",
+     "wrong": [
+      "Objazd z powodu remontu",
+      "Metro w centrum"
+     ],
+     "why": "Rowery miejskie — спільні велосипеди."
+    }
+   ]
+  },
+  {
+   "title": "Дорога й правила",
+   "goal": "Розповісти про правила.",
+   "repeat": [
+    "kawa",
+    "chodnik",
+    "sygnalizator",
+    "zebra"
+   ],
+   "words": [
+    {
+     "cs": "Dokument kierowcy",
+     "uk": "водійські права",
+     "say": "документ кєровци",
+     "exCs": "Cześć, to jest dokument kierowcy.",
+     "exUk": "Привіт, це водійські права."
+    },
+    {
+     "cs": "Wypadek drogowy",
+     "uk": "дорожня пригода",
+     "say": "випадек дроґови",
+     "exCs": "Cześć, to jest wypadek drogowy.",
+     "exUk": "Привіт, це дорожня пригода."
+    },
+    {
+     "cs": "Pierwszeństwo z prawej",
+     "uk": "перевага справа",
+     "say": "пєршенство з правей",
+     "exCs": "Cześć, to jest pierwszeństwo z prawej.",
+     "exUk": "Привіт, це перевага справа."
+    },
+    {
+     "cs": "Zebra dla pieszych",
+     "uk": "пішохідний перехід",
+     "say": "зебра дла пєших",
+     "exCs": "Cześć, to jest zebra dla pieszych.",
+     "exUk": "Привіт, це пішохідний перехід."
+    },
+    {
+     "cs": "Chodnik i sygnalizator",
+     "uk": "тротуар і світлофор",
+     "say": "ходнік і сиґналізатор",
+     "exCs": "Cześć, to jest chodnik i sygnalizator.",
+     "exUk": "Привіт, це тротуар і світлофор."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «водійські права»?",
+     "right": "To jest dokument kierowcy.",
+     "wrong": [
+      "To jest wypadek drogowy.",
+      "To jest pierwszeństwo z prawej."
+     ],
+     "why": "Dokument kierowcy — водійські права."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тротуар і світлофор.",
+     "sentence": "Cześć, to jest [chodnik i sygnalizator|wypadek drogowy].",
+     "why": "Chodnik i sygnalizator — тротуар і світлофор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тротуар і світлофор.",
+     "right": "Cześć, to jest chodnik i sygnalizator.",
+     "wrong": [
+      "Cześć, sygnalizator i chodnik jest to jest.",
+      "Jest cześć to jest chodnik i sygnalizator."
+     ],
+     "why": "Chodnik i sygnalizator — тротуар і світлофор."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це дорожня пригода». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest wypadek drogowy.",
+     "why": "Wypadek drogowy — дорожня пригода."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "водійські права",
+       "Dokument kierowcy"
+      ],
+      [
+       "дорожня пригода",
+       "Wypadek drogowy"
+      ],
+      [
+       "перевага справа",
+       "Pierwszeństwo z prawej"
+      ],
+      [
+       "пішохідний перехід",
+       "Zebra dla pieszych"
+      ],
+      [
+       "тротуар і світлофор",
+       "Chodnik i sygnalizator"
+      ]
+     ],
+     "why": "Це про правила."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wypadek drogowy. Pierwszeństwo z prawej. Kawa jest tutaj.",
+     "statement": "Це про правила.",
+     "answer": true,
+     "why": "Pierwszeństwo z prawej — перевага справа."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На дорозі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, uwaga!"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest pierwszeństwo z prawej."
+      ]
+     ],
+     "right": "Ти кажеш: «це перевага справа».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Pierwszeństwo z prawej — перевага справа."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «пішоходи» без діакритики.",
+     "sentence": "Cześć, to jest zebra dla ___.",
+     "answers": [
+      "pieszych"
+     ],
+     "hint": "Починається на p, вісім літер.",
+     "why": "Zebra dla pieszych — пішохідний перехід."
+    }
+   ]
+  },
+  {
+   "title": "Зміни у місті",
+   "goal": "Розповісти про зміни у місті.",
+   "repeat": [
+    "kawa",
+    "Cześć",
+    "hałas"
+   ],
+   "words": [
+    {
+     "cs": "Czystość ulic",
+     "uk": "чистота вулиць",
+     "say": "чистосьчь уліц",
+     "exCs": "Cześć, to jest czystość ulic.",
+     "exUk": "Привіт, це чистота вулиць."
+    },
+    {
+     "cs": "Przebudowa placu",
+     "uk": "перебудова площі",
+     "say": "пшебудова плацу",
+     "exCs": "Cześć, to jest przebudowa placu.",
+     "exUk": "Привіт, це перебудова площі."
+    },
+    {
+     "cs": "Zieleń w mieście",
+     "uk": "зелень у місті",
+     "say": "зєлєнь в мєщьче",
+     "exCs": "Cześć, to jest zieleń w mieście.",
+     "exUk": "Привіт, це зелень у місті."
+    },
+    {
+     "cs": "Hałas z ulicy",
+     "uk": "шум з вулиці",
+     "say": "хауас з уліци",
+     "exCs": "Cześć, to jest hałas z ulicy.",
+     "exUk": "Привіт, це шум з вулиці."
+    },
+    {
+     "cs": "Rozwój miasta",
+     "uk": "розвиток міста",
+     "say": "розвуй мєста",
+     "exCs": "Cześć, to jest rozwój miasta.",
+     "exUk": "Привіт, це розвиток міста."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «чистота вулиць»?",
+     "right": "To jest czystość ulic.",
+     "wrong": [
+      "To jest przebudowa placu.",
+      "To jest zieleń w mieście."
+     ],
+     "why": "Czystość ulic — чистота вулиць."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розвиток міста.",
+     "right": "Cześć, to jest rozwój miasta.",
+     "wrong": [
+      "Cześć, miasta rozwój jest to jest.",
+      "Jest cześć to jest rozwój miasta."
+     ],
+     "why": "Rozwój miasta — розвиток міста."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це перебудова площі». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest przebudowa placu.",
+     "why": "Przebudowa placu — перебудова площі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чистота вулиць",
+       "Czystość ulic"
+      ],
+      [
+       "перебудова площі",
+       "Przebudowa placu"
+      ],
+      [
+       "зелень у місті",
+       "Zieleń w mieście"
+      ],
+      [
+       "шум з вулиці",
+       "Hałas z ulicy"
+      ],
+      [
+       "розвиток міста",
+       "Rozwój miasta"
+      ]
+     ],
+     "why": "Це про місто."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przebudowa placu. Zieleń w mieście. Kawa jest tutaj.",
+     "statement": "Це про місто.",
+     "answer": true,
+     "why": "Zieleń w mieście — зелень у місті."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У місті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, co się tu zmienia?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest zieleń w mieście."
+      ]
+     ],
+     "right": "Ти кажеш: «це зелень у місті».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Zieleń w mieście — зелень у місті."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вулиці» без діакритики.",
+     "sentence": "Cześć, to jest hałas z ___.",
+     "answers": [
+      "ulicy"
+     ],
+     "hint": "Починається на u, п’ять літер.",
+     "why": "Hałas z ulicy — шум з вулиці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Розвиток міста.",
+     "sentence": "Cześć, to jest [rozwój miasta|przebudowa placu].",
+     "why": "Rozwój miasta — розвиток міста."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист про місто",
+   "goal": "Прочитати листування про місто.",
+   "repeat": [
+    "Metro w centrum",
+    "Tramwaj numer pięć",
+    "Opóźnienie kursu",
+    "Objazd z powodu remontu",
+    "Rowery miejskie",
+    "Zebra dla pieszych",
+    "Czystość ulic",
+    "Hałas z ulicy"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Лист про місто",
+     "fields": [
+      [
+       "Ja",
+       "Metro w centrum. Tramwaj numer pięć. Opóźnienie kursu."
+      ],
+      [
+       "Kolega",
+       "Objazd z powodu remontu? Rowery miejskie?"
+      ],
+      [
+       "Ja",
+       "Zebra dla pieszych. Czystość ulic."
+      ],
+      [
+       "Kolega",
+       "Hałas z ulicy."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "листування про місто",
+     "wrong": [
+      "розклад поїздів до великого міста на ранок",
+      "довгий список покупок на весь тиждень у магазині"
+     ],
+     "why": "Metro w centrum: це листування про місто."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Kolega (повідомлення)",
+     "body": "Cześć! Metro w centrum. Tramwaj numer pięć. Opóźnienie kursu.",
+     "question": "Що пише друг?",
+     "right": "що пише про трамвай",
+     "wrong": [
+      "що купив нову машину у сусіда з нашого будинку",
+      "що їде на море з усією родиною вже завтра вранці"
+     ],
+     "why": "Metro w centrum — метро в центрі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Bilet dla seniorów»?",
+     "right": "проїзд для літніх",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Bilet dla seniorów — проїзд для літніх."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "метро в центрі",
+       "Metro w centrum"
+      ],
+      [
+       "трамвай номер п’ять",
+       "Tramwaj numer pięć"
+      ],
+      [
+       "об’їзд через ремонт",
+       "Objazd z powodu remontu"
+      ],
+      [
+       "спільні велосипеди",
+       "Rowery miejskie"
+      ]
+     ],
+     "why": "Це слова про місто."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чистота вулиць.",
+     "right": "Cześć, to jest czystość ulic.",
+     "wrong": [
+      "Cześć, ulic czystość jest to jest.",
+      "Jest cześć to jest czystość ulic."
+     ],
+     "why": "Czystość ulic — чистота вулиць."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ja (повідомлення)",
+     "body": "Cześć! Objazd z powodu remontu, rowery miejskie. Zebra dla pieszych, czystość ulic, hałas z ulicy.",
+     "question": "Що пишеш ти?",
+     "right": "що пишеш про ремонт і зміни",
+     "wrong": [
+      "що вже загубив усі ключі від дому в місті",
+      "що не прийдеш на жодну зустріч цього тижня"
+     ],
+     "why": "Objazd z powodu remontu — об’їзд через ремонт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Metro w centrum. Tramwaj numer pięć. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Metro w centrum — метро в центрі."
+    }
+   ]
+  },
+  {
+   "title": "Гра: місто",
+   "goal": "Закріпити все у грі.",
+   "repeat": [
+    "Przebudowa placu",
+    "Zieleń w mieście",
+    "Hałas z ulicy",
+    "Rozwój miasta",
+    "Wypadek drogowy",
+    "Zebra dla pieszych",
+    "Czystość ulic",
+    "Chodnik i sygnalizator"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "перебудова площі",
+       "Przebudowa placu"
+      ],
+      [
+       "зелень у місті",
+       "Zieleń w mieście"
+      ],
+      [
+       "шум з вулиці",
+       "Hałas z ulicy"
+      ],
+      [
+       "розвиток міста",
+       "Rozwój miasta"
+      ],
+      [
+       "дорожня пригода",
+       "Wypadek drogowy"
+      ]
+     ],
+     "why": "Це слова про вулицю."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, przebudowa placu. Zieleń w mieście.",
+      "Kolega: Hałas z ulicy. Rozwój miasta.",
+      "Ty: Wypadek drogowy.",
+      "Kolega: Zebra dla pieszych. Chodnik i sygnalizator. Czystość ulic."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зелень у місті»?",
+     "right": "Zieleń w mieście",
+     "wrong": [
+      "Przebudowa placu",
+      "Wypadek drogowy"
+     ],
+     "why": "Zieleń w mieście — зелень у місті."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, przebudowa placu. Hałas z ulicy.",
+     "statement": "Це про вулицю.",
+     "answer": true,
+     "why": "Przebudowa placu — перебудова площі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пішохідний перехід.",
+     "right": "Cześć, to jest zebra dla pieszych.",
+     "wrong": [
+      "Cześć, pieszych dla zebra jest to jest.",
+      "Jest cześć to jest zebra dla pieszych."
+     ],
+     "why": "Zebra dla pieszych — пішохідний перехід."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "To jest {miejskie} rowery.",
+      "To jest {ładowania} stacja.",
+      "To jest {parkingowa} strefa."
+     ],
+     "extra": [
+      "Tak"
+     ],
+     "why": "Це фрази про місто."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це місячний проїзний». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, to jest karnet miesięczny.",
+     "why": "Czystość ulic — чистота вулиць."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «місто» без діакритики.",
+     "sentence": "Cześć, to jest rozwój ___.",
+     "answers": [
+      "miasta"
+     ],
+     "hint": "Починається на m, шість літер.",
+     "why": "Przebudowa placu — перебудова площі."
+    }
+   ]
+  }
+ ]
+}

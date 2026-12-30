@@ -1,0 +1,1291 @@
+{
+  "id": "cs-a0-u007",
+  "lessons": [
+    {
+      "title": "Відчинено й зачинено",
+      "goal": "Прочитати на дверях, чи відчинений магазин.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Pojďte dál",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "otevřeno",
+          "uk": "відчинено",
+          "say": "отевржено",
+          "exCs": "Dnes je otevřeno.",
+          "exUk": "Сьогодні відчинено."
+        },
+        {
+          "cs": "zavřeno",
+          "uk": "зачинено",
+          "say": "завржено",
+          "exCs": "Dnes je zavřeno.",
+          "exUk": "Сьогодні зачинено."
+        },
+        {
+          "cs": "Je otevřeno",
+          "uk": "відчинено",
+          "say": "є отевржено",
+          "exCs": "Je otevřeno, pojďte dál.",
+          "exUk": "Відчинено, заходьте."
+        },
+        {
+          "cs": "Je zavřeno",
+          "uk": "зачинено",
+          "say": "є завржено",
+          "exCs": "Promiňte, je zavřeno.",
+          "exUk": "Вибачте, зачинено."
+        },
+        {
+          "cs": "Dnes zavřeno",
+          "uk": "сьогодні зачинено",
+          "say": "днес завржено",
+          "exCs": "Dnes zavřeno, děkuju.",
+          "exUk": "Сьогодні зачинено, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "На дверях пекарні написано «Otevřeno». Що це?",
+          "right": "відчинено",
+          "wrong": [
+            "зачинено",
+            "вихід"
+          ],
+          "why": "Otevřeno — відчинено, можна заходити."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відчинено",
+              "otevřeno"
+            ],
+            [
+              "зачинено",
+              "zavřeno"
+            ],
+            [
+              "сьогодні зачинено",
+              "Dnes zavřeno"
+            ],
+            [
+              "відчинено, заходьте",
+              "Je otevřeno"
+            ]
+          ],
+          "why": "Otevřeno — відчинено, zavřeno — зачинено."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Na dveřích: Zavřeno. Dobrý den, děkuju.",
+          "statement": "Магазин зараз відчинений.",
+          "answer": false,
+          "why": "Zavřeno — зачинено, тому заходити не можна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти підійшов до дверей, а там «Zavřeno». Продавець каже «Dnes zavřeno». Що ти зрозумів?",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Dnes zavřeno."
+            ]
+          ],
+          "right": "Сьогодні зачинено.",
+          "wrong": [
+            "Сьогодні відчинено.",
+            "Зараз вихід."
+          ],
+          "why": "Dnes zavřeno — сьогодні зачинено."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «зачинено» без діакритики.",
+          "sentence": "Dobrý den. Je ___.",
+          "answers": [
+            "zavreno"
+          ],
+          "hint": "Вісім літер, починається на z.",
+          "why": "Zavřeno — зачинено. Без діакритики пишемо zavreno."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Двері відчинені.",
+          "sentence": "Dnes je [otevřeno|zavřeno], pojďte dál.",
+          "why": "Otevřeno — відчинено, і тоді заходимо."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш сказати, що магазин зачинений.",
+          "right": "Promiňte, je zavřeno.",
+          "wrong": [
+            "Promiňte, je otevřeno vchod.",
+            "Zavřeno, dobrý den děkuju."
+          ],
+          "why": "Je zavřeno — зачинено."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Сьогодні відчинено». Почни зі слова «Dnes».",
+          "sentence": "Dnes je otevřeno.",
+          "why": "Dnes je otevřeno — сьогодні відчинено."
+        }
+      ]
+    },
+    {
+      "title": "Вхід, вихід, обережно",
+      "goal": "Знайти вхід і вихід та помітити «обережно».",
+      "repeat": [
+        "Je otevřeno",
+        "otevřeno",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "vchod",
+          "uk": "вхід",
+          "say": "вхот",
+          "exCs": "Hlavní vchod je tady.",
+          "exUk": "Головний вхід тут."
+        },
+        {
+          "cs": "východ",
+          "uk": "вихід",
+          "say": "вихот",
+          "exCs": "Východ je vlevo.",
+          "exUk": "Вихід ліворуч."
+        },
+        {
+          "cs": "Pozor",
+          "uk": "обережно",
+          "say": "позор",
+          "exCs": "Pozor, schod!",
+          "exUk": "Обережно, сходинка!"
+        },
+        {
+          "cs": "schod",
+          "uk": "сходинка",
+          "say": "схот",
+          "exCs": "Pozor, schod!",
+          "exUk": "Обережно, сходинка!"
+        },
+        {
+          "cs": "Pozor, schod",
+          "uk": "обережно сходинка",
+          "say": "позор, схот",
+          "exCs": "Pozor, schod, dobrý den.",
+          "exUk": "Обережно, сходинка, добрий день."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вхід",
+              "vchod"
+            ],
+            [
+              "вихід",
+              "východ"
+            ],
+            [
+              "обережно",
+              "Pozor"
+            ],
+            [
+              "сходинка",
+              "schod"
+            ]
+          ],
+          "why": "Це слова з вивісок."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Ти шукаєш вихід. Що шукаєш на табличці?",
+          "right": "východ",
+          "wrong": [
+            "vchod",
+            "schod"
+          ],
+          "why": "Východ — вихід, vchod — вхід."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Na dveřích: Vchod. Dnes je otevřeno.",
+          "statement": "Тут можна зайти.",
+          "answer": true,
+          "why": "Vchod — вхід, otevřeno — відчинено."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "На підлозі сходинка. Ти хочеш попередити друга.",
+          "right": "Pozor, schod!",
+          "wrong": [
+            "Pozor, vchod!",
+            "Schod, východ!"
+          ],
+          "why": "Pozor, schod — обережно, сходинка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «вхід» без діакритики.",
+          "sentence": "Hlavní ___ je tady.",
+          "answers": [
+            "vchod"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Vchod — вхід."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти виходиш.",
+          "sentence": "Kde je [východ|vchod]? Chci ven.",
+          "why": "Chci ven — хочу вийти, тож шукаємо východ."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець показує на двері.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Vchod je tady."
+            ]
+          ],
+          "right": "Вхід тут.",
+          "wrong": [
+            "Вихід тут.",
+            "Сходинка тут."
+          ],
+          "why": "Vchod je tady — вхід тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Обережно, сходинка!». Почни зі слова «Pozor».",
+          "sentence": "Pozor, schod, prosím.",
+          "why": "Pozor, schod — обережно, сходинка."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: двері й таблички",
+      "goal": "Повторити слова з дверей і табличок.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "otevřeno",
+        "zavřeno",
+        "vchod",
+        "východ",
+        "Pozor",
+        "Dnes zavřeno",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відчинено",
+              "otevřeno"
+            ],
+            [
+              "зачинено",
+              "zavřeno"
+            ],
+            [
+              "вхід",
+              "vchod"
+            ],
+            [
+              "вихід",
+              "východ"
+            ],
+            [
+              "обережно",
+              "Pozor"
+            ]
+          ],
+          "why": "Це слова з табличок, які ти вже знаєш."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «зачинено»?",
+          "right": "zavřeno",
+          "wrong": [
+            "otevřeno",
+            "vchod"
+          ],
+          "why": "Zavřeno — зачинено."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Promiňte, je otevřeno?",
+            "Prodavač: Dnes zavřeno.",
+            "Ty: Děkuju. Na shledanou."
+          ],
+          "why": "Спершу питання, потім відповідь, потім подяка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pozor, schod. Východ je tady.",
+          "statement": "Тут написано, де вихід.",
+          "answer": true,
+          "why": "Východ — вихід."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Dnes je [otevřeno|vchod], pojďte dál.",
+          "why": "Otevřeno — відчинено, тож можна заходити."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «вихід» без діакритики.",
+          "sentence": "___ je vlevo.",
+          "answers": [
+            "vychod"
+          ],
+          "hint": "Шість літер, починається на v.",
+          "why": "Východ — вихід. Без діакритики vychod."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Двері зачинені. Ти кажеш продавцю.",
+          "right": "Promiňte, dnes zavřeno?",
+          "wrong": [
+            "Promiňte, východ otevřeno?",
+            "Dnes zavřeno pozor?"
+          ],
+          "why": "Dnes zavřeno — сьогодні зачинено."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, сьогодні зачинено». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, dnes zavřeno.",
+          "why": "Promiňte — вибачте, dnes zavřeno — сьогодні зачинено."
+        }
+      ]
+    },
+    {
+      "title": "Штовхати чи тягти?",
+      "goal": "Відчинити двері правильно й подзвонити в дзвінок.",
+      "repeat": [
+        "zavřeno",
+        "Pozor",
+        "Pozor, schod",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "Tlačit",
+          "uk": "штовхати",
+          "say": "тлачит",
+          "exCs": "Dveře: tlačit.",
+          "exUk": "Двері: штовхати."
+        },
+        {
+          "cs": "Táhnout",
+          "uk": "тягти",
+          "say": "тагнот",
+          "exCs": "Dveře: táhnout.",
+          "exUk": "Двері: тягти."
+        },
+        {
+          "cs": "Zvonek",
+          "uk": "дзвінок",
+          "say": "звонек",
+          "exCs": "Zvonek je vpravo.",
+          "exUk": "Дзвінок праворуч."
+        },
+        {
+          "cs": "zvonit",
+          "uk": "дзвонити",
+          "say": "звонит",
+          "exCs": "Můžu zvonit?",
+          "exUk": "Можна дзвонити?"
+        },
+        {
+          "cs": "Prosím, zvoňte",
+          "uk": "будь ласка подзвоніть",
+          "say": "просим, звоньте",
+          "exCs": "Zavřeno. Prosím, zvoňte.",
+          "exUk": "Зачинено. Будь ласка, подзвоніть."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "На дверях «Tlačit». Що робиш?",
+          "right": "штовхаєш",
+          "wrong": [
+            "тягнеш",
+            "дзвониш"
+          ],
+          "why": "Tlačit — штовхати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "штовхати",
+              "Tlačit"
+            ],
+            [
+              "тягти",
+              "Táhnout"
+            ],
+            [
+              "дзвінок",
+              "Zvonek"
+            ],
+            [
+              "подзвоніть",
+              "Prosím, zvoňte"
+            ]
+          ],
+          "why": "Це слова з дверей."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Двері зачинені, але є дзвінок.",
+          "dialogue": [
+            [
+              "Tabulka",
+              "Zavřeno. Prosím, zvoňte."
+            ]
+          ],
+          "right": "Треба подзвонити.",
+          "wrong": [
+            "Треба штовхати.",
+            "Треба чекати."
+          ],
+          "why": "Prosím, zvoňte — будь ласка, подзвоніть."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dveře: Táhnout. Zvonek: vpravo. Pozor, schod.",
+          "statement": "Двері треба тягти.",
+          "answer": true,
+          "why": "Táhnout — тягти."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «дзвінок» без діакритики.",
+          "sentence": "Zavřeno. ___ je vpravo.",
+          "answers": [
+            "zvonek"
+          ],
+          "hint": "Шість літер, починається на z.",
+          "why": "Zvonek — дзвінок."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Двері важкі, їх треба від себе.",
+          "sentence": "Dveře: [tlačit|táhnout].",
+          "why": "Tlačit — штовхати, від себе."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Двері зачинені, а поруч дзвінок.",
+          "right": "Prosím, zvoňte.",
+          "wrong": [
+            "Prosím, tlačit zvoňte.",
+            "Zvonek, prosím, zavřeno."
+          ],
+          "why": "Prosím, zvoňte — будь ласка, подзвоніть."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Двері штовхати, будь ласка». Почни зі слова «Dveře».",
+          "sentence": "Dveře tlačit, prosím.",
+          "why": "Dveře tlačit — двері штовхати."
+        }
+      ]
+    },
+    {
+      "title": "Заборони й собака",
+      "goal": "Зрозуміти таблички «заборонено» й «обережно, пес».",
+      "repeat": [
+        "Pozor",
+        "Promiňte",
+        "Pozor, schod",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Zákaz vstupu",
+          "uk": "вхід заборонено",
+          "say": "заказ вступу",
+          "exCs": "Zákaz vstupu, pozor.",
+          "exUk": "Вхід заборонено, обережно."
+        },
+        {
+          "cs": "Zákaz kouření",
+          "uk": "куріння заборонено",
+          "say": "заказ коурженї",
+          "exCs": "Zákaz kouření.",
+          "exUk": "Куріння заборонено."
+        },
+        {
+          "cs": "pes",
+          "uk": "пес",
+          "say": "пес",
+          "exCs": "Pes je tady.",
+          "exUk": "Пес тут."
+        },
+        {
+          "cs": "Pozor, pes",
+          "uk": "обережно пес",
+          "say": "позор, пес",
+          "exCs": "Pozor, pes!",
+          "exUk": "Обережно, пес!"
+        },
+        {
+          "cs": "zákaz",
+          "uk": "заборона",
+          "say": "заказ",
+          "exCs": "Zákaz, děkuju.",
+          "exUk": "Заборона, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "На воротах «Pozor, pes». Що це означає?",
+          "right": "обережно, пес",
+          "wrong": [
+            "вхід вільний",
+            "відчинено"
+          ],
+          "why": "Pozor, pes — обережно, пес."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вхід заборонено",
+              "Zákaz vstupu"
+            ],
+            [
+              "куріння заборонено",
+              "Zákaz kouření"
+            ],
+            [
+              "пес",
+              "pes"
+            ],
+            [
+              "обережно пес",
+              "Pozor, pes"
+            ]
+          ],
+          "why": "Це заборони й попередження."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Na dveřích: Zákaz vstupu. Pozor, pes.",
+          "statement": "Тут можна заходити.",
+          "answer": false,
+          "why": "Zákaz vstupu — вхід заборонено."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Біля воріт собака. Ти попереджаєш друга.",
+          "right": "Pozor, pes!",
+          "wrong": [
+            "Pozor, schod pes!",
+            "Zákaz, pes děkuju!"
+          ],
+          "why": "Pozor, pes — обережно, пес."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «пес» без діакритики.",
+          "sentence": "Pozor, ___!",
+          "answers": [
+            "pes"
+          ],
+          "hint": "Три літери, починається на p.",
+          "why": "Pes — пес."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Курити не можна.",
+          "sentence": "[Zákaz kouření|Zvonek], prosím.",
+          "why": "Zákaz kouření — куріння заборонено."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід показує на табличку «Zákaz vstupu».",
+          "dialogue": [
+            [
+              "Soused",
+              "Zákaz vstupu."
+            ]
+          ],
+          "right": "Вхід заборонено.",
+          "wrong": [
+            "Вхід відчинено.",
+            "Вихід тут."
+          ],
+          "why": "Zákaz vstupu — вхід заборонено."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Обережно, пес!». Почни зі слова «Pozor».",
+          "sentence": "Pozor, pes, promiňte.",
+          "why": "Pozor, pes — обережно, пес."
+        }
+      ]
+    },
+    {
+      "title": "Біля дверей: розмова",
+      "goal": "Поговорити з людиною біля дверей і зрозуміти таблички.",
+      "repeat": [
+        "Dobrý den",
+        "Promiňte",
+        "Dnes zavřeno",
+        "Děkuju",
+        "Prosím, zvoňte",
+        "vchod",
+        "Tlačit",
+        "Pozor",
+        "Na shledanou",
+        "otevřeno"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Promiňte, je otevřeno?",
+            "Soused: Dnes zavřeno.",
+            "Ty: Děkuju. Kde je vchod?",
+            "Soused: Vchod je tady. Prosím, zvoňte."
+          ],
+          "why": "Спершу питання про двері, потім відповідь і вхід."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти бачиш «Zavřeno. Prosím, zvoňte». Що робиш?",
+          "dialogue": [
+            [
+              "Tabulka",
+              "Zavřeno. Prosím, zvoňte."
+            ]
+          ],
+          "right": "Дзвоню в дзвінок.",
+          "wrong": [
+            "Штовхаю двері.",
+            "Іду геть."
+          ],
+          "why": "Prosím, zvoňte — будь ласка, подзвоніть."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де вхід?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je vchod?",
+          "why": "Promiňte — вибачте, kde je vchod — де вхід."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Хочеш знати, чи відчинено",
+              "Je otevřeno?"
+            ],
+            [
+              "Двері зачинені",
+              "Dnes zavřeno."
+            ],
+            [
+              "Треба подзвонити",
+              "Prosím, zvoňte."
+            ],
+            [
+              "Дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш подякувати й піти.",
+          "right": "Děkuju. Na shledanou.",
+          "wrong": [
+            "Pozor. Na shledanou.",
+            "Tlačit. Děkuju."
+          ],
+          "why": "Дякуємо й прощаємося."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Na dveřích: Tlačit. Vchod je vpravo.",
+          "statement": "Двері треба штовхати.",
+          "answer": true,
+          "why": "Tlačit — штовхати."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Хто питає «Je otevřeno?»",
+          "right": "Ти",
+          "wrong": [
+            "Двері",
+            "Табличка"
+          ],
+          "why": "Ти питаєш, чи відчинено."
+        }
+      ]
+    },
+    {
+      "title": "Знижки й акції",
+      "goal": "Прочитати в магазині «знижка», «акція» й «розпродаж».",
+      "repeat": [
+        "Je to levné",
+        "Dvacet korun",
+        "zavřeno",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "sleva",
+          "uk": "знижка",
+          "say": "слева",
+          "exCs": "Sleva je dvacet korun.",
+          "exUk": "Знижка двадцять крон."
+        },
+        {
+          "cs": "akce",
+          "uk": "акція",
+          "say": "акце",
+          "exCs": "Dnes je akce.",
+          "exUk": "Сьогодні акція."
+        },
+        {
+          "cs": "výprodej",
+          "uk": "розпродаж",
+          "say": "випродей",
+          "exCs": "Výprodej, všechno levně.",
+          "exUk": "Розпродаж, усе дешево."
+        },
+        {
+          "cs": "nové",
+          "uk": "нове",
+          "say": "нове",
+          "exCs": "Nové: čaj.",
+          "exUk": "Нове: чай."
+        },
+        {
+          "cs": "Dnes je akce",
+          "uk": "сьогодні акція",
+          "say": "днес є акце",
+          "exCs": "Dnes je akce na kávu.",
+          "exUk": "Сьогодні акція на каву."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "знижка",
+              "sleva"
+            ],
+            [
+              "акція",
+              "akce"
+            ],
+            [
+              "розпродаж",
+              "výprodej"
+            ],
+            [
+              "нове",
+              "nové"
+            ]
+          ],
+          "why": "Це слова з вітрин."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У вітрині «Výprodej». Що це означає?",
+          "right": "розпродаж",
+          "wrong": [
+            "відчинено",
+            "вихід"
+          ],
+          "why": "Výprodej — розпродаж."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "На вітрині все дешево.",
+          "sentence": "[Výprodej|Zavřeno]: všechno levně.",
+          "why": "Výprodej — розпродаж, усе дешево."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Сьогодні акція». Почни зі слова «Dnes».",
+          "sentence": "Dnes je akce, děkuju.",
+          "why": "Dnes je akce — сьогодні акція."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «акція» без діакритики.",
+          "sentence": "Dnes je ___.",
+          "answers": [
+            "akce"
+          ],
+          "hint": "Чотири літери, починається на a.",
+          "why": "Akce — акція."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dnes je akce. Káva: dvacet korun. Je to levné.",
+          "statement": "Сьогодні акція.",
+          "answer": true,
+          "why": "Dnes je akce — сьогодні акція."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти бачиш «Nové: čaj». Продавець пояснює.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Nové je čaj. Dnes je akce."
+            ]
+          ],
+          "right": "Є новий чай, і сьогодні акція.",
+          "wrong": [
+            "Чаю немає.",
+            "Чай коштує десять."
+          ],
+          "why": "Nové — нове, akce — акція."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи є знижка.",
+          "right": "Máte slevu?",
+          "wrong": [
+            "Máte sleva akce?",
+            "Slevu kolik děkuju?"
+          ],
+          "why": "Máte slevu — у вас є знижка."
+        }
+      ]
+    },
+    {
+      "title": "Каса, туалет, ліфт",
+      "goal": "Знайти касу, туалет, інформацію й ліфт у магазині.",
+      "repeat": [
+        "vchod",
+        "Pozor",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "pokladna",
+          "uk": "каса",
+          "say": "покладна",
+          "exCs": "Pokladna je tady.",
+          "exUk": "Каса тут."
+        },
+        {
+          "cs": "toalety",
+          "uk": "туалет",
+          "say": "тоалеті",
+          "exCs": "Toalety jsou tady.",
+          "exUk": "Туалет тут."
+        },
+        {
+          "cs": "informace",
+          "uk": "інформація",
+          "say": "информаце",
+          "exCs": "Informace jsou vlevo.",
+          "exUk": "Інформація ліворуч."
+        },
+        {
+          "cs": "výtah",
+          "uk": "ліфт",
+          "say": "витах",
+          "exCs": "Výtah je tady.",
+          "exUk": "Ліфт тут."
+        },
+        {
+          "cs": "Výtah nejede",
+          "uk": "ліфт не працює",
+          "say": "витах нейеде",
+          "exCs": "Promiňte, výtah nejede.",
+          "exUk": "Вибачте, ліфт не працює."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш заплатити. Що шукаєш?",
+          "right": "pokladna",
+          "wrong": [
+            "výtah",
+            "toalety"
+          ],
+          "why": "Pokladna — каса."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "каса",
+              "pokladna"
+            ],
+            [
+              "туалет",
+              "toalety"
+            ],
+            [
+              "інформація",
+              "informace"
+            ],
+            [
+              "ліфт",
+              "výtah"
+            ]
+          ],
+          "why": "Це таблички в магазині."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ліфт не їде. Ти кажеш охоронцю.",
+          "right": "Promiňte, výtah nejede.",
+          "wrong": [
+            "Promiňte, výtah je pokladna.",
+            "Výtah nejede, pozor vchod."
+          ],
+          "why": "Výtah nejede — ліфт не працює."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pokladna je tady. Informace jsou vlevo.",
+          "statement": "Тут написано, де каса.",
+          "answer": true,
+          "why": "Pokladna je tady — каса тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Каса тут». Почни зі слова «Pokladna».",
+          "sentence": "Pokladna je tady.",
+          "why": "Pokladna je tady — каса тут."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі потрібен ліфт.",
+          "sentence": "Kde je [výtah|pokladna]?",
+          "why": "Výtah — ліфт."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ліфт зупинився. Охоронець каже «Výtah nejede». Що це означає?",
+          "dialogue": [
+            [
+              "Hlídač",
+              "Výtah nejede."
+            ]
+          ],
+          "right": "Ліфт не працює.",
+          "wrong": [
+            "Ліфт відчинено.",
+            "Ліфт безкоштовний."
+          ],
+          "why": "Výtah nejede — ліфт не працює."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «каса» без діакритики.",
+          "sentence": "___ je tady.",
+          "answers": [
+            "pokladna"
+          ],
+          "hint": "Вісім літер, починається на p.",
+          "why": "Pokladna — каса."
+        }
+      ]
+    },
+    {
+      "title": "З життя: таблички, SMS, чат",
+      "goal": "Прочитати таблички, повідомлення від магазину й чат.",
+      "repeat": [
+        "otevřeno",
+        "zavřeno",
+        "Dnes zavřeno",
+        "Zákaz vstupu",
+        "Pozor, pes",
+        "sleva",
+        "pokladna",
+        "vchod"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай табличку на дверях.",
+          "title": "Dveře",
+          "fields": [
+            [
+              "Dnes",
+              "zavřeno"
+            ],
+            [
+              "Vchod",
+              "vlevo"
+            ],
+            [
+              "Pozor",
+              "pes"
+            ]
+          ],
+          "question": "Що робити сьогодні?",
+          "right": "не заходити, зачинено",
+          "wrong": [
+            "заходити через вихід",
+            "штовхати двері"
+          ],
+          "why": "Dnes zavřeno — сьогодні зачинено."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від магазину.",
+          "sender": "Obchod (SMS)",
+          "body": "Dobrý den. Dnes je akce. Sleva dvacet korun. Pokladna je vlevo.",
+          "question": "Що пише магазин?",
+          "right": "сьогодні акція й знижка",
+          "wrong": [
+            "магазин зачинено",
+            "сьогодні вихідний"
+          ],
+          "why": "Akce — акція, sleva — знижка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На вітрині «Výprodej». Що очікуєш?",
+          "right": "дешеві товари",
+          "wrong": [
+            "зачинено",
+            "вхід заборонено"
+          ],
+          "why": "Výprodej — розпродаж, тобто дешево."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай таблички.",
+          "pairs": [
+            [
+              "Zákaz vstupu",
+              "вхід заборонено"
+            ],
+            [
+              "Pozor, pes",
+              "обережно, пес"
+            ],
+            [
+              "sleva",
+              "знижка"
+            ],
+            [
+              "pokladna",
+              "каса"
+            ]
+          ],
+          "why": "Це таблички, які ти вже знаєш."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Двері зачинені. Ти пишеш другові.",
+          "right": "Dnes zavřeno.",
+          "wrong": [
+            "Dnes pokladna vchod.",
+            "Zavřeno otevřeno."
+          ],
+          "why": "Dnes zavřeno — сьогодні зачинено."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із сусідом.",
+          "sender": "Soused (chat)",
+          "body": "Ahoj! Obchod je zavřeno. Vchod je vpravo, ale dnes zavřeno. Děkuju!",
+          "question": "Що пише сусід?",
+          "right": "магазин зачинено",
+          "wrong": [
+            "магазин відчинено",
+            "вхід заборонено"
+          ],
+          "why": "Zavřeno — зачинено."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zákaz vstupu. Pozor, pes.",
+          "statement": "Сюди заходити не можна.",
+          "answer": true,
+          "why": "Zákaz vstupu — вхід заборонено."
+        }
+      ]
+    },
+    {
+      "title": "Гра: де це написано?",
+      "goal": "Закріпити всі таблички в грі.",
+      "repeat": [
+        "Dobrý den",
+        "otevřeno",
+        "vchod",
+        "východ",
+        "Pozor",
+        "Tlačit",
+        "Zákaz vstupu",
+        "sleva",
+        "pokladna"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда переплутав таблички. З’єднай.",
+          "pairs": [
+            [
+              "вхід",
+              "vchod"
+            ],
+            [
+              "вихід",
+              "východ"
+            ],
+            [
+              "каса",
+              "pokladna"
+            ],
+            [
+              "знижка",
+              "sleva"
+            ],
+            [
+              "штовхати",
+              "Tlačit"
+            ]
+          ],
+          "why": "Це таблички з усього розділу."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Je otevřeno?",
+            "Prodavač: Ano. Pokladna je vpravo.",
+            "Ty: Děkuju. Je sleva?",
+            "Prodavač: Dnes je akce."
+          ],
+          "why": "Спершу питання про магазин, потім де каса й знижка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «вхід заборонено»?",
+          "right": "Zákaz vstupu",
+          "wrong": [
+            "Zákaz kouření",
+            "Pozor, pes"
+          ],
+          "why": "Zákaz vstupu — вхід заборонено."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vchod vlevo, východ vpravo.",
+          "statement": "Вихід ліворуч.",
+          "answer": false,
+          "why": "Východ vpravo — вихід праворуч."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш знати, чи відчинено.",
+          "right": "Dobrý den, je otevřeno?",
+          "wrong": [
+            "Dobrý den, otevřeno je východ?",
+            "Dobrý den, pozor otevřeno."
+          ],
+          "why": "Je otevřeno — відчинено?"
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Dveře: {tlačit}.",
+            "Dnes je {akce}.",
+            "{Pozor}, schod."
+          ],
+          "extra": [
+            "výprodej"
+          ],
+          "why": "Tlačit — штовхати, akce — акція, pozor — обережно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, де каса?». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, kde je pokladna?",
+          "why": "Dobrý den, kde je pokladna — добрий день, де каса?"
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «знижка» без діакритики.",
+          "sentence": "Máte ___?",
+          "answers": [
+            "slevu"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Sleva — знижка. У фразі Máte slevu пишемо slevu."
+        }
+      ]
+    }
+  ]
+}

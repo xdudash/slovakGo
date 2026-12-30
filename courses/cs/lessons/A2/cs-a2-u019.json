@@ -1,0 +1,1334 @@
+{
+  "id": "cs-a2-u019",
+  "lessons": [
+    {
+      "title": "Запис, чекаю, лікар тут",
+      "goal": "Прийти до лікаря й назвати запис.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Mám objednání",
+          "uk": "маю запис",
+          "say": "мам об’єднані",
+          "exCs": "Dobrý den, mám objednání.",
+          "exUk": "Добрий день, маю запис."
+        },
+        {
+          "cs": "Jsem objednaný",
+          "uk": "я записаний",
+          "say": "єсм об’єднаний",
+          "exCs": "Dobrý den, jsem objednaný.",
+          "exUk": "Добрий день, я записаний."
+        },
+        {
+          "cs": "Čekám na doktora",
+          "uk": "чекаю на лікаря",
+          "say": "чекам на доктора",
+          "exCs": "Promiňte, čekám na doktora.",
+          "exUk": "Вибачте, чекаю на лікаря."
+        },
+        {
+          "cs": "Čekárna je plná",
+          "uk": "зал очікування повний",
+          "say": "чекарна є плна",
+          "exCs": "Promiňte, čekárna je plná.",
+          "exUk": "Вибачте, зал очікування повний."
+        },
+        {
+          "cs": "Doktor je tady",
+          "uk": "лікар тут",
+          "say": "доктор є таді",
+          "exCs": "Děkuju, doktor je tady.",
+          "exUk": "Дякую, лікар тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "На рецепції ти кажеш про запис. Що кажеш?",
+          "right": "Mám objednání.",
+          "wrong": [
+            "Čekárna je plná.",
+            "Doktor je tady."
+          ],
+          "why": "Mám objednání — маю запис."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "маю запис",
+              "Mám objednání"
+            ],
+            [
+              "я записаний",
+              "Jsem objednaný"
+            ],
+            [
+              "чекаю на лікаря",
+              "Čekám na doktora"
+            ],
+            [
+              "зал очікування повний",
+              "Čekárna je plná"
+            ],
+            [
+              "лікар тут",
+              "Doktor je tady"
+            ]
+          ],
+          "why": "Це фрази для поліклініки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Čekárna je plná. Doktor je tady. Káva je tady.",
+          "statement": "Це про поліклініку.",
+          "answer": true,
+          "why": "Čekárna je plná — зал очікування повний."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На рецепції.",
+          "dialogue": [
+            [
+              "Sestra",
+              "Dobrý den. Co si přejete?"
+            ],
+            [
+              "Ty",
+              "Jsem objednaný. Čekám na doktora."
+            ]
+          ],
+          "right": "Ти записаний і чекаєш лікаря.",
+          "wrong": [
+            "Ти не записаний.",
+            "Ти вже в кабінеті."
+          ],
+          "why": "Jsem objednaný — я записаний."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «лікар».",
+          "sentence": "Děkuju, ___ je tady.",
+          "answers": [
+            "doktor"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Doktor — лікар."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти чекаєш.",
+          "sentence": "Promiňte, [čekám na doktora|mám objednání].",
+          "why": "Čekám na doktora — чекаю на лікаря."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що маєш запис.",
+          "right": "Dobrý den, mám objednání.",
+          "wrong": [
+            "Dobrý den, objednání mám je.",
+            "Je dobrý den mám objednání."
+          ],
+          "why": "Mám objednání — маю запис."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, я записаний». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, jsem objednaný dnes.",
+          "why": "Jsem objednaný — я записаний."
+        }
+      ]
+    },
+    {
+      "title": "До зубного, огляд, картка, можна зайти",
+      "goal": "Прийти на прийом і попросити зайти.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Jdu k zubaři",
+          "uk": "іду до зубного",
+          "say": "йду к зубаржі",
+          "exCs": "Dobrý den, jdu k zubaři.",
+          "exUk": "Добрий день, іду до зубного."
+        },
+        {
+          "cs": "Jdu na kontrolu",
+          "uk": "іду на огляд",
+          "say": "йду на контролу",
+          "exCs": "Dobrý den, jdu na kontrolu.",
+          "exUk": "Добрий день, іду на огляд."
+        },
+        {
+          "cs": "Mám kartu pojištěnce",
+          "uk": "маю картку страхувальника",
+          "say": "мам карту поїштєнце",
+          "exCs": "Promiňte, mám kartu pojištěnce.",
+          "exUk": "Вибачте, маю картку страхувальника."
+        },
+        {
+          "cs": "Můžu dál",
+          "uk": "можна зайти",
+          "say": "мужу даль",
+          "exCs": "Promiňte, můžu dál.",
+          "exUk": "Вибачте, можна зайти."
+        },
+        {
+          "cs": "Kdy mám přijít",
+          "uk": "коли мені прийти",
+          "say": "кді мам прижіт",
+          "exCs": "Děkuju, kdy mám přijít.",
+          "exUk": "Дякую, коли мені прийти."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Стоїш біля дверей кабінету. Що кажеш?",
+          "right": "Můžu dál.",
+          "wrong": [
+            "Jdu k zubaři.",
+            "Kdy mám přijít."
+          ],
+          "why": "Můžu dál — можна зайти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jdu k zubaři. Jdu na kontrolu. Káva je tady.",
+          "statement": "Це про візит до лікаря.",
+          "answer": true,
+          "why": "Jdu na kontrolu — іду на огляд."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На рецепції.",
+          "dialogue": [
+            [
+              "Sestra",
+              "Dobrý den. Máte kartu?"
+            ],
+            [
+              "Ty",
+              "Mám kartu pojištěnce. Můžu dál."
+            ]
+          ],
+          "right": "Ти маєш картку й питаєш, чи можна зайти.",
+          "wrong": [
+            "Ти не маєш картки.",
+            "Ти питаєш, коли прийти."
+          ],
+          "why": "Mám kartu pojištěnce — маю картку страхувальника."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «картку».",
+          "sentence": "Promiňte, mám ___ pojištěnce.",
+          "answers": [
+            "kartu"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Kartu — картку."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш, коли прийти.",
+          "sentence": "Děkuju, [kdy mám přijít|jdu k zubaři].",
+          "why": "Kdy mám přijít — коли мені прийти."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти йдеш на огляд.",
+          "right": "Dobrý den, jdu na kontrolu.",
+          "wrong": [
+            "Dobrý den, na kontrolu jdu je.",
+            "Je dobrý den jdu na kontrolu."
+          ],
+          "why": "Jdu na kontrolu — іду на огляд."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, можна зайти». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, můžu dál prosím dnes.",
+          "why": "Můžu dál — можна зайти."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "іду до зубного",
+              "Jdu k zubaři"
+            ],
+            [
+              "іду на огляд",
+              "Jdu na kontrolu"
+            ],
+            [
+              "маю картку страхувальника",
+              "Mám kartu pojištěnce"
+            ],
+            [
+              "можна зайти",
+              "Můžu dál"
+            ],
+            [
+              "коли мені прийти",
+              "Kdy mám přijít"
+            ]
+          ],
+          "why": "Це фрази для поліклініки."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: запис і візит",
+      "goal": "Повторити фрази на рецепції.",
+      "repeat": [
+        "Mám objednání",
+        "Jsem objednaný",
+        "Čekám na doktora",
+        "Doktor je tady",
+        "Jdu k zubaři",
+        "Jdu na kontrolu",
+        "Mám kartu pojištěnce",
+        "Můžu dál"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "маю запис",
+              "Mám objednání"
+            ],
+            [
+              "чекаю на лікаря",
+              "Čekám na doktora"
+            ],
+            [
+              "іду до зубного",
+              "Jdu k zubaři"
+            ],
+            [
+              "маю картку страхувальника",
+              "Mám kartu pojištěnce"
+            ],
+            [
+              "можна зайти",
+              "Můžu dál"
+            ]
+          ],
+          "why": "Це фрази для поліклініки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Sestra: Dobrý den. Co si přejete?",
+            "Ty: Jsem objednaný. Mám kartu pojištěnce.",
+            "Sestra: Čekejte prosím.",
+            "Ty: Děkuju. Čekám na doktora."
+          ],
+          "why": "Спершу запис, потім чекання."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «іду на огляд»?",
+          "right": "Jdu na kontrolu",
+          "wrong": [
+            "Doktor je tady dnes",
+            "Čekárna je plná hned"
+          ],
+          "why": "Jdu na kontrolu — іду на огляд."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, jdu k zubaři. Mám objednání.",
+          "statement": "Іду до зубного.",
+          "answer": true,
+          "why": "Jdu k zubaři — іду до зубного."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Dobrý den, [jsem objednaný|jdu na kontrolu].",
+          "why": "Jsem objednaný — я записаний."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «запис».",
+          "sentence": "Dobrý den, mám ___.",
+          "answers": [
+            "objednani"
+          ],
+          "hint": "Дев’ять літер, починається на o.",
+          "why": "Objednání — запис. Без діакритики objednani."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти чекаєш на лікаря.",
+          "right": "Promiňte, čekám na doktora.",
+          "wrong": [
+            "Promiňte, na doktora čekám je.",
+            "Je promiňte čekám na doktora."
+          ],
+          "why": "Čekám na doktora — чекаю на лікаря."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, лікар тут». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, doktor je tady dnes.",
+          "why": "Doktor je tady — лікар тут."
+        }
+      ]
+    },
+    {
+      "title": "Роздягніться, відкрийте рот, дихайте",
+      "goal": "Зрозуміти прості команди лікаря.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Svlékněte se",
+          "uk": "роздягніться",
+          "say": "свлекнєте се",
+          "exCs": "Lékař říká: Svlékněte se.",
+          "exUk": "Лікар каже: роздягніться."
+        },
+        {
+          "cs": "Otevřete pusu",
+          "uk": "відкрийте рот",
+          "say": "отевржете пусу",
+          "exCs": "Lékař říká: Otevřete pusu.",
+          "exUk": "Лікар каже: відкрийте рот."
+        },
+        {
+          "cs": "Zhluboka dýchejte",
+          "uk": "дихайте глибоко",
+          "say": "згулока діхейте",
+          "exCs": "Lékař říká: Zhluboka dýchejte.",
+          "exUk": "Лікар каже: дихайте глибоко."
+        },
+        {
+          "cs": "Natáhněte ruku",
+          "uk": "витягніть руку",
+          "say": "натагнєте руку",
+          "exCs": "Lékař říká: Natáhněte ruku.",
+          "exUk": "Лікар каже: витягніть руку."
+        },
+        {
+          "cs": "Změřím teplotu",
+          "uk": "виміряю температуру",
+          "say": "зм’єржім теплоту",
+          "exCs": "Lékař říká: Změřím teplotu.",
+          "exUk": "Лікар каже: виміряю температуру."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Лікар просить дихати глибоко. Що він каже?",
+          "right": "Zhluboka dýchejte.",
+          "wrong": [
+            "Otevřete pusu.",
+            "Natáhněte ruku."
+          ],
+          "why": "Zhluboka dýchejte — дихайте глибоко."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кабінеті.",
+          "dialogue": [
+            [
+              "Lékař",
+              "Dobrý den. Otevřete pusu."
+            ],
+            [
+              "Ty",
+              "Dobře. Děkuju."
+            ]
+          ],
+          "right": "Лікар просить відкрити рот.",
+          "wrong": [
+            "Лікар просить роздягнутися.",
+            "Лікар просить витягнути руку."
+          ],
+          "why": "Otevřete pusu — відкрийте рот."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рот».",
+          "sentence": "Lékař říká: Otevřete ___.",
+          "answers": [
+            "pusu"
+          ],
+          "hint": "Чотири літери, починається на p.",
+          "why": "Pusu — рот."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Лікар міряє температуру.",
+          "sentence": "Lékař říká: [změřím teplotu|svlékněte se].",
+          "why": "Změřím teplotu — виміряю температуру."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Лікар просить витягнути руку.",
+          "right": "Lékař říká: Natáhněte ruku.",
+          "wrong": [
+            "Lékař říká: ruku natáhněte je.",
+            "Je lékař říká natáhněte ruku."
+          ],
+          "why": "Natáhněte ruku — витягніть руку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Лікар каже: роздягніться». Почни зі слова «Lékař».",
+          "sentence": "Lékař říká: Svlékněte se prosím.",
+          "why": "Svlékněte se — роздягніться."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "роздягніться",
+              "Svlékněte se"
+            ],
+            [
+              "відкрийте рот",
+              "Otevřete pusu"
+            ],
+            [
+              "дихайте глибоко",
+              "Zhluboka dýchejte"
+            ],
+            [
+              "витягніть руку",
+              "Natáhněte ruku"
+            ],
+            [
+              "виміряю температуру",
+              "Změřím teplotu"
+            ]
+          ],
+          "why": "Це фрази лікаря."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Otevřete pusu. Natáhněte ruku. Káva je tady.",
+          "statement": "Це слова лікаря.",
+          "answer": true,
+          "why": "Natáhněte ruku — витягніть руку."
+        }
+      ]
+    },
+    {
+      "title": "Тиск, рецепт, прийду знову",
+      "goal": "Зрозуміти, що каже лікар про тиск і візит.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Změřím vám tlak",
+          "uk": "виміряю вам тиск",
+          "say": "зм’єржім вам тлак",
+          "exCs": "Lékař říká: Změřím vám tlak.",
+          "exUk": "Лікар каже: виміряю вам тиск."
+        },
+        {
+          "cs": "Mám vysoký tlak",
+          "uk": "маю високий тиск",
+          "say": "мам високі тлак",
+          "exCs": "Dobrý den, mám vysoký tlak.",
+          "exUk": "Добрий день, маю високий тиск."
+        },
+        {
+          "cs": "Mám nízký tlak",
+          "uk": "маю низький тиск",
+          "say": "мам нізкі тлак",
+          "exCs": "Dobrý den, mám nízký tlak.",
+          "exUk": "Добрий день, маю низький тиск."
+        },
+        {
+          "cs": "Dostanu recept",
+          "uk": "отримаю рецепт",
+          "say": "достану рецепт",
+          "exCs": "Děkuju, dostanu recept.",
+          "exUk": "Дякую, отримаю рецепт."
+        },
+        {
+          "cs": "Přijdu zase",
+          "uk": "прийду знову",
+          "say": "прийду зазе",
+          "exCs": "Děkuju, přijdu zase.",
+          "exUk": "Дякую, прийду знову."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Лікар бере апарат для тиску. Що він каже?",
+          "right": "Změřím vám tlak.",
+          "wrong": [
+            "Dostanu recept.",
+            "Přijdu zase."
+          ],
+          "why": "Změřím vám tlak — виміряю вам тиск."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рецепт».",
+          "sentence": "Děkuju, dostanu ___.",
+          "answers": [
+            "recept"
+          ],
+          "hint": "Шість літер, починається на r.",
+          "why": "Recept — рецепт."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти прийдеш знову.",
+          "sentence": "Děkuju, [přijdu zase|dostanu recept].",
+          "why": "Přijdu zase — прийду знову."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти маєш високий тиск.",
+          "right": "Dobrý den, mám vysoký tlak.",
+          "wrong": [
+            "Dobrý den, vysoký tlak mám je.",
+            "Je dobrý den mám vysoký tlak."
+          ],
+          "why": "Mám vysoký tlak — маю високий тиск."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, прийду знову». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, přijdu zase zítra.",
+          "why": "Přijdu zase — прийду знову."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "виміряю вам тиск",
+              "Změřím vám tlak"
+            ],
+            [
+              "маю високий тиск",
+              "Mám vysoký tlak"
+            ],
+            [
+              "маю низький тиск",
+              "Mám nízký tlak"
+            ],
+            [
+              "отримаю рецепт",
+              "Dostanu recept"
+            ],
+            [
+              "прийду знову",
+              "Přijdu zase"
+            ]
+          ],
+          "why": "Це фрази про візит."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mám vysoký tlak. Dostanu recept. Káva je tady.",
+          "statement": "Це про візит.",
+          "answer": true,
+          "why": "Dostanu recept — отримаю рецепт."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кабінеті.",
+          "dialogue": [
+            [
+              "Lékař",
+              "Změřím vám tlak."
+            ],
+            [
+              "Ty",
+              "Mám nízký tlak. Děkuju."
+            ]
+          ],
+          "right": "Ти кажеш, що маєш низький тиск.",
+          "wrong": [
+            "Ти кажеш, що маєш високий тиск.",
+            "Ти нічого не кажеш."
+          ],
+          "why": "Mám nízký tlak — маю низький тиск."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в кабінеті",
+      "goal": "Закріпити розмову в кабінеті лікаря.",
+      "repeat": [
+        "Svlékněte se",
+        "Otevřete pusu",
+        "Zhluboka dýchejte",
+        "Natáhněte ruku",
+        "Změřím teplotu",
+        "Změřím vám tlak",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Lékař: Dobrý den. Otevřete pusu.",
+            "Ty: Dobře. Děkuju.",
+            "Lékař: Zhluboka dýchejte. Změřím teplotu.",
+            "Ty: Dobře. Promiňte."
+          ],
+          "why": "Спершу рот, потім дихання."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кабінеті.",
+          "dialogue": [
+            [
+              "Lékař",
+              "Natáhněte ruku. Změřím vám tlak."
+            ],
+            [
+              "Ty",
+              "Dobře. Káva je tady."
+            ]
+          ],
+          "right": "Лікар просить руку й міряє тиск.",
+          "wrong": [
+            "Лікар просить роздягнутися.",
+            "Лікар просить зубну щітку."
+          ],
+          "why": "Natáhněte ruku — витягніть руку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Лікар каже: дихайте глибоко». Почни зі слова «Lékař».",
+          "sentence": "Lékař říká: Zhluboka dýchejte prosím.",
+          "why": "Zhluboka dýchejte — дихайте глибоко."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Лікар просить рот",
+              "Otevřete pusu."
+            ],
+            [
+              "Лікар міряє тиск",
+              "Změřím vám tlak."
+            ],
+            [
+              "Лікар просить руку",
+              "Natáhněte ruku."
+            ],
+            [
+              "Дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Лікар просить відкрити рот.",
+          "right": "Lékař říká: Otevřete pusu.",
+          "wrong": [
+            "Lékař říká: pusu otevřete je.",
+            "Je lékař říká otevřete pusu."
+          ],
+          "why": "Otevřete pusu — відкрийте рот."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lékař říká: Změřím teplotu. Zhluboka dýchejte.",
+          "statement": "Лікар міряє температуру.",
+          "answer": true,
+          "why": "Změřím teplotu — виміряю температуру."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «роздягніться»?",
+          "right": "Svlékněte se",
+          "wrong": [
+            "Přijdu zase dnes",
+            "Otevřete pusu hned"
+          ],
+          "why": "Svlékněte se — роздягніться."
+        }
+      ]
+    },
+    {
+      "title": "Як довго, від учора, болить тут",
+      "goal": "Сказати, коли й де болить.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Jak dlouho to trvá",
+          "uk": "як довго це триває",
+          "say": "як долго то трва",
+          "exCs": "Lékař se ptá: Jak dlouho to trvá.",
+          "exUk": "Лікар питає: як довго це триває."
+        },
+        {
+          "cs": "Od včera",
+          "uk": "від учора",
+          "say": "од вчера",
+          "exCs": "Dobrý den, od včera.",
+          "exUk": "Добрий день, від учора."
+        },
+        {
+          "cs": "Od rána",
+          "uk": "з ранку",
+          "say": "од рана",
+          "exCs": "Promiňte, od rána.",
+          "exUk": "Вибачте, з ранку."
+        },
+        {
+          "cs": "Už týden",
+          "uk": "вже тиждень",
+          "say": "уж тиден",
+          "exCs": "Promiňte, už týden.",
+          "exUk": "Вибачте, вже тиждень."
+        },
+        {
+          "cs": "Bolí to tady",
+          "uk": "болить тут",
+          "say": "болі то таді",
+          "exCs": "Děkuju, bolí to tady.",
+          "exUk": "Дякую, болить тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Лікар питає, коли почалося. Ти кажеш «з ранку».",
+          "right": "Od rána.",
+          "wrong": [
+            "Od včera.",
+            "Už týden."
+          ],
+          "why": "Od rána — з ранку."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Це почалося вчора.",
+          "sentence": "Dobrý den, [od včera|od rána].",
+          "why": "Od včera — від учора."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти показуєш, де болить.",
+          "right": "Děkuju, bolí to tady.",
+          "wrong": [
+            "Děkuju, tady to bolí je.",
+            "Je děkuju bolí to tady."
+          ],
+          "why": "Bolí to tady — болить тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, з ранку». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, od rána prosím dnes.",
+          "why": "Od rána — з ранку."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "як довго це триває",
+              "Jak dlouho to trvá"
+            ],
+            [
+              "від учора",
+              "Od včera"
+            ],
+            [
+              "з ранку",
+              "Od rána"
+            ],
+            [
+              "вже тиждень",
+              "Už týden"
+            ],
+            [
+              "болить тут",
+              "Bolí to tady"
+            ]
+          ],
+          "why": "Це фрази про час і місце."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Od včera. Už týden. Káva je tady.",
+          "statement": "Це про час.",
+          "answer": true,
+          "why": "Už týden — вже тиждень."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кабінеті.",
+          "dialogue": [
+            [
+              "Lékař",
+              "Jak dlouho to trvá?"
+            ],
+            [
+              "Ty",
+              "Už týden. Bolí to tady."
+            ]
+          ],
+          "right": "Ти кажеш, що вже тиждень, і показуєш місце.",
+          "wrong": [
+            "Ти кажеш, що від учора.",
+            "Ти кажеш, що з ранку."
+          ],
+          "why": "Už týden — вже тиждень."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «тиждень».",
+          "sentence": "Promiňte, už ___.",
+          "answers": [
+            "tyden"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Týden — тиждень. Без діакритики tyden."
+        }
+      ]
+    },
+    {
+      "title": "Сильно, трохи, гірше, краще, без ліків",
+      "goal": "Описати, як болить і чи легше.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Bolí to hodně",
+          "uk": "болить сильно",
+          "say": "болі то годне",
+          "exCs": "Dobrý den, bolí to hodně.",
+          "exUk": "Добрий день, болить сильно."
+        },
+        {
+          "cs": "Bolí to málo",
+          "uk": "болить трохи",
+          "say": "болі то мало",
+          "exCs": "Dobrý den, bolí to málo.",
+          "exUk": "Добрий день, болить трохи."
+        },
+        {
+          "cs": "Je to horší",
+          "uk": "стало гірше",
+          "say": "є то горші",
+          "exCs": "Promiňte, je to horší.",
+          "exUk": "Вибачте, стало гірше."
+        },
+        {
+          "cs": "Je to lepší",
+          "uk": "стало краще",
+          "say": "є то лепші",
+          "exCs": "Promiňte, je to lepší.",
+          "exUk": "Вибачте, стало краще."
+        },
+        {
+          "cs": "Neberu žádné léky",
+          "uk": "не приймаю жодних ліків",
+          "say": "неберу жадне леки",
+          "exCs": "Děkuju, neberu žádné léky.",
+          "exUk": "Дякую, не приймаю жодних ліків."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Болить дуже. Що кажеш?",
+          "right": "Bolí to hodně.",
+          "wrong": [
+            "Bolí to málo.",
+            "Je to lepší."
+          ],
+          "why": "Bolí to hodně — болить сильно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти не береш ліків.",
+          "right": "Děkuju, neberu žádné léky.",
+          "wrong": [
+            "Děkuju, žádné léky neberu je.",
+            "Je děkuju neberu žádné léky."
+          ],
+          "why": "Neberu žádné léky — не приймаю жодних ліків."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, болить сильно». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, bolí to hodně dnes.",
+          "why": "Bolí to hodně — болить сильно."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "болить сильно",
+              "Bolí to hodně"
+            ],
+            [
+              "болить трохи",
+              "Bolí to málo"
+            ],
+            [
+              "стало гірше",
+              "Je to horší"
+            ],
+            [
+              "стало краще",
+              "Je to lepší"
+            ],
+            [
+              "не приймаю жодних ліків",
+              "Neberu žádné léky"
+            ]
+          ],
+          "why": "Це фрази про самопочуття."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Je to horší. Je to lepší. Káva je tady.",
+          "statement": "Це про самопочуття.",
+          "answer": true,
+          "why": "Je to lepší — стало краще."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кабінеті.",
+          "dialogue": [
+            [
+              "Lékař",
+              "Jak se to má?"
+            ],
+            [
+              "Ty",
+              "Je to lepší. Bolí to málo."
+            ]
+          ],
+          "right": "Ти кажеш, що стало краще й болить трохи.",
+          "wrong": [
+            "Ти кажеш, що стало гірше.",
+            "Ти кажеш, що болить сильно."
+          ],
+          "why": "Je to lepší — стало краще."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «гірше».",
+          "sentence": "Promiňte, je to ___.",
+          "answers": [
+            "horsi"
+          ],
+          "hint": "П’ять літер, починається на h.",
+          "why": "Horší — гірше. Без діакритики horsi."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі гірше.",
+          "sentence": "Promiňte, [je to horší|je to lepší].",
+          "why": "Je to horší — стало гірше."
+        }
+      ]
+    },
+    {
+      "title": "З життя: картка, SMS, табличка",
+      "goal": "Прочитати запис, SMS і табличку в поліклініці.",
+      "repeat": [
+        "Čekám na doktora",
+        "Změřím vám tlak",
+        "Bolí to tady",
+        "Od včera",
+        "Je to lepší",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай запис.",
+          "title": "Objednání",
+          "fields": [
+            [
+              "Den",
+              "pondělí"
+            ],
+            [
+              "Čas",
+              "dopoledne"
+            ],
+            [
+              "Kam",
+              "k zubaři"
+            ]
+          ],
+          "question": "Куди запис?",
+          "right": "до зубного",
+          "wrong": [
+            "до дитячого садка зранку та після обіду",
+            "у кінотеатр на вечірній сеанс у суботу"
+          ],
+          "why": "Запис: до зубного, в понеділок."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Ordinace (SMS)",
+          "body": "Dobrý den. Máte objednání zítra v osm. Přijďte prosím včas.",
+          "question": "Що в SMS?",
+          "right": "завтра о восьмій запис, треба прийти вчасно",
+          "wrong": [
+            "лікар каже, що запис скасовано на цілий місяць",
+            "завтра нічого немає й можна вдома відпочивати"
+          ],
+          "why": "Máte objednání — ви маєте запис."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У SMS «Máte objednání zítra». Що це?",
+          "right": "завтра маєте запис",
+          "wrong": [
+            "завтра маєте вихідний на роботі",
+            "завтра маєте дощ і сильний вітер"
+          ],
+          "why": "Máte objednání — ви маєте запис."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "виміряю вам тиск",
+              "Změřím vám tlak"
+            ],
+            [
+              "болить тут",
+              "Bolí to tady"
+            ],
+            [
+              "від учора",
+              "Od včera"
+            ],
+            [
+              "лікар тут",
+              "Doktor je tady"
+            ]
+          ],
+          "why": "Це фрази про візит."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Тобі стало краще.",
+          "right": "Promiňte, je to lepší.",
+          "wrong": [
+            "Promiňte, lepší je to je.",
+            "Je promiňte je to lepší."
+          ],
+          "why": "Je to lepší — стало краще."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку.",
+          "sender": "Čekárna (cedule)",
+          "body": "Čekejte prosím. Lékař vás zavolá.",
+          "question": "Що це?",
+          "right": "табличка: чекайте, лікар вас покличе",
+          "wrong": [
+            "табличка: вхід заборонено всім без дозволу охорони",
+            "табличка: тут продають каву, булочки й квитки"
+          ],
+          "why": "Čekejte — чекайте."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, čekám na doktora. Káva je tady.",
+          "statement": "Чекаю на лікаря.",
+          "answer": true,
+          "why": "Čekám na doktora — чекаю на лікаря."
+        }
+      ]
+    },
+    {
+      "title": "Гра: у лікаря",
+      "goal": "Закріпити фрази у лікаря в грі.",
+      "repeat": [
+        "Mám objednání",
+        "Čekám na doktora",
+        "Otevřete pusu",
+        "Zhluboka dýchejte",
+        "Bolí to tady",
+        "Je to lepší",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт у поліклініці. З’єднай.",
+          "pairs": [
+            [
+              "маю запис",
+              "Mám objednání"
+            ],
+            [
+              "чекаю на лікаря",
+              "Čekám na doktora"
+            ],
+            [
+              "відкрийте рот",
+              "Otevřete pusu"
+            ],
+            [
+              "дихайте глибоко",
+              "Zhluboka dýchejte"
+            ],
+            [
+              "болить тут",
+              "Bolí to tady"
+            ]
+          ],
+          "why": "Це фрази для поліклініки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Mám objednání.",
+            "Ty: Promiňte, čekám na doktora.",
+            "Lékař: Otevřete pusu.",
+            "Ty: Děkuju. Bolí to tady."
+          ],
+          "why": "Спершу запис, потім біль."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «стало краще»?",
+          "right": "Je to lepší",
+          "wrong": [
+            "Bolí to tady dnes",
+            "Čekám na doktora hned"
+          ],
+          "why": "Je to lepší — стало краще."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, bolí to tady. Je to lepší.",
+          "statement": "Болить тут.",
+          "answer": true,
+          "why": "Bolí to tady — болить тут."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти маєш запис.",
+          "right": "Dobrý den, mám objednání.",
+          "wrong": [
+            "Dobrý den, objednání mám je.",
+            "Je dobrý den mám objednání."
+          ],
+          "why": "Mám objednání — маю запис."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Mám} objednání.",
+            "{Čekám} na doktora.",
+            "{Bolí} to tady."
+          ],
+          "extra": [
+            "jdu"
+          ],
+          "why": "Це фрази для поліклініки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, чекаю на лікаря». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, čekám na doktora prosím dnes.",
+          "why": "Čekám na doktora — чекаю на лікаря."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «краще».",
+          "sentence": "Promiňte, je to ___.",
+          "answers": [
+            "lepsi"
+          ],
+          "hint": "П’ять літер, починається на l.",
+          "why": "Lepší — краще. Без діакритики lepsi."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1323 @@
+{
+ "id": "de-a0-u008",
+ "lessons": [
+  {
+   "title": "Ліворуч і праворуч",
+   "goal": "Спитати, де туалет, і зрозуміти «ліворуч» чи «праворуч».",
+   "repeat": [
+    "Entschuldigung",
+    "Eingang",
+    "Ausgang"
+   ],
+   "words": [
+    {
+     "cs": "links",
+     "uk": "ліворуч",
+     "say": "лінкз",
+     "exCs": "Der Eingang ist links.",
+     "exUk": "Вхід ліворуч."
+    },
+    {
+     "cs": "rechts",
+     "uk": "праворуч",
+     "say": "рехтс",
+     "exCs": "Der Ausgang ist rechts.",
+     "exUk": "Вихід праворуч."
+    },
+    {
+     "cs": "Wo ist die Toilette",
+     "uk": "де туалет",
+     "say": "во ішт ді тоілетте",
+     "exCs": "Entschuldigung, wo ist die Toilette?",
+     "exUk": "Вибачте, де туалет?"
+    },
+    {
+     "cs": "Es ist links",
+     "uk": "це ліворуч",
+     "say": "ес іст лінкс",
+     "exCs": "Toilette? Es ist links.",
+     "exUk": "Туалет? Це ліворуч."
+    },
+    {
+     "cs": "Es ist rechts",
+     "uk": "це праворуч",
+     "say": "ес іст рехтс",
+     "exCs": "Kasse? Es ist rechts.",
+     "exUk": "Каса? Це праворуч."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі показують пальцем на ліву сторону. Що кажуть?",
+     "right": "links",
+     "wrong": [
+      "rechts",
+      "geradeaus"
+     ],
+     "why": "Links — ліворуч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ліворуч",
+       "links"
+      ],
+      [
+       "праворуч",
+       "rechts"
+      ],
+      [
+       "де туалет",
+       "Wo ist die Toilette"
+      ],
+      [
+       "це ліворуч",
+       "Es ist links"
+      ]
+     ],
+     "why": "Це слова для напрямку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про туалет. Продавець відповідає «Es ist links». Що це?",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo ist die Toilette?"
+      ],
+      [
+       "Verkäufer",
+       "Es ist links."
+      ]
+     ],
+     "right": "Туалет ліворуч.",
+     "wrong": [
+      "Туалет праворуч.",
+      "Туалет зачинено."
+     ],
+     "why": "Es ist links — це ліворуч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wo ist die Toilette? — Rechts.",
+     "statement": "Туалет ліворуч.",
+     "answer": false,
+     "why": "Rechts — праворуч, тому туалет праворуч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «праворуч».",
+     "sentence": "Der Ausgang ist ___.",
+     "answers": [
+      "rechts"
+     ],
+     "hint": "Починається на r, шість літер.",
+     "why": "Rechts — праворуч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вхід з лівого боку.",
+     "sentence": "Der Eingang ist [links|rechts].",
+     "why": "Links — ліворуч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти шукаєш туалет у кафе.",
+     "right": "Entschuldigung, wo ist die Toilette?",
+     "wrong": [
+      "Entschuldigung, Toilette wo links?",
+      "Wo Toilette ist Entschuldigung?"
+     ],
+     "why": "Wo ist die Toilette — де туалет?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де туалет?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist die Toilette?",
+     "why": "Entschuldigung — вибачте, wo ist die Toilette — де туалет."
+    }
+   ]
+  },
+  {
+   "title": "Прямо, тут і там",
+   "goal": "Показати «прямо», «тут» і «там».",
+   "repeat": [
+    "Kasse",
+    "Ausgang",
+    "rechts"
+   ],
+   "words": [
+    {
+     "cs": "geradeaus",
+     "uk": "прямо",
+     "say": "ґерадеаус",
+     "exCs": "Gehen Sie geradeaus.",
+     "exUk": "Йдіть прямо."
+    },
+    {
+     "cs": "da",
+     "uk": "тут",
+     "say": "да",
+     "exCs": "Die Kasse ist da.",
+     "exUk": "Каса тут."
+    },
+    {
+     "cs": "dort",
+     "uk": "там",
+     "say": "дорт",
+     "exCs": "Der Ausgang ist dort.",
+     "exUk": "Вихід там."
+    },
+    {
+     "cs": "Gehen Sie geradeaus",
+     "uk": "йдіть прямо",
+     "say": "гехен зі герадеауз",
+     "exCs": "Gehen Sie geradeaus und dann links.",
+     "exUk": "Йдіть прямо, а потім ліворуч."
+    },
+    {
+     "cs": "Gehen Sie rechts",
+     "uk": "йдіть праворуч",
+     "say": "ґеєн зі рехтс",
+     "exCs": "Gehen Sie bitte rechts.",
+     "exUk": "Йдіть праворуч, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "прямо",
+       "geradeaus"
+      ],
+      [
+       "тут",
+       "da"
+      ],
+      [
+       "там",
+       "dort"
+      ],
+      [
+       "йдіть прямо",
+       "Gehen Sie geradeaus"
+      ]
+     ],
+     "why": "Це слова для дороги."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі кажуть «Gehen Sie geradeaus». Куди йти?",
+     "right": "прямо",
+     "wrong": [
+      "ліворуч",
+      "назад"
+     ],
+     "why": "Geradeaus — прямо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Kasse ist da. Der Ausgang ist dort.",
+     "statement": "Каса там.",
+     "answer": false,
+     "why": "Die Kasse ist da — каса тут."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про вихід.",
+     "dialogue": [
+      [
+       "Du",
+       "Wo ist der Ausgang?"
+      ],
+      [
+       "Verkäufer",
+       "Gehen Sie geradeaus."
+      ]
+     ],
+     "right": "Іди прямо.",
+     "wrong": [
+      "Іди ліворуч.",
+      "Стій тут."
+     ],
+     "why": "Gehen Sie geradeaus — йдіть прямо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «там».",
+     "sentence": "Der Ausgang ist ___.",
+     "answers": [
+      "dort"
+     ],
+     "hint": "Починається на d, чотири літери.",
+     "why": "Dort — там."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти вже на місці.",
+     "sentence": "Die Kasse ist [da|dort].",
+     "why": "Hier — тут."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Хтось питає, де вихід. Він далеко прямо.",
+     "right": "Gehen Sie geradeaus.",
+     "wrong": [
+      "Geradeaus gehen Sie da.",
+      "Gehen Sie geradeaus dort rechts ja."
+     ],
+     "why": "Gehen Sie geradeaus — йдіть прямо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Йдіть прямо, будь ласка». Почни зі слова «Gehen».",
+     "sentence": "Gehen Sie bitte geradeaus.",
+     "why": "Gehen Sie geradeaus — йдіть прямо."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: напрямки",
+   "goal": "Повторити напрямки й питання «де».",
+   "repeat": [
+    "Entschuldigung",
+    "links",
+    "rechts",
+    "geradeaus",
+    "da",
+    "dort",
+    "Wo ist die Toilette",
+    "Eingang",
+    "Ausgang",
+    "Danke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ліворуч",
+       "links"
+      ],
+      [
+       "праворуч",
+       "rechts"
+      ],
+      [
+       "прямо",
+       "geradeaus"
+      ],
+      [
+       "тут",
+       "da"
+      ],
+      [
+       "там",
+       "dort"
+      ]
+     ],
+     "why": "Це слова напрямків, які ти вже знаєш."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, wo ist die Toilette?",
+      "Verkäufer: Gehen Sie geradeaus.",
+      "Du: Und dann links?",
+      "Verkäufer: Ja. Es ist dort.",
+      "Du: Danke."
+     ],
+     "why": "Спершу питання, потім шлях і подяка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «праворуч»?",
+     "right": "rechts",
+     "wrong": [
+      "links",
+      "geradeaus"
+     ],
+     "why": "Rechts — праворуч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Der Eingang ist links. Der Ausgang ist rechts.",
+     "statement": "Вихід праворуч.",
+     "answer": true,
+     "why": "Der Ausgang ist rechts — вихід праворуч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Gehen Sie [geradeaus|da], dann links.",
+     "why": "Geradeaus — прямо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «ліворуч».",
+     "sentence": "Der Eingang ist ___.",
+     "answers": [
+      "links"
+     ],
+     "hint": "Починається на l, п’ять літер.",
+     "why": "Links — ліворуч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де вхід.",
+     "right": "Entschuldigung, wo ist der Eingang?",
+     "wrong": [
+      "Entschuldigung, Eingang ist wo?",
+      "Wo Entschuldigung Eingang links?"
+     ],
+     "why": "Wo ist der Eingang — де вхід?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Йдіть прямо, а потім ліворуч». Почни зі слова «Gehen».",
+     "sentence": "Gehen Sie geradeaus und dann links.",
+     "why": "Gehen Sie geradeaus und dann links — йдіть прямо, а потім ліворуч."
+    }
+   ]
+  },
+  {
+   "title": "Близько чи далеко?",
+   "goal": "Сказати, чи місце близько, чи далеко.",
+   "repeat": [
+    "geradeaus",
+    "Gehen Sie geradeaus",
+    "geschlossen"
+   ],
+   "words": [
+    {
+     "cs": "nah",
+     "uk": "близько",
+     "say": "на:",
+     "exCs": "Die Post ist nah.",
+     "exUk": "Пошта близько."
+    },
+    {
+     "cs": "weit weg",
+     "uk": "далеко",
+     "say": "вайт вех",
+     "exCs": "Der Bahnhof ist weit weg.",
+     "exUk": "Вокзал далеко."
+    },
+    {
+     "cs": "Es ist nah",
+     "uk": "це близько",
+     "say": "ес іст на:",
+     "exCs": "Bäckerei? Es ist nah.",
+     "exUk": "Пекарня? Це близько."
+    },
+    {
+     "cs": "Es ist weit weg",
+     "uk": "це далеко",
+     "say": "ес іст вайт вех",
+     "exCs": "Bank? Es ist weit weg.",
+     "exUk": "Банк? Це далеко."
+    },
+    {
+     "cs": "Wo ist",
+     "uk": "де є",
+     "say": "во іст",
+     "exCs": "Wo ist die Bäckerei?",
+     "exUk": "Де пекарня?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пекарня за рогом, зовсім поруч. Що кажеш?",
+     "right": "Es ist nah.",
+     "wrong": [
+      "Es ist weit weg.",
+      "Es ist geschlossen."
+     ],
+     "why": "Nah — близько."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "близько",
+       "nah"
+      ],
+      [
+       "далеко",
+       "weit weg"
+      ],
+      [
+       "це близько",
+       "Es ist nah"
+      ],
+      [
+       "це далеко",
+       "Es ist weit weg"
+      ]
+     ],
+     "why": "Це слова про відстань."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wo ist die Post? — Es ist weit weg. Gehen Sie geradeaus.",
+     "statement": "Пошта далеко.",
+     "answer": true,
+     "why": "Weit weg — далеко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про банк.",
+     "dialogue": [
+      [
+       "Du",
+       "Wo ist die Bank?"
+      ],
+      [
+       "Nachbar",
+       "Es ist nah."
+      ]
+     ],
+     "right": "Банк близько.",
+     "wrong": [
+      "Банк далеко.",
+      "Банк зачинений."
+     ],
+     "why": "Es ist nah — це близько."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «далеко».",
+     "sentence": "Der Bahnhof ist ___.",
+     "answers": [
+      "weit weg"
+     ],
+     "hint": "Починається на w, вісім літер.",
+     "why": "Weit weg — далеко."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "До кав’ярні п’ять хвилин пішки.",
+     "sentence": "Es ist [nah|weit weg].",
+     "why": "Nah — близько."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де пекарня.",
+     "right": "Wo ist die Bäckerei?",
+     "wrong": [
+      "Wo Bäckerei ist ist?",
+      "Bäckerei wo ist nah gut?"
+     ],
+     "why": "Wo ist die Bäckerei — де пекарня?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Це далеко, йдіть прямо». Почни зі слова «Es».",
+     "sentence": "Es ist weit weg, gehen Sie geradeaus.",
+     "why": "Es ist weit weg — це далеко, gehen Sie geradeaus — йдіть прямо."
+    }
+   ]
+  },
+  {
+   "title": "Нагорі, внизу, поруч",
+   "goal": "Сказати, що місце нагорі, внизу чи поруч.",
+   "repeat": [
+    "Kasse",
+    "Toiletten",
+    "Wo ist",
+    "Aufzug"
+   ],
+   "words": [
+    {
+     "cs": "oben",
+     "uk": "нагорі",
+     "say": "обен",
+     "exCs": "Die Toiletten sind oben.",
+     "exUk": "Туалет нагорі."
+    },
+    {
+     "cs": "unten",
+     "uk": "внизу",
+     "say": "унтен",
+     "exCs": "Die Kasse ist unten.",
+     "exUk": "Каса внизу."
+    },
+    {
+     "cs": "nebenan",
+     "uk": "поруч",
+     "say": "небенан",
+     "exCs": "Die Bäckerei ist nebenan.",
+     "exUk": "Пекарня поруч."
+    },
+    {
+     "cs": "Um die Ecke",
+     "uk": "за рогом",
+     "say": "ум ді екке",
+     "exCs": "Die Post ist um die Ecke.",
+     "exUk": "Пошта за рогом."
+    },
+    {
+     "cs": "Es ist oben",
+     "uk": "це нагорі",
+     "say": "ез ішт обен",
+     "exCs": "Café? Es ist oben.",
+     "exUk": "Кав’ярня? Це нагорі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нагорі",
+       "oben"
+      ],
+      [
+       "внизу",
+       "unten"
+      ],
+      [
+       "поруч",
+       "nebenan"
+      ],
+      [
+       "за рогом",
+       "Um die Ecke"
+      ]
+     ],
+     "why": "Це слова про місце."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Toiletten sind oben. Der Aufzug ist hier.",
+     "statement": "Туалет внизу.",
+     "answer": false,
+     "why": "Oben — нагорі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про пошту.",
+     "dialogue": [
+      [
+       "Du",
+       "Wo ist die Post?"
+      ],
+      [
+       "Nachbar",
+       "Um die Ecke."
+      ]
+     ],
+     "right": "Пошта за рогом.",
+     "wrong": [
+      "Пошта далеко.",
+      "Пошта зачинена."
+     ],
+     "why": "Um die Ecke — за рогом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «внизу».",
+     "sentence": "Die Kasse ist ___.",
+     "answers": [
+      "unten"
+     ],
+     "hint": "Починається на u, п’ять літер.",
+     "why": "Unten — внизу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Кав’ярня на другому поверсі.",
+     "sentence": "Das Café ist [oben|unten].",
+     "why": "Oben — нагорі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти показуєш, що пекарня поруч.",
+     "right": "Die Bäckerei ist nebenan.",
+     "wrong": [
+      "Bäckerei nebenan ist unten um.",
+      "Nebenan Bäckerei Ecke."
+     ],
+     "why": "Nebenan — поруч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Пошта за рогом». Почни зі слова «Die».",
+     "sentence": "Die Post ist um die Ecke.",
+     "why": "Die Post ist um die Ecke — пошта за рогом."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Каса на нижньому поверсі. Що кажеш?",
+     "right": "Die Kasse ist unten.",
+     "wrong": [
+      "Die Kasse ist oben.",
+      "Die Kasse ist nebenan."
+     ],
+     "why": "Unten — внизу."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на вулиці",
+   "goal": "Спитати дорогу й подякувати.",
+   "repeat": [
+    "Entschuldigung",
+    "Wo ist",
+    "links",
+    "geradeaus",
+    "Es ist nah",
+    "Um die Ecke",
+    "Danke",
+    "Bitte",
+    "Auf Wiedersehen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, wo ist die Post?",
+      "Nachbar: Gehen Sie geradeaus und dann links.",
+      "Du: Ist es nah?",
+      "Nachbar: Ja, um die Ecke.",
+      "Du: Danke. Auf Wiedersehen."
+     ],
+     "why": "Порядок: питання, шлях, уточнення, подяка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти подякував. Що відповість сусід?",
+     "dialogue": [
+      [
+       "Du",
+       "Danke!"
+      ]
+     ],
+     "right": "Bitte.",
+     "wrong": [
+      "Wo ist?",
+      "Es ist weit weg."
+     ],
+     "why": "Bitte тут означає «будь ласка», відповідь на подяку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де банк?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist die Bank?",
+     "why": "Entschuldigung — вибачте, wo ist die Bank — де банк."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Питаєш, де вхід",
+       "Wo ist der Eingang?"
+      ],
+      [
+       "Тобі кажуть прямо",
+       "Gehen Sie geradeaus."
+      ],
+      [
+       "Це за рогом",
+       "Es ist um die Ecke."
+      ],
+      [
+       "Дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш уточнити, чи близько.",
+     "right": "Es ist nah?",
+     "wrong": [
+      "Nah ist es geht?",
+      "Ist weit weg es nah?"
+     ],
+     "why": "Es ist nah — це близько?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Post ist um die Ecke. Gehen Sie links.",
+     "statement": "Пошта близько.",
+     "answer": true,
+     "why": "Um die Ecke — за рогом, тобто близько."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «де є пошта»?",
+     "right": "Wo ist die Post?",
+     "wrong": [
+      "Es ist nah",
+      "Gehen Sie geradeaus"
+     ],
+     "why": "Wo ist die Post — де пошта?"
+    }
+   ]
+  },
+  {
+   "title": "Місця: пошта, банк, аптека",
+   "goal": "Назвати місця, які шукаєш у місті.",
+   "repeat": [
+    "Wo ist",
+    "Es ist nah",
+    "Entschuldigung",
+    "Bitte"
+   ],
+   "words": [
+    {
+     "cs": "Laden",
+     "uk": "магазин",
+     "say": "ладен",
+     "exCs": "Der Laden ist nebenan.",
+     "exUk": "Магазин поруч."
+    },
+    {
+     "cs": "Bäckerei",
+     "uk": "пекарня",
+     "say": "бекерай",
+     "exCs": "Die Bäckerei ist hier.",
+     "exUk": "Пекарня тут."
+    },
+    {
+     "cs": "Apotheke",
+     "uk": "аптека",
+     "say": "апотеке",
+     "exCs": "Die Apotheke ist weit weg.",
+     "exUk": "Аптека далеко."
+    },
+    {
+     "cs": "Post",
+     "uk": "пошта",
+     "say": "пост",
+     "exCs": "Die Post ist um die Ecke.",
+     "exUk": "Пошта за рогом."
+    },
+    {
+     "cs": "Wo ist die Post",
+     "uk": "де пошта",
+     "say": "во іст ді пост",
+     "exCs": "Entschuldigung, wo ist die Post?",
+     "exUk": "Вибачте, де пошта?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш місце, де купують ліки. Що це?",
+     "right": "Apotheke",
+     "wrong": [
+      "Bäckerei",
+      "Post"
+     ],
+     "why": "Apotheke — аптека."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wo ist die Apotheke? — Es ist nah. Die Bäckerei ist nebenan.",
+     "statement": "Аптека близько.",
+     "answer": true,
+     "why": "Es ist nah — це близько."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про пошту.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo ist die Post?"
+      ],
+      [
+       "Nachbar",
+       "Es ist dort."
+      ]
+     ],
+     "right": "Пошта там.",
+     "wrong": [
+      "Пошта тут.",
+      "Пошта зачинена."
+     ],
+     "why": "Es ist dort — це там."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «аптека» без діакритики.",
+     "sentence": "Wo ist ___?",
+     "answers": [
+      "Apotheke"
+     ],
+     "hint": "Починається на A, вісім літер.",
+     "why": "Apotheke — аптека. Без діакритики Apotheke."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі потрібен хліб.",
+     "sentence": "Ich gehe zur [Bäckerei|Post].",
+     "why": "Bäckerei — де купують хліб."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де магазин.",
+     "right": "Entschuldigung, wo ist der Laden?",
+     "wrong": [
+      "Entschuldigung, Laden ist wo?",
+      "Wo Entschuldigung Laden?"
+     ],
+     "why": "Wo ist der Laden — де магазин?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Де аптека?». Почни зі слова «Wo».",
+     "sentence": "Wo ist die Apotheke, bitte?",
+     "why": "Wo ist die Apotheke — де аптека."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "магазин",
+       "Laden"
+      ],
+      [
+       "пекарня",
+       "Bäckerei"
+      ],
+      [
+       "аптека",
+       "Apotheke"
+      ],
+      [
+       "пошта",
+       "Post"
+      ]
+     ],
+     "why": "Це місця в місті."
+    }
+   ]
+  },
+  {
+   "title": "Я загубився",
+   "goal": "Сказати, що загубився, і попросити показати дорогу.",
+   "repeat": [
+    "Entschuldigung",
+    "geradeaus",
+    "Es ist nah",
+    "Gehen Sie geradeaus"
+   ],
+   "words": [
+    {
+     "cs": "Ich habe mich verlaufen",
+     "uk": "я загубився",
+     "say": "іх хабе міх ферлауфен",
+     "exCs": "Entschuldigung, ich habe mich verlaufen.",
+     "exUk": "Вибачте, я загубився."
+    },
+    {
+     "cs": "Gehe ich richtig",
+     "uk": "я йду правильно",
+     "say": "ґеє іх рихтіх",
+     "exCs": "Gehe ich richtig?",
+     "exUk": "Я йду правильно?"
+    },
+    {
+     "cs": "Wie komme ich dahin",
+     "uk": "як туди дістатися",
+     "say": "ві коме іх дахін",
+     "exCs": "Wie komme ich dahin?",
+     "exUk": "Як туди дістатися?"
+    },
+    {
+     "cs": "Können Sie mir zeigen",
+     "uk": "можете мені показати",
+     "say": "кенен зі мір цайґен",
+     "exCs": "Können Sie mir den Weg zeigen?",
+     "exUk": "Можете мені показати дорогу?"
+    },
+    {
+     "cs": "Weg",
+     "uk": "дорога",
+     "say": "вег",
+     "exCs": "Der Weg ist geradeaus.",
+     "exUk": "Дорога прямо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти загубився й підходиш до людини. Що скажеш?",
+     "right": "Ich habe mich verlaufen.",
+     "wrong": [
+      "Ich gehe geradeaus.",
+      "Es ist nah."
+     ],
+     "why": "Ich habe mich verlaufen — я загубився."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, чи правильно йдеш.",
+     "dialogue": [
+      [
+       "Du",
+       "Gehe ich richtig?"
+      ],
+      [
+       "Nachbar",
+       "Ja, gehen Sie geradeaus."
+      ]
+     ],
+     "right": "Так, іди прямо.",
+     "wrong": [
+      "Ні, зачинено.",
+      "Ні, там пес."
+     ],
+     "why": "Ja — так, geradeaus — прямо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe mich verlaufen. Wie komme ich dahin?",
+     "statement": "Людина загубилася.",
+     "answer": true,
+     "why": "Ich habe mich verlaufen — я загубився."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «дорога» без діакритики.",
+     "sentence": "Können Sie mir ___ zeigen?",
+     "answers": [
+      "den Weg"
+     ],
+     "hint": "Починається на d, сім літер.",
+     "why": "Weg — дорога. У фразі пишемо den Weg."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, як туди дістатися.",
+     "sentence": "Wie komme ich [dahin|verlaufen]?",
+     "why": "Komme ich — дістанусь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш показати дорогу.",
+     "right": "Können Sie mir den Weg zeigen?",
+     "wrong": [
+      "Können Sie mir Weg zeigen geht?",
+      "Zeigen mir können Sie verlaufen?"
+     ],
+     "why": "Können Sie mir zeigen — можете мені показати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я загубився». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich habe mich verlaufen.",
+     "why": "Entschuldigung, ich habe mich verlaufen — вибачте, я загубився."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я загубився",
+       "Ich habe mich verlaufen"
+      ],
+      [
+       "я йду правильно",
+       "Gehe ich richtig"
+      ],
+      [
+       "як туди дістатися",
+       "Wie komme ich dahin"
+      ],
+      [
+       "дорога",
+       "Weg"
+      ]
+     ],
+     "why": "Це фрази, коли шукаєш дорогу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: план, SMS, чат",
+   "goal": "Прочитати план магазину, SMS і чат про дорогу.",
+   "repeat": [
+    "links",
+    "rechts",
+    "geradeaus",
+    "Kasse",
+    "Toiletten",
+    "Post",
+    "Apotheke",
+    "Um die Ecke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай план поверху.",
+     "title": "Stadtplan",
+     "fields": [
+      [
+       "Oben",
+       "Toiletten"
+      ],
+      [
+       "Unten",
+       "Kasse"
+      ],
+      [
+       "Links",
+       "Apotheke"
+      ],
+      [
+       "Rechts",
+       "Post"
+      ]
+     ],
+     "question": "Де каса?",
+     "right": "внизу",
+     "wrong": [
+      "нагорі",
+      "ліворуч"
+     ],
+     "why": "Unten — внизу, і поруч слово Kasse."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від друга.",
+     "sender": "Freund (SMS)",
+     "body": "Hallo! Ich bin auf der Post. Die Apotheke ist um die Ecke links. Gehen Sie geradeaus.",
+     "question": "Де аптека?",
+     "right": "за рогом ліворуч",
+     "wrong": [
+      "праворуч",
+      "далеко"
+     ],
+     "why": "Um die Ecke links — за рогом ліворуч."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На вказівнику «Ausgang → geradeaus». Куди йти?",
+     "right": "прямо",
+     "wrong": [
+      "ліворуч",
+      "праворуч"
+     ],
+     "why": "Geradeaus — прямо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нагорі",
+       "oben"
+      ],
+      [
+       "внизу",
+       "unten"
+      ],
+      [
+       "пошта",
+       "Post"
+      ],
+      [
+       "аптека",
+       "Apotheke"
+      ]
+     ],
+     "why": "Це слова з плану."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Друг питає, де ти. Ти поруч із поштою.",
+     "right": "Ich bin neben der Post.",
+     "wrong": [
+      "Neben Post ich bin ist.",
+      "Post ich bin neben."
+     ],
+     "why": "Ich bin neben der Post — я поруч із поштою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Nachbar (Chat)",
+     "body": "Der Laden ist neben der Bäckerei. Es ist nah. Gehen Sie rechts.",
+     "question": "Куди йти?",
+     "right": "праворуч",
+     "wrong": [
+      "ліворуч",
+      "прямо"
+     ],
+     "why": "Gehen Sie rechts — йдіть праворуч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Toiletten sind oben. Die Kasse ist unten.",
+     "statement": "Каса нагорі.",
+     "answer": false,
+     "why": "Unten — внизу."
+    }
+   ]
+  },
+  {
+   "title": "Гра: куди йти?",
+   "goal": "Закріпити напрямки й місця в грі.",
+   "repeat": [
+    "Entschuldigung",
+    "Wo ist",
+    "links",
+    "rechts",
+    "geradeaus",
+    "nah",
+    "weit weg",
+    "Danke",
+    "Post",
+    "Apotheke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда переплутав стрілки. З’єднай.",
+     "pairs": [
+      [
+       "ліворуч",
+       "links"
+      ],
+      [
+       "праворуч",
+       "rechts"
+      ],
+      [
+       "прямо",
+       "geradeaus"
+      ],
+      [
+       "близько",
+       "nah"
+      ],
+      [
+       "далеко",
+       "weit weg"
+      ]
+     ],
+     "why": "Це слова напрямків і відстані."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, wo ist die Apotheke?",
+      "Nachbar: Gehen Sie geradeaus und dann rechts.",
+      "Du: Ist es weit weg?",
+      "Nachbar: Nein, es ist nah.",
+      "Du: Danke."
+     ],
+     "why": "Спершу питання, потім шлях, уточнення й подяка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «де пошта»?",
+     "right": "Wo ist die Post?",
+     "wrong": [
+      "Gehe ich richtig?",
+      "Es ist nah."
+     ],
+     "why": "Wo ist die Post — де пошта?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Post ist nah. Die Apotheke ist weit weg.",
+     "statement": "Пошта далеко.",
+     "answer": false,
+     "why": "Nah — близько."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти шукаєш аптеку й питаєш.",
+     "right": "Entschuldigung, wo ist die Apotheke?",
+     "wrong": [
+      "Apotheke Entschuldigung wo ist?",
+      "Entschuldigung Apotheke nah wo?"
+     ],
+     "why": "Wo ist die Apotheke — де аптека?"
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Gehen Sie {geradeaus}.",
+      "Das ist {nah}.",
+      "{Entschuldigung}, wo ist die Bank?"
+     ],
+     "extra": [
+      "unten"
+     ],
+     "why": "Geradeaus — прямо, nah — близько, Entschuldigung — вибачте."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Йдіть праворуч, пошта близько». Почни зі слова «Gehen».",
+     "sentence": "Gehen Sie rechts, die Post ist nah.",
+     "why": "Gehen Sie rechts — йдіть праворуч, die Post ist nah — пошта близько."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «прямо».",
+     "sentence": "Gehen Sie ___, bitte.",
+     "answers": [
+      "geradeaus"
+     ],
+     "hint": "Починається на g, дев’ять літер.",
+     "why": "Geradeaus — прямо. Без діакритики geradeaus."
+    }
+   ]
+  }
+ ]
+}

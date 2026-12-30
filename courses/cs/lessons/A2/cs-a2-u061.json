@@ -1,0 +1,1340 @@
+{
+  "id": "cs-a2-u061",
+  "lessons": [
+    {
+      "title": "Іду до аптеки",
+      "goal": "Знайти аптеку й запитати про неї.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "lékárna"
+      ],
+      "words": [
+        {
+          "cs": "Půjdu do lékárny",
+          "uk": "піду в аптеку",
+          "say": "пуйду до лекарни",
+          "exCs": "Ahoj, půjdu do lékárny.",
+          "exUk": "Привіт, піду в аптеку."
+        },
+        {
+          "cs": "Lékárna je vedle",
+          "uk": "аптека поруч",
+          "say": "лекарна є ведле",
+          "exCs": "Dobrý den, lékárna je vedle.",
+          "exUk": "Добрий день, аптека поруч."
+        },
+        {
+          "cs": "Lékárník",
+          "uk": "фармацевт",
+          "say": "лекарнік",
+          "exCs": "Promiňte, lékárník.",
+          "exUk": "Вибачте, фармацевт."
+        },
+        {
+          "cs": "Je otevřená lékárna",
+          "uk": "аптека відчинена",
+          "say": "є отевржена лекарна",
+          "exCs": "Děkuju, je otevřená lékárna.",
+          "exUk": "Дякую, аптека відчинена."
+        },
+        {
+          "cs": "Noční služba",
+          "uk": "нічне чергування",
+          "say": "ночні служба",
+          "exCs": "Ahoj, noční služba.",
+          "exUk": "Привіт, нічне чергування."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти йдеш по ліки. Що кажеш?",
+          "right": "Půjdu do lékárny.",
+          "wrong": [
+            "Lékárník.",
+            "Noční služba."
+          ],
+          "why": "Půjdu do lékárny — піду в аптеку."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "піду в аптеку",
+              "Půjdu do lékárny"
+            ],
+            [
+              "аптека поруч",
+              "Lékárna je vedle"
+            ],
+            [
+              "фармацевт",
+              "Lékárník"
+            ],
+            [
+              "аптека відчинена",
+              "Je otevřená lékárna"
+            ],
+            [
+              "нічне чергування",
+              "Noční služba"
+            ]
+          ],
+          "why": "Це фрази про аптеку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Půjdu do lékárny. Lékárník. Káva je tady.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Lékárník — фармацевт."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вулиці.",
+          "dialogue": [
+            [
+              "Сусід",
+              "Kde je lékárna?"
+            ],
+            [
+              "Ти",
+              "Lékárna je vedle. Je otevřená lékárna."
+            ]
+          ],
+          "right": "Ти кажеш, що аптека поруч і відчинена.",
+          "wrong": [
+            "Аптека далеко.",
+            "Аптека зачинена."
+          ],
+          "why": "Lékárna je vedle — аптека поруч."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «поруч» без діакритики.",
+          "sentence": "Dobrý den, lékárna je ___.",
+          "answers": [
+            "vedle"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Vedle — поруч."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Нічне чергування.",
+          "sentence": "Ahoj, [noční služba|lékárník].",
+          "why": "Noční služba — нічне чергування."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Піду в аптеку.",
+          "right": "Ahoj, půjdu do lékárny.",
+          "wrong": [
+            "Ahoj, do lékárny půjdu je.",
+            "Je ahoj půjdu do lékárny."
+          ],
+          "why": "Půjdu do lékárny — піду в аптеку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, фармацевт». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, lékárník je tady.",
+          "why": "Lékárník — фармацевт."
+        }
+      ]
+    },
+    {
+      "title": "Від болю",
+      "goal": "Попросити щось від болю.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Potřebuji něco na bolest",
+          "uk": "мені треба щось від болю",
+          "say": "потржебуйі нєцо на болест",
+          "exCs": "Dobrý den, potřebuji něco na bolest.",
+          "exUk": "Добрий день, мені треба щось від болю."
+        },
+        {
+          "cs": "Prášek na bolest",
+          "uk": "порошок від болю",
+          "say": "пражек на болест",
+          "exCs": "Ahoj, prášek na bolest.",
+          "exUk": "Привіт, порошок від болю."
+        },
+        {
+          "cs": "Tablety",
+          "uk": "таблетки",
+          "say": "таблети",
+          "exCs": "Promiňte, tablety.",
+          "exUk": "Вибачте, таблетки."
+        },
+        {
+          "cs": "Kapsle",
+          "uk": "капсули",
+          "say": "капсле",
+          "exCs": "Děkuju, kapsle.",
+          "exUk": "Дякую, капсули."
+        },
+        {
+          "cs": "Hřejivá mast",
+          "uk": "зігрівальна мазь",
+          "say": "гржейіва маст",
+          "exCs": "Ahoj, hřejivá mast.",
+          "exUk": "Привіт, зігрівальна мазь."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти просиш у аптекаря щось від болю. Що кажеш?",
+          "right": "Potřebuji něco na bolest.",
+          "wrong": [
+            "Hřejivá mast.",
+            "Kapsle."
+          ],
+          "why": "Potřebuji něco na bolest — мені треба щось від болю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Tablety. Kapsle. Káva je tady.",
+          "statement": "Це слова про ліки.",
+          "answer": true,
+          "why": "Kapsle — капсули."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárník",
+              "Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Potřebuji něco na bolest. Tablety, prosím."
+            ]
+          ],
+          "right": "Ти просиш таблетки від болю.",
+          "wrong": [
+            "Ти просиш мазь.",
+            "Ти нічого не хочеш."
+          ],
+          "why": "Tablety — таблетки."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «біль» без діакритики.",
+          "sentence": "Dobrý den, prášek na ___.",
+          "answers": [
+            "bolest"
+          ],
+          "hint": "Шість літер, починається на b.",
+          "why": "Bolest — біль."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Зігрівальна мазь.",
+          "sentence": "Ahoj, [hřejivá mast|kapsle].",
+          "why": "Hřejivá mast — зігрівальна мазь."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Таблетки.",
+          "right": "Promiňte, tablety.",
+          "wrong": [
+            "Promiňte, tablety jsou je.",
+            "Je promiňte tablety."
+          ],
+          "why": "Tablety — таблетки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, капсули». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, kapsle jsou tady.",
+          "why": "Kapsle — капсули."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мені треба щось від болю",
+              "Potřebuji něco na bolest"
+            ],
+            [
+              "порошок від болю",
+              "Prášek na bolest"
+            ],
+            [
+              "таблетки",
+              "Tablety"
+            ],
+            [
+              "капсули",
+              "Kapsle"
+            ],
+            [
+              "зігрівальна мазь",
+              "Hřejivá mast"
+            ]
+          ],
+          "why": "Це слова про ліки від болю."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: аптека",
+      "goal": "Повторити фрази про аптеку.",
+      "repeat": [
+        "Půjdu do lékárny",
+        "Lékárna je vedle",
+        "Lékárník",
+        "Je otevřená lékárna",
+        "Potřebuji něco na bolest",
+        "Prášek na bolest",
+        "Tablety",
+        "Kapsle"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "піду в аптеку",
+              "Půjdu do lékárny"
+            ],
+            [
+              "аптека поруч",
+              "Lékárna je vedle"
+            ],
+            [
+              "фармацевт",
+              "Lékárník"
+            ],
+            [
+              "порошок від болю",
+              "Prášek na bolest"
+            ],
+            [
+              "таблетки",
+              "Tablety"
+            ]
+          ],
+          "why": "Це фрази про аптеку."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Půjdu do lékárny.",
+            "Soused: Lékárna je vedle.",
+            "Ty: Je otevřená lékárna?",
+            "Soused: Ano. Lékárník je tam."
+          ],
+          "why": "Спершу питання, потім відповідь."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «капсули»?",
+          "right": "Kapsle",
+          "wrong": [
+            "Tablety dnes",
+            "Lékárník hned"
+          ],
+          "why": "Kapsle — капсули."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, potřebuji něco na bolest. Tablety.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Tablety — таблетки."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, [prášek na bolest|je otevřená lékárna].",
+          "why": "Prášek na bolest — порошок від болю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «аптека» у фразі, без діакритики.",
+          "sentence": "Ahoj, půjdu do ___.",
+          "answers": [
+            "lekarny"
+          ],
+          "hint": "Сім літер, починається на l.",
+          "why": "Lékárny — аптека у фразі «půjdu do lékárny»."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Аптека поруч.",
+          "right": "Dobrý den, lékárna je vedle.",
+          "wrong": [
+            "Dobrý den, vedle je lékárna je.",
+            "Je dobrý den lékárna je vedle."
+          ],
+          "why": "Lékárna je vedle — аптека поруч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, фармацевт». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, lékárník je milý.",
+          "why": "Lékárník — фармацевт."
+        }
+      ]
+    },
+    {
+      "title": "Краплі й сироп",
+      "goal": "Назвати форми ліків.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "nachlazení",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Kapky do nosu",
+          "uk": "краплі в ніс",
+          "say": "капки до носу",
+          "exCs": "Ahoj, kapky do nosu.",
+          "exUk": "Привіт, краплі в ніс."
+        },
+        {
+          "cs": "Kapky do očí",
+          "uk": "краплі в очі",
+          "say": "капки до очі",
+          "exCs": "Dobrý den, kapky do očí.",
+          "exUk": "Добрий день, краплі в очі."
+        },
+        {
+          "cs": "Sirup na kašel",
+          "uk": "сироп від кашлю",
+          "say": "сіруп на кашел",
+          "exCs": "Promiňte, sirup na kašel.",
+          "exUk": "Вибачте, сироп від кашлю."
+        },
+        {
+          "cs": "Pastilky na krk",
+          "uk": "пастилки для горла",
+          "say": "пастілкі на крк",
+          "exCs": "Děkuju, pastilky na krk.",
+          "exUk": "Дякую, пастилки для горла."
+        },
+        {
+          "cs": "Čaj na nachlazení",
+          "uk": "чай від застуди",
+          "say": "чай на нахлазені",
+          "exCs": "Ahoj, čaj na nachlazení.",
+          "exUk": "Привіт, чай від застуди."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти просиш сироп від кашлю. Що кажеш?",
+          "right": "Sirup na kašel.",
+          "wrong": [
+            "Kapky do nosu.",
+            "Čaj na nachlazení."
+          ],
+          "why": "Sirup na kašel — сироп від кашлю."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárník",
+              "Co si přejete?"
+            ],
+            [
+              "Ty",
+              "Kapky do nosu a čaj na nachlazení, prosím."
+            ]
+          ],
+          "right": "Ти просиш краплі в ніс і чай від застуди.",
+          "wrong": [
+            "Ти просиш краплі в очі.",
+            "Ти просиш сироп."
+          ],
+          "why": "Čaj na nachlazení — чай від застуди."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ніс» у фразі, без діакритики.",
+          "sentence": "Ahoj, kapky do ___.",
+          "answers": [
+            "nosu"
+          ],
+          "hint": "Чотири літери, починається на n.",
+          "why": "Nosu — ніс у фразі «kapky do nosu»."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Краплі в очі.",
+          "sentence": "Dobrý den, [kapky do očí|pastilky na krk].",
+          "why": "Kapky do očí — краплі в очі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пастилки для горла.",
+          "right": "Promiňte, pastilky na krk.",
+          "wrong": [
+            "Promiňte, na krk pastilky je.",
+            "Je promiňte pastilky na krk."
+          ],
+          "why": "Pastilky na krk — пастилки для горла."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, чай від застуди». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, čaj na nachlazení prosím.",
+          "why": "Čaj na nachlazení — чай від застуди."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "краплі в ніс",
+              "Kapky do nosu"
+            ],
+            [
+              "краплі в очі",
+              "Kapky do očí"
+            ],
+            [
+              "сироп від кашлю",
+              "Sirup na kašel"
+            ],
+            [
+              "пастилки для горла",
+              "Pastilky na krk"
+            ],
+            [
+              "чай від застуди",
+              "Čaj na nachlazení"
+            ]
+          ],
+          "why": "Це слова про ліки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kapky do nosu. Sirup na kašel. Káva je tady.",
+          "statement": "Це слова про ліки.",
+          "answer": true,
+          "why": "Sirup na kašel — сироп від кашлю."
+        }
+      ]
+    },
+    {
+      "title": "Пластир і пов’язка",
+      "goal": "Назвати предмети першої допомоги.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Dejte mi náplast",
+          "uk": "дайте мені пластир",
+          "say": "дейте мі напласт",
+          "exCs": "Dobrý den, dejte mi náplast.",
+          "exUk": "Добрий день, дайте мені пластир."
+        },
+        {
+          "cs": "Obvaz na ruku",
+          "uk": "пов’язка на руку",
+          "say": "обваз на руку",
+          "exCs": "Ahoj, obvaz na ruku.",
+          "exUk": "Привіт, пов’язка на руку."
+        },
+        {
+          "cs": "Lepicí páska",
+          "uk": "липка стрічка",
+          "say": "лепіці паска",
+          "exCs": "Promiňte, lepicí páska.",
+          "exUk": "Вибачте, липка стрічка."
+        },
+        {
+          "cs": "Teploměr na horečku",
+          "uk": "термометр",
+          "say": "теплом’єр на горжечку",
+          "exCs": "Děkuju, teploměr na horečku.",
+          "exUk": "Дякую, термометр."
+        },
+        {
+          "cs": "Sterilní gáza",
+          "uk": "стерильна марля",
+          "say": "стерілні газа",
+          "exCs": "Ahoj, sterilní gáza.",
+          "exUk": "Привіт, стерильна марля."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "У дитини подряпина. Що кажеш?",
+          "right": "Dejte mi náplast.",
+          "wrong": [
+            "Lepicí páska.",
+            "Sterilní gáza."
+          ],
+          "why": "Dejte mi náplast — дайте мені пластир."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пластир» без діакритики.",
+          "sentence": "Dobrý den, dejte mi ___.",
+          "answers": [
+            "naplast"
+          ],
+          "hint": "Сім літер, починається на n.",
+          "why": "Náplast — пластир."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Стерильна марля.",
+          "sentence": "Ahoj, [sterilní gáza|lepicí páska].",
+          "why": "Sterilní gáza — стерильна марля."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пов’язка на руку.",
+          "right": "Promiňte, obvaz na ruku.",
+          "wrong": [
+            "Promiňte, na ruku obvaz je.",
+            "Je promiňte obvaz na ruku."
+          ],
+          "why": "Obvaz na ruku — пов’язка на руку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, липка стрічка». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, lepicí páska je tady.",
+          "why": "Lepicí páska — липка стрічка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "дайте мені пластир",
+              "Dejte mi náplast"
+            ],
+            [
+              "пов’язка на руку",
+              "Obvaz na ruku"
+            ],
+            [
+              "липка стрічка",
+              "Lepicí páska"
+            ],
+            [
+              "термометр",
+              "Teploměr na horečku"
+            ],
+            [
+              "стерильна марля",
+              "Sterilní gáza"
+            ]
+          ],
+          "why": "Це слова про першу допомогу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dejte mi náplast. Obvaz na ruku. Káva je tady.",
+          "statement": "Це слова про першу допомогу.",
+          "answer": true,
+          "why": "Obvaz na ruku — пов’язка на руку."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Мама",
+              "Co potřebujeme?"
+            ],
+            [
+              "Ти",
+              "Dejte mi náplast. Teploměr na horečku taky."
+            ]
+          ],
+          "right": "Ти просиш пластир і термометр.",
+          "wrong": [
+            "Ти просиш марлю.",
+            "Тобі нічого не треба."
+          ],
+          "why": "Teploměr na horečku — термометр."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в аптеці",
+      "goal": "Закріпити розмову в аптеці.",
+      "repeat": [
+        "Půjdu do lékárny",
+        "Lékárna je vedle",
+        "Potřebuji něco na bolest",
+        "Kapky do nosu",
+        "Dejte mi náplast",
+        "Dobrý den",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Potřebuji něco na bolest.",
+            "Lékárník: Tablety?",
+            "Ty: Ano. Kapky do nosu taky.",
+            "Lékárník: Prosím.",
+            "Ty: Děkuju. Dejte mi ještě náplast."
+          ],
+          "why": "Спершу привітання, потім прохання."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárník",
+              "Dobrý den. Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Promiňte, potřebuji něco na bolest."
+            ]
+          ],
+          "right": "Ти просиш щось від болю.",
+          "wrong": [
+            "Ти просиш пластир.",
+            "Ти питаєш, де аптека."
+          ],
+          "why": "Potřebuji něco na bolest — мені треба щось від болю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, піду в аптеку». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, půjdu do lékárny hned.",
+          "why": "Půjdu do lékárny — піду в аптеку."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Аптека поруч",
+              "Lékárna je vedle."
+            ],
+            [
+              "Біль",
+              "Potřebuji něco na bolest."
+            ],
+            [
+              "Пластир",
+              "Dejte mi náplast."
+            ],
+            [
+              "Краплі",
+              "Kapky do nosu."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Краплі в ніс.",
+          "right": "Ahoj, kapky do nosu.",
+          "wrong": [
+            "Ahoj, do nosu kapky je.",
+            "Je ahoj kapky do nosu."
+          ],
+          "why": "Kapky do nosu — краплі в ніс."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den, půjdu do lékárny. Děkuju.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Půjdu do lékárny — піду в аптеку."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «дайте мені пластир»?",
+          "right": "Dejte mi náplast",
+          "wrong": [
+            "Půjdu do lékárny dnes",
+            "Kapky do nosu hned"
+          ],
+          "why": "Dejte mi náplast — дайте мені пластир."
+        }
+      ]
+    },
+    {
+      "title": "Упаковка",
+      "goal": "Порахувати упаковки.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "Lékárník"
+      ],
+      "words": [
+        {
+          "cs": "Jedna krabička",
+          "uk": "одна коробочка",
+          "say": "єдна крабічка",
+          "exCs": "Ahoj, jedna krabička.",
+          "exUk": "Привіт, одна коробочка."
+        },
+        {
+          "cs": "Dvě balení",
+          "uk": "дві упаковки",
+          "say": "дв’є балені",
+          "exCs": "Dobrý den, dvě balení.",
+          "exUk": "Добрий день, дві упаковки."
+        },
+        {
+          "cs": "Lahvička",
+          "uk": "пляшечка",
+          "say": "лагвічка",
+          "exCs": "Promiňte, lahvička.",
+          "exUk": "Вибачте, пляшечка."
+        },
+        {
+          "cs": "Příbalový leták",
+          "uk": "інструкція в упаковці",
+          "say": "пржібалові летак",
+          "exCs": "Děkuju, příbalový leták.",
+          "exUk": "Дякую, інструкція в упаковці."
+        },
+        {
+          "cs": "Datum spotřeby",
+          "uk": "термін придатності",
+          "say": "датум спотржебі",
+          "exCs": "Ahoj, datum spotřeby.",
+          "exUk": "Привіт, термін придатності."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти береш одну коробочку. Що кажеш?",
+          "right": "Jedna krabička.",
+          "wrong": [
+            "Dvě balení.",
+            "Lahvička."
+          ],
+          "why": "Jedna krabička — одна коробочка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Термін придатності.",
+          "sentence": "Dobrý den, [datum spotřeby|příbalový leták].",
+          "why": "Datum spotřeby — термін придатності."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Інструкція в упаковці.",
+          "right": "Promiňte, příbalový leták.",
+          "wrong": [
+            "Promiňte, leták příbalový je.",
+            "Je promiňte příbalový leták."
+          ],
+          "why": "Příbalový leták — інструкція в упаковці."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, термін придатності». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, datum spotřeby je tady.",
+          "why": "Datum spotřeby — термін придатності."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "одна коробочка",
+              "Jedna krabička"
+            ],
+            [
+              "дві упаковки",
+              "Dvě balení"
+            ],
+            [
+              "пляшечка",
+              "Lahvička"
+            ],
+            [
+              "інструкція в упаковці",
+              "Příbalový leták"
+            ],
+            [
+              "термін придатності",
+              "Datum spotřeby"
+            ]
+          ],
+          "why": "Це слова про упаковку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lahvička. Dvě balení. Káva je tady.",
+          "statement": "Це слова про упаковку.",
+          "answer": true,
+          "why": "Lahvička — пляшечка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárník",
+              "Kolik krabiček?"
+            ],
+            [
+              "Ty",
+              "Jedna krabička a dvě balení, prosím."
+            ]
+          ],
+          "right": "Ти береш одну коробочку й дві упаковки.",
+          "wrong": [
+            "Ти не береш нічого.",
+            "Ти береш дві пляшечки."
+          ],
+          "why": "Dvě balení — дві упаковки."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «коробочка» без діакритики.",
+          "sentence": "Ahoj, jedna ___.",
+          "answers": [
+            "krabicka"
+          ],
+          "hint": "Вісім літер, починається на k.",
+          "why": "Krabička — коробочка."
+        }
+      ]
+    },
+    {
+      "title": "Рецепт і каса",
+      "goal": "Заплатити в аптеці.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Na recept",
+          "uk": "за рецептом",
+          "say": "на рецепт",
+          "exCs": "Dobrý den, na recept.",
+          "exUk": "Добрий день, за рецептом."
+        },
+        {
+          "cs": "Mám alergii na lék",
+          "uk": "у мене алергія на ліки",
+          "say": "мам алергії на лек",
+          "exCs": "Promiňte, mám alergii na lék.",
+          "exUk": "Вибачте, у мене алергія на ліки."
+        },
+        {
+          "cs": "Pokladna v lékárně",
+          "uk": "каса в аптеці",
+          "say": "покладна в лекарн’є",
+          "exCs": "Děkuju, pokladna v lékárně.",
+          "exUk": "Дякую, каса в аптеці."
+        },
+        {
+          "cs": "Zaplatím kartou",
+          "uk": "заплачу карткою",
+          "say": "заплатім картоу",
+          "exCs": "Ahoj, zaplatím kartou.",
+          "exUk": "Привіт, заплачу карткою."
+        },
+        {
+          "cs": "Potřebuji účtenku",
+          "uk": "мені потрібен чек",
+          "say": "потржебуйі уцтенку",
+          "exCs": "Dobrý den, potřebuji účtenku.",
+          "exUk": "Добрий день, мені потрібен чек."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш заплатити карткою. Що кажеш?",
+          "right": "Zaplatím kartou.",
+          "wrong": [
+            "Na recept.",
+            "Potřebuji účtenku."
+          ],
+          "why": "Zaplatím kartou — заплачу карткою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Каса в аптеці.",
+          "right": "Promiňte, pokladna v lékárně.",
+          "wrong": [
+            "Promiňte, v lékárně pokladna je.",
+            "Je promiňte pokladna v lékárně."
+          ],
+          "why": "Pokladna v lékárně — каса в аптеці."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, заплачу карткою». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, zaplatím kartou hned.",
+          "why": "Zaplatím kartou — заплачу карткою."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "за рецептом",
+              "Na recept"
+            ],
+            [
+              "у мене алергія на ліки",
+              "Mám alergii na lék"
+            ],
+            [
+              "каса в аптеці",
+              "Pokladna v lékárně"
+            ],
+            [
+              "заплачу карткою",
+              "Zaplatím kartou"
+            ],
+            [
+              "мені потрібен чек",
+              "Potřebuji účtenku"
+            ]
+          ],
+          "why": "Це слова про оплату в аптеці."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Na recept. Pokladna v lékárně. Káva je tady.",
+          "statement": "Це слова про аптеку.",
+          "answer": true,
+          "why": "Na recept — за рецептом."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Lékárník",
+              "Platíte kartou?"
+            ],
+            [
+              "Ty",
+              "Ano, zaplatím kartou. Potřebuji účtenku."
+            ]
+          ],
+          "right": "Ти платиш карткою й просиш чек.",
+          "wrong": [
+            "Ти платиш готівкою.",
+            "Ти не хочеш чек."
+          ],
+          "why": "Potřebuji účtenku — мені потрібен чек."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «чек» без діакритики.",
+          "sentence": "Dobrý den, potřebuji ___.",
+          "answers": [
+            "uctenku"
+          ],
+          "hint": "Сім літер, починається на u.",
+          "why": "Účtenku — чек у фразі «potřebuji účtenku»."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Алергія на ліки.",
+          "sentence": "Ahoj, [mám alergii na lék|zaplatím kartou].",
+          "why": "Mám alergii na lék — у мене алергія на ліки."
+        }
+      ]
+    },
+    {
+      "title": "З життя: SMS з аптеки",
+      "goal": "Прочитати повідомлення з аптеки.",
+      "repeat": [
+        "Půjdu do lékárny",
+        "Lékárna je vedle",
+        "Kapky do nosu",
+        "Dejte mi náplast",
+        "Jedna krabička",
+        "Zaplatím kartou",
+        "Děkuju",
+        "Ahoj"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення на дверях аптеки.",
+          "title": "Lékárna",
+          "fields": [
+            [
+              "Otevřeno",
+              "je otevřená lékárna"
+            ],
+            [
+              "Noční služba",
+              "zvonek vpravo"
+            ],
+            [
+              "Pokladna",
+              "platba kartou"
+            ]
+          ],
+          "question": "Що це означає?",
+          "right": "аптека відчинена, платити можна карткою",
+          "wrong": [
+            "аптека зачинена, картки не беруть, дзвоніть вранці",
+            "аптека переїхала, платити можна лише готівкою"
+          ],
+          "why": "Je otevřená lékárna, platba kartou: аптека відчинена, платити можна карткою."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Lékárna (SMS)",
+          "body": "Dobrý den. Máte jednu krabičku připravenou. Pokladna v lékárně je vpravo. Datum spotřeby je na lahvičce.",
+          "question": "Що в SMS?",
+          "right": "твоє замовлення готове в аптеці",
+          "wrong": [
+            "аптека закрита до наступного тижня",
+            "твоє замовлення скасоване без причини"
+          ],
+          "why": "Jedna krabička — одна коробочка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Noční služba»?",
+          "right": "нічне чергування",
+          "wrong": [
+            "пластир",
+            "пляшечка"
+          ],
+          "why": "Noční služba — нічне чергування."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "краплі в ніс",
+              "Kapky do nosu"
+            ],
+            [
+              "фармацевт",
+              "Lékárník"
+            ],
+            [
+              "пляшечка",
+              "Lahvička"
+            ],
+            [
+              "пластир",
+              "Dejte mi náplast"
+            ]
+          ],
+          "why": "Це слова про аптеку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Одна коробочка.",
+          "right": "Ahoj, jedna krabička.",
+          "wrong": [
+            "Ahoj, krabička jedna je.",
+            "Je ahoj jedna krabička."
+          ],
+          "why": "Jedna krabička — одна коробочка."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (SMS)",
+          "body": "Dobrý den. Děkuju. Půjdu do lékárny. Zaplatím kartou a potřebuji účtenku. Lékárna je vedle.",
+          "question": "Що в SMS?",
+          "right": "ти прийдеш і заплатиш карткою",
+          "wrong": [
+            "ти просиш привезти ліки додому завтра",
+            "ти скасовуєш замовлення з аптеки"
+          ],
+          "why": "Zaplatím kartou — заплачу карткою."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, půjdu do lékárny. Dejte mi náplast.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Dejte mi náplast — дайте мені пластир."
+        }
+      ]
+    },
+    {
+      "title": "Гра: день в аптеці",
+      "goal": "Закріпити фрази про аптеку у грі.",
+      "repeat": [
+        "Půjdu do lékárny",
+        "Kapky do nosu",
+        "Dejte mi náplast",
+        "Jedna krabička",
+        "Na recept",
+        "Zaplatím kartou",
+        "Potřebuji účtenku",
+        "Sirup na kašel"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт іде в аптеку. З’єднай.",
+          "pairs": [
+            [
+              "піду в аптеку",
+              "Půjdu do lékárny"
+            ],
+            [
+              "краплі в ніс",
+              "Kapky do nosu"
+            ],
+            [
+              "дайте мені пластир",
+              "Dejte mi náplast"
+            ],
+            [
+              "одна коробочка",
+              "Jedna krabička"
+            ],
+            [
+              "сироп від кашлю",
+              "Sirup na kašel"
+            ]
+          ],
+          "why": "Це фрази про аптеку."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Půjdu do lékárny.",
+            "Ty: Dejte mi náplast a sirup na kašel.",
+            "Kočka: Mňau. Jedna krabička.",
+            "Ty: Zaplatím kartou. Potřebuji účtenku."
+          ],
+          "why": "Спершу аптека, потім каса."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «мені потрібен чек»?",
+          "right": "Potřebuji účtenku",
+          "wrong": [
+            "Zaplatím kartou dnes",
+            "Na recept hned"
+          ],
+          "why": "Potřebuji účtenku — мені потрібен чек."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, půjdu do lékárny. Jedna krabička.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Jedna krabička — одна коробочка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Заплачу карткою.",
+          "right": "Ahoj, zaplatím kartou.",
+          "wrong": [
+            "Ahoj, kartou zaplatím je.",
+            "Je ahoj zaplatím kartou."
+          ],
+          "why": "Zaplatím kartou — заплачу карткою."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Půjdu} do lékárny.",
+            "{Dejte} mi náplast.",
+            "{Zaplatím} kartou."
+          ],
+          "extra": [
+            "na recept"
+          ],
+          "why": "Це фрази про аптеку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, краплі в ніс». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, kapky do nosu jsou tady.",
+          "why": "Kapky do nosu — краплі в ніс."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Закінчи фразу словом «карткою».",
+          "sentence": "Dobrý den, zaplatím ___.",
+          "answers": [
+            "kartou"
+          ],
+          "hint": "Шість літер, починається на k.",
+          "why": "Kartou — карткою."
+        }
+      ]
+    }
+  ]
+}

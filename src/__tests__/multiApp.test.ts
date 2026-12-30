@@ -7,9 +7,10 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vites
 import { createClient } from "@libsql/client";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { gzipSync } from "node:zlib";
 
 const DIR = `/tmp/sl-multi-${process.pid}-${Date.now()}`;
-mkdirSync(`${DIR}/courses/cs/lessons`, { recursive: true });
+mkdirSync(`${DIR}/courses/cs/dist`, { recursive: true });
 mkdirSync(`${DIR}/lessons`, { recursive: true });
 process.env.TURSO_DATABASE_URL = `file:${DIR}/test.db`;
 process.env.JWT_SECRET = "vitest-secret-key-do-not-use-in-prod-abc123";
@@ -293,7 +294,6 @@ describe("admin panel", () => {
 
   it("never touches another app's lessons when a course is deployed or imported", async () => {
     writeFileSync(`${DIR}/lessons/a.json`, JSON.stringify(lesson("sk-new", 1)));
-    writeFileSync(`${DIR}/courses/cs/lessons/a.json`, JSON.stringify({ lessons: [lesson("cs-new", 1)] }));
     const step = (app: string, body: object) => call("POST", "/admin/course", { app: "sk", cookie: admin.cookie, body: { app, ...body } });
     const count = (app: string) => scalar("SELECT COUNT(*) FROM lessons WHERE app = ?", [app]);
 
@@ -308,5 +308,35 @@ describe("admin panel", () => {
     const steal = await call("POST", "/admin/lessons/import", { app: "sk", cookie: admin.cookie, body: { app: "pl", mode: "overwrite", lessons: [lesson("cs-1", 1)] } });
     expect(steal.body).toMatchObject({ imported: 0, errors: [{ id: "cs-1" }] });
     expect(await scalar("SELECT app FROM lessons WHERE id = 'cs-1'")).toBe("cs");
+  });
+
+  it("loads a packed course hidden, publishes it by level and keeps that state on reload", async () => {
+    const pack = (level: string, lessons: object[]) => writeFileSync(`${DIR}/courses/pl/dist/${level}.jsonl.gz`, gzipSync(lessons.map(l => JSON.stringify(l) + "\n").join("")));
+    mkdirSync(`${DIR}/courses/pl/dist`, { recursive: true });
+    const a0 = [1, 2, 3].map(i => lesson(`pl-a0-${i}`, i, { isPublished: false }));
+    const a1 = [1, 2].map(i => lesson(`pl-a1-${i}`, i, { isPublished: false, level: "A1" }));
+    pack("A0", a0); pack("A1", a1);
+    writeFileSync(`${DIR}/courses/pl/dist/manifest.json`, JSON.stringify({ app: "pl", levels: { A0: { ids: a0.map(l => l.id) }, A1: { ids: a1.map(l => l.id) } } }));
+    const step = (body: object) => call("POST", "/admin/course", { app: "sk", cookie: admin.cookie, body: { app: "pl", ...body } });
+    const plan = async () => (await get("/admin/course", "pl")).body.plan;
+    const load = async () => {
+      // A slice that crosses the level boundary.
+      expect((await step({ step: "upsert", offset: 0, limit: 2 })).body).toMatchObject({ written: 2, total: 5, done: false });
+      expect((await step({ step: "upsert", offset: 2, limit: 2 })).body).toMatchObject({ written: 2, next: 4 });
+      expect((await step({ step: "upsert", offset: 4, limit: 2 })).body).toMatchObject({ written: 1, done: true });
+    };
+    await load();
+    expect(await plan()).toMatchObject({ course: 5, toInsert: 0, state: { A0: { loaded: 3, published: 0 }, A1: { loaded: 2, published: 0 } } });
+
+    expect((await step({ step: "publish", level: "A0", published: true })).status).toBe(200);
+    expect((await step({ step: "publish", level: "C2", published: true })).status).toBe(422);
+    await load();
+    expect((await plan()).state).toMatchObject({ A0: { published: 3 }, A1: { published: 0 } });
+    const learner = await register("pl", "level@test.com");
+    const { body } = await call("GET", "/lessons", { app: "pl", cookie: learner.cookie });
+    expect(body.lessons.map((l: { id: string; isPublished: boolean }) => [l.id, l.isPublished])).toEqual(a0.map(l => [l.id, true]));
+
+    await step({ step: "publish", level: "A0", published: false });
+    expect((await call("GET", "/lessons", { app: "pl", cookie: learner.cookie })).body.lessons).toEqual([]);
   });
 });

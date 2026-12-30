@@ -1,0 +1,1295 @@
+{
+ "id": "de-a0-u006",
+ "lessons": [
+  {
+   "title": "Кава й чай",
+   "goal": "Замовити каву чи чай у кафе й не розгубитися.",
+   "repeat": [
+    "Guten Tag",
+    "Ich nehme"
+   ],
+   "words": [
+    {
+     "cs": "Kaffee",
+     "uk": "кава",
+     "say": "кафе",
+     "exCs": "Der Kaffee ist heiß.",
+     "exUk": "Кава гаряча."
+    },
+    {
+     "cs": "Tee",
+     "uk": "чай",
+     "say": "тее",
+     "exCs": "Der Tee ist billig.",
+     "exUk": "Чай дешевий."
+    },
+    {
+     "cs": "Ich nehme einen Kaffee",
+     "uk": "візьму каву",
+     "say": "іх нехме айнен каффе",
+     "exCs": "Guten Tag, ich nehme einen Kaffee.",
+     "exUk": "Добрий день, візьму каву."
+    },
+    {
+     "cs": "Einen Kaffee, bitte",
+     "uk": "одну каву будь ласка",
+     "say": "айнен каффе, бітте",
+     "exCs": "Einen Kaffee, bitte, und Wasser.",
+     "exUk": "Одну каву, будь ласка, і воду."
+    },
+    {
+     "cs": "Ich nehme einen Tee",
+     "uk": "візьму чай",
+     "say": "іх неме айнен тее",
+     "exCs": "Ich nehme einen Tee, danke.",
+     "exUk": "Візьму чай, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти в кафе й хочеш каву. Що скажеш?",
+     "right": "Ich nehme einen Kaffee.",
+     "wrong": [
+      "Ich nehme einen Tee.",
+      "Ich nehme Brot."
+     ],
+     "why": "Kaffee — кава, ich nehme einen Kaffee — візьму каву."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "кава",
+       "Kaffee"
+      ],
+      [
+       "чай",
+       "Tee"
+      ],
+      [
+       "візьму каву",
+       "Ich nehme einen Kaffee"
+      ],
+      [
+       "візьму чай",
+       "Ich nehme einen Tee"
+      ]
+     ],
+     "why": "Kaffee — кава, Tee — чай, а ich nehme — візьму."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Офіціант питає, що ти хочеш. Що відповіси?",
+     "dialogue": [
+      [
+       "Kellner",
+       "Guten Tag. Was darf es sein?"
+      ]
+     ],
+     "right": "Einen Kaffee, bitte.",
+     "wrong": [
+      "Kaffee ist Tee.",
+      "Kaffee haben wir nicht."
+     ],
+     "why": "Einen Kaffee, bitte — одну каву, будь ласка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag. Ich nehme einen Tee. Was kostet das?",
+     "statement": "Людина хоче чай.",
+     "answer": true,
+     "why": "Ich nehme einen Tee — візьму чай."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «чай».",
+     "sentence": "Ich nehme ___, danke.",
+     "answers": [
+      "Tee"
+     ],
+     "hint": "Починається на T, три літери.",
+     "why": "Tee — чай. Без діакритики пишемо Tee."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш каву.",
+     "sentence": "Ich nehme [einen Kaffee|einen Tee].",
+     "why": "Einen Kaffee — кава, а Tee — чай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти зайшов у кафе й хочеш каву.",
+     "right": "Guten Tag. Einen Kaffee, bitte.",
+     "wrong": [
+      "Guten Tag. Einen Kaffee, haben wir nicht.",
+      "Einen Kaffee, guten Tag, Wasser."
+     ],
+     "why": "Привітання, а потім einen Kaffee, bitte."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, візьму каву». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich nehme einen Kaffee.",
+     "why": "Привітання й ich nehme einen Kaffee — візьму каву."
+    }
+   ]
+  },
+  {
+   "title": "Булочки й коржики",
+   "goal": "Купити булочку, хлібець чи пиріг у пекарні.",
+   "repeat": [
+    "Guten Tag",
+    "Haben wir nicht"
+   ],
+   "words": [
+    {
+     "cs": "Brötchen",
+     "uk": "булочка",
+     "say": "бретхен",
+     "exCs": "Das Brötchen kostet fünf Euro.",
+     "exUk": "Булочка коштує п’ять крон."
+    },
+    {
+     "cs": "Semmel",
+     "uk": "булка",
+     "say": "земмель",
+     "exCs": "Die Semmel ist frisch.",
+     "exUk": "Булка свіжа."
+    },
+    {
+     "cs": "Kuchen",
+     "uk": "пиріг",
+     "say": "кухен",
+     "exCs": "Ich nehme ein Stück Kuchen.",
+     "exUk": "Візьму пиріг."
+    },
+    {
+     "cs": "Ein Brötchen, bitte",
+     "uk": "одну булочку будь ласка",
+     "say": "айн бртхен, бітте",
+     "exCs": "Ein Brötchen, bitte.",
+     "exUk": "Одну булочку, будь ласка."
+    },
+    {
+     "cs": "Zwei Stück Kuchen",
+     "uk": "два пироги",
+     "say": "цвай штюк кухен",
+     "exCs": "Zwei Stück Kuchen, bitte.",
+     "exUk": "Два пироги, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "булочка",
+       "Brötchen"
+      ],
+      [
+       "булка",
+       "Semmel"
+      ],
+      [
+       "пиріг",
+       "Kuchen"
+      ],
+      [
+       "два пироги",
+       "Zwei Stück Kuchen"
+      ]
+     ],
+     "why": "Це дві булочки та пиріг у пекарні."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш одну булочку. Що скажеш?",
+     "right": "Ein Brötchen, bitte.",
+     "wrong": [
+      "Zwei Stück Kuchen, bitte.",
+      "Ein Kaffee, bitte."
+     ],
+     "why": "Ein Brötchen — одна булочка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag. Zwei Stück Kuchen, bitte. Das macht zwanzig Euro.",
+     "statement": "Людина купує два пироги.",
+     "answer": true,
+     "why": "Zwei Stück Kuchen — два пироги."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, що ти хочеш.",
+     "dialogue": [
+      [
+       "Verkäuferin",
+       "Guten Tag. Was darf es sein?"
+      ]
+     ],
+     "right": "Zwei Stück Kuchen, bitte.",
+     "wrong": [
+      "Semmeln haben wir nicht.",
+      "Was das kostet Brötchen."
+     ],
+     "why": "Zwei Stück Kuchen, bitte — два пироги, будь ласка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «пиріг» без діакритики.",
+     "sentence": "Ich nehme ___, bitte.",
+     "answers": [
+      "Kuchen"
+     ],
+     "hint": "Починається на K, шість літер.",
+     "why": "Kuchen — пиріг. Без діакритики пишемо Kuchen."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш ціну булочки.",
+     "right": "Was kostet ein Brötchen?",
+     "wrong": [
+      "Was kostet ein Brötchen ist?",
+      "Brötchen wie viel danke?"
+     ],
+     "why": "Was kostet ein Brötchen — скільки коштує булочка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш булку.",
+     "sentence": "Ich nehme [eine Semmel|einen Kaffee].",
+     "why": "Eine Semmel — булку, а einen Kaffee — каву."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Одну булочку, будь ласка». Почни зі слова «Ein».",
+     "sentence": "Ein Brötchen, bitte.",
+     "why": "Ein Brötchen — одна булочка."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: кафе й пекарня",
+   "goal": "Повторити каву, чай, булочки й розмову з продавцем.",
+   "repeat": [
+    "Guten Tag",
+    "Kaffee",
+    "Tee",
+    "Ich nehme einen Kaffee",
+    "Brötchen",
+    "Kuchen",
+    "Ein Brötchen, bitte",
+    "Danke",
+    "Was kostet das",
+    "Brot, bitte"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "кава",
+       "Kaffee"
+      ],
+      [
+       "чай",
+       "Tee"
+      ],
+      [
+       "булочка",
+       "Brötchen"
+      ],
+      [
+       "пиріг",
+       "Kuchen"
+      ],
+      [
+       "хліб",
+       "Brot"
+      ]
+     ],
+     "why": "Це слова, які ти вже знаєш із кафе й пекарні."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ein Brötchen, bitte.",
+      "Verkäuferin: Bitte sehr. Etwas zu trinken?",
+      "Du: Ich nehme einen Kaffee.",
+      "Verkäuferin: Das macht zwanzig Euro.",
+      "Du: Danke. Auf Wiedersehen."
+     ],
+     "why": "Спершу привітання, потім замовлення, ціна й прощання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «візьму каву»?",
+     "right": "Ich nehme einen Kaffee",
+     "wrong": [
+      "Ich nehme einen Tee",
+      "Ein Brötchen"
+     ],
+     "why": "Ich nehme einen Kaffee — візьму каву."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Was kostet das? — Kaffee zwanzig, Tee fünfzehn.",
+     "statement": "Чай дешевший за каву.",
+     "answer": true,
+     "why": "Fünfzehn менше за двадцять."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Guten Tag, [Brot|Kaffee], bitte.",
+     "why": "Brot, bitte — хліб, будь ласка. Kaffee — це напій, а не хліб."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «кава» без діакритики.",
+     "sentence": "Ich nehme ___ und ein Brötchen.",
+     "answers": [
+      "Kaffee"
+     ],
+     "hint": "Починається на K, шість літер.",
+     "why": "Ich nehme einen Kaffee — візьму каву. Без діакритики Kaffee."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти замовив і хочеш подякувати.",
+     "right": "Danke. Auf Wiedersehen.",
+     "wrong": [
+      "Danke. Haben wir nicht.",
+      "Haben Sie. Auf Wiedersehen."
+     ],
+     "why": "Після замовлення дякуємо й прощаємося."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, одну булочку й каву». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ein Brötchen und einen Kaffee.",
+     "why": "Guten Tag, ein Brötchen und einen Kaffee — добрий день, булочку й каву."
+    }
+   ]
+  },
+  {
+   "title": "Тут чи з собою?",
+   "goal": "Відповісти, чи їси на місці, чи беремо з собою.",
+   "repeat": [
+    "Ich nehme einen Kaffee",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "zum Mitnehmen",
+     "uk": "з собою",
+     "say": "цум мітнеємен",
+     "exCs": "Einen Kaffee zum Mitnehmen, bitte.",
+     "exUk": "Каву з собою, будь ласка."
+    },
+    {
+     "cs": "Hier",
+     "uk": "на місці",
+     "say": "хір",
+     "exCs": "Ich nehme einen Kaffee hier.",
+     "exUk": "Візьму каву на місці."
+    },
+    {
+     "cs": "Hier oder zum Mitnehmen",
+     "uk": "тут чи з собою",
+     "say": "гір одер цум мітнеємен",
+     "exCs": "Hier oder zum Mitnehmen?",
+     "exUk": "Тут чи з собою?"
+    },
+    {
+     "cs": "Möchten Sie Zucker",
+     "uk": "хочете цукор",
+     "say": "мехтен зі цукер",
+     "exCs": "Möchten Sie Zucker?",
+     "exUk": "Хочете цукор?"
+    },
+    {
+     "cs": "Ohne Zucker",
+     "uk": "без цукру",
+     "say": "охне цукер",
+     "exCs": "Einen Kaffee ohne Zucker, bitte.",
+     "exUk": "Каву без цукру, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Продавець питає «Hier oder zum Mitnehmen?». Ти йдеш на роботу. Що скажеш?",
+     "right": "Zum Mitnehmen, bitte.",
+     "wrong": [
+      "Hier, bitte.",
+      "Ohne Zucker, bitte."
+     ],
+     "why": "Zum Mitnehmen — з собою."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "з собою",
+       "zum Mitnehmen"
+      ],
+      [
+       "на місці",
+       "hier"
+      ],
+      [
+       "тут чи з собою",
+       "Hier oder zum Mitnehmen"
+      ],
+      [
+       "без цукру",
+       "Ohne Zucker"
+      ]
+     ],
+     "why": "Це фрази для замовлення в кафе."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти замовив каву. Продавець питає про цукор.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Möchten Sie Zucker?"
+      ]
+     ],
+     "right": "Nein, ohne Zucker.",
+     "wrong": [
+      "Ja, zum Mitnehmen.",
+      "Hier, bitte."
+     ],
+     "why": "Ohne Zucker — без цукру."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш випити каву в кафе, не з собою.",
+     "right": "Hier, bitte.",
+     "wrong": [
+      "Zum Mitnehmen hier, bitte.",
+      "Hier Zucker, bitte."
+     ],
+     "why": "Hier — на місці, тобто в кафе."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «цукру» без діакритики в фразі «ohne Zucker».",
+     "sentence": "Einen Kaffee ohne ___, bitte.",
+     "answers": [
+      "Zucker"
+     ],
+     "hint": "Починається на Z, шість літер.",
+     "why": "Ohne Zucker — без цукру."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich nehme einen Kaffee. Hier oder zum Mitnehmen? Zum Mitnehmen.",
+     "statement": "Людина бере каву з собою.",
+     "answer": true,
+     "why": "Zum Mitnehmen — з собою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець питає про цукор.",
+     "sentence": "[Möchten Sie Zucker|Möchten Sie eine Tüte]? Nein, danke.",
+     "why": "Möchten Sie Zucker — хочете цукор."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Каву з собою, будь ласка». Почни зі слова «Einen».",
+     "sentence": "Einen Kaffee zum Mitnehmen, bitte.",
+     "why": "Einen Kaffee zum Mitnehmen — каву з собою."
+    }
+   ]
+  },
+  {
+   "title": "З молоком чи без?",
+   "goal": "Додати молоко, лід або лимон у каву чи чай.",
+   "repeat": [
+    "Ohne Zucker",
+    "Kaffee",
+    "Zucker"
+   ],
+   "words": [
+    {
+     "cs": "mit Milch",
+     "uk": "з молоком",
+     "say": "міт мільх",
+     "exCs": "Einen Kaffee mit Milch, bitte.",
+     "exUk": "Каву з молоком, будь ласка."
+    },
+    {
+     "cs": "ohne Milch",
+     "uk": "без молока",
+     "say": "оне мільх",
+     "exCs": "Einen Tee ohne Milch, bitte.",
+     "exUk": "Чай без молока, будь ласка."
+    },
+    {
+     "cs": "Eiswürfel",
+     "uk": "лід",
+     "say": "айсвюрфель",
+     "exCs": "Eiswürfel, bitte.",
+     "exUk": "Лід, будь ласка."
+    },
+    {
+     "cs": "Zitrone",
+     "uk": "лимон",
+     "say": "цітроне",
+     "exCs": "Einen Tee mit Zitrone, bitte.",
+     "exUk": "Чай з лимоном, будь ласка."
+    },
+    {
+     "cs": "Einen Kaffee mit Milch, bitte",
+     "uk": "каву з молоком будь ласка",
+     "say": "айнен кафе міт мільх бітте",
+     "exCs": "Einen Kaffee mit Milch, bitte.",
+     "exUk": "Каву з молоком, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш каву з молоком. Що скажеш?",
+     "right": "Einen Kaffee mit Milch, bitte.",
+     "wrong": [
+      "Einen Kaffee ohne Milch, bitte.",
+      "Einen Tee mit Zitrone, bitte."
+     ],
+     "why": "Mit Milch — з молоком."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "з молоком",
+       "mit Milch"
+      ],
+      [
+       "без молока",
+       "ohne Milch"
+      ],
+      [
+       "лід",
+       "Eiswürfel"
+      ],
+      [
+       "лимон",
+       "Zitrone"
+      ]
+     ],
+     "why": "Це добавки до напоїв: молоко, лід, лимон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Einen Tee mit Zitrone, bitte. Ohne Zucker.",
+     "statement": "Чай із лимоном і без цукру.",
+     "answer": true,
+     "why": "Mit Zitrone — з лимоном, ohne Zucker — без цукру."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти замовив чай. Що спитає офіціант?",
+     "dialogue": [
+      [
+       "Kellner",
+       "Ich nehme einen Tee. Möchten Sie Zitrone?"
+      ]
+     ],
+     "right": "Ja, mit Zitrone.",
+     "wrong": [
+      "Nein, zum Mitnehmen.",
+      "Ja, ohne Milch."
+     ],
+     "why": "Mit Zitrone — з лимоном."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «лід» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Wasser mit ___, bitte.",
+     "answers": [
+      "Eiswuerfeln"
+     ],
+     "hint": "Починається на E, 11 літер.",
+     "why": "Eiswürfel — лід, mit Eiswürfeln — з льодом."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти не п’єш молоко, але хочеш каву.",
+     "right": "Einen Kaffee ohne Milch, bitte.",
+     "wrong": [
+      "Einen Kaffee mit Milch ohne, bitte.",
+      "Ohne Kaffee Milch, bitte."
+     ],
+     "why": "Ohne Milch — без молока."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш холодну воду.",
+     "sentence": "Wasser [mit Eiswürfeln|zum Mitnehmen], bitte.",
+     "why": "Mit Eiswürfeln — з льодом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Чай із лимоном, будь ласка». Почни зі слова «Einen».",
+     "sentence": "Einen Tee mit Zitrone, bitte.",
+     "why": "Tee mit Zitrone — чай із лимоном."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в кав’ярні",
+   "goal": "Пройти розмову в кав’ярні від привітання до прощання.",
+   "repeat": [
+    "Guten Tag",
+    "Ich nehme einen Kaffee",
+    "Hier oder zum Mitnehmen",
+    "Zum Mitnehmen",
+    "Ohne Zucker",
+    "Danke",
+    "Gern geschehen",
+    "Auf Wiedersehen",
+    "Kaffee"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich nehme einen Kaffee.",
+      "Kellner: Hier oder zum Mitnehmen?",
+      "Du: Zum Mitnehmen, bitte. Ohne Zucker.",
+      "Kellner: Bitte sehr. Das macht zwanzig Euro.",
+      "Du: Danke. Auf Wiedersehen."
+     ],
+     "why": "Розмова іде за порядком: замовлення, питання, відповідь, оплата."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Офіціант називає ціну. Що відповіси?",
+     "dialogue": [
+      [
+       "Kellner",
+       "Das macht zwanzig Euro."
+      ]
+     ],
+     "right": "Hier sind zwanzig Euro.",
+     "wrong": [
+      "Gern geschehen, zwanzig Euro.",
+      "Wir haben keine zwanzig Euro."
+     ],
+     "why": "Hier sind — ось. Hier sind zwanzig Euro — ось двадцять крон."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Hier oder zum Mitnehmen»?",
+     "right": "тут чи з собою",
+     "wrong": [
+      "рахунок, будь ласка",
+      "смачного"
+     ],
+     "why": "Hier oder zum Mitnehmen — тут чи з собою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kellner: Guten Tag. Du: Ich nehme einen Kaffee. Kellner: Hier oder zum Mitnehmen? Du: Hier.",
+     "statement": "Людина п’є каву в кафе.",
+     "answer": true,
+     "why": "Hier — тут, у кафе."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Офіціант приніс каву.",
+     "right": "Danke.",
+     "wrong": [
+      "Haben wir nicht.",
+      "Ich nehme."
+     ],
+     "why": "Дякуємо за каву."
+    },
+    {
+     "type": "matching",
+     "instruction": "Хто що каже?",
+     "pairs": [
+      [
+       "Ти замовляєш",
+       "Ich nehme einen Kaffee."
+      ],
+      [
+       "Офіціант питає",
+       "Hier oder zum Mitnehmen?"
+      ],
+      [
+       "Ти вибираєш",
+       "Zum Mitnehmen, bitte."
+      ],
+      [
+       "Ти дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна репліка має свого автора."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Каву без цукру з собою, будь ласка». Почни зі слова «Einen».",
+     "sentence": "Einen Kaffee ohne Zucker zum Mitnehmen, bitte.",
+     "why": "Einen Kaffee ohne Zucker zum Mitnehmen — каву без цукру з собою."
+    }
+   ]
+  },
+  {
+   "title": "Сніданок і десерт",
+   "goal": "Замовити сніданок, сендвіч, шинку чи морозиво.",
+   "repeat": [
+    "Ich nehme",
+    "Kaffee"
+   ],
+   "words": [
+    {
+     "cs": "Frühstück",
+     "uk": "сніданок",
+     "say": "фрюшток",
+     "exCs": "Das Frühstück ist gut.",
+     "exUk": "Сніданок смачний."
+    },
+    {
+     "cs": "Sandwich",
+     "uk": "сендвіч",
+     "say": "зендвіч",
+     "exCs": "Ich nehme ein Sandwich.",
+     "exUk": "Візьму сендвіч."
+    },
+    {
+     "cs": "Schinken",
+     "uk": "шинка",
+     "say": "шінкен",
+     "exCs": "Sandwich mit Schinken.",
+     "exUk": "Сендвіч із шинкою."
+    },
+    {
+     "cs": "Eis",
+     "uk": "морозиво",
+     "say": "айс",
+     "exCs": "Das Eis ist kalt.",
+     "exUk": "Морозиво холодне."
+    },
+    {
+     "cs": "Ich nehme ein Eis",
+     "uk": "візьму морозиво",
+     "say": "іх неме айн айс",
+     "exCs": "Ich nehme ein Eis, danke.",
+     "exUk": "Візьму морозиво, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сніданок",
+       "Frühstück"
+      ],
+      [
+       "сендвіч",
+       "Sandwich"
+      ],
+      [
+       "шинка",
+       "Schinken"
+      ],
+      [
+       "морозиво",
+       "Eis"
+      ],
+      [
+       "візьму морозиво",
+       "Ich nehme ein Eis"
+      ]
+     ],
+     "why": "Це їжа на сніданок і десерт."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш сендвіч. Що скажеш?",
+     "right": "Ich nehme ein Sandwich.",
+     "wrong": [
+      "Ich nehme ein Eis.",
+      "Ich nehme einen Tee."
+     ],
+     "why": "Sandwich — сендвіч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «шинка» без діакритики.",
+     "sentence": "Sandwich mit ___.",
+     "answers": [
+      "Schinken"
+     ],
+     "hint": "Починається на S, вісім літер.",
+     "why": "Schinken — шинка, mit Schinken — з шинкою."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про десерт.",
+     "dialogue": [
+      [
+       "Du",
+       "Haben Sie Eis?"
+      ],
+      [
+       "Kellner",
+       "Ja. Wir haben Eis."
+      ]
+     ],
+     "right": "Мають морозиво.",
+     "wrong": [
+      "Морозива немає.",
+      "Торт безкоштовний."
+     ],
+     "why": "Haben Sie Eis — є морозиво. Ja — так."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Frühstück: Sandwich und Kaffee. Eis haben wir nicht.",
+     "statement": "Морозива немає.",
+     "answer": true,
+     "why": "Eis haben wir nicht — морозива немає."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі треба холодне.",
+     "sentence": "Ich nehme [ein Eis|einen Kaffee].",
+     "why": "Eis — морозиво, холодне."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш ціну сендвіча.",
+     "right": "Was kostet ein Sandwich?",
+     "wrong": [
+      "Wie viel Sandwich kostet wann?",
+      "Sandwich wie viel danke?"
+     ],
+     "why": "Was kostet ein Sandwich — скільки коштує сендвіч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму сендвіч із шинкою». Почни зі слова «Ich».",
+     "sentence": "Ich nehme ein Sandwich mit Schinken.",
+     "why": "Ich nehme ein Sandwich mit Schinken — візьму сендвіч із шинкою."
+    }
+   ]
+  },
+  {
+   "title": "Рахунок і «смачного»",
+   "goal": "Попросити рахунок і сказати «смачного».",
+   "repeat": [
+    "Danke",
+    "Ich nehme einen Kaffee"
+   ],
+   "words": [
+    {
+     "cs": "Ich zahle",
+     "uk": "я заплачу",
+     "say": "іх цале",
+     "exCs": "Ich zahle mit Karte.",
+     "exUk": "Я заплачу карткою."
+    },
+    {
+     "cs": "Die Rechnung, bitte",
+     "uk": "рахунок будь ласка",
+     "say": "ді рехнунґ бітте",
+     "exCs": "Die Rechnung, bitte.",
+     "exUk": "Рахунок, будь ласка."
+    },
+    {
+     "cs": "Guten Appetit",
+     "uk": "смачного",
+     "say": "гутен аппетіт",
+     "exCs": "Guten Appetit!",
+     "exUk": "Смачного!"
+    },
+    {
+     "cs": "Zum Wohl",
+     "uk": "будьмо",
+     "say": "цум воль",
+     "exCs": "Zum Wohl!",
+     "exUk": "Будьмо!"
+    },
+    {
+     "cs": "Danke, gleichfalls",
+     "uk": "дякую взаємно",
+     "say": "данке ґлайхфальс",
+     "exCs": "Guten Appetit. Danke, gleichfalls.",
+     "exUk": "Смачного. Дякую, взаємно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "я заплачу",
+       "Ich zahle"
+      ],
+      [
+       "рахунок будь ласка",
+       "Die Rechnung, bitte"
+      ],
+      [
+       "смачного",
+       "Guten Appetit"
+      ],
+      [
+       "будьмо",
+       "Zum Wohl"
+      ]
+     ],
+     "why": "Це фрази для кафе й столу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти поїв і хочеш заплатити. Що скажеш?",
+     "right": "Die Rechnung, bitte.",
+     "wrong": [
+      "Guten Appetit.",
+      "Zum Wohl."
+     ],
+     "why": "Die Rechnung, bitte — рахунок, будь ласка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Офіціант приніс їжу й каже «Guten Appetit». Що відповіси?",
+     "dialogue": [
+      [
+       "Kellner",
+       "Guten Appetit."
+      ]
+     ],
+     "right": "Danke, gleichfalls.",
+     "wrong": [
+      "Die Rechnung, bitte.",
+      "Zum Wohl."
+     ],
+     "why": "Danke, gleichfalls — дякую, взаємно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш заплатити.",
+     "sentence": "[Ich zahle|Guten Appetit] mit Karte.",
+     "why": "Ich zahle — я заплачу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «рахунок» без діакритики.",
+     "sentence": "___, bitte. Ich zahle mit Karte.",
+     "answers": [
+      "Rechnung"
+     ],
+     "hint": "Починається на R, вісім літер.",
+     "why": "Rechnung — рахунок. Без діакритики пишемо Rechnung."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich nehme einen Kaffee. Die Rechnung, bitte. Ich zahle mit Karte. Danke.",
+     "statement": "Людина платитиме карткою.",
+     "answer": true,
+     "why": "Ich zahle mit Karte — я заплачу карткою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти піднімаєш склянку з друзями.",
+     "right": "Zum Wohl!",
+     "wrong": [
+      "Guten Appetit!",
+      "Die Rechnung, bitte!"
+     ],
+     "why": "Zum Wohl — будьмо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Рахунок, будь ласка, я заплачу карткою». Почни зі слова «Die».",
+     "sentence": "Die Rechnung, bitte, ich zahle mit Karte.",
+     "why": "Die Rechnung, bitte — рахунок, будь ласка, ich zahle mit Karte — я заплачу карткою."
+    }
+   ]
+  },
+  {
+   "title": "З життя: меню, SMS, чат",
+   "goal": "Прочитати меню, повідомлення з кав’ярні й чат із другом.",
+   "repeat": [
+    "Kaffee",
+    "Tee",
+    "Kuchen",
+    "Brötchen",
+    "Ich nehme",
+    "gratis",
+    "Zwei Stück Kuchen",
+    "Haben Sie"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай меню кав’ярні.",
+     "title": "Speisekarte",
+     "fields": [
+      [
+       "Kaffee",
+       "20 €"
+      ],
+      [
+       "Tee",
+       "15 €"
+      ],
+      [
+       "Kuchen",
+       "10 €"
+      ],
+      [
+       "Wasser",
+       "gratis"
+      ]
+     ],
+     "question": "Що в меню безкоштовне?",
+     "right": "Wasser",
+     "wrong": [
+      "Tee",
+      "Kuchen"
+     ],
+     "why": "Gratis — безкоштовно, і біля Wasser стоїть саме gratis."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS із кав’ярні.",
+     "sender": "Café (SMS)",
+     "body": "Guten Tag. Heute haben wir Kuchen. Kaffee und Tee wie immer. Zwei Stück Kuchen günstig.",
+     "question": "Що є в кав’ярні сьогодні?",
+     "right": "пироги, кава й чай",
+     "wrong": [
+      "лише кава",
+      "немає нічого"
+     ],
+     "why": "Wir haben Kuchen — у нас є пироги, Kaffee und Tee — кава й чай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Друг питає, що ти будеш пити.",
+     "right": "Ich nehme einen Kaffee.",
+     "wrong": [
+      "Haben Sie Kaffee Tee.",
+      "Guten Appetit Kaffee."
+     ],
+     "why": "Ich nehme einen Kaffee — візьму каву."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із другом.",
+     "sender": "Freund (Chat)",
+     "body": "Hallo! Ich bin im Café. Ich nehme einen Tee und ein Brötchen. Willst du etwas?",
+     "question": "Що друг візьме?",
+     "right": "чай і булочку",
+     "wrong": [
+      "каву й пиріг",
+      "воду й сендвіч"
+     ],
+     "why": "Ich nehme einen Tee und ein Brötchen — візьму чай і булочку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kaffee: 20 €. Tee: 15 €.",
+     "statement": "Чай дешевший за каву.",
+     "answer": true,
+     "why": "П’ятнадцять менше за двадцять."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай ціну зі словами.",
+     "pairs": [
+      [
+       "15 €",
+       "fünfzehn Euro"
+      ],
+      [
+       "20 €",
+       "zwanzig Euro"
+      ],
+      [
+       "10 €",
+       "zehn Euro"
+      ],
+      [
+       "0 €",
+       "gratis"
+      ]
+     ],
+     "why": "Це ціни з меню."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях кав’ярні написано «Kaffee zum Mitnehmen». Що це означає?",
+     "right": "кава з собою",
+     "wrong": [
+      "кава безкоштовна",
+      "кави немає"
+     ],
+     "why": "Zum Mitnehmen — з собою."
+    }
+   ]
+  },
+  {
+   "title": "Гра: що замовити?",
+   "goal": "Закріпити все з кав’ярні в грі.",
+   "repeat": [
+    "Guten Tag",
+    "Zum Mitnehmen",
+    "Ohne Zucker",
+    "Hier",
+    "Danke",
+    "Guten Appetit",
+    "Die Rechnung, bitte",
+    "Mit Karte, bitte",
+    "Zwei Stück Kuchen",
+    "Karte"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда переплутав замовлення. З’єднай.",
+     "pairs": [
+      [
+       "каву з молоком",
+       "Kaffee mit Milch"
+      ],
+      [
+       "чай із лимоном",
+       "Tee mit Zitrone"
+      ],
+      [
+       "воду з льодом",
+       "Wasser mit Eiswürfeln"
+      ],
+      [
+       "сендвіч із шинкою",
+       "Sandwich mit Schinken"
+      ]
+     ],
+     "why": "Це замовлення з кав’ярні."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Zwei Stück Kuchen und einen Kaffee.",
+      "Verkäufer: Hier oder zum Mitnehmen?",
+      "Du: Hier, bitte. Ohne Zucker.",
+      "Verkäufer: Guten Appetit.",
+      "Du: Danke. Die Rechnung, bitte. Mit Karte, bitte."
+     ],
+     "why": "Спершу замовлення, потім питання, відповідь і оплата."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш каву без цукру з собою.",
+     "right": "Einen Kaffee ohne Zucker zum Mitnehmen, bitte.",
+     "wrong": [
+      "Einen Kaffee ohne Zucker hier zum Mitnehmen.",
+      "Zum Mitnehmen Kaffee ist ohne Zucker."
+     ],
+     "why": "Спершу напій, потім ohne Zucker, потім zum Mitnehmen."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hier oder zum Mitnehmen? — Hier. Ich zahle mit Karte.",
+     "statement": "Людина платитиме карткою в кав’ярні.",
+     "answer": true,
+     "why": "Hier — на місці, mit Karte — карткою."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «смачного»?",
+     "right": "Guten Appetit",
+     "wrong": [
+      "Zum Wohl",
+      "Die Rechnung, bitte"
+     ],
+     "why": "Guten Appetit — смачного."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich nehme} einen Kaffee.",
+      "Einen Kaffee {ohne} Zucker.",
+      "Rechnung, {bitte}."
+     ],
+     "extra": [
+      "Brötchen"
+     ],
+     "why": "Ich nehme — візьму, ohne — без, bitte — будь ласка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, візьму чай із лимоном». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich nehme einen Tee mit Zitrone.",
+     "why": "Привітання й ich nehme einen Tee mit Zitrone."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «дякую» без діакритики.",
+     "sentence": "Guten Appetit. ___, gleichfalls.",
+     "answers": [
+      "danke"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Danke, gleichfalls — дякую, взаємно."
+    }
+   ]
+  }
+ ]
+}

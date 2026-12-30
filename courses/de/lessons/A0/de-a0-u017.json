@@ -1,0 +1,1332 @@
+{
+ "id": "de-a0-u017",
+ "lessons": [
+  {
+   "title": "Голова, живіт, зуб",
+   "goal": "Назвати частини тіла й сказати, що болить.",
+   "repeat": [
+    "Entschuldigung",
+    "bitte",
+    "da"
+   ],
+   "words": [
+    {
+     "cs": "Kopf",
+     "uk": "голова",
+     "say": "копф",
+     "exCs": "Der Kopf ist da.",
+     "exUk": "Голова тут."
+    },
+    {
+     "cs": "Bauch",
+     "uk": "живіт",
+     "say": "баух",
+     "exCs": "Der Bauch ist da.",
+     "exUk": "Живіт тут."
+    },
+    {
+     "cs": "Zahn",
+     "uk": "зуб",
+     "say": "цан",
+     "exCs": "Der Zahn ist da.",
+     "exUk": "Зуб тут."
+    },
+    {
+     "cs": "Rücken",
+     "uk": "спина",
+     "say": "рюккен",
+     "exCs": "Der Rücken ist da.",
+     "exUk": "Спина тут."
+    },
+    {
+     "cs": "Mir tut der Kopf weh",
+     "uk": "болить голова",
+     "say": "мір тут дер копф вех",
+     "exCs": "Entschuldigung, mir tut der Kopf weh.",
+     "exUk": "Вибачте, болить голова."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У тебе болить голова. Що кажеш?",
+     "right": "Mir tut der Kopf weh.",
+     "wrong": [
+      "Mir tut der Zahn weh.",
+      "Ich nehme Hähnchen."
+     ],
+     "why": "Mir tut der Kopf weh — болить голова."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "голова",
+       "Kopf"
+      ],
+      [
+       "живіт",
+       "Bauch"
+      ],
+      [
+       "зуб",
+       "Zahn"
+      ],
+      [
+       "спина",
+       "Rücken"
+      ],
+      [
+       "болить голова",
+       "Mir tut der Kopf weh"
+      ]
+     ],
+     "why": "Це слова про тіло."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, mir tut der Kopf weh. Der Rücken ist da.",
+     "statement": "Болить голова.",
+     "answer": true,
+     "why": "Mir tut der Kopf weh — болить голова."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає, що з тобою.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Was ist mit Ihnen los?"
+      ],
+      [
+       "Du",
+       "Mir tut der Kopf weh."
+      ]
+     ],
+     "right": "У тебе болить голова.",
+     "wrong": [
+      "У тебе болить зуб.",
+      "Тобі нічого не треба."
+     ],
+     "why": "Mir tut der Kopf weh — болить голова."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «голова» у фразі «mir tut der Kopf weh».",
+     "sentence": "Mir tut der ___ weh.",
+     "answers": [
+      "Kopf"
+     ],
+     "hint": "Починається на K, чотири літери.",
+     "why": "Kopf — голова."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про живіт.",
+     "sentence": "[Der Bauch|Der Zahn] ist da.",
+     "why": "Bauch — живіт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що болить голова.",
+     "right": "Mir tut der Kopf weh.",
+     "wrong": [
+      "Kopf tut ist mir weh.",
+      "Mich tut ist Kopf weh."
+     ],
+     "why": "Mir tut der Kopf weh — болить голова."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Спина тут, прошу». Почни зі слова «Der».",
+     "sentence": "Der Rücken ist da, bitte.",
+     "why": "Der Rücken ist da — спина тут."
+    }
+   ]
+  },
+  {
+   "title": "Нога, рука, болить",
+   "goal": "Сказати, що болить зуб, живіт, нога чи рука.",
+   "repeat": [
+    "Entschuldigung",
+    "Kopf",
+    "Bauch"
+   ],
+   "words": [
+    {
+     "cs": "Bein",
+     "uk": "нога",
+     "say": "байн",
+     "exCs": "Das Bein ist da.",
+     "exUk": "Нога тут."
+    },
+    {
+     "cs": "Arm",
+     "uk": "рука",
+     "say": "арм",
+     "exCs": "Der Arm ist da.",
+     "exUk": "Рука тут."
+    },
+    {
+     "cs": "Mir tut der Zahn weh",
+     "uk": "болить зуб",
+     "say": "мір тут дер цан ве",
+     "exCs": "Entschuldigung, mir tut der Zahn weh.",
+     "exUk": "Вибачте, болить зуб."
+    },
+    {
+     "cs": "Mir tut der Bauch weh",
+     "uk": "болить живіт",
+     "say": "мір тут дер баух ве",
+     "exCs": "Mir tut der Bauch weh.",
+     "exUk": "Болить живіт."
+    },
+    {
+     "cs": "Mir tut das Bein weh",
+     "uk": "болить нога",
+     "say": "мір тут дас байн ве",
+     "exCs": "Entschuldigung, mir tut das Bein weh.",
+     "exUk": "Вибачте, болить нога."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нога",
+       "Bein"
+      ],
+      [
+       "рука",
+       "Arm"
+      ],
+      [
+       "болить зуб",
+       "Mir tut der Zahn weh"
+      ],
+      [
+       "болить живіт",
+       "Mir tut der Bauch weh"
+      ],
+      [
+       "болить нога",
+       "Mir tut das Bein weh"
+      ]
+     ],
+     "why": "Це слова про біль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У тебе болить нога. Що кажеш?",
+     "right": "Mir tut das Bein weh.",
+     "wrong": [
+      "Mir tut der Kopf weh.",
+      "Der Arm ist da."
+     ],
+     "why": "Mir tut das Bein weh — болить нога."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, mir tut der Zahn weh. Der Arm ist da.",
+     "statement": "Болить зуб.",
+     "answer": true,
+     "why": "Mir tut der Zahn weh — болить зуб."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає про біль.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Was tut Ihnen weh?"
+      ],
+      [
+       "Du",
+       "Mir tut der Bauch weh."
+      ]
+     ],
+     "right": "У тебе болить живіт.",
+     "wrong": [
+      "У тебе болить рука.",
+      "У тебе болить спина."
+     ],
+     "why": "Mir tut der Bauch weh — болить живіт."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «нога».",
+     "sentence": "Mir tut der ___ weh.",
+     "answers": [
+      "Bein"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Bein — нога."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про руку.",
+     "sentence": "[Der Arm|Das Bein] ist da.",
+     "why": "Arm — рука."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що болить зуб.",
+     "right": "Mir tut der Zahn weh.",
+     "wrong": [
+      "Zahn tut ist mir weh.",
+      "Mich tut ist Zahn weh."
+     ],
+     "why": "Mir tut der Zahn weh — болить зуб."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, болить живіт». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, mir tut der Bauch weh.",
+     "why": "Entschuldigung, mir tut der Bauch weh — вибачте, болить живіт."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: тіло й біль",
+   "goal": "Повторити частини тіла й фрази про біль.",
+   "repeat": [
+    "Kopf",
+    "Bauch",
+    "Zahn",
+    "Rücken",
+    "Bein",
+    "Arm",
+    "Mir tut der Kopf weh",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "голова",
+       "Kopf"
+      ],
+      [
+       "живіт",
+       "Bauch"
+      ],
+      [
+       "зуб",
+       "Zahn"
+      ],
+      [
+       "нога",
+       "Bein"
+      ],
+      [
+       "рука",
+       "Arm"
+      ]
+     ],
+     "why": "Це слова про тіло."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was ist mit Ihnen los?",
+      "Du: Entschuldigung, mir tut der Kopf weh.",
+      "Nachbar: Und der Bauch?",
+      "Du: Nein. Mir tut der Rücken weh."
+     ],
+     "why": "Спершу привітання, потім біль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «болить голова»?",
+     "right": "Mir tut der Kopf weh",
+     "wrong": [
+      "Mir tut das Bein weh",
+      "Der Arm ist da"
+     ],
+     "why": "Mir tut der Kopf weh — болить голова."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, mir tut das Bein weh. Der Arm ist da.",
+     "statement": "Болить нога.",
+     "answer": true,
+     "why": "Mir tut das Bein weh — болить нога."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mir tut [der Zahn|der Arm] weh, bitte.",
+     "why": "Zahn — зуб."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «спина». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Der ___ ist da.",
+     "answers": [
+      "Ruecken"
+     ],
+     "hint": "Починається на R, сім літер.",
+     "why": "Rücken — спина. Без діакритики Rücken."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що болить живіт.",
+     "right": "Mir tut der Bauch weh.",
+     "wrong": [
+      "Bauch tut ist mir weh.",
+      "Mich tut ist Bauch weh."
+     ],
+     "why": "Mir tut der Bauch weh — болить живіт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, болить зуб». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, mir tut der Zahn weh.",
+     "why": "Entschuldigung, mir tut der Zahn weh — вибачте, болить зуб."
+    }
+   ]
+  },
+  {
+   "title": "Лікар і температура",
+   "goal": "Сказати, що потрібен лікар і що в тебе температура.",
+   "repeat": [
+    "Entschuldigung",
+    "da",
+    "Ich habe einen Reisepass",
+    "abgeschlossen"
+   ],
+   "words": [
+    {
+     "cs": "Arzt",
+     "uk": "лікар",
+     "say": "арцт",
+     "exCs": "Der Arzt ist da.",
+     "exUk": "Лікар тут."
+    },
+    {
+     "cs": "Ich brauche einen Arzt",
+     "uk": "мені потрібен лікар",
+     "say": "іх браухе айнен арцт",
+     "exCs": "Entschuldigung, ich brauche einen Arzt.",
+     "exUk": "Вибачте, мені потрібен лікар."
+    },
+    {
+     "cs": "Fieber",
+     "uk": "температура",
+     "say": "фібер",
+     "exCs": "Das Fieber ist da.",
+     "exUk": "Температура тут."
+    },
+    {
+     "cs": "Ich habe Fieber",
+     "uk": "у мене температура",
+     "say": "іх хабе фібер",
+     "exCs": "Entschuldigung, ich habe Fieber.",
+     "exUk": "Вибачте, у мене температура."
+    },
+    {
+     "cs": "Wo ist die Praxis",
+     "uk": "де кабінет лікаря",
+     "say": "во іст ді праксіс",
+     "exCs": "Entschuldigung, wo ist die Praxis?",
+     "exUk": "Вибачте, де кабінет лікаря?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі потрібен лікар. Що кажеш?",
+     "right": "Ich brauche einen Arzt.",
+     "wrong": [
+      "Ich habe einen Reisepass.",
+      "Es ist abgeschlossen."
+     ],
+     "why": "Ich brauche einen Arzt — мені потрібен лікар."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe Fieber. Der Arzt ist da.",
+     "statement": "Лікар тут.",
+     "answer": true,
+     "why": "Arzt — лікар."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про кабінет.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo ist die Praxis?"
+      ],
+      [
+       "Nachbar",
+       "Die Praxis ist rechts."
+      ]
+     ],
+     "right": "Кабінет праворуч.",
+     "wrong": [
+      "Кабінет ліворуч.",
+      "Кабінету немає."
+     ],
+     "why": "Praxis — кабінет лікаря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «лікар» без діакритики.",
+     "sentence": "Ich brauche ein ___.",
+     "answers": [
+      "Arzt"
+     ],
+     "hint": "Починається на A, чотири літери.",
+     "why": "Arzt — лікар. У фразі пишемо einen Arzt."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про температуру.",
+     "sentence": "Ich habe [Fieber|einen Arm].",
+     "why": "Fieber — температура."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що в тебе температура.",
+     "right": "Ich habe Fieber.",
+     "wrong": [
+      "Fieber habe ich ist.",
+      "Ich habe ist Fieber."
+     ],
+     "why": "Ich habe Fieber — у мене температура."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені потрібен лікар». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich brauche einen Arzt.",
+     "why": "Ich brauche einen Arzt — мені потрібен лікар."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лікар",
+       "Arzt"
+      ],
+      [
+       "мені потрібен лікар",
+       "Ich brauche einen Arzt"
+      ],
+      [
+       "температура",
+       "Fieber"
+      ],
+      [
+       "у мене температура",
+       "Ich habe Fieber"
+      ],
+      [
+       "де кабінет лікаря",
+       "Wo ist die Praxis"
+      ]
+     ],
+     "why": "Це слова про лікаря."
+    }
+   ]
+  },
+  {
+   "title": "Кашель, нежить, погано",
+   "goal": "Сказати, що кашель, нежить і що тобі погано.",
+   "repeat": [
+    "Entschuldigung",
+    "Mir tut das Bein weh",
+    "Wie geht es Ihnen",
+    "Ich habe einen Reisepass"
+   ],
+   "words": [
+    {
+     "cs": "Husten",
+     "uk": "кашель",
+     "say": "хустен",
+     "exCs": "Der Husten ist da.",
+     "exUk": "Кашель тут."
+    },
+    {
+     "cs": "Ich habe Husten",
+     "uk": "у мене кашель",
+     "say": "іх хабе хустен",
+     "exCs": "Entschuldigung, ich habe Husten.",
+     "exUk": "Вибачте, у мене кашель."
+    },
+    {
+     "cs": "Schnupfen",
+     "uk": "нежить",
+     "say": "шнупфен",
+     "exCs": "Der Schnupfen ist da.",
+     "exUk": "Нежить тут."
+    },
+    {
+     "cs": "Ich habe Schnupfen",
+     "uk": "у мене нежить",
+     "say": "іх хабе шнупфен",
+     "exCs": "Entschuldigung, ich habe Schnupfen.",
+     "exUk": "Вибачте, у мене нежить."
+    },
+    {
+     "cs": "Mir ist schlecht",
+     "uk": "мені погано",
+     "say": "мір ішт шлехт",
+     "exCs": "Entschuldigung, mir ist schlecht.",
+     "exUk": "Вибачте, мені погано."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "кашель",
+       "Husten"
+      ],
+      [
+       "у мене кашель",
+       "Ich habe Husten"
+      ],
+      [
+       "нежить",
+       "Schnupfen"
+      ],
+      [
+       "у мене нежить",
+       "Ich habe Schnupfen"
+      ],
+      [
+       "мені погано",
+       "Mir ist schlecht"
+      ]
+     ],
+     "why": "Це слова про самопочуття."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe Husten. Ich habe Schnupfen.",
+     "statement": "У людини кашель.",
+     "answer": true,
+     "why": "Ich habe Husten — у мене кашель."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає про самопочуття.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Wie geht es Ihnen?"
+      ],
+      [
+       "Du",
+       "Mir ist schlecht. Ich habe Husten."
+      ]
+     ],
+     "right": "Тобі погано, і в тебе кашель.",
+     "wrong": [
+      "Тобі добре.",
+      "У тебе болить зуб."
+     ],
+     "why": "Mir ist schlecht — мені погано."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «кашель» без діакритики.",
+     "sentence": "Ich habe ___.",
+     "answers": [
+      "Husten"
+     ],
+     "hint": "Починається на H, шість літер.",
+     "why": "Husten — кашель. Без діакритики Husten."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про нежить.",
+     "sentence": "Ich habe [Schnupfen|einen Arm].",
+     "why": "Schnupfen — нежить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що тобі погано.",
+     "right": "Mir ist schlecht.",
+     "wrong": [
+      "Mir ist schlecht ist.",
+      "Ist schlecht ist mir."
+     ],
+     "why": "Mir ist schlecht — мені погано."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, у мене кашель». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich habe Husten.",
+     "why": "Entschuldigung, ich habe Husten — вибачте, у мене кашель."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі погано. Що кажеш?",
+     "right": "Mir ist schlecht.",
+     "wrong": [
+      "Ich habe einen Reisepass.",
+      "Mir tut das Bein weh."
+     ],
+     "why": "Mir ist schlecht — мені погано."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з лікарем",
+   "goal": "Розповісти лікареві, що болить і що в тебе температура.",
+   "repeat": [
+    "Guten Tag",
+    "Entschuldigung",
+    "Arzt",
+    "Ich habe Fieber",
+    "Mir tut der Kopf weh",
+    "Danke",
+    "bitte",
+    "Husten"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich brauche einen Arzt.",
+      "Arzt: Guten Tag. Was tut Ihnen weh?",
+      "Du: Mir tut der Kopf weh. Ich habe Fieber.",
+      "Arzt: Gut. Danke."
+     ],
+     "why": "Спершу привітання, потім що болить."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Лікар питає про кашель.",
+     "dialogue": [
+      [
+       "Arzt",
+       "Haben Sie Husten?"
+      ]
+     ],
+     "right": "Ja, ich habe Husten.",
+     "wrong": [
+      "Es ist abgeschlossen.",
+      "Ich nehme Hähnchen."
+     ],
+     "why": "Ich habe Husten — у мене кашель."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Мені потрібен лікар, будь ласка». Почни зі слова «Ich».",
+     "sentence": "Ich brauche bitte einen Arzt.",
+     "why": "Ich brauche einen Arzt — мені потрібен лікар."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Кажеш, що болить голова",
+       "Mir tut der Kopf weh."
+      ],
+      [
+       "Кажеш, що в тебе температура",
+       "Ich habe Fieber."
+      ],
+      [
+       "Кажеш, що тобі погано",
+       "Mir ist schlecht."
+      ],
+      [
+       "Дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що тобі потрібен лікар.",
+     "right": "Ich brauche einen Arzt.",
+     "wrong": [
+      "Arzt brauche ich ist.",
+      "Ich brauche ist Arzt."
+     ],
+     "why": "Ich brauche einen Arzt — мені потрібен лікар."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe Husten. Danke.",
+     "statement": "У людини кашель.",
+     "answer": true,
+     "why": "Ich habe Husten — у мене кашель."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «у мене температура»?",
+     "right": "Ich habe Fieber",
+     "wrong": [
+      "Ich habe Schnupfen",
+      "Mir ist schlecht"
+     ],
+     "why": "Ich habe Fieber — у мене температура."
+    }
+   ]
+  },
+  {
+   "title": "Лікарня й швидка",
+   "goal": "Назвати лікарню, швидку й попросити викликати лікаря.",
+   "repeat": [
+    "Entschuldigung",
+    "bitte",
+    "Ich habe einen Reisepass",
+    "Wo ist"
+   ],
+   "words": [
+    {
+     "cs": "Krankenhaus",
+     "uk": "лікарня",
+     "say": "кранкенхаус",
+     "exCs": "Das Krankenhaus ist rechts.",
+     "exUk": "Лікарня праворуч."
+    },
+    {
+     "cs": "Krankenwagen",
+     "uk": "швидка",
+     "say": "кранкенваґен",
+     "exCs": "Der Krankenwagen ist da.",
+     "exUk": "Швидка тут."
+    },
+    {
+     "cs": "Rufen Sie den Krankenwagen",
+     "uk": "викликайте швидку",
+     "say": "руфен зі ден кранкенваґен",
+     "exCs": "Rufen Sie bitte den Krankenwagen.",
+     "exUk": "Викликайте швидку, будь ласка."
+    },
+    {
+     "cs": "Rufen Sie einen Arzt",
+     "uk": "викличте лікаря",
+     "say": "руфен зі айнен арцт",
+     "exCs": "Rufen Sie bitte einen Arzt.",
+     "exUk": "Викличте лікаря, будь ласка."
+    },
+    {
+     "cs": "Mir ist übel",
+     "uk": "мені дуже погано",
+     "say": "мір іст юбель",
+     "exCs": "Entschuldigung, mir ist übel.",
+     "exUk": "Вибачте, мені дуже погано."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лікарня",
+       "Krankenhaus"
+      ],
+      [
+       "швидка",
+       "Krankenwagen"
+      ],
+      [
+       "викликайте швидку",
+       "Rufen Sie den Krankenwagen"
+      ],
+      [
+       "викличте лікаря",
+       "Rufen Sie einen Arzt"
+      ],
+      [
+       "мені дуже погано",
+       "Mir ist übel"
+      ]
+     ],
+     "why": "Це слова про допомогу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про лікарню.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo ist das Krankenhaus?"
+      ],
+      [
+       "Nachbar",
+       "Das Krankenhaus ist rechts."
+      ]
+     ],
+     "right": "Лікарня праворуч.",
+     "wrong": [
+      "Лікарня ліворуч.",
+      "Лікарні немає."
+     ],
+     "why": "Krankenhaus — лікарня."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «швидка» без діакритики.",
+     "sentence": "Rufen Sie den ___!",
+     "answers": [
+      "Krankenwagen"
+     ],
+     "hint": "Починається на K, 12 літер.",
+     "why": "Krankenwagen — швидка. У фразі пишемо Krankenwagen."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про лікарню.",
+     "sentence": "[Das Krankenhaus|Der Krankenwagen] ist rechts.",
+     "why": "Krankenhaus — лікарня."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш викликати лікаря.",
+     "right": "Rufen Sie einen Arzt.",
+     "wrong": [
+      "Arzt rufen Sie ist.",
+      "Rufen Sie ist Arzt."
+     ],
+     "why": "Rufen Sie einen Arzt — викличте лікаря."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені дуже погано». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, mir ist übel.",
+     "why": "Entschuldigung, mir ist übel — вибачте, мені дуже погано."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Комусь дуже погано. Що кажеш?",
+     "right": "Rufen Sie den Krankenwagen!",
+     "wrong": [
+      "Ich habe einen Reisepass.",
+      "Der Reisepass ist da."
+     ],
+     "why": "Rufen Sie den Krankenwagen — викликайте швидку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, mir ist übel. Rufen Sie bitte einen Arzt.",
+     "statement": "Людина просить викликати лікаря.",
+     "answer": true,
+     "why": "Rufen Sie einen Arzt — викличте лікаря."
+    }
+   ]
+  },
+  {
+   "title": "Запис, страховка, рецепт",
+   "goal": "Сказати, що маєш запис і страховку, і спитати про рецепт.",
+   "repeat": [
+    "Guten Tag",
+    "Ich habe Husten",
+    "Husten",
+    "Haben Sie"
+   ],
+   "words": [
+    {
+     "cs": "Termin",
+     "uk": "запис на прийом",
+     "say": "термін",
+     "exCs": "Der Termin ist morgen.",
+     "exUk": "Запис на прийом завтра."
+    },
+    {
+     "cs": "Ich habe einen Termin",
+     "uk": "у мене є запис",
+     "say": "іх хабе айнен термін",
+     "exCs": "Guten Tag, ich habe einen Termin.",
+     "exUk": "Добрий день, у мене є запис."
+    },
+    {
+     "cs": "Versicherung",
+     "uk": "страховка",
+     "say": "ферзіхерунґ",
+     "exCs": "Die Versicherung ist da.",
+     "exUk": "Страховка тут."
+    },
+    {
+     "cs": "Ich habe eine Versicherung",
+     "uk": "у мене є страховка",
+     "say": "іх хабе айне ферзіхерунґ",
+     "exCs": "Entschuldigung, ich habe eine Versicherung.",
+     "exUk": "Вибачте, у мене є страховка."
+    },
+    {
+     "cs": "Rezept",
+     "uk": "рецепт",
+     "say": "рецепт",
+     "exCs": "Das Rezept ist da.",
+     "exUk": "Рецепт тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти приходиш до лікаря за записом. Що кажеш?",
+     "right": "Ich habe einen Termin.",
+     "wrong": [
+      "Ich habe Husten.",
+      "Das Rezept ist da."
+     ],
+     "why": "Ich habe einen Termin — у мене є запис."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Працівниця на прийомі питає.",
+     "dialogue": [
+      [
+       "Sachbearbeiterin",
+       "Haben Sie einen Termin?"
+      ],
+      [
+       "Du",
+       "Ja, ich habe einen Termin und eine Versicherung."
+      ]
+     ],
+     "right": "У тебе є запис і страховка.",
+     "wrong": [
+      "У тебе немає запису.",
+      "Ти шукаєш рецепт."
+     ],
+     "why": "Ich habe einen Termin — у мене є запис."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «запис на прийом» без діакритики.",
+     "sentence": "Ich habe ___.",
+     "answers": [
+      "Termin"
+     ],
+     "hint": "Починається на T, шість літер.",
+     "why": "Termin — запис на прийом. Без діакритики Termin."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про рецепт.",
+     "sentence": "[Das Rezept|Der Termin] ist da.",
+     "why": "Rezept — рецепт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що в тебе є страховка.",
+     "right": "Ich habe eine Versicherung.",
+     "wrong": [
+      "Versicherung habe ich ist.",
+      "Ich habe ist Versicherung."
+     ],
+     "why": "Ich habe eine Versicherung — у мене є страховка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, у мене є запис». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich habe einen Termin.",
+     "why": "Guten Tag, ich habe einen Termin — добрий день, у мене є запис."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "запис на прийом",
+       "Termin"
+      ],
+      [
+       "у мене є запис",
+       "Ich habe einen Termin"
+      ],
+      [
+       "страховка",
+       "Versicherung"
+      ],
+      [
+       "у мене є страховка",
+       "Ich habe eine Versicherung"
+      ],
+      [
+       "рецепт",
+       "Rezept"
+      ]
+     ],
+     "why": "Це слова про візит до лікаря."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, ich habe einen Termin. Ich habe eine Versicherung.",
+     "statement": "У людини є запис.",
+     "answer": true,
+     "why": "Ich habe einen Termin — у мене є запис."
+    }
+   ]
+  },
+  {
+   "title": "З життя: ординація, SMS, чат",
+   "goal": "Прочитати вивіску в ординації, SMS про запис і чат про самопочуття.",
+   "repeat": [
+    "Arzt",
+    "Termin",
+    "Reisepass",
+    "Ich habe einen Termin",
+    "Entschuldigung",
+    "Ich habe Fieber"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай вивіску.",
+     "title": "Praxis",
+     "fields": [
+      [
+       "Arzt",
+       "von acht bis fünf"
+      ],
+      [
+       "Termin",
+       "morgen"
+      ],
+      [
+       "Bringen Sie mit",
+       "Reisepass und Versicherung"
+      ]
+     ],
+     "question": "Що треба принести?",
+     "right": "паспорт і страховку",
+     "wrong": [
+      "лише рецепт",
+      "нічого"
+     ],
+     "why": "Reisepass und Versicherung — паспорт і страховка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS із клініки.",
+     "sender": "Praxis (SMS)",
+     "body": "Guten Tag. Ihr Termin ist morgen um acht. Bringen Sie den Reisepass mit. Danke.",
+     "question": "Коли твій запис?",
+     "right": "завтра о восьмій",
+     "wrong": [
+      "сьогодні о п’ятій",
+      "немає запису"
+     ],
+     "why": "Morgen um acht — завтра о восьмій."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У SMS написано «Bringen Sie den Reisepass mit». Що треба?",
+     "right": "принести паспорт",
+     "wrong": [
+      "принести ручку",
+      "нічого не робити"
+     ],
+     "why": "Bringen Sie den Reisepass mit — принесіть паспорт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лікар",
+       "Arzt"
+      ],
+      [
+       "температура",
+       "Fieber"
+      ],
+      [
+       "страховка",
+       "Versicherung"
+      ],
+      [
+       "рецепт",
+       "Rezept"
+      ]
+     ],
+     "why": "Це слова про лікаря."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що в тебе є запис.",
+     "right": "Ich habe einen Termin.",
+     "wrong": [
+      "Termin habe ich ist.",
+      "Ich habe ist Termin."
+     ],
+     "why": "Ich habe einen Termin — у мене є запис."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Nachbar (Chat)",
+     "body": "Hallo! Mir ist schlecht. Ich habe Fieber. Ich brauche einen Arzt.",
+     "question": "Що з сусідом?",
+     "right": "йому погано й температура",
+     "wrong": [
+      "він шукає рецепт",
+      "він на роботі"
+     ],
+     "why": "Ich habe Fieber — у мене температура."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що в тебе є страховка.",
+     "sentence": "Entschuldigung, ich habe [eine Versicherung|Husten].",
+     "why": "Versicherung — страховка."
+    }
+   ]
+  },
+  {
+   "title": "Гра: у приймальні",
+   "goal": "Закріпити слова про здоров’я в грі.",
+   "repeat": [
+    "Kopf",
+    "Bein",
+    "Arzt",
+    "Fieber",
+    "Ich habe Husten",
+    "Ich habe einen Termin",
+    "Mir ist schlecht",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда перемішав картки. З’єднай.",
+     "pairs": [
+      [
+       "голова",
+       "Kopf"
+      ],
+      [
+       "нога",
+       "Bein"
+      ],
+      [
+       "лікар",
+       "Arzt"
+      ],
+      [
+       "температура",
+       "Fieber"
+      ],
+      [
+       "лікарня",
+       "Krankenhaus"
+      ]
+     ],
+     "why": "Це слова про здоров’я."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich habe einen Termin.",
+      "Sachbearbeiterin: Haben Sie eine Versicherung?",
+      "Du: Ja, ich habe eine Versicherung.",
+      "Sachbearbeiterin: Gut. Warten Sie einen Moment."
+     ],
+     "why": "Спершу запис, потім страховка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «викличте лікаря»?",
+     "right": "Rufen Sie einen Arzt",
+     "wrong": [
+      "Ich habe einen Termin",
+      "Ich habe Husten"
+     ],
+     "why": "Rufen Sie einen Arzt — викличте лікаря."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, mir ist schlecht. Ich habe Fieber.",
+     "statement": "Людині погано.",
+     "answer": true,
+     "why": "Mir ist schlecht — мені погано."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що в тебе нежить.",
+     "right": "Ich habe Schnupfen.",
+     "wrong": [
+      "Schnupfen habe ich ist.",
+      "Ich habe ist Schnupfen."
+     ],
+     "why": "Ich habe Schnupfen — у мене нежить."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Mir tut weh {Bein}.",
+      "Mir {Termin}.",
+      "Ich brauche {einen Arzt}."
+     ],
+     "extra": [
+      "Rezept"
+     ],
+     "why": "Mir tut das Bein weh — болить нога, ich habe einen Termin — у мене є запис, ich brauche einen Arzt — мені потрібен лікар."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, у мене температура». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich habe Fieber.",
+     "why": "Entschuldigung, ich habe Fieber — вибачте, у мене температура."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «температура».",
+     "sentence": "Ich habe ___.",
+     "answers": [
+      "Fieber"
+     ],
+     "hint": "Починається на F, шість літер.",
+     "why": "Fieber — температура. У фразі пишемо Fieber."
+    }
+   ]
+  }
+ ]
+}

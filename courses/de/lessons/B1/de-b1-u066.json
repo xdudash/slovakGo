@@ -1,0 +1,1342 @@
+{
+ "id": "de-b1-u066",
+ "lessons": [
+  {
+   "title": "Скарга",
+   "goal": "Ввічливо сказати, що щось не так.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Ich habe ein Problem",
+    "Was ist passiert"
+   ],
+   "words": [
+    {
+     "cs": "Ich will mich beschweren",
+     "uk": "хочу поскаржитися",
+     "say": "іх віль міх бешверен",
+     "exCs": "Guten Tag, ich will mich beschweren.",
+     "exUk": "Добрий день, хочу поскаржитися."
+    },
+    {
+     "cs": "Ich bin unzufrieden",
+     "uk": "я незадоволений",
+     "say": "іх бін унцуфріден",
+     "exCs": "Entschuldigung, ich bin unzufrieden.",
+     "exUk": "Вибачте, я незадоволений."
+    },
+    {
+     "cs": "Ich habe ein Problem mit der Bestellung",
+     "uk": "маю проблему із замовленням",
+     "say": "іх габе айн проблем міт дер бештеллунг",
+     "exCs": "Guten Tag, ich habe ein Problem mit der Bestellung.",
+     "exUk": "Добрий день, маю проблему із замовленням."
+    },
+    {
+     "cs": "Ich habe eine Beschwerde",
+     "uk": "маю скаргу",
+     "say": "іх габе айне бешверде",
+     "exCs": "Guten Tag, ich habe eine Beschwerde.",
+     "exUk": "Добрий день, маю скаргу."
+    },
+    {
+     "cs": "Ich bin sehr unzufrieden",
+     "uk": "я дуже незадоволений",
+     "say": "іх бін зер унцуфріден",
+     "exCs": "Entschuldigung, ich bin sehr unzufrieden.",
+     "exUk": "Вибачте, я дуже незадоволений."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш поскаржитися. Що кажеш?",
+     "right": "Ich will mich beschweren.",
+     "wrong": [
+      "Ich bin unzufrieden.",
+      "Ich habe eine Beschwerde."
+     ],
+     "why": "Ich will mich beschweren — хочу поскаржитися."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хочу поскаржитися",
+       "Ich will mich beschweren"
+      ],
+      [
+       "я незадоволений",
+       "Ich bin unzufrieden"
+      ],
+      [
+       "маю проблему із замовленням",
+       "Ich habe ein Problem mit der Bestellung"
+      ],
+      [
+       "маю скаргу",
+       "Ich habe eine Beschwerde"
+      ],
+      [
+       "я дуже незадоволений",
+       "Ich bin sehr unzufrieden"
+      ]
+     ],
+     "why": "Це про скаргу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich bin unzufrieden. Ich will mich beschweren. Der Kaffee ist hier.",
+     "statement": "Це про скаргу.",
+     "answer": true,
+     "why": "Ich bin unzufrieden — я незадоволений."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Guten Tag, was ist passiert?"
+      ],
+      [
+       "Du",
+       "Guten Tag, ich habe ein Problem mit der Bestellung."
+      ]
+     ],
+     "right": "Ти кажеш, що маєш проблему із замовленням.",
+     "wrong": [
+      "Ти кажеш, що продавець — це гарна зелена гора.",
+      "Ти кажеш, що продавця нема."
+     ],
+     "why": "Ich habe ein Problem mit der Bestellung — маю проблему із замовленням."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «скаргу» без діакритики.",
+     "sentence": "Guten Tag, ich habe ___.",
+     "answers": [
+      "Beschwerde"
+     ],
+     "hint": "Починається на B, 10 літер.",
+     "why": "Ich habe eine Beschwerde — маю скаргу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я дуже незадоволений.",
+     "sentence": "Entschuldigung, [ich bin sehr unzufrieden|ich habe eine Beschwerde].",
+     "why": "Ich bin sehr unzufrieden — я дуже незадоволений."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я дуже незадоволений.",
+     "right": "Entschuldigung, ich bin sehr unzufrieden.",
+     "wrong": [
+      "Entschuldigung, sehr bin ich unzufrieden ist.",
+      "Ist Entschuldigung ich bin sehr unzufrieden."
+     ],
+     "why": "Ich bin sehr unzufrieden — я дуже незадоволений."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хочу поскаржитися». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich will mich beschweren.",
+     "why": "Ich will mich beschweren — хочу поскаржитися."
+    }
+   ]
+  },
+  {
+   "title": "Проблема з товаром",
+   "goal": "Пояснити, що з товаром не так.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was ist passiert",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Die Ware ist beschädigt",
+     "uk": "товар пошкоджений",
+     "say": "ді варе іст бешедіґт",
+     "exCs": "Entschuldigung, die Ware ist beschädigt.",
+     "exUk": "Вибачте, товар пошкоджений."
+    },
+    {
+     "cs": "Die Ware funktioniert nicht",
+     "uk": "товар не працює",
+     "say": "ді варе функціонірт ніхт",
+     "exCs": "Hallo, die Ware funktioniert nicht.",
+     "exUk": "Привіт, товар не працює."
+    },
+    {
+     "cs": "Ich habe die falsche Ware bekommen",
+     "uk": "я отримав не той товар",
+     "say": "іх габе ді фальше варе бекоммен",
+     "exCs": "Guten Tag, ich habe die falsche Ware bekommen.",
+     "exUk": "Добрий день, я отримав не той товар."
+    },
+    {
+     "cs": "Ich will einen Umtausch",
+     "uk": "хочу заміну",
+     "say": "іх віль айнен умтауш",
+     "exCs": "Guten Tag, ich will einen Umtausch.",
+     "exUk": "Добрий день, хочу заміну."
+    },
+    {
+     "cs": "Ich will die Ware zurückbringen",
+     "uk": "хочу повернути товар",
+     "say": "іх віль ді варе цурюкбрінґен",
+     "exCs": "Entschuldigung, ich will die Ware zurückbringen.",
+     "exUk": "Вибачте, хочу повернути товар."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що товар пошкоджений. Що кажеш?",
+     "right": "Die Ware ist beschädigt.",
+     "wrong": [
+      "Die Ware funktioniert nicht.",
+      "Ich will einen Umtausch."
+     ],
+     "why": "Die Ware ist beschädigt — товар пошкоджений."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Ware funktioniert nicht. Die Ware ist beschädigt. Der Kaffee ist hier.",
+     "statement": "Це про проблему з товаром.",
+     "answer": true,
+     "why": "Die Ware funktioniert nicht — товар не працює."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Guten Tag, was ist passiert?"
+      ],
+      [
+       "Du",
+       "Guten Tag, ich habe die falsche Ware bekommen."
+      ]
+     ],
+     "right": "Ти кажеш, що отримав не той товар.",
+     "wrong": [
+      "Ти кажеш, що товар — це дуже смачний торт.",
+      "Ти кажеш, що продавця нема."
+     ],
+     "why": "Ich habe die falsche Ware bekommen — я отримав не той товар."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «заміну» без діакритики.",
+     "sentence": "Guten Tag, ich will ___.",
+     "answers": [
+      "Umtausch"
+     ],
+     "hint": "Починається на U, вісім літер.",
+     "why": "Ich will einen Umtausch — хочу заміну."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Хочу повернути товар.",
+     "sentence": "Entschuldigung, [ich will die Ware zurückbringen|die Ware funktioniert nicht].",
+     "why": "Ich will die Ware zurückbringen — хочу повернути товар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Хочу повернути товар.",
+     "right": "Entschuldigung, ich will die Ware zurückbringen.",
+     "wrong": [
+      "Entschuldigung, Ware ich will zurückbringen ist.",
+      "Ist Entschuldigung ich will die Ware zurückbringen."
+     ],
+     "why": "Ich will die Ware zurückbringen — хочу повернути товар."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, товар пошкоджений». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, die Ware ist beschädigt.",
+     "why": "Die Ware ist beschädigt — товар пошкоджений."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "товар пошкоджений",
+       "Die Ware ist beschädigt"
+      ],
+      [
+       "товар не працює",
+       "Die Ware funktioniert nicht"
+      ],
+      [
+       "я отримав не той товар",
+       "Ich habe die falsche Ware bekommen"
+      ],
+      [
+       "хочу заміну",
+       "Ich will einen Umtausch"
+      ],
+      [
+       "хочу повернути товар",
+       "Ich will die Ware zurückbringen"
+      ]
+     ],
+     "why": "Це про проблему з товаром."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: скарга й товар",
+   "goal": "Повторити слова про скаргу й товар.",
+   "repeat": [
+    "Ich will mich beschweren",
+    "Ich bin unzufrieden",
+    "Ich habe eine Beschwerde",
+    "Die Ware ist beschädigt",
+    "Die Ware funktioniert nicht",
+    "Ich will die Ware zurückbringen",
+    "Ich will einen Umtausch",
+    "Ich habe die falsche Ware bekommen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хочу поскаржитися",
+       "Ich will mich beschweren"
+      ],
+      [
+       "маю скаргу",
+       "Ich habe eine Beschwerde"
+      ],
+      [
+       "товар пошкоджений",
+       "Die Ware ist beschädigt"
+      ],
+      [
+       "хочу повернути товар",
+       "Ich will die Ware zurückbringen"
+      ],
+      [
+       "я отримав не той товар",
+       "Ich habe die falsche Ware bekommen"
+      ]
+     ],
+     "why": "Це слова про скаргу й товар."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, ich will mich beschweren. Ich bin unzufrieden.",
+      "Du: Die Ware funktioniert nicht.",
+      "Verkäufer: Wollen Sie einen Umtausch?",
+      "Du: Ja, ich will einen Umtausch."
+     ],
+     "why": "Спершу ти, потім продавець."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «товар не працює»?",
+     "right": "Die Ware funktioniert nicht",
+     "wrong": [
+      "Ich habe eine Beschwerde",
+      "Ich will einen Umtausch"
+     ],
+     "why": "Die Ware funktioniert nicht — товар не працює."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, ich habe eine Beschwerde. Die Ware ist beschädigt.",
+     "statement": "Це про скаргу.",
+     "answer": true,
+     "why": "Ich habe eine Beschwerde — маю скаргу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я незадоволений.",
+     "sentence": "Entschuldigung, [ich bin unzufrieden|ich will die Ware zurückbringen].",
+     "why": "Ich bin unzufrieden — я незадоволений."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «поскаржитися» без діакритики.",
+     "sentence": "Guten Tag, ich will mich ___.",
+     "answers": [
+      "beschweren"
+     ],
+     "hint": "Починається на b, 10 літер.",
+     "why": "Ich will mich beschweren — хочу поскаржитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Маю скаргу.",
+     "right": "Guten Tag, ich habe eine Beschwerde.",
+     "wrong": [
+      "Guten Tag, Beschwerde habe ich ist.",
+      "Ist Guten Tag ich habe eine Beschwerde."
+     ],
+     "why": "Ich habe eine Beschwerde — маю скаргу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, товар не працює». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Ware funktioniert nicht.",
+     "why": "Die Ware funktioniert nicht — товар не працює."
+    }
+   ]
+  },
+  {
+   "title": "Гроші й чек",
+   "goal": "Показати чек і пояснити помилку в оплаті.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was ist passiert",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Ich will mein Geld zurück",
+     "uk": "хочу повернення грошей",
+     "say": "іх віль майн ґельд цурюк",
+     "exCs": "Guten Tag, ich will mein Geld zurück.",
+     "exUk": "Добрий день, хочу повернення грошей."
+    },
+    {
+     "cs": "Ich habe den Kassenbon",
+     "uk": "маю чек",
+     "say": "іх габе ден кассенбон",
+     "exCs": "Entschuldigung, ich habe den Kassenbon.",
+     "exUk": "Вибачте, маю чек."
+    },
+    {
+     "cs": "Ich habe den Beleg",
+     "uk": "маю документ про покупку",
+     "say": "іх габе ден белеґ",
+     "exCs": "Guten Tag, ich habe den Beleg.",
+     "exUk": "Добрий день, маю документ про покупку."
+    },
+    {
+     "cs": "Ich habe zweimal bezahlt",
+     "uk": "я заплатив двічі",
+     "say": "іх габе цвайміль бецальт",
+     "exCs": "Entschuldigung, ich habe zweimal bezahlt.",
+     "exUk": "Вибачте, я заплатив двічі."
+    },
+    {
+     "cs": "Fehler in der Rechnung",
+     "uk": "помилка в рахунку",
+     "say": "фелер ін дер рехнунг",
+     "exCs": "Hallo, Fehler in der Rechnung.",
+     "exUk": "Привіт, помилка в рахунку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш повернути гроші. Що кажеш?",
+     "right": "Ich will mein Geld zurück.",
+     "wrong": [
+      "Ich habe den Kassenbon.",
+      "Ich habe den Beleg."
+     ],
+     "why": "Ich will mein Geld zurück — хочу повернення грошей."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Касир",
+       "Guten Tag, was ist passiert?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich habe den Beleg."
+      ]
+     ],
+     "right": "Ти кажеш, що маєш документ про покупку.",
+     "wrong": [
+      "Ти кажеш, що касир — це велика жовта риба.",
+      "Ти кажеш, що касира нема."
+     ],
+     "why": "Ich habe den Beleg — маю документ про покупку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «двічі» без діакритики.",
+     "sentence": "Entschuldigung, ich habe ___ bezahlt.",
+     "answers": [
+      "zweimal"
+     ],
+     "hint": "Починається на z, сім літер.",
+     "why": "Ich habe zweimal bezahlt — я заплатив двічі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Помилка в рахунку.",
+     "sentence": "Hallo, [Fehler in der Rechnung|ich habe den Kassenbon].",
+     "why": "Fehler in der Rechnung — помилка в рахунку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Помилка в рахунку.",
+     "right": "Hallo, Fehler in der Rechnung.",
+     "wrong": [
+      "Hallo, in der Rechnung Fehler ist.",
+      "Ist Hallo Fehler in der Rechnung."
+     ],
+     "why": "Fehler in der Rechnung — помилка в рахунку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хочу повернення грошей». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich will mein Geld zurück.",
+     "why": "Ich will mein Geld zurück — хочу повернення грошей."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хочу повернення грошей",
+       "Ich will mein Geld zurück"
+      ],
+      [
+       "маю чек",
+       "Ich habe den Kassenbon"
+      ],
+      [
+       "маю документ про покупку",
+       "Ich habe den Beleg"
+      ],
+      [
+       "я заплатив двічі",
+       "Ich habe zweimal bezahlt"
+      ],
+      [
+       "помилка в рахунку",
+       "Fehler in der Rechnung"
+      ]
+     ],
+     "why": "Це про гроші й чек."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe den Kassenbon. Ich will mein Geld zurück. Der Kaffee ist hier.",
+     "statement": "Це про гроші й чек.",
+     "answer": true,
+     "why": "Ich habe den Kassenbon — маю чек."
+    }
+   ]
+  },
+  {
+   "title": "Чекання й незгода",
+   "goal": "Пояснити, що довго чекаєш.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was ist passiert",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Niemand hat mir geantwortet",
+     "uk": "ніхто мені не відповів",
+     "say": "німанд хат мір ґеантвортет",
+     "exCs": "Guten Tag, niemand hat mir geantwortet.",
+     "exUk": "Добрий день, ніхто мені не відповів."
+    },
+    {
+     "cs": "Damit bin ich nicht einverstanden",
+     "uk": "я з цим не згоден",
+     "say": "дамит бін іх ніхт айнферштанден",
+     "exCs": "Entschuldigung, damit bin ich nicht einverstanden.",
+     "exUk": "Вибачте, я з цим не згоден."
+    },
+    {
+     "cs": "Das ist nicht in Ordnung",
+     "uk": "це не гаразд",
+     "say": "дас іст ніхт ін ордунг",
+     "exCs": "Guten Tag, das ist nicht in Ordnung.",
+     "exUk": "Добрий день, це не гаразд."
+    },
+    {
+     "cs": "Ich warte eine Stunde",
+     "uk": "чекаю годину",
+     "say": "іх варте айне штунде",
+     "exCs": "Hallo, ich warte eine Stunde.",
+     "exUk": "Привіт, чекаю годину."
+    },
+    {
+     "cs": "Das ist inakzeptabel",
+     "uk": "це неприйнятно",
+     "say": "дас іст інакцептабель",
+     "exCs": "Entschuldigung, das ist inakzeptabel.",
+     "exUk": "Вибачте, це неприйнятно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ніхто не відповів. Що кажеш?",
+     "right": "Niemand hat mir geantwortet.",
+     "wrong": [
+      "Damit bin ich nicht einverstanden.",
+      "Ich warte eine Stunde."
+     ],
+     "why": "Niemand hat mir geantwortet — ніхто мені не відповів."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «годину» без діакритики.",
+     "sentence": "Hallo, ich warte eine ___.",
+     "answers": [
+      "Stunde"
+     ],
+     "hint": "Починається на S, шість літер.",
+     "why": "Ich warte eine Stunde — чекаю годину."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це неприйнятно.",
+     "sentence": "Entschuldigung, [das ist inakzeptabel|damit bin ich nicht einverstanden].",
+     "why": "Das ist inakzeptabel — це неприйнятно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Це неприйнятно.",
+     "right": "Entschuldigung, das ist inakzeptabel.",
+     "wrong": [
+      "Entschuldigung, inakzeptabel das ist ist.",
+      "Ist Entschuldigung das ist inakzeptabel."
+     ],
+     "why": "Das ist inakzeptabel — це неприйнятно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я з цим не згоден». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, damit bin ich nicht einverstanden.",
+     "why": "Damit bin ich nicht einverstanden — я з цим не згоден."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ніхто мені не відповів",
+       "Niemand hat mir geantwortet"
+      ],
+      [
+       "я з цим не згоден",
+       "Damit bin ich nicht einverstanden"
+      ],
+      [
+       "це не гаразд",
+       "Das ist nicht in Ordnung"
+      ],
+      [
+       "чекаю годину",
+       "Ich warte eine Stunde"
+      ],
+      [
+       "це неприйнятно",
+       "Das ist inakzeptabel"
+      ]
+     ],
+     "why": "Це про чекання й незгоду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Damit bin ich nicht einverstanden. Niemand hat mir geantwortet. Der Kaffee ist hier.",
+     "statement": "Це про незгоду.",
+     "answer": true,
+     "why": "Damit bin ich nicht einverstanden — я з цим не згоден."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зв’язку.",
+     "dialogue": [
+      [
+       "Оператор",
+       "Guten Tag, was ist passiert?"
+      ],
+      [
+       "Du",
+       "Guten Tag, das ist nicht in Ordnung."
+      ]
+     ],
+     "right": "Ти кажеш, що це не гаразд.",
+     "wrong": [
+      "Ти кажеш, що оператор — це маленька червона гора.",
+      "Ти кажеш, що оператора нема."
+     ],
+     "why": "Das ist nicht in Ordnung — це не гаразд."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про скаргу",
+   "goal": "Спокійно пояснити проблему оператору.",
+   "repeat": [
+    "Ich will mich beschweren",
+    "Ich habe eine Beschwerde",
+    "Die Ware ist beschädigt",
+    "Ich will mein Geld zurück",
+    "Ich habe den Kassenbon",
+    "Niemand hat mir geantwortet",
+    "Das ist nicht in Ordnung",
+    "Ich warte eine Stunde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, ich will mich beschweren. Ich habe eine Beschwerde.",
+      "Mitarbeiter: Was ist passiert?",
+      "Du: Die Ware ist beschädigt. Ich habe den Kassenbon.",
+      "Mitarbeiter: Ich verstehe. Warten Sie lange?",
+      "Du: Ich warte eine Stunde. Ich will mein Geld zurück."
+     ],
+     "why": "Спершу ти, потім оператор."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зв’язку.",
+     "dialogue": [
+      [
+       "Оператор",
+       "Guten Tag, wie kann ich Ihnen helfen?"
+      ],
+      [
+       "Du",
+       "Niemand hat mir geantwortet."
+      ]
+     ],
+     "right": "Ти кажеш, що ніхто не відповів.",
+     "wrong": [
+      "Ти кажеш, що оператор — це великі білі хмари.",
+      "Ти кажеш, що оператора нема."
+     ],
+     "why": "Niemand hat mir geantwortet — ніхто мені не відповів."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, маю скаргу». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich habe eine Beschwerde.",
+     "why": "Ich habe eine Beschwerde — маю скаргу."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Маю скаргу",
+       "Ich habe eine Beschwerde."
+      ],
+      [
+       "Маю чек",
+       "Ich habe den Kassenbon."
+      ],
+      [
+       "Товар пошкоджений",
+       "Die Ware ist beschädigt."
+      ],
+      [
+       "Чекаю годину",
+       "Ich warte eine Stunde."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Хочу повернення грошей.",
+     "right": "Guten Tag, ich will mein Geld zurück.",
+     "wrong": [
+      "Guten Tag, Geld ich will zurück ist.",
+      "Ist Guten Tag ich will mein Geld zurück."
+     ],
+     "why": "Ich will mein Geld zurück — хочу повернення грошей."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich warte eine Stunde. Das ist nicht in Ordnung. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Ich warte eine Stunde — чекаю годину."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це не гаразд»?",
+     "right": "Das ist nicht in Ordnung",
+     "wrong": [
+      "Ich habe den Kassenbon",
+      "Ich warte eine Stunde"
+     ],
+     "why": "Das ist nicht in Ordnung — це не гаразд."
+    }
+   ]
+  },
+  {
+   "title": "Просимо вирішити",
+   "goal": "Попросити про рішення.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Bitte"
+   ],
+   "words": [
+    {
+     "cs": "Können Sie das lösen",
+     "uk": "чи можете це вирішити",
+     "say": "коннен зі дас лозен",
+     "exCs": "Guten Tag, können Sie das lösen?",
+     "exUk": "Добрий день, чи можете це вирішити?"
+    },
+    {
+     "cs": "Was machen Sie damit",
+     "uk": "що ви з цим зробите",
+     "say": "вас махен зі дамит",
+     "exCs": "Entschuldigung, was machen Sie damit?",
+     "exUk": "Вибачте, що ви з цим зробите?"
+    },
+    {
+     "cs": "Ich erwarte eine Lösung",
+     "uk": "чекаю рішення",
+     "say": "іх ерварте айне лозунг",
+     "exCs": "Guten Tag, ich erwarte eine Lösung.",
+     "exUk": "Добрий день, чекаю рішення."
+    },
+    {
+     "cs": "Rufen Sie den Chef",
+     "uk": "покличте керівника",
+     "say": "руфен зі ден шеф",
+     "exCs": "Entschuldigung, rufen Sie den Chef.",
+     "exUk": "Вибачте, покличте керівника."
+    },
+    {
+     "cs": "Ich bitte um eine Erklärung",
+     "uk": "прошу пояснення",
+     "say": "іх бітте ум айне ерклерунг",
+     "exCs": "Guten Tag, ich bitte um eine Erklärung.",
+     "exUk": "Добрий день, прошу пояснення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш вирішити проблему. Що кажеш?",
+     "right": "Können Sie das lösen?",
+     "wrong": [
+      "Was machen Sie damit?",
+      "Ich erwarte eine Lösung."
+     ],
+     "why": "Können Sie das lösen — чи можете це вирішити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Прошу пояснення.",
+     "sentence": "Guten Tag, [ich bitte um eine Erklärung|ich erwarte eine Lösung].",
+     "why": "Ich bitte um eine Erklärung — прошу пояснення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прошу пояснення.",
+     "right": "Guten Tag, ich bitte um eine Erklärung.",
+     "wrong": [
+      "Guten Tag, um Erklärung bitte ich ist.",
+      "Ist Guten Tag ich bitte um eine Erklärung."
+     ],
+     "why": "Ich bitte um eine Erklärung — прошу пояснення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, чекаю рішення». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich erwarte eine Lösung.",
+     "why": "Ich erwarte eine Lösung — чекаю рішення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чи можете це вирішити",
+       "Können Sie das lösen"
+      ],
+      [
+       "що ви з цим зробите",
+       "Was machen Sie damit"
+      ],
+      [
+       "чекаю рішення",
+       "Ich erwarte eine Lösung"
+      ],
+      [
+       "покличте керівника",
+       "Rufen Sie den Chef"
+      ],
+      [
+       "прошу пояснення",
+       "Ich bitte um eine Erklärung"
+      ]
+     ],
+     "why": "Це про прохання вирішити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Was machen Sie damit? Können Sie das lösen? Der Kaffee ist hier.",
+     "statement": "Це про прохання вирішити.",
+     "answer": true,
+     "why": "Was machen Sie damit — що ви з цим зробите."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Guten Tag, einen Augenblick bitte."
+      ],
+      [
+       "Du",
+       "Guten Tag, ich erwarte eine Lösung."
+      ]
+     ],
+     "right": "Ти кажеш, що чекаєш рішення.",
+     "wrong": [
+      "Ти кажеш, що продавець — це дуже смачний торт.",
+      "Ти кажеш, що продавця нема."
+     ],
+     "why": "Ich erwarte eine Lösung — чекаю рішення."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «керівника» без діакритики.",
+     "sentence": "Entschuldigung, rufen Sie den ___.",
+     "answers": [
+      "Chef"
+     ],
+     "hint": "Починається на C, чотири літери.",
+     "why": "Rufen Sie den Chef — покличте керівника."
+    }
+   ]
+  },
+  {
+   "title": "Ввічливо до кінця",
+   "goal": "Закінчити скаргу ввічливо.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Danke für das Verständnis",
+     "uk": "дякую за розуміння",
+     "say": "данке фюр дас ферштендніс",
+     "exCs": "Guten Tag, danke für das Verständnis.",
+     "exUk": "Добрий день, дякую за розуміння."
+    },
+    {
+     "cs": "Ich schätze Ihre Hilfe",
+     "uk": "ціную вашу допомогу",
+     "say": "іх шетце іре хільфе",
+     "exCs": "Guten Tag, ich schätze Ihre Hilfe.",
+     "exUk": "Добрий день, ціную вашу допомогу."
+    },
+    {
+     "cs": "Ich bitte um Abhilfe",
+     "uk": "прошу виправити",
+     "say": "іх бітте ум абхільфе",
+     "exCs": "Guten Tag, ich bitte um Abhilfe.",
+     "exUk": "Добрий день, прошу виправити."
+    },
+    {
+     "cs": "Ich habe Fotos",
+     "uk": "маю фото",
+     "say": "іх габе фотос",
+     "exCs": "Guten Tag, ich habe Fotos.",
+     "exUk": "Добрий день, маю фото."
+    },
+    {
+     "cs": "Ich schreibe eine Beschwerde",
+     "uk": "напишу скаргу",
+     "say": "іх шрайбе айне бешверде",
+     "exCs": "Guten Tag, ich schreibe eine Beschwerde.",
+     "exUk": "Добрий день, напишу скаргу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти дякуєш за розуміння. Що кажеш?",
+     "right": "Danke für das Verständnis.",
+     "wrong": [
+      "Ich schätze Ihre Hilfe.",
+      "Ich bitte um Abhilfe."
+     ],
+     "why": "Danke für das Verständnis — дякую за розуміння."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Напишу скаргу.",
+     "right": "Guten Tag, ich schreibe eine Beschwerde.",
+     "wrong": [
+      "Guten Tag, Beschwerde schreibe ich ist.",
+      "Ist Guten Tag ich schreibe eine Beschwerde."
+     ],
+     "why": "Ich schreibe eine Beschwerde — напишу скаргу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дякую за розуміння». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, danke für das Verständnis.",
+     "why": "Danke für das Verständnis — дякую за розуміння."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дякую за розуміння",
+       "Danke für das Verständnis"
+      ],
+      [
+       "ціную вашу допомогу",
+       "Ich schätze Ihre Hilfe"
+      ],
+      [
+       "прошу виправити",
+       "Ich bitte um Abhilfe"
+      ],
+      [
+       "маю фото",
+       "Ich habe Fotos"
+      ],
+      [
+       "напишу скаргу",
+       "Ich schreibe eine Beschwerde"
+      ]
+     ],
+     "why": "Це про ввічливе завершення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich schätze Ihre Hilfe. Danke für das Verständnis. Der Kaffee ist hier.",
+     "statement": "Це про ввічливе завершення.",
+     "answer": true,
+     "why": "Ich schätze Ihre Hilfe — ціную вашу допомогу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зв’язку.",
+     "dialogue": [
+      [
+       "Оператор",
+       "Guten Tag, ich verstehe."
+      ],
+      [
+       "Du",
+       "Guten Tag, ich bitte um Abhilfe."
+      ]
+     ],
+     "right": "Ти кажеш, що просиш виправити.",
+     "wrong": [
+      "Ти кажеш, що виправлення — це гарна зелена гора.",
+      "Ти кажеш, що оператора нема."
+     ],
+     "why": "Ich bitte um Abhilfe — прошу виправити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «фото» без діакритики.",
+     "sentence": "Guten Tag, ich habe ___.",
+     "answers": [
+      "Fotos"
+     ],
+     "hint": "Починається на F, п’ять літер.",
+     "why": "Ich habe Fotos — маю фото."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Напишу скаргу.",
+     "sentence": "Guten Tag, [ich schreibe eine Beschwerde|ich habe Fotos].",
+     "why": "Ich schreibe eine Beschwerde — напишу скаргу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист зі скаргою",
+   "goal": "Прочитати скаргу й відповідь.",
+   "repeat": [
+    "Ich habe ein Problem mit der Bestellung",
+    "Die Ware funktioniert nicht",
+    "Ich habe den Beleg",
+    "Ich habe zweimal bezahlt",
+    "Das ist inakzeptabel",
+    "Ich erwarte eine Lösung",
+    "Danke für das Verständnis",
+    "Ich bitte um Abhilfe"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай лист.",
+     "title": "Лист у сервіс",
+     "fields": [
+      [
+       "Ich",
+       "Guten Tag, ich habe ein Problem mit der Bestellung. Die Ware funktioniert nicht."
+      ],
+      [
+       "Ich",
+       "Ich habe den Beleg. Ich habe zweimal bezahlt. Das ist inakzeptabel."
+      ],
+      [
+       "Ich",
+       "Ich erwarte eine Lösung. Ich bitte um Abhilfe. Danke für das Verständnis."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "лист зі скаргою",
+     "wrong": [
+      "рецепт борщу для великої родини",
+      "розклад поїздів на ранок у столиці"
+     ],
+     "why": "Ich habe ein Problem mit der Bestellung: це лист зі скаргою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Werkstatt (Nachricht)",
+     "body": "Guten Tag! Danke für das Verständnis. Wir rufen Sie zurück.",
+     "question": "Що пише сервіс?",
+     "right": "що передзвонить",
+     "wrong": [
+      "що купив новий диван і два крісла вчора",
+      "що їде в гори з усією родиною"
+     ],
+     "why": "Danke für das Verständnis: дякую за розуміння."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Ich habe den Beleg»?",
+     "right": "маю документ про покупку",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Ich habe den Beleg — маю документ про покупку."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "маю проблему із замовленням",
+       "Ich habe ein Problem mit der Bestellung"
+      ],
+      [
+       "товар не працює",
+       "Die Ware funktioniert nicht"
+      ],
+      [
+       "я заплатив двічі",
+       "Ich habe zweimal bezahlt"
+      ],
+      [
+       "чекаю рішення",
+       "Ich erwarte eine Lösung"
+      ]
+     ],
+     "why": "Це слова про скаргу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Це неприйнятно.",
+     "right": "Entschuldigung, das ist inakzeptabel.",
+     "wrong": [
+      "Entschuldigung, inakzeptabel das ist.",
+      "Ist Entschuldigung das ist inakzeptabel."
+     ],
+     "why": "Das ist inakzeptabel — це неприйнятно."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Ich (Nachricht)",
+     "body": "Guten Tag! Ich erwarte eine Lösung. Ich bitte um Abhilfe.",
+     "question": "Що пишеш ти?",
+     "right": "що чекаєш виправлення",
+     "wrong": [
+      "що вже купив нову машину в місті",
+      "що зараз їдеш на концерт з друзями"
+     ],
+     "why": "Ich bitte um Abhilfe: прошу виправити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe den Beleg. Ich habe zweimal bezahlt. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Ich habe zweimal bezahlt — я заплатив двічі."
+    }
+   ]
+  },
+  {
+   "title": "Гра: скарга ввічливо",
+   "goal": "Закріпити слова у грі.",
+   "repeat": [
+    "Ich bin sehr unzufrieden",
+    "Ich will einen Umtausch",
+    "Fehler in der Rechnung",
+    "Damit bin ich nicht einverstanden",
+    "Rufen Sie den Chef",
+    "Ich schätze Ihre Hilfe",
+    "Ich habe Fotos",
+    "Ich schreibe eine Beschwerde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "я дуже незадоволений",
+       "Ich bin sehr unzufrieden"
+      ],
+      [
+       "хочу заміну",
+       "Ich will einen Umtausch"
+      ],
+      [
+       "помилка в рахунку",
+       "Fehler in der Rechnung"
+      ],
+      [
+       "я з цим не згоден",
+       "Damit bin ich nicht einverstanden"
+      ],
+      [
+       "покличте керівника",
+       "Rufen Sie den Chef"
+      ]
+     ],
+     "why": "Це слова про скаргу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, ich habe Fotos. Ich schreibe eine Beschwerde.",
+      "Mitarbeiter: Ich verstehe.",
+      "Du: Ich schätze Ihre Hilfe.",
+      "Mitarbeiter: Danke."
+     ],
+     "why": "Спершу ти, потім оператор."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «ціную вашу допомогу»?",
+     "right": "Ich schätze Ihre Hilfe",
+     "wrong": [
+      "Ich will einen Umtausch",
+      "Ich habe Fotos"
+     ],
+     "why": "Ich schätze Ihre Hilfe — ціную вашу допомогу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, ich schreibe eine Beschwerde. Ich habe Fotos.",
+     "statement": "Це про скаргу.",
+     "answer": true,
+     "why": "Ich schreibe eine Beschwerde — напишу скаргу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я з цим не згоден.",
+     "right": "Entschuldigung, damit bin ich nicht einverstanden.",
+     "wrong": [
+      "Entschuldigung, damit bin ich nicht einverstanden ist.",
+      "Ist Entschuldigung damit bin ich nicht einverstanden."
+     ],
+     "why": "Damit bin ich nicht einverstanden — я з цим не згоден."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich möchte} Umtausch.",
+      "{Mir} Fotos.",
+      "{Ich schreibe} Beschwerde."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про скаргу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, хочу заміну». Почни зі слова «Danke».",
+     "sentence": "Danke, ich will einen Umtausch.",
+     "why": "Ich will einen Umtausch — хочу заміну."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «рахунку» без діакритики.",
+     "sentence": "Entschuldigung, Fehler in der ___.",
+     "answers": [
+      "Rechnung"
+     ],
+     "hint": "Починається на R, вісім літер.",
+     "why": "Fehler in der Rechnung — помилка в рахунку."
+    }
+   ]
+  }
+ ]
+}

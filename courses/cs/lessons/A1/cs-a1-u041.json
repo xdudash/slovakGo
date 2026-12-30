@@ -1,0 +1,1340 @@
+{
+  "id": "cs-a1-u041",
+  "lessons": [
+    {
+      "title": "Квиточок, пасажир, маршрут, лінія",
+      "goal": "Спитати, куди їде автобус.",
+      "repeat": [
+        "autobus",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "lístek",
+          "uk": "квиточок",
+          "say": "лістек",
+          "exCs": "Lístek je v kapse.",
+          "exUk": "Квиточок у кишені."
+        },
+        {
+          "cs": "cestující",
+          "uk": "пасажир",
+          "say": "цестуї",
+          "exCs": "Cestující čeká.",
+          "exUk": "Пасажир чекає."
+        },
+        {
+          "cs": "trasa",
+          "uk": "маршрут",
+          "say": "траса",
+          "exCs": "Trasa je dlouhá.",
+          "exUk": "Маршрут довгий."
+        },
+        {
+          "cs": "linka",
+          "uk": "лінія",
+          "say": "лінка",
+          "exCs": "Linka je nová.",
+          "exUk": "Лінія нова."
+        },
+        {
+          "cs": "Kam jede",
+          "uk": "куди їде",
+          "say": "кам єде",
+          "exCs": "Dobrý den, kam jede ten autobus?",
+          "exUk": "Добрий день, куди їде той автобус?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш про автобус. Що кажеш?",
+          "right": "Kam jede ten autobus?",
+          "wrong": [
+            "Lístek je v kapse.",
+            "Trasa je dlouhá."
+          ],
+          "why": "Kam jede — куди їде."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "квиточок",
+              "lístek"
+            ],
+            [
+              "пасажир",
+              "cestující"
+            ],
+            [
+              "маршрут",
+              "trasa"
+            ],
+            [
+              "лінія",
+              "linka"
+            ],
+            [
+              "куди їде",
+              "Kam jede"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lístek, cestující, trasa, linka. To je doprava.",
+          "statement": "Це транспорт.",
+          "answer": true,
+          "why": "Trasa — маршрут."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Kam jede ten autobus?"
+            ],
+            [
+              "Řidič",
+              "Děkuju. Do centra."
+            ]
+          ],
+          "right": "Автобус їде в центр.",
+          "wrong": [
+            "Автобус їде додому.",
+            "Автобус не їде."
+          ],
+          "why": "Kam jede — куди їде."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пасажир».",
+          "sentence": "___ čeká.",
+          "answers": [
+            "cestujici"
+          ],
+          "hint": "Дев’ять літер, починається на c.",
+          "why": "Cestující — пасажир. Без діакритики cestujici."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що маршрут довгий.",
+          "sentence": "[Trasa|Linka] je dlouhá.",
+          "why": "Trasa — маршрут."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, куди їде автобус.",
+          "right": "Kam jede ten autobus?",
+          "wrong": [
+            "Jede kam ten autobus?",
+            "Je kam jede autobus?"
+          ],
+          "why": "Kam jede — куди їде."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Квиточок у кишені». Почни зі слова «Lístek».",
+          "sentence": "Lístek je v mé kapse.",
+          "why": "Lístek — квиточок."
+        }
+      ]
+    },
+    {
+      "title": "Рейс, станція, посадка, сидіння",
+      "goal": "Сказати, що їде в центр.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "blízko",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "spoj",
+          "uk": "рейс",
+          "say": "спой",
+          "exCs": "Spoj je v osm.",
+          "exUk": "Рейс о восьмій."
+        },
+        {
+          "cs": "stanice",
+          "uk": "станція",
+          "say": "станіце",
+          "exCs": "Stanice je blízko.",
+          "exUk": "Станція близько."
+        },
+        {
+          "cs": "nástup",
+          "uk": "посадка",
+          "say": "наступ",
+          "exCs": "Nástup je vpředu.",
+          "exUk": "Посадка спереду."
+        },
+        {
+          "cs": "sedadlo",
+          "uk": "сидіння",
+          "say": "седадло",
+          "exCs": "Sedadlo je volné.",
+          "exUk": "Сидіння вільне."
+        },
+        {
+          "cs": "Jede to do centra",
+          "uk": "це їде в центр",
+          "say": "єде то до центра",
+          "exCs": "Dobrý den, jede to do centra?",
+          "exUk": "Добрий день, це їде в центр?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, чи їде в центр. Що кажеш?",
+          "right": "Jede to do centra?",
+          "wrong": [
+            "Spoj je v osm.",
+            "Stanice je blízko."
+          ],
+          "why": "Jede to do centra — це їде в центр."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Spoj, stanice, nástup, sedadlo. To je doprava.",
+          "statement": "Це транспорт.",
+          "answer": true,
+          "why": "Stanice — станція."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Jede to do centra?"
+            ],
+            [
+              "Řidič",
+              "Děkuju. Jede."
+            ]
+          ],
+          "right": "Автобус їде в центр.",
+          "wrong": [
+            "Автобус не їде.",
+            "Автобус їде геть."
+          ],
+          "why": "Jede to do centra — це їде в центр."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «станція».",
+          "sentence": "___ je blízko.",
+          "answers": [
+            "stanice"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Stanice — станція."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що сидіння вільне.",
+          "sentence": "[Sedadlo|Nástup] je volné.",
+          "why": "Sedadlo — сидіння."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про центр.",
+          "right": "Jede to do centra?",
+          "wrong": [
+            "Do centra jede to je?",
+            "Je jede to do centra?"
+          ],
+          "why": "Jede to do centra — це їде в центр."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Рейс о восьмій». Почни зі слова «Spoj».",
+          "sentence": "Spoj je až v osm.",
+          "why": "Spoj — рейс."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рейс",
+              "spoj"
+            ],
+            [
+              "станція",
+              "stanice"
+            ],
+            [
+              "посадка",
+              "nástup"
+            ],
+            [
+              "сидіння",
+              "sedadlo"
+            ],
+            [
+              "це їде в центр",
+              "Jede to do centra"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: автобус і трамвай",
+      "goal": "Повторити слова про міський транспорт.",
+      "repeat": [
+        "lístek",
+        "cestující",
+        "trasa",
+        "linka",
+        "spoj",
+        "stanice",
+        "Kam jede",
+        "Jede to do centra"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "квиточок",
+              "lístek"
+            ],
+            [
+              "маршрут",
+              "trasa"
+            ],
+            [
+              "рейс",
+              "spoj"
+            ],
+            [
+              "куди їде",
+              "Kam jede"
+            ],
+            [
+              "це їде в центр",
+              "Jede to do centra"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Kam jede ten autobus?",
+            "Řidič: Do centra.",
+            "Ty: Jede to do centra?",
+            "Řidič: Jede."
+          ],
+          "why": "Спершу куди, потім центр."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «пасажир»?",
+          "right": "cestující",
+          "wrong": [
+            "linka",
+            "stanice"
+          ],
+          "why": "Cestující — пасажир."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, spoj je v osm. Linka je nová.",
+          "statement": "Лінія нова.",
+          "answer": true,
+          "why": "Linka — лінія."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "[Lístek|Trasa] je v kapse.",
+          "why": "Lístek — квиточок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рейс».",
+          "sentence": "___ je v osm.",
+          "answers": [
+            "spoj"
+          ],
+          "hint": "Чотири літери, починається на s.",
+          "why": "Spoj — рейс."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, куди їде.",
+          "right": "Kam jede?",
+          "wrong": [
+            "Je kam jede?",
+            "Jede je kam?"
+          ],
+          "why": "Kam jede — куди їде."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де станція?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je stanice?",
+          "why": "Stanice — станція."
+        }
+      ]
+    },
+    {
+      "title": "Поручень, кінцева, контролер, контроль",
+      "goal": "Попросити зупинити.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "daleko",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "držadlo",
+          "uk": "поручень",
+          "say": "држадло",
+          "exCs": "Držadlo je vlhké.",
+          "exUk": "Поручень вологий."
+        },
+        {
+          "cs": "konečná",
+          "uk": "кінцева",
+          "say": "конечна",
+          "exCs": "Konečná je daleko.",
+          "exUk": "Кінцева далеко."
+        },
+        {
+          "cs": "revizor",
+          "uk": "контролер",
+          "say": "ревізор",
+          "exCs": "Revizor stojí vpředu.",
+          "exUk": "Контролер стоїть спереду."
+        },
+        {
+          "cs": "kontrola",
+          "uk": "перевірка",
+          "say": "контрола",
+          "exCs": "Kontrola je teď.",
+          "exUk": "Перевірка зараз."
+        },
+        {
+          "cs": "Zastavte prosím",
+          "uk": "зупиніть будь ласка",
+          "say": "заствте просім",
+          "exCs": "Dobrý den, zastavte prosím.",
+          "exUk": "Добрий день, зупиніть будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти виходиш. Що кажеш?",
+          "right": "Zastavte prosím.",
+          "wrong": [
+            "Držadlo je vlhké.",
+            "Konečná je daleko."
+          ],
+          "why": "Zastavte prosím — зупиніть будь ласка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В автобусі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Zastavte prosím."
+            ],
+            [
+              "Řidič",
+              "Děkuju. Zastavuju."
+            ]
+          ],
+          "right": "Водій зупиняє.",
+          "wrong": [
+            "Водій їде далі.",
+            "Водій спить."
+          ],
+          "why": "Zastavte prosím — зупиніть будь ласка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «кінцева».",
+          "sentence": "___ je daleko.",
+          "answers": [
+            "konecna"
+          ],
+          "hint": "Сім літер, починається на k.",
+          "why": "Konečná — кінцева. Без діакритики konecna."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що поручень вологий.",
+          "sentence": "[Držadlo|Revizor] je vlhké.",
+          "why": "Držadlo — поручень."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш зупинити.",
+          "right": "Zastavte prosím.",
+          "wrong": [
+            "Prosím zastavte je.",
+            "Je zastavte prosím."
+          ],
+          "why": "Zastavte prosím — зупиніть будь ласка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Контролер стоїть спереду». Почни зі слова «Revizor».",
+          "sentence": "Revizor stojí vpředu u dveří.",
+          "why": "Revizor — контролер."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "поручень",
+              "držadlo"
+            ],
+            [
+              "кінцева",
+              "konečná"
+            ],
+            [
+              "контролер",
+              "revizor"
+            ],
+            [
+              "перевірка",
+              "kontrola"
+            ],
+            [
+              "зупиніть будь ласка",
+              "Zastavte prosím"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Držadlo, konečná, revizor, kontrola. To je doprava.",
+          "statement": "Це транспорт.",
+          "answer": true,
+          "why": "Revizor — контролер."
+        }
+      ]
+    },
+    {
+      "title": "Візок, багаж, план, навігація",
+      "goal": "Сказати, що пересідаєш.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Tady je",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "kočárek",
+          "uk": "візок",
+          "say": "кочарек",
+          "exCs": "Kočárek je v autobuse.",
+          "exUk": "Візок в автобусі."
+        },
+        {
+          "cs": "zavazadlo",
+          "uk": "багаж",
+          "say": "завазадло",
+          "exCs": "Zavazadlo je těžké.",
+          "exUk": "Багаж важкий."
+        },
+        {
+          "cs": "plánek",
+          "uk": "схема",
+          "say": "планек",
+          "exCs": "Plánek je na zdi.",
+          "exUk": "Схема на стіні."
+        },
+        {
+          "cs": "navigace",
+          "uk": "навігація",
+          "say": "навігаце",
+          "exCs": "Navigace ukazuje trasu.",
+          "exUk": "Навігація показує маршрут."
+        },
+        {
+          "cs": "Přestupuju tady",
+          "uk": "я пересідаю тут",
+          "say": "пржеступую",
+          "exCs": "Dobrý den, přestupuju.",
+          "exUk": "Добрий день, я пересідаю тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти пересідаєш. Що кажеш?",
+          "right": "Přestupuju tady.",
+          "wrong": [
+            "Kočárek je v autobuse.",
+            "Plánek je na zdi."
+          ],
+          "why": "Přestupuju tady — я пересідаю тут."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «багаж».",
+          "sentence": "___ je těžké.",
+          "answers": [
+            "zavazadlo"
+          ],
+          "hint": "Дев’ять літер, починається на z.",
+          "why": "Zavazadlo — багаж."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що схема на стіні.",
+          "sentence": "[Plánek|Kočárek] je na zdi.",
+          "why": "Plánek — схема."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти пересідаєш.",
+          "right": "Přestupuju tady.",
+          "wrong": [
+            "Je přestupuju.",
+            "Přestupuju tady je."
+          ],
+          "why": "Přestupuju tady — я пересідаю тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Багаж важкий». Почни зі слова «Zavazadlo».",
+          "sentence": "Zavazadlo je dost těžké.",
+          "why": "Zavazadlo — багаж."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "візок",
+              "kočárek"
+            ],
+            [
+              "багаж",
+              "zavazadlo"
+            ],
+            [
+              "схема",
+              "plánek"
+            ],
+            [
+              "навігація",
+              "navigace"
+            ],
+            [
+              "я пересідаю тут",
+              "Přestupuju tady"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kočárek, zavazadlo, plánek, navigace. To je cesta.",
+          "statement": "Це в дорозі.",
+          "answer": true,
+          "why": "Zavazadlo — багаж."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Řidič",
+              "Dobrý den. Kam jedete?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Přestupuju tady."
+            ]
+          ],
+          "right": "Ти пересідаєш.",
+          "wrong": [
+            "Ти їдеш додому.",
+            "Ти виходиш."
+          ],
+          "why": "Přestupuju tady — я пересідаю тут."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в автобусі",
+      "goal": "Закріпити фрази про транспорт у розмові.",
+      "repeat": [
+        "Kam jede",
+        "Jede to do centra",
+        "Zastavte prosím",
+        "Přestupuju tady",
+        "revizor",
+        "konečná",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Kam jede ten autobus?",
+            "Řidič: Do centra.",
+            "Ty: Přestupuju tady. Zastavte prosím.",
+            "Řidič: Děkuju."
+          ],
+          "why": "Спершу куди, потім зупинка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Водій питає.",
+          "dialogue": [
+            [
+              "Řidič",
+              "Kam jedete?"
+            ],
+            [
+              "Ty",
+              "Jede to do centra?"
+            ]
+          ],
+          "right": "Ти питаєш про центр.",
+          "wrong": [
+            "Ти питаєш про дім.",
+            "Ти просиш воду."
+          ],
+          "why": "Jede to do centra — це їде в центр."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це все». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, už vystupuju.",
+          "why": "Kam jede — куди їде."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Питаєш, куди",
+              "Kam jede?"
+            ],
+            [
+              "Питаєш про центр",
+              "Jede to do centra?"
+            ],
+            [
+              "Просиш зупинити",
+              "Zastavte prosím."
+            ],
+            [
+              "Пересідаєш",
+              "Přestupuju tady."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш зупинити.",
+          "right": "Zastavte prosím.",
+          "wrong": [
+            "Je zastavte prosím.",
+            "Zastavte je prosím."
+          ],
+          "why": "Zastavte prosím — зупиніть будь ласка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, revizor je vpředu. Konečná je daleko.",
+          "statement": "Кінцева далеко.",
+          "answer": true,
+          "why": "Konečná — кінцева."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я пересідаю тут»?",
+          "right": "Přestupuju tady",
+          "wrong": [
+            "Kam jede",
+            "Zastavte prosím"
+          ],
+          "why": "Přestupuju tady — я пересідаю тут."
+        }
+      ]
+    },
+    {
+      "title": "Ескалатор, турнікет, проїзний, купон",
+      "goal": "Спитати, як дістатися.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "dobrý",
+        "metro"
+      ],
+      "words": [
+        {
+          "cs": "eskalátor",
+          "uk": "ескалатор",
+          "say": "ескалатор",
+          "exCs": "Eskalátor je pomalý.",
+          "exUk": "Ескалатор повільний."
+        },
+        {
+          "cs": "turniket",
+          "uk": "турнікет",
+          "say": "турнікет",
+          "exCs": "Turniket je zavřený.",
+          "exUk": "Турнікет закритий."
+        },
+        {
+          "cs": "jízdné",
+          "uk": "вартість проїзду",
+          "say": "їздне",
+          "exCs": "Jízdné je tady.",
+          "exUk": "Вартість проїзду тут."
+        },
+        {
+          "cs": "kupón",
+          "uk": "талон",
+          "say": "купон",
+          "exCs": "Kupón je v peněžence.",
+          "exUk": "Талон у гаманці."
+        },
+        {
+          "cs": "Jak se dostanu",
+          "uk": "як мені дістатися",
+          "say": "як се достану",
+          "exCs": "Dobrý den, jak se dostanu do centra?",
+          "exUk": "Добрий день, як мені дістатися центру?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш дорогу. Що кажеш?",
+          "right": "Jak se dostanu do centra?",
+          "wrong": [
+            "Eskalátor je pomalý.",
+            "Turniket je zavřený."
+          ],
+          "why": "Jak se dostanu — як мені дістатися."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що ескалатор повільний.",
+          "sentence": "[Eskalátor|Turniket] je pomalý.",
+          "why": "Eskalátor — ескалатор."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш дорогу.",
+          "right": "Jak se dostanu do centra?",
+          "wrong": [
+            "Se jak dostanu do centra?",
+            "Je jak se dostanu?"
+          ],
+          "why": "Jak se dostanu — як мені дістатися."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Турнікет закритий». Почни зі слова «Turniket».",
+          "sentence": "Turniket je teď zavřený.",
+          "why": "Turniket — турнікет."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "ескалатор",
+              "eskalátor"
+            ],
+            [
+              "турнікет",
+              "turniket"
+            ],
+            [
+              "вартість проїзду",
+              "jízdné"
+            ],
+            [
+              "талон",
+              "kupón"
+            ],
+            [
+              "як мені дістатися",
+              "Jak se dostanu"
+            ]
+          ],
+          "why": "Це слова про метро."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Eskalátor, turniket, jízdné, kupón. To je metro.",
+          "statement": "Це метро.",
+          "answer": true,
+          "why": "Turniket — турнікет."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У метро.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Jak se dostanu do centra?"
+            ],
+            [
+              "Pán",
+              "Děkuju. Eskalátorem dolů."
+            ]
+          ],
+          "right": "Спуститися ескалатором.",
+          "wrong": [
+            "Піти пішки.",
+            "Поїхати таксі."
+          ],
+          "why": "Jak se dostanu — як мені дістатися."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «талон».",
+          "sentence": "___ je v peněžence.",
+          "answers": [
+            "kupon"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Kupón — талон. Без діакритики kupon."
+        }
+      ]
+    },
+    {
+      "title": "Затор, об’їзд, пік, ремонт колії",
+      "goal": "Попросити звільнити місце.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "cestující",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "zácpa",
+          "uk": "затор",
+          "say": "зацпа",
+          "exCs": "Zácpa je u mostu.",
+          "exUk": "Затор біля мосту."
+        },
+        {
+          "cs": "objížďka",
+          "uk": "об’їзд",
+          "say": "обйіжджка",
+          "exCs": "Objížďka je delší.",
+          "exUk": "Об’їзд довший."
+        },
+        {
+          "cs": "špička",
+          "uk": "година пік",
+          "say": "шпічка",
+          "exCs": "Špička je v pět.",
+          "exUk": "Година пік о п’ятій."
+        },
+        {
+          "cs": "výluka",
+          "uk": "ремонт колії",
+          "say": "вилука",
+          "exCs": "Výluka je v noci.",
+          "exUk": "Ремонт колії вночі."
+        },
+        {
+          "cs": "Uvolněte místo",
+          "uk": "звільніть місце",
+          "say": "уволнєте місто",
+          "exCs": "Dobrý den, uvolněte místo.",
+          "exUk": "Добрий день, звільніть місце."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти просиш звільнити місце. Що кажеш?",
+          "right": "Uvolněte místo.",
+          "wrong": [
+            "Zácpa je u mostu.",
+            "Špička je v pět."
+          ],
+          "why": "Uvolněte místo — звільніть місце."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш звільнити місце.",
+          "right": "Uvolněte místo.",
+          "wrong": [
+            "Místo uvolněte je.",
+            "Je uvolněte místo."
+          ],
+          "why": "Uvolněte místo — звільніть місце."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Година пік о п’ятій». Почни зі слова «Špička».",
+          "sentence": "Špička je každý den v pět.",
+          "why": "Špička — година пік."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "затор",
+              "zácpa"
+            ],
+            [
+              "об’їзд",
+              "objížďka"
+            ],
+            [
+              "година пік",
+              "špička"
+            ],
+            [
+              "ремонт колії",
+              "výluka"
+            ],
+            [
+              "звільніть місце",
+              "Uvolněte místo"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zácpa, objížďka, špička, výluka. To je doprava.",
+          "statement": "Це транспорт.",
+          "answer": true,
+          "why": "Zácpa — затор."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В автобусі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Uvolněte místo."
+            ],
+            [
+              "Cestující",
+              "Děkuju. Promiňte."
+            ]
+          ],
+          "right": "Пасажир звільняє місце.",
+          "wrong": [
+            "Пасажир сердиться.",
+            "Пасажир виходить."
+          ],
+          "why": "Uvolněte místo — звільніть місце."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «затор».",
+          "sentence": "___ je u mostu.",
+          "answers": [
+            "zacpa"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Zácpa — затор. Без діакритики zacpa."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що об’їзд довший.",
+          "sentence": "[Objížďka|Špička] je delší.",
+          "why": "Objížďka — об’їзд."
+        }
+      ]
+    },
+    {
+      "title": "З життя: розклад, SMS і табличка",
+      "goal": "Прочитати розклад, SMS і табличку.",
+      "repeat": [
+        "Přestupuju tady",
+        "Děkuju",
+        "Promiňte",
+        "zavazadlo",
+        "Dobrý den",
+        "turniket",
+        "zastávka",
+        "objížďka"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай розклад.",
+          "title": "Odjezdy",
+          "fields": [
+            [
+              "Linka dvanáct",
+              "v osm"
+            ],
+            [
+              "Linka pět",
+              "v devět"
+            ],
+            [
+              "Linka sedm",
+              "v deset"
+            ]
+          ],
+          "question": "Що їде найраніше?",
+          "right": "дванадцята лінія",
+          "wrong": [
+            "п’ята лінія о дев’ятій",
+            "сьома лінія о десятій"
+          ],
+          "why": "Linka — лінія."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від друга.",
+          "sender": "Kamarád (SMS)",
+          "body": "Dobrý den! Jsem u stanice. Spoj jede v osm. Přestupuju tady u mostu. Čekám u turniketu. Děkuju.",
+          "question": "Де друг чекає?",
+          "right": "біля турнікета",
+          "wrong": [
+            "біля мосту й зупинки",
+            "на кінцевій станції"
+          ],
+          "why": "Turniket — турнікет."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На картці «jízdné». Що це?",
+          "right": "вартість проїзду",
+          "wrong": [
+            "важкий багаж у візку",
+            "поручень у трамваї"
+          ],
+          "why": "Jízdné — вартість проїзду."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "затор",
+              "zácpa"
+            ],
+            [
+              "об’їзд",
+              "objížďka"
+            ],
+            [
+              "година пік",
+              "špička"
+            ],
+            [
+              "талон",
+              "kupón"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про станцію.",
+          "right": "Kde je stanice?",
+          "wrong": [
+            "Je kde stanice?",
+            "Stanice kde je?"
+          ],
+          "why": "Stanice — станція."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку на зупинці.",
+          "sender": "Zastávka (tabule)",
+          "body": "Pozor! Výluka tramvaje. Objížďka je delší. Jede náhradní autobus. Děkujeme.",
+          "question": "Що замість трамвая?",
+          "right": "автобус",
+          "wrong": [
+            "метро",
+            "таксі"
+          ],
+          "why": "Objížďka — об’їзд."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kočárek je v autobuse. Zavazadlo je těžké.",
+          "statement": "Багаж важкий.",
+          "answer": true,
+          "why": "Zavazadlo — багаж."
+        }
+      ]
+    },
+    {
+      "title": "Гра: автобус і трамвай",
+      "goal": "Закріпити фрази про транспорт у грі.",
+      "repeat": [
+        "Kam jede",
+        "Jede to do centra",
+        "Zastavte prosím",
+        "Přestupuju tady",
+        "Jak se dostanu",
+        "Uvolněte místo",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт їде в трамваї без квитка. З’єднай.",
+          "pairs": [
+            [
+              "куди їде",
+              "Kam jede"
+            ],
+            [
+              "це їде в центр",
+              "Jede to do centra"
+            ],
+            [
+              "зупиніть будь ласка",
+              "Zastavte prosím"
+            ],
+            [
+              "я пересідаю тут",
+              "Přestupuju tady"
+            ],
+            [
+              "звільніть місце",
+              "Uvolněte místo"
+            ]
+          ],
+          "why": "Це фрази про транспорт."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Jak se dostanu do centra?",
+            "Pán: Jede to autobusem.",
+            "Ty: Kam jede ten autobus?",
+            "Pán: Do centra."
+          ],
+          "why": "Спершу дорога, потім автобус."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «як мені дістатися»?",
+          "right": "Jak se dostanu",
+          "wrong": [
+            "Přestupuju tady",
+            "Kam jede"
+          ],
+          "why": "Jak se dostanu — як мені дістатися."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, eskalátor je pomalý. Zácpa je u mostu.",
+          "statement": "Затор біля мосту.",
+          "answer": true,
+          "why": "Zácpa — затор."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш сісти.",
+          "right": "Uvolněte místo.",
+          "wrong": [
+            "Uvolněte je místo.",
+            "Místo je uvolněte."
+          ],
+          "why": "Uvolněte místo — звільніть місце."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Kam {jede} ten autobus?",
+            "Zastavte {prosím}.",
+            "Jede to {do} centra?"
+          ],
+          "extra": [
+            "linka"
+          ],
+          "why": "Kam jede — куди їде."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де кінцева?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je konečná?",
+          "why": "Konečná — кінцева."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «квиточок».",
+          "sentence": "___ je v kapse.",
+          "answers": [
+            "listek"
+          ],
+          "hint": "Шість літер, починається на l.",
+          "why": "Lístek — квиточок. Без діакритики listek."
+        }
+      ]
+    }
+  ]
+}

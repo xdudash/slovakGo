@@ -1,0 +1,1270 @@
+{
+ "id": "de-a0-u002",
+ "lessons": [
+  {
+   "title": "Так, ні, не знаю",
+   "goal": "Відповісти «так», «ні» або «не знаю» на просте питання.",
+   "repeat": [
+    "Guten Tag",
+    "Hallo"
+   ],
+   "words": [
+    {
+     "cs": "Ja",
+     "uk": "так",
+     "say": "я",
+     "exCs": "Ja, das bin ich.",
+     "exUk": "Так, це я."
+    },
+    {
+     "cs": "Nein",
+     "uk": "ні",
+     "say": "найн",
+     "exCs": "Nein, danke.",
+     "exUk": "Ні, дякую."
+    },
+    {
+     "cs": "Ich weiß nicht",
+     "uk": "не знаю",
+     "say": "іх вайс ніхт",
+     "exCs": "Ich weiß nicht. Entschuldigung.",
+     "exUk": "Не знаю. Вибачте."
+    },
+    {
+     "cs": "Vielleicht",
+     "uk": "можливо",
+     "say": "філайхт",
+     "exCs": "Vielleicht morgen.",
+     "exUk": "Можливо, завтра."
+    },
+    {
+     "cs": "Klar",
+     "uk": "авжеж",
+     "say": "клар",
+     "exCs": "Klar, das ist meins.",
+     "exUk": "Авжеж, це моє."
+    },
+    {
+     "cs": "Das ist meins",
+     "uk": "це моє",
+     "say": "даз ішт майнз",
+     "exCs": "Ja, das ist meins.",
+     "exUk": "Так, це моє."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Сусідка каже: «Guten Tag, sind Sie Peter?» Ти Петро. Що скажеш?",
+     "right": "Ja.",
+     "wrong": [
+      "Nein.",
+      "Ich weiß nicht."
+     ],
+     "why": "Ja — так. Ти Петро, тож відповідаєш «Ja»."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай німецьке слово з перекладом.",
+     "pairs": [
+      [
+       "так",
+       "Ja"
+      ],
+      [
+       "ні",
+       "Nein"
+      ],
+      [
+       "не знаю",
+       "Ich weiß nicht"
+      ],
+      [
+       "можливо",
+       "Vielleicht"
+      ],
+      [
+       "авжеж",
+       "Klar"
+      ]
+     ],
+     "why": "Ja — так, Nein — ні, Ich weiß nicht — не знаю, Vielleicht — можливо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає про велосипед. Це твій. Що відповіси?",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Hallo! Ist das Ihr Fahrrad?"
+      ]
+     ],
+     "right": "Ja, das ist meins.",
+     "wrong": [
+      "Nein, danke.",
+      "Ich weiß nicht, Entschuldigung."
+     ],
+     "why": "Ist das Ihres? — це ваше? Твоє, тож: Ja, das ist meins."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wie heißt der Hund? — Ich weiß nicht.",
+     "statement": "Людина знає, як звати пса.",
+     "answer": false,
+     "why": "Ich weiß nicht — не знаю."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тебе питають про завтра, а ти ще не знаєш. Обери слово.",
+     "sentence": "Gehst du morgen ins Kino? — [Vielleicht|Hallo], ich weiß nicht.",
+     "why": "Vielleicht — можливо. Ще не вирішив, тож Vielleicht."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «ні».",
+     "sentence": "Möchten Sie Kaffee? — ___, danke.",
+     "answers": [
+      "Nein"
+     ],
+     "hint": "Починається на N, чотири літери.",
+     "why": "Nein — ні. Коротко й просто."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "У тебе питають, котра година, а ти не маєш поняття.",
+     "right": "Ich weiß nicht.",
+     "wrong": [
+      "Ja.",
+      "Klar."
+     ],
+     "why": "Ich weiß nicht — не знаю. «Ja» і «klar» — це згода."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хтось питає «Ist das Ihres?», а це не твоє.",
+     "right": "Nein, das ist nicht meins.",
+     "wrong": [
+      "Ja, das ist meins.",
+      "Klar, danke."
+     ],
+     "why": "Nein — ні. Це не твоє, тож відповідаєш «Nein»."
+    }
+   ]
+  },
+  {
+   "title": "Нічого не розумію",
+   "goal": "Сказати, що не розумієш, і спитати, що слово означає.",
+   "repeat": [
+    "Guten Tag",
+    "Auf Wiedersehen"
+   ],
+   "words": [
+    {
+     "cs": "Ich verstehe nicht",
+     "uk": "не розумію",
+     "say": "іх ферштехе ніхт",
+     "exCs": "Entschuldigung, ich verstehe nicht.",
+     "exUk": "Вибачте, не розумію."
+    },
+    {
+     "cs": "Ich verstehe",
+     "uk": "розумію",
+     "say": "іх ферштехе",
+     "exCs": "Ja, ich verstehe.",
+     "exUk": "Так, розумію."
+    },
+    {
+     "cs": "Ich verstehe kein Deutsch",
+     "uk": "не розумію німецької",
+     "say": "іх ферштехе кайн дойч",
+     "exCs": "Guten Tag, ich verstehe kein Deutsch.",
+     "exUk": "Добрий день, не розумію німецької."
+    },
+    {
+     "cs": "Was bedeutet das",
+     "uk": "що це означає",
+     "say": "ваз бедойтет даз",
+     "exCs": "Was bedeutet das?",
+     "exUk": "Що це означає?"
+    },
+    {
+     "cs": "Können Sie das aufschreiben",
+     "uk": "ви можете це написати",
+     "say": "кенен зі дас ауфшрайбен",
+     "exCs": "Können Sie das aufschreiben?",
+     "exUk": "Ви можете це написати?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пані на пошті швидко щось каже. Ти не зрозумів ні слова. Що скажеш?",
+     "right": "Ich verstehe nicht.",
+     "wrong": [
+      "Ich verstehe.",
+      "Ja, ganz klar."
+     ],
+     "why": "Ich verstehe nicht — не розумію. Це перша рятівна фраза."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "Я розумію",
+       "Ich verstehe."
+      ],
+      [
+       "Я не розумію",
+       "Ich verstehe nicht."
+      ],
+      [
+       "Не розумію німецької",
+       "Ich verstehe kein Deutsch."
+      ],
+      [
+       "Що це означає?",
+       "Was bedeutet das?"
+      ]
+     ],
+     "why": "Ich verstehe — розумію, ich verstehe nicht — не розумію, was bedeutet das — що це означає."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти щойно приїхав і не знаєш німецької. Що відповіси?",
+     "dialogue": [
+      [
+       "Sachbearbeiterin",
+       "Guten Tag. Verstehen Sie Deutsch?"
+      ]
+     ],
+     "right": "Nein, ich verstehe kein Deutsch.",
+     "wrong": [
+      "Ja, ich verstehe gar nicht.",
+      "Nein, ich verstehe sehr gut Deutsch."
+     ],
+     "why": "Verstehen Sie? — чи розумієте? Не розумієш: Nein, ich verstehe kein Deutsch."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sachbearbeiterin: Verstehen Sie? — Peter: Ich verstehe nicht. Auf Wiedersehen.",
+     "statement": "Петро розуміє пані.",
+     "answer": false,
+     "why": "Ich verstehe nicht — не розумію."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Говорять надто швидко, а прочитати ти б зміг. Що попросиш?",
+     "right": "Können Sie das aufschreiben?",
+     "wrong": [
+      "Ich verstehe das nicht aufschreiben.",
+      "Was ist das aufschreiben bitte?"
+     ],
+     "why": "Können Sie das aufschreiben? — ви можете це написати?"
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти щойно приїхав і не знаєш німецької. Обери слово.",
+     "sentence": "Entschuldigung, ich [verstehe kein|verstehe] Deutsch.",
+     "why": "Не знаєш мови, тож ich verstehe kein Deutsch."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Спитай, що це означає. Почни зі слова «Was».",
+     "sentence": "Was bedeutet das?",
+     "why": "Was bedeutet das — звичайне запитання про значення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пані на пошті каже щось незрозуміле, а прочитати ти б зміг.",
+     "right": "Können Sie das aufschreiben?",
+     "wrong": [
+      "Ich verstehe das nicht aufschreiben.",
+      "Auf Wiedersehen, bitte aufschreiben."
+     ],
+     "why": "Können Sie das aufschreiben? — ввічливе прохання написати."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: так, ні, не розумію",
+   "goal": "Повторити привітання й перші відповіді в коротких розмовах.",
+   "repeat": [
+    "Guten Tag",
+    "Guten Morgen",
+    "Auf Wiedersehen",
+    "Gute Nacht",
+    "Schönen Tag",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo! Guten Morgen! Ich verstehe kein Deutsch.",
+     "statement": "Людина вітається вранці.",
+     "answer": true,
+     "why": "Guten Morgen — доброго ранку."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що відповіси? З’єднай.",
+     "pairs": [
+      [
+       "Питають «Verstehen Sie?», а ти ні",
+       "Ich verstehe nicht."
+      ],
+      [
+       "Питають «Ist das Ihres?», і це твоє",
+       "Ja."
+      ],
+      [
+       "Питають «Wie spät ist es?», а ти не знаєш",
+       "Ich weiß nicht."
+      ],
+      [
+       "Питають «Sind Sie Peter?», а ти Іван",
+       "Nein."
+      ]
+     ],
+     "why": "Не розумієш — ich verstehe nicht, твоє — Ja, не знаєш — Ich weiß nicht, не той — Nein."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Пані на пошті вітається. Що відповіси?",
+     "dialogue": [
+      [
+       "Sachbearbeiterin",
+       "Guten Tag. Verstehen Sie Deutsch?"
+      ]
+     ],
+     "right": "Guten Tag. Nein, ich verstehe nicht.",
+     "wrong": [
+      "Auf Wiedersehen. Ja, ich verstehe.",
+      "Gute Nacht. Nein, ich verstehe nicht."
+     ],
+     "why": "Вдень вітаємось «Guten Tag». Gute Nacht кажуть на ніч."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Це згода чи відмова?",
+     "groups": {
+      "Так, розумію": [
+       "Ja",
+       "klar",
+       "ich verstehe"
+      ],
+      "Ні, не знаю, не розумію": [
+       "Nein",
+       "ich verstehe nicht",
+       "Ich weiß nicht"
+      ]
+     },
+     "why": "Ja, klar, ich verstehe — згода. Nein, ich verstehe nicht, ich weiß nicht — відмова або «не знаю»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Виходиш із магазину. Касирка каже: «Schönen Tag!»",
+     "right": "Auf Wiedersehen.",
+     "wrong": [
+      "Guten Morgen.",
+      "Gute Nacht."
+     ],
+     "why": "Виходиш — кажеш Auf Wiedersehen. Guten Morgen — це привітання."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, не розумію». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich verstehe nicht.",
+     "why": "Спершу привітання, потім ich verstehe nicht."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Сусід вранці каже тобі «Guten Morgen». Що відповіси?",
+     "right": "Guten Morgen.",
+     "wrong": [
+      "Gute Nacht.",
+      "Auf Wiedersehen."
+     ],
+     "why": "Вранці відповідаємо так само: Guten Morgen."
+    }
+   ]
+  },
+  {
+   "title": "Ще раз, будь ласка",
+   "goal": "Попросити повторити й говорити повільніше.",
+   "repeat": [
+    "Guten Tag",
+    "Schönen Tag"
+   ],
+   "words": [
+    {
+     "cs": "Noch einmal, bitte",
+     "uk": "ще раз будь ласка",
+     "say": "нох айнмаль бітте",
+     "exCs": "Noch einmal, bitte.",
+     "exUk": "Ще раз, будь ласка."
+    },
+    {
+     "cs": "Langsam, bitte",
+     "uk": "повільніше будь ласка",
+     "say": "ланґзам бітте",
+     "exCs": "Langsam, bitte.",
+     "exUk": "Повільніше, будь ласка."
+    },
+    {
+     "cs": "Können Sie das wiederholen",
+     "uk": "ви можете це повторити",
+     "say": "кенен зі дас відерголен",
+     "exCs": "Können Sie das wiederholen?",
+     "exUk": "Ви можете це повторити?"
+    },
+    {
+     "cs": "Wie bitte",
+     "uk": "перепрошую",
+     "say": "ві бітте",
+     "exCs": "Wie bitte?",
+     "exUk": "Що, перепрошую?"
+    },
+    {
+     "cs": "Lauter",
+     "uk": "голосніше",
+     "say": "лаутер",
+     "exCs": "Lauter, bitte.",
+     "exUk": "Голосніше, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Водій трамвая щось сказав дуже швидко. Що скажеш?",
+     "right": "Noch einmal, bitte.",
+     "wrong": [
+      "Gute Nacht, bitte.",
+      "Ich weiß nicht, bitte."
+     ],
+     "why": "Noch einmal — ще раз. Так просять повторити."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш? З’єднай.",
+     "pairs": [
+      [
+       "Говоріть повільніше",
+       "Langsam, bitte."
+      ],
+      [
+       "Повторіть",
+       "Noch einmal, bitte."
+      ],
+      [
+       "Не почув",
+       "Wie bitte?"
+      ],
+      [
+       "Говоріть голосніше",
+       "Lauter, bitte."
+      ]
+     ],
+     "why": "Langsam — повільно, noch einmal — ще раз, wie bitte — що, lauter — голосніше."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Урядник говорить швидко, а ти не встигаєш. Що скажеш?",
+     "dialogue": [
+      [
+       "Sachbearbeiter",
+       "Guten Tag, hier unterschreiben und hier der Stempel."
+      ]
+     ],
+     "right": "Langsam, bitte.",
+     "wrong": [
+      "Auf Wiedersehen.",
+      "Ja, ganz klar."
+     ],
+     "why": "Не встигаєш — просиш повільніше: Langsam, bitte."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Peter: Können Sie das wiederholen? Schönen Tag! — Verkäufer: Ja, klar.",
+     "statement": "Петро просить повторити.",
+     "answer": true,
+     "why": "Können Sie das wiederholen — ви можете це повторити?"
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець говорить дуже швидко. Обери слово.",
+     "sentence": "Sie sprechen schnell. [Langsam|Lauter], bitte.",
+     "why": "Schnell — швидко, тож просиш langsam."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «повільно».",
+     "sentence": "___, bitte.",
+     "answers": [
+      "langsam"
+     ],
+     "hint": "Починається на l, сім літер.",
+     "why": "Langsam — повільно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Касирка щось пробурмотіла собі під ніс. Ти не почув жодного слова.",
+     "right": "Wie bitte?",
+     "wrong": [
+      "Gute Nacht.",
+      "Langsam, ja."
+     ],
+     "why": "Wie bitte — «що, перепрошую?». Так перепитують ввічливо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Попроси повторити. Почни зі слова «Können».",
+     "sentence": "Können Sie das wiederholen?",
+     "why": "Können Sie das wiederholen — ввічливе прохання повторити."
+    }
+   ]
+  },
+  {
+   "title": "Говорите англійською?",
+   "goal": "Спитати, чи говорять англійською або українською.",
+   "repeat": [
+    "Guten Tag",
+    "Schönen Tag"
+   ],
+   "words": [
+    {
+     "cs": "Sprechen Sie Englisch",
+     "uk": "ви говорите англійською",
+     "say": "шпрехен зі енґліш",
+     "exCs": "Guten Tag, sprechen Sie Englisch?",
+     "exUk": "Добрий день, ви говорите англійською?"
+    },
+    {
+     "cs": "Sprechen Sie Ukrainisch",
+     "uk": "ви говорите українською",
+     "say": "шпрехен зі україніш",
+     "exCs": "Sprechen Sie Ukrainisch?",
+     "exUk": "Ви говорите українською?"
+    },
+    {
+     "cs": "Ich spreche ein bisschen Deutsch",
+     "uk": "я трохи говорю німецькою",
+     "say": "іх шпрехе айн біссхен дойч",
+     "exCs": "Ich spreche ein bisschen Deutsch.",
+     "exUk": "Я трохи говорю німецькою."
+    },
+    {
+     "cs": "Englisch",
+     "uk": "англійською",
+     "say": "енґліш",
+     "exCs": "Wir sprechen Englisch.",
+     "exUk": "Ми говоримо англійською."
+    },
+    {
+     "cs": "Deutsch",
+     "uk": "німецькою",
+     "say": "дойч",
+     "exCs": "Ich spreche nur ein bisschen Deutsch.",
+     "exUk": "Я говорю німецькою лише трохи."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Шукаєш людину, з якою можна говорити англійською. Що спитаєш?",
+     "right": "Sprechen Sie Englisch?",
+     "wrong": [
+      "Sind Sie Englisch?",
+      "Haben Sie Englisch?"
+     ],
+     "why": "Sprechen Sie Englisch? — чи говорите ви англійською?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "англійською",
+       "Englisch"
+      ],
+      [
+       "німецькою",
+       "Deutsch"
+      ],
+      [
+       "українською",
+       "Ukrainisch"
+      ],
+      [
+       "Я трохи говорю німецькою",
+       "Ich spreche ein bisschen Deutsch."
+      ]
+     ],
+     "why": "Englisch — англійською, Deutsch — німецькою, Ukrainisch — українською."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Аптекарка питає, чи ти говориш німецькою. Ти знаєш її трохи.",
+     "dialogue": [
+      [
+       "Apothekerin",
+       "Guten Tag. Sprechen Sie Deutsch?"
+      ]
+     ],
+     "right": "Ein bisschen. Sprechen Sie Englisch?",
+     "wrong": [
+      "Ja, ich verstehe kein Deutsch.",
+      "Gute Nacht, ein bisschen."
+     ],
+     "why": "Ein bisschen — трохи. Потім можна спитати про англійську."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Anna: Sprechen Sie Ukrainisch? Herr: Nein, nur Englisch. Schönen Tag!",
+     "statement": "Пан говорить українською.",
+     "answer": false,
+     "why": "Der Herr spricht nur Englisch — лише англійською."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «англійською».",
+     "sentence": "Sprechen Sie ___?",
+     "answers": [
+      "Englisch"
+     ],
+     "hint": "Починається на E, вісім літер.",
+     "why": "Englisch — англійською."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "У тебе питають: «Sprechen Sie Deutsch?» Ти трохи говориш.",
+     "right": "Ich spreche ein bisschen Deutsch.",
+     "wrong": [
+      "Sprechen Sie ein bisschen Deutsch.",
+      "Ja, ich verstehe kein Deutsch."
+     ],
+     "why": "Ich spreche — я говорю. Sprechen Sie — ви говорите."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи, що трохи говориш німецькою. Почни зі слова «Ich».",
+     "sentence": "Ich spreche ein bisschen Deutsch.",
+     "why": "Ich spreche — я говорю, ein bisschen — трохи, Deutsch — німецькою."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на пошті",
+   "goal": "Привітатися, сказати, що не розумієш, і попросити англійську.",
+   "repeat": [
+    "Guten Tag",
+    "Auf Wiedersehen",
+    "Schönen Tag",
+    "Guten Morgen",
+    "Hallo",
+    "Guten Abend"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Пані за віконцем вітається. Що відповіси?",
+     "dialogue": [
+      [
+       "Postbotin",
+       "Guten Tag."
+      ]
+     ],
+     "right": "Guten Tag.",
+     "wrong": [
+      "Gute Nacht.",
+      "Hallo, Freundin."
+     ],
+     "why": "Незнайомій людині кажемо Guten Tag. «Hallo» — для друзів."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Postbotin: Guten Tag.",
+      "Peter: Guten Tag. Ich verstehe kein Deutsch.",
+      "Peter: Sprechen Sie Englisch?",
+      "Postbotin: Ja, ein bisschen."
+     ],
+     "why": "Спершу вітаються, потім Петро каже про мову, пані питає про англійську, а він відповідає."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Peter: Guten Tag. Ich verstehe kein Deutsch. Sprechen Sie Englisch?",
+     "statement": "Петро питає, чи пані говорить англійською.",
+     "answer": true,
+     "why": "Sprechen Sie Englisch? — чи говорите англійською?"
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти виходиш з пошти в обід. Пані за віконцем усміхається.",
+     "right": "Auf Wiedersehen. Schönen Tag!",
+     "wrong": [
+      "Guten Morgen! Guten Abend!",
+      "Hallo, gute Nacht!"
+     ],
+     "why": "Виходиш — Auf Wiedersehen. Schönen Tag — гарного дня."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш? З’єднай.",
+     "pairs": [
+      [
+       "Вітаєшся з пані",
+       "Guten Tag."
+      ],
+      [
+       "Просиш повторити, бо не розчув",
+       "Wie bitte?"
+      ],
+      [
+       "Кажеш, що не розумієш мови",
+       "Ich verstehe nicht."
+      ],
+      [
+       "Просиш говорити повільніше",
+       "Langsam, bitte."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ввечері заходиш у кіоск. Як привітаєшся?",
+     "right": "Guten Abend.",
+     "wrong": [
+      "Guten Morgen.",
+      "Gute Nacht."
+     ],
+     "why": "Ввечері — Guten Abend. Guten Morgen — вранці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти нічого не зрозумів. Обери слова.",
+     "sentence": "Ich verstehe nicht. [Noch einmal|Gute Nacht], bitte.",
+     "why": "Просиш повторити: Noch einmal, bitte."
+    }
+   ]
+  },
+  {
+   "title": "Як це німецькою?",
+   "goal": "Спитати, що це, і як це сказати німецькою.",
+   "repeat": [
+    "Guten Tag",
+    "Guten Morgen"
+   ],
+   "words": [
+    {
+     "cs": "Was ist das",
+     "uk": "що це",
+     "say": "вас іст дас",
+     "exCs": "Entschuldigung, was ist das?",
+     "exUk": "Вибачте, що це?"
+    },
+    {
+     "cs": "Wie sagt man das auf Deutsch",
+     "uk": "як це сказати німецькою",
+     "say": "ві загт ман даз ауф дойч",
+     "exCs": "Wie sagt man das auf Deutsch?",
+     "exUk": "Як це сказати німецькою?"
+    },
+    {
+     "cs": "Das",
+     "uk": "оце",
+     "say": "даз",
+     "exCs": "Das ist ein Brötchen.",
+     "exUk": "Оце булочка."
+    },
+    {
+     "cs": "Wort",
+     "uk": "слово",
+     "say": "ворт",
+     "exCs": "Neues Wort, bitte.",
+     "exUk": "Нове слово, будь ласка."
+    },
+    {
+     "cs": "Schreiben Sie das auf",
+     "uk": "напишіть це",
+     "say": "шрайбен зі дас ауф",
+     "exCs": "Schreiben Sie das bitte auf.",
+     "exUk": "Напишіть це, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Показуєш на булочку в пекарні. Що спитаєш?",
+     "right": "Was ist das?",
+     "wrong": [
+      "Wer ist das?",
+      "Wo ist das?"
+     ],
+     "why": "Was — що. Wer — хто, wo — де."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "Що це?",
+       "Was ist das?"
+      ],
+      [
+       "Як це сказати німецькою?",
+       "Wie sagt man das auf Deutsch?"
+      ],
+      [
+       "Оце (показую)",
+       "Das"
+      ],
+      [
+       "Слово",
+       "Wort"
+      ]
+     ],
+     "why": "Was ist das — що це, wie sagt man das auf Deutsch — як це німецькою, Das — оце, Wort — слово."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Peter: Guten Tag, Entschuldigung, was ist das?",
+      "Herr: Das ist eine Schraube.",
+      "Peter: Wie sagt man das auf Deutsch?",
+      "Herr: Schraube. S-c-h-r-a-u-b-e."
+     ],
+     "why": "Спершу питаєш, що це, потім слухаєш відповідь і питаєш, як це німецькою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Morgen. Was ist das? — Das ist ein Brötchen. Das ist ein neues Wort.",
+     "statement": "Пан каже, що це булочка.",
+     "answer": true,
+     "why": "Brötchen — булочка. Das ist ein Brötchen — оце булочка."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Це питання чи прохання?",
+     "groups": {
+      "Питаю": [
+       "Was ist das?",
+       "Wie sagt man das auf Deutsch?"
+      ],
+      "Прошу": [
+       "Schreiben Sie das bitte auf.",
+       "Noch einmal, bitte.",
+       "Langsam, bitte."
+      ]
+     },
+     "why": "Was ist das і wie sagt man das — питання. Schreiben Sie das auf, noch einmal, langsam — прохання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Продавець назвав слово, яке ти не запам’ятав. Просиш написати.",
+     "right": "Schreiben Sie das bitte auf.",
+     "wrong": [
+      "Schreiben Sie das auf, ja.",
+      "Ich schreibe es Ihnen auf."
+     ],
+     "why": "Schreiben Sie das bitte auf — ввічливе прохання написати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Спитай, як це сказати німецькою. Почни зі слова «Wie».",
+     "sentence": "Wie sagt man das auf Deutsch?",
+     "why": "Wie sagt man das auf Deutsch — як це сказати німецькою."
+    }
+   ]
+  },
+  {
+   "title": "Ага, тепер розумію",
+   "goal": "Сказати, що нарешті зрозумів, і підтвердити «правильно».",
+   "repeat": [
+    "Schönen Tag",
+    "Gute Nacht"
+   ],
+   "words": [
+    {
+     "cs": "Aha",
+     "uk": "ага",
+     "say": "аха",
+     "exCs": "Aha, jetzt verstehe ich.",
+     "exUk": "Ага, вже розумію."
+    },
+    {
+     "cs": "Jetzt verstehe ich",
+     "uk": "вже розумію",
+     "say": "йецт ферштехе іх",
+     "exCs": "Aha, jetzt verstehe ich.",
+     "exUk": "Ага, вже розумію."
+    },
+    {
+     "cs": "Richtig",
+     "uk": "правильно",
+     "say": "ріхтіг",
+     "exCs": "Ja, richtig.",
+     "exUk": "Так, правильно."
+    },
+    {
+     "cs": "Das stimmt nicht",
+     "uk": "це неправильно",
+     "say": "даз штіммт ніхт",
+     "exCs": "Nein, das stimmt nicht.",
+     "exUk": "Ні, це неправильно."
+    },
+    {
+     "cs": "Na gut",
+     "uk": "гаразд",
+     "say": "на гут",
+     "exCs": "Na gut, gehen wir.",
+     "exUk": "Гаразд, ходімо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пані на пошті пояснила ще раз. Нарешті дійшло! Що скажеш?",
+     "right": "Aha, jetzt verstehe ich.",
+     "wrong": [
+      "Aha, ich verstehe nicht.",
+      "Nein, nicht mehr."
+     ],
+     "why": "Jetzt verstehe ich — вже розумію."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sachbearbeiterin: Das nicht. Hier. Schönen Tag. — Peter: Aha, jetzt verstehe ich.",
+     "statement": "Петро тепер розуміє.",
+     "answer": true,
+     "why": "Jetzt verstehe ich — вже розумію."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусідка пропонує інше місце для твоєї коробки. Тобі підходить.",
+     "dialogue": [
+      [
+       "Nachbarin",
+       "Das ist falsch. Wir legen es hierher."
+      ]
+     ],
+     "right": "Aha, na gut.",
+     "wrong": [
+      "Nein, gute Nacht.",
+      "Ich verstehe nicht, klar."
+     ],
+     "why": "Na gut — гаразд. Так погоджуються."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "Нарешті дійшло",
+       "Aha, jetzt verstehe ich."
+      ],
+      [
+       "Так, домовились",
+       "Na gut."
+      ],
+      [
+       "Усе вірно",
+       "Richtig."
+      ],
+      [
+       "Це не так",
+       "Das stimmt nicht."
+      ]
+     ],
+     "why": "Aha — ага, na gut — гаразд, richtig — правильно, das stimmt nicht — неправильно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Хтось сказав «два плюс два — чотири». Що відповіси?",
+     "sentence": "Zwei plus zwei ist vier. — [Richtig|Das stimmt nicht].",
+     "why": "Два плюс два — справді чотири, тож richtig."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Колега питає: «Na gut?» Ти згоден.",
+     "right": "Na gut.",
+     "wrong": [
+      "Gute Nacht.",
+      "Ich verstehe nicht."
+     ],
+     "why": "Na gut — гаразд, так погоджуються."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Ага, вже розумію». Почни зі слова «Aha».",
+     "sentence": "Aha, jetzt verstehe ich.",
+     "why": "Aha — на початку, потім jetzt verstehe ich."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши вигук, коли нарешті зрозумів: чотири літери, на a.",
+     "sentence": "___, jetzt verstehe ich.",
+     "answers": [
+      "aha"
+     ],
+     "hint": "Починається на a, три літери.",
+     "why": "Aha — «ага». Так кажуть, коли дійшло."
+    }
+   ]
+  },
+  {
+   "title": "З життя: чат, табличка, форма",
+   "goal": "Прочитати повідомлення, табличку на дверях і просту форму.",
+   "repeat": [
+    "Guten Tag",
+    "Hallo",
+    "Auf Wiedersehen",
+    "Guten Morgen",
+    "Schönen Tag",
+    "Gute Nacht"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення від банку.",
+     "sender": "Bank",
+     "body": "Guten Tag. Sprechen Sie Englisch? Rufen Sie uns bitte an.",
+     "question": "Про що питає банк?",
+     "right": "чи говориш англійською",
+     "wrong": [
+      "чи є в тебе картка",
+      "скільки це коштує"
+     ],
+     "why": "Sprechen Sie Englisch? — чи говорите англійською?"
+    },
+    {
+     "type": "real_document",
+     "instruction": "Прочитай анкету.",
+     "title": "Formular: Sprache",
+     "fields": [
+      [
+       "Name",
+       "Peter"
+      ],
+      [
+       "Ich spreche Deutsch",
+       "ein bisschen"
+      ],
+      [
+       "Ich spreche Englisch",
+       "Ja"
+      ],
+      [
+       "Ich spreche Ukrainisch",
+       "Ja"
+      ]
+     ],
+     "question": "Скількома мовами Петро говорить добре?",
+     "right": "двома",
+     "wrong": [
+      "однією",
+      "трьома"
+     ],
+     "why": "Ja — так: англійською й українською. Deutsch лише ein bisschen."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag! Wir sprechen Deutsch und Englisch. Schönen Tag!",
+     "statement": "Тут говорять англійською.",
+     "answer": true,
+     "why": "Wir sprechen Englisch — ми говоримо англійською."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення від Петера.",
+     "sender": "Peter (SMS)",
+     "body": "Hallo, ich verstehe nicht. Schreib es noch einmal, langsam.",
+     "question": "Що просить Петро?",
+     "right": "написати ще раз",
+     "wrong": [
+      "зателефонувати",
+      "прийти сьогодні"
+     ],
+     "why": "Noch einmal — ще раз. Schreib das — напиши це."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що це означає? З’єднай.",
+     "pairs": [
+      [
+       "Wir sprechen Englisch",
+       "Тут говорять англійською"
+      ],
+      [
+       "Langsam",
+       "Повільно"
+      ],
+      [
+       "Noch einmal",
+       "Ще раз"
+      ],
+      [
+       "Ich verstehe nicht",
+       "Не розумію"
+      ]
+     ],
+     "why": "Це короткі фрази з табличок і чатів."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пишеш сусідці у чаті, що не розумієш. Просиш повторити.",
+     "right": "Guten Morgen! Ich verstehe nicht. Noch einmal, bitte.",
+     "wrong": [
+      "Gute Nacht! Ich verstehe.",
+      "Auf Wiedersehen! Ich weiß nicht. Hallo."
+     ],
+     "why": "Спершу вітаєшся, потім кажеш, що не розумієш, і просиш повторити."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка табличка підходить для магазину, де говорять англійською?",
+     "right": "Wir sprechen Englisch.",
+     "wrong": [
+      "Geschlossen.",
+      "Wir verstehen nicht."
+     ],
+     "why": "Wir sprechen Englisch — ми говоримо англійською."
+    }
+   ]
+  },
+  {
+   "title": "Гра: хто це сказав?",
+   "goal": "Впізнати фразу за ситуацією й упорядкувати розмову.",
+   "repeat": [
+    "Guten Tag",
+    "Schönen Tag",
+    "Auf Wiedersehen",
+    "Guten Abend",
+    "Gute Nacht",
+    "Guten Morgen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда переплутав підписи. Що хто каже?",
+     "pairs": [
+      [
+       "Ти не розумієш пані",
+       "Noch einmal, bitte."
+      ],
+      [
+       "Ти не знаєш слово",
+       "Wie sagt man das auf Deutsch?"
+      ],
+      [
+       "Пані питає про англійську",
+       "Sprechen Sie Englisch?"
+      ],
+      [
+       "Ти нарешті зрозумів",
+       "Aha, jetzt verstehe ich."
+      ]
+     ],
+     "why": "Кожна фраза має свою ситуацію."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Peter: Guten Tag. Ich verstehe nicht.",
+      "Verkäufer: Sprechen Sie Englisch?",
+      "Peter: Ein bisschen. Langsam, bitte.",
+      "Verkäufer: Gut, langsam. Schönen Tag!"
+     ],
+     "why": "Спершу привітання, потім питання про мову, відповідь і прощання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сусід на сходах каже: «Guten Abend». Ти відповідаєш.",
+     "right": "Guten Abend.",
+     "wrong": [
+      "Guten Morgen.",
+      "Gute Nacht."
+     ],
+     "why": "На вітання відповідаємо тим самим: Guten Abend."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gute Nacht! Guten Morgen! Auf Wiedersehen!",
+     "statement": "Gute Nacht кажуть вранці.",
+     "answer": false,
+     "why": "Gute Nacht — на добраніч. Вранці кажуть guten Morgen."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза не пасує до розмови на пошті?",
+     "right": "Gute Nacht. Ich fahre nach Hause.",
+     "wrong": [
+      "Noch einmal, bitte.",
+      "Ich verstehe kein Deutsch."
+     ],
+     "why": "Gute Nacht — це на ніч, а не для пошти вдень."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Хто питає, а хто відповідає? Обери слово.",
+     "sentence": "[Sprechen Sie|Ich spreche] Englisch? — Ein bisschen.",
+     "why": "Sprechen Sie — питаєш «ви». Ich spreche — відповідаєш «я»."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Кіт переставив слова. Склади: «Я не розумію німецької».",
+     "context": "Скажи: «Добрий день, не розумію німецької». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich verstehe kein Deutsch.",
+     "why": "Ich verstehe nicht — не розумію, Deutsch — німецькою."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Noch einmal}, bitte.",
+      "Ich spreche ein bisschen {Deutsch}.",
+      "Wie sagt man {das} Deutsch?"
+     ],
+     "extra": [
+      "Gute Nacht"
+     ],
+     "why": "Noch einmal — ще раз, Deutsch — німецькою, das — як сказати."
+    }
+   ]
+  }
+ ]
+}

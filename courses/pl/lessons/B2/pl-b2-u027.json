@@ -1,0 +1,1347 @@
+{
+ "id": "pl-b2-u027",
+ "lessons": [
+  {
+   "title": "Що турбує",
+   "goal": "Розповісти лікареві про симптоми.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "ból",
+    "dobry"
+   ],
+   "words": [
+    {
+     "cs": "Ból w plecach",
+     "uk": "біль у спині",
+     "say": "буль в плецах",
+     "exCs": "Cześć, to jest ból w plecach.",
+     "exUk": "Привіт, це біль у спині."
+    },
+    {
+     "cs": "Gorączka i kaszel",
+     "uk": "температура й кашель",
+     "say": "ґорончка і кашел",
+     "exCs": "Cześć, to jest gorączka i kaszel.",
+     "exUk": "Привіт, це температура й кашель."
+    },
+    {
+     "cs": "Ciężko mi oddychać",
+     "uk": "мені важко дихати",
+     "say": "чєнжко мі оддихачь",
+     "exCs": "Cześć, ciężko mi oddychać.",
+     "exUk": "Привіт, мені важко дихати."
+    },
+    {
+     "cs": "Silne zmęczenie",
+     "uk": "сильна втома",
+     "say": "шільне зменченє",
+     "exCs": "Cześć, to jest silne zmęczenie.",
+     "exUk": "Привіт, це сильна втома."
+    },
+    {
+     "cs": "Mdłości po jedzeniu",
+     "uk": "нудота після їжі",
+     "say": "мдвошчі по єдзеню",
+     "exCs": "Cześć, to są mdłości po jedzeniu.",
+     "exUk": "Привіт, це нудота після їжі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «біль у спині»?",
+     "right": "To jest ból w plecach.",
+     "wrong": [
+      "To jest gorączka i kaszel.",
+      "Ciężko mi oddychać."
+     ],
+     "why": "Ból w plecach — біль у спині."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "біль у спині",
+       "Ból w plecach"
+      ],
+      [
+       "температура й кашель",
+       "Gorączka i kaszel"
+      ],
+      [
+       "мені важко дихати",
+       "Ciężko mi oddychać"
+      ],
+      [
+       "сильна втома",
+       "Silne zmęczenie"
+      ],
+      [
+       "нудота після їжі",
+       "Mdłości po jedzeniu"
+      ]
+     ],
+     "why": "Це про симптоми."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gorączka i kaszel. Ciężko mi oddychać. Kawa jest tutaj.",
+     "statement": "Це про симптоми.",
+     "answer": true,
+     "why": "Ciężko mi oddychać — мені важко дихати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті лікаря.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Dzień dobry, co pana trapi?"
+      ],
+      [
+       "Ty",
+       "Cześć, ciężko mi oddychać."
+      ]
+     ],
+     "right": "Ти кажеш: «мені важко дихати».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Ciężko mi oddychać — мені важко дихати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «втома» без діакритики.",
+     "sentence": "Cześć, to jest silna ___.",
+     "answers": [
+      "zmeczenie"
+     ],
+     "hint": "Починається на z, дев’ять літер.",
+     "why": "Silne zmęczenie — сильна втома."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нудота після їжі.",
+     "sentence": "Cześć, to jest [mdłości po jedzeniu|gorączka i kaszel].",
+     "why": "Mdłości po jedzeniu — нудота після їжі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Нудота після їжі.",
+     "right": "Cześć, to są mdłości po jedzeniu.",
+     "wrong": [
+      "Cześć, jedzeniu po mdłości jest to jest.",
+      "Jest cześć to jest mdłości po jedzeniu."
+     ],
+     "why": "Mdłości po jedzeniu — нудота після їжі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це температура й кашель». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest gorączka i kaszel.",
+     "why": "Gorączka i kaszel — температура й кашель."
+    }
+   ]
+  },
+  {
+   "title": "Де болить",
+   "goal": "Показати, де болить.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Boli mnie głowa",
+    "Boli mnie"
+   ],
+   "words": [
+    {
+     "cs": "Boli mnie głowa od trzech dni",
+     "uk": "голова болить уже три дні",
+     "say": "болі мнє ґвова од тшех дні",
+     "exCs": "Cześć, boli mnie głowa od trzech dni.",
+     "exUk": "Привіт, голова болить уже три дні."
+    },
+    {
+     "cs": "Zapalenie gardła",
+     "uk": "запалення в горлі",
+     "say": "запалєнє ґардва",
+     "exCs": "Cześć, to jest zapalenie gardła.",
+     "exUk": "Привіт, це запалення в горлі."
+    },
+    {
+     "cs": "Złamana ręka",
+     "uk": "перелом руки",
+     "say": "звамана ренка",
+     "exCs": "Cześć, to jest złamana ręka.",
+     "exUk": "Привіт, це перелом руки."
+    },
+    {
+     "cs": "Ból żołądka",
+     "uk": "біль у шлунку",
+     "say": "буль жовонтка",
+     "exCs": "Cześć, to jest ból żołądka.",
+     "exUk": "Привіт, це біль у шлунку."
+    },
+    {
+     "cs": "Stłuczone kolano",
+     "uk": "забите коліно",
+     "say": "ствучоне колано",
+     "exCs": "Cześć, to jest stłuczone kolano.",
+     "exUk": "Привіт, це забите коліно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «голова болить уже три дні»?",
+     "right": "Boli mnie głowa od trzech dni.",
+     "wrong": [
+      "To jest zapalenie gardła.",
+      "To jest złamana ręka."
+     ],
+     "why": "Boli mnie głowa od trzech dni — голова болить уже три дні."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zapalenie gardła. Złamana ręka. Kawa jest tutaj.",
+     "statement": "Це про біль.",
+     "answer": true,
+     "why": "Złamana ręka — перелом руки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На прийомі.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Dzień dobry, gdzie boli?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest złamana ręka."
+      ]
+     ],
+     "right": "Ти кажеш: «це перелом руки».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Złamana ręka — перелом руки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «шлунку» без діакритики.",
+     "sentence": "Cześć, to jest ból ___.",
+     "answers": [
+      "zoladka"
+     ],
+     "hint": "Починається на z, сім літер.",
+     "why": "Ból żołądka — біль у шлунку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Забите коліно.",
+     "sentence": "Cześć, to jest [stłuczone kolano|zapalenie gardła].",
+     "why": "Stłuczone kolano — забите коліно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Забите коліно.",
+     "right": "Cześć, to jest stłuczone kolano.",
+     "wrong": [
+      "Cześć, kolano stłuczone jest to jest.",
+      "Jest cześć to jest stłuczone kolano."
+     ],
+     "why": "Stłuczone kolano — забите коліно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це запалення в горлі». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest zapalenie gardła.",
+     "why": "Zapalenie gardła — запалення в горлі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "голова болить уже три дні",
+       "Boli mnie głowa od trzech dni"
+      ],
+      [
+       "запалення в горлі",
+       "Zapalenie gardła"
+      ],
+      [
+       "перелом руки",
+       "Złamana ręka"
+      ],
+      [
+       "біль у шлунку",
+       "Ból żołądka"
+      ],
+      [
+       "забите коліно",
+       "Stłuczone kolano"
+      ]
+     ],
+     "why": "Це про біль."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: симптоми й біль",
+   "goal": "Повторити слова про самопочуття.",
+   "repeat": [
+    "Ból w plecach",
+    "Gorączka i kaszel",
+    "Ciężko mi oddychać",
+    "Silne zmęczenie",
+    "Mdłości po jedzeniu",
+    "Boli mnie głowa od trzech dni",
+    "Zapalenie gardła",
+    "Złamana ręka"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "біль у спині",
+       "Ból w plecach"
+      ],
+      [
+       "температура й кашель",
+       "Gorączka i kaszel"
+      ],
+      [
+       "мені важко дихати",
+       "Ciężko mi oddychać"
+      ],
+      [
+       "голова болить уже три дні",
+       "Boli mnie głowa od trzech dni"
+      ],
+      [
+       "запалення в горлі",
+       "Zapalenie gardła"
+      ]
+     ],
+     "why": "Це про візит до лікаря."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dzień dobry, ból w plecach. Gorączka i kaszel.",
+      "Lekarz: Ciężko mi oddychać? Silne zmęczenie?",
+      "Ty: Mdłości po jedzeniu. Zapalenie gardła.",
+      "Lekarz: Złamana ręka? Ból żołądka?"
+     ],
+     "why": "Спершу ти, потім лікар."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «перелом руки»?",
+     "right": "Złamana ręka",
+     "wrong": [
+      "Gorączka i kaszel",
+      "Stłuczone kolano"
+     ],
+     "why": "Złamana ręka — перелом руки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ból w plecach. Gorączka i kaszel. Kawa jest tutaj.",
+     "statement": "Це про візит до лікаря.",
+     "answer": true,
+     "why": "Gorączka i kaszel — температура й кашель."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Біль у спині.",
+     "sentence": "Dzień dobry, [ból w plecach|zapalenie gardła].",
+     "why": "Ból w plecach — біль у спині."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «горло» без діакритики.",
+     "sentence": "Cześć, to jest zapalenie ___.",
+     "answers": [
+      "gardla"
+     ],
+     "hint": "Починається на g, шість літер.",
+     "why": "Zapalenie gardła — запалення в горлі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Біль у спині.",
+     "right": "Cześć, to jest ból w plecach.",
+     "wrong": [
+      "Cześć, plecach w ból jest to jest.",
+      "Jest cześć to jest ból w plecach."
+     ],
+     "why": "Ból w plecach — біль у спині."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це перелом руки». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest złamana ręka.",
+     "why": "Złamana ręka — перелом руки."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з лікарем",
+   "goal": "Докладно розповісти лікареві.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "dobry",
+    "Zapisać"
+   ],
+   "words": [
+    {
+     "cs": "Opisać dolegliwości lekarzowi",
+     "uk": "описати проблеми лікареві",
+     "say": "опісачь долєглівошчі лекажові",
+     "exCs": "Cześć, chcę opisać dolegliwości lekarzowi.",
+     "exUk": "Привіт, хочу описати проблеми лікареві."
+    },
+    {
+     "cs": "Zapisać objawy",
+     "uk": "записати симптоми",
+     "say": "запісачь обьяви",
+     "exCs": "Cześć, chcę zapisać objawy.",
+     "exUk": "Привіт, хочу записати симптоми."
+    },
+    {
+     "cs": "Kiedy to się zaczęło",
+     "uk": "коли це почалося",
+     "say": "кєди то ше зачево",
+     "exCs": "Cześć, kiedy to się zaczęło.",
+     "exUk": "Привіт, коли це почалося."
+    },
+    {
+     "cs": "Pogorszenie dolegliwości",
+     "uk": "погіршення стану",
+     "say": "поґоршенє долєглівошчі",
+     "exCs": "Cześć, to jest pogorszenie dolegliwości.",
+     "exUk": "Привіт, це погіршення стану."
+    },
+    {
+     "cs": "Alergia na pyłki",
+     "uk": "алергія на пилок",
+     "say": "алергья на пивкі",
+     "exCs": "Cześć, to jest alergia na pyłki.",
+     "exUk": "Привіт, це алергія на пилок."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «описати проблеми лікареві»?",
+     "right": "Chcę opisać dolegliwości lekarzowi.",
+     "wrong": [
+      "Chcę zapisać objawy.",
+      "Kiedy to się zaczęło."
+     ],
+     "why": "Opisać dolegliwości lekarzowi — описати проблеми лікареві."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На прийомі.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Dzień dobry, kiedy to się zaczęło?"
+      ],
+      [
+       "Ty",
+       "Cześć, kiedy to się zaczęło."
+      ]
+     ],
+     "right": "Ти кажеш: «коли це почалося».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Kiedy to się zaczęło — коли це почалося."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «стану» без діакритики.",
+     "sentence": "Cześć, to jest pogorszenie ___.",
+     "answers": [
+      "dolegliwosci"
+     ],
+     "hint": "Починається на d, 12 літер.",
+     "why": "Pogorszenie dolegliwości — погіршення стану."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Алергія на пилок.",
+     "sentence": "Cześć, to jest [alergia na pyłki|zapisać objawy].",
+     "why": "Alergia na pyłki — алергія на пилок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Алергія на пилок.",
+     "right": "Cześć, to jest alergia na pyłki.",
+     "wrong": [
+      "Cześć, pyłki na alergia jest to jest.",
+      "Jest cześć to jest alergia na pyłki."
+     ],
+     "why": "Alergia na pyłki — алергія на пилок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу записати симптоми». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę zapisać objawy.",
+     "why": "Zapisać objawy — записати симптоми."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "описати проблеми лікареві",
+       "Opisać dolegliwości lekarzowi"
+      ],
+      [
+       "записати симптоми",
+       "Zapisać objawy"
+      ],
+      [
+       "коли це почалося",
+       "Kiedy to się zaczęło"
+      ],
+      [
+       "погіршення стану",
+       "Pogorszenie dolegliwości"
+      ],
+      [
+       "алергія на пилок",
+       "Alergia na pyłki"
+      ]
+     ],
+     "why": "Це про розмову з лікарем."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zapisać objawy. Kiedy to się zaczęło. Kawa jest tutaj.",
+     "statement": "Це про розмову з лікарем.",
+     "answer": true,
+     "why": "Kiedy to się zaczęło — коли це почалося."
+    }
+   ]
+  },
+  {
+   "title": "Ліки",
+   "goal": "Розібратися з ліками.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Czego pan potrzebuje",
+    "trzy razy"
+   ],
+   "words": [
+    {
+     "cs": "Przepisany lek",
+     "uk": "призначені ліки",
+     "say": "пшепісани лек",
+     "exCs": "Cześć, to jest przepisany lek.",
+     "exUk": "Привіт, це призначені ліки."
+    },
+    {
+     "cs": "Brać trzy razy dziennie",
+     "uk": "приймати тричі на день",
+     "say": "брачь тши рази дзєнье",
+     "exCs": "Cześć, chcę brać trzy razy dziennie.",
+     "exUk": "Привіт, хочу приймати тричі на день."
+    },
+    {
+     "cs": "Przed jedzeniem lub po jedzeniu",
+     "uk": "перед їжею або після їжі",
+     "say": "пшед єдзенєм люб по єдзеню",
+     "exCs": "Cześć, przed jedzeniem lub po jedzeniu.",
+     "exUk": "Привіт, перед їжею або після їжі."
+    },
+    {
+     "cs": "Skutki uboczne",
+     "uk": "побічні ефекти",
+     "say": "скутки убочне",
+     "exCs": "Cześć, to są skutki uboczne.",
+     "exUk": "Привіт, це побічні ефекти."
+    },
+    {
+     "cs": "Leki z apteki",
+     "uk": "ліки з аптеки",
+     "say": "лекі з аптекі",
+     "exCs": "Cześć, to są leki z apteki.",
+     "exUk": "Привіт, це ліки з аптеки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «призначені ліки»?",
+     "right": "To jest przepisany lek.",
+     "wrong": [
+      "Chcę brać trzy razy dziennie.",
+      "Przed jedzeniem lub po jedzeniu."
+     ],
+     "why": "Przepisany lek — призначені ліки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ефекти» без діакритики.",
+     "sentence": "Cześć, to są skutki ___.",
+     "answers": [
+      "uboczne"
+     ],
+     "hint": "Починається на u, сім літер.",
+     "why": "Skutki uboczne — побічні ефекти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ліки з аптеки.",
+     "sentence": "Cześć, to są [leki z apteki|brać trzy razy dziennie].",
+     "why": "Leki z apteki — ліки з аптеки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ліки з аптеки.",
+     "right": "Cześć, to są leki z apteki.",
+     "wrong": [
+      "Cześć, apteki z leki są to jest.",
+      "Jest cześć to są leki z apteki."
+     ],
+     "why": "Leki z apteki — ліки з аптеки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу приймати тричі на день». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę brać trzy razy dziennie.",
+     "why": "Brać trzy razy dziennie — приймати тричі на день."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "призначені ліки",
+       "Przepisany lek"
+      ],
+      [
+       "приймати тричі на день",
+       "Brać trzy razy dziennie"
+      ],
+      [
+       "перед їжею або після їжі",
+       "Przed jedzeniem lub po jedzeniu"
+      ],
+      [
+       "побічні ефекти",
+       "Skutki uboczne"
+      ],
+      [
+       "ліки з аптеки",
+       "Leki z apteki"
+      ]
+     ],
+     "why": "Це про ліки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Brać trzy razy dziennie. Przed jedzeniem lub po jedzeniu. Kawa jest tutaj.",
+     "statement": "Це про ліки.",
+     "answer": true,
+     "why": "Przed jedzeniem lub po jedzeniu — перед їжею або після їжі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Аптекар",
+       "Dzień dobry, czego pan potrzebuje?"
+      ],
+      [
+       "Ty",
+       "Cześć, przed jedzeniem lub po jedzeniu."
+      ]
+     ],
+     "right": "Ти кажеш: «перед їжею або після їжі».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Przed jedzeniem lub po jedzeniu — перед їжею або після їжі."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про візит",
+   "goal": "Розповісти другові про візит.",
+   "repeat": [
+    "Ból w plecach",
+    "Opisać dolegliwości lekarzowi",
+    "Zapisać objawy",
+    "Kiedy to się zaczęło",
+    "Pogorszenie dolegliwości",
+    "Alergia na pyłki",
+    "Przepisany lek",
+    "Brać trzy razy dziennie"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Lekarz: Dzień dobry, czego pan potrzebuje?",
+      "Ty: Opisać dolegliwości lekarzowi. Zapisać objawy.",
+      "Lekarz: Kiedy to się zaczęło? Pogorszenie dolegliwości?",
+      "Ty: Alergia na pyłki. Przepisany lek.",
+      "Lekarz: Brać trzy razy dziennie. Skutki uboczne."
+     ],
+     "why": "Спершу лікар, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Після прийому.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, co powiedział lekarz?"
+      ],
+      [
+       "Ty",
+       "Cześć, chcę zapisać objawy."
+      ]
+     ],
+     "right": "Ти кажеш: «хочу записати симптоми».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Zapisać objawy — записати симптоми."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, коли це почалося». Почни зі слова «Cześć».",
+     "sentence": "Cześć, kiedy to się zaczęło.",
+     "why": "Kiedy to się zaczęło — коли це почалося."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Лікар питає, коли почалося",
+       "Kiedy to się zaczęło."
+      ],
+      [
+       "Тобі виписали ліки",
+       "Przepisany lek."
+      ],
+      [
+       "У тебе весна й сльози",
+       "Alergia na pyłki."
+      ],
+      [
+       "Ліки з побічною дією",
+       "Skutki uboczne."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перед їжею або після їжі.",
+     "right": "Cześć, przed jedzeniem lub po jedzeniu.",
+     "wrong": [
+      "Cześć, jedzeniu po lub jedzeniem przed jest.",
+      "Jest cześć przed jedzeniem lub po jedzeniu."
+     ],
+     "why": "Przed jedzeniem lub po jedzeniu — перед їжею або після їжі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zapisać objawy. Przed jedzeniem lub po jedzeniu. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Przed jedzeniem lub po jedzeniu — перед їжею або після їжі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «призначені ліки»?",
+     "right": "Przepisany lek",
+     "wrong": [
+      "Opisać dolegliwości lekarzowi",
+      "Ból w plecach"
+     ],
+     "why": "Przepisany lek — призначені ліки."
+    }
+   ]
+  },
+  {
+   "title": "Обстеження",
+   "goal": "Розповісти про обстеження.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "dobry",
+    "USG"
+   ],
+   "words": [
+    {
+     "cs": "Prześwietlenie płuc",
+     "uk": "рентген легенів",
+     "say": "пшешвєтленє пвуц",
+     "exCs": "Cześć, to jest prześwietlenie płuc.",
+     "exUk": "Привіт, це рентген легенів."
+    },
+    {
+     "cs": "Badanie u specjalisty",
+     "uk": "обстеження в спеціаліста",
+     "say": "баданє у спецялісти",
+     "exCs": "Cześć, to jest badanie u specjalisty.",
+     "exUk": "Привіт, це обстеження в спеціаліста."
+    },
+    {
+     "cs": "Skierowanie od lekarza",
+     "uk": "рекомендація від лікаря",
+     "say": "скєров*/скєрованє од лекажа",
+     "exCs": "Cześć, to jest skierowanie od lekarza.",
+     "exUk": "Привіт, це рекомендація від лікаря."
+    },
+    {
+     "cs": "USG brzucha",
+     "uk": "УЗД живота",
+     "say": "узеґе бжуха",
+     "exCs": "Cześć, to jest USG brzucha.",
+     "exUk": "Привіт, це УЗД живота."
+    },
+    {
+     "cs": "Leczenie antybiotykami",
+     "uk": "лікування антибіотиками",
+     "say": "леченє антибіотикамі",
+     "exCs": "Cześć, to jest leczenie antybiotykami.",
+     "exUk": "Привіт, це лікування антибіотиками."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «рентген легенів»?",
+     "right": "To jest prześwietlenie płuc.",
+     "wrong": [
+      "To jest badanie u specjalisty.",
+      "To jest skierowanie od lekarza."
+     ],
+     "why": "Prześwietlenie płuc — рентген легенів."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Лікування антибіотиками.",
+     "sentence": "Cześć, to jest [leczenie antybiotykami|badanie u specjalisty].",
+     "why": "Leczenie antybiotykami — лікування антибіотиками."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лікування антибіотиками.",
+     "right": "Cześć, to jest leczenie antybiotykami.",
+     "wrong": [
+      "Cześć, antybiotykami leczenie jest to jest.",
+      "Jest cześć to jest leczenie antybiotykami."
+     ],
+     "why": "Leczenie antybiotykami — лікування антибіотиками."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це обстеження в спеціаліста». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest badanie u specjalisty.",
+     "why": "Badanie u specjalisty — обстеження в спеціаліста."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "рентген легенів",
+       "Prześwietlenie płuc"
+      ],
+      [
+       "обстеження в спеціаліста",
+       "Badanie u specjalisty"
+      ],
+      [
+       "рекомендація від лікаря",
+       "Skierowanie od lekarza"
+      ],
+      [
+       "УЗД живота",
+       "USG brzucha"
+      ],
+      [
+       "лікування антибіотиками",
+       "Leczenie antybiotykami"
+      ]
+     ],
+     "why": "Це про обстеження."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Badanie u specjalisty. Skierowanie od lekarza. Kawa jest tutaj.",
+     "statement": "Це про обстеження.",
+     "answer": true,
+     "why": "Skierowanie od lekarza — рекомендація від лікаря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У лікарні.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Dzień dobry, idziemy na badanie."
+      ],
+      [
+       "Ty",
+       "Cześć, to jest skierowanie od lekarza."
+      ]
+     ],
+     "right": "Ти кажеш: «це рекомендація від лікаря».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Skierowanie od lekarza — рекомендація від лікаря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «живота» без діакритики.",
+     "sentence": "Cześć, to jest USG ___.",
+     "answers": [
+      "brzucha"
+     ],
+     "hint": "Починається на b, сім літер.",
+     "why": "USG brzucha — УЗД живота."
+    }
+   ]
+  },
+  {
+   "title": "Одужання",
+   "goal": "Розповісти про одужання.",
+   "repeat": [
+    "kawa",
+    "kontrola",
+    "tydzień",
+    "jak"
+   ],
+   "words": [
+    {
+     "cs": "Leczenie w domu",
+     "uk": "лікування вдома",
+     "say": "леченє в дому",
+     "exCs": "Cześć, to jest leczenie w domu.",
+     "exUk": "Привіт, це лікування вдома."
+    },
+    {
+     "cs": "Leżenie w łóżku",
+     "uk": "спокій у ліжку",
+     "say": "леженє в вужку",
+     "exCs": "Cześć, to jest leżenie w łóżku.",
+     "exUk": "Привіт, це спокій у ліжку."
+    },
+    {
+     "cs": "Zwolnienie lekarskie",
+     "uk": "непрацездатність",
+     "say": "зволнєнє лекарскє",
+     "exCs": "Cześć, to jest zwolnienie lekarskie.",
+     "exUk": "Привіт, це непрацездатність."
+    },
+    {
+     "cs": "Kontrola za tydzień",
+     "uk": "контроль за тиждень",
+     "say": "контроля за тидзєнь",
+     "exCs": "Cześć, to jest kontrola za tydzień.",
+     "exUk": "Привіт, це контроль за тиждень."
+    },
+    {
+     "cs": "Szybki powrót do zdrowia",
+     "uk": "швидке одужання",
+     "say": "шибкі повурут до здровя",
+     "exCs": "Cześć, to jest szybki powrót do zdrowia.",
+     "exUk": "Привіт, це швидке одужання."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «лікування вдома»?",
+     "right": "To jest leczenie w domu.",
+     "wrong": [
+      "To jest leżenie w łóżku.",
+      "To jest zwolnienie lekarskie."
+     ],
+     "why": "Leczenie w domu — лікування вдома."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Швидке одужання.",
+     "right": "Cześć, to jest szybki powrót do zdrowia.",
+     "wrong": [
+      "Cześć, powrót szybki do zdrowia jest to jest.",
+      "Jest cześć to jest szybki powrót do zdrowia."
+     ],
+     "why": "Szybki powrót do zdrowia — швидке одужання."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це спокій у ліжку». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest leżenie w łóżku.",
+     "why": "Leżenie w łóżku — спокій у ліжку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лікування вдома",
+       "Leczenie w domu"
+      ],
+      [
+       "спокій у ліжку",
+       "Leżenie w łóżku"
+      ],
+      [
+       "непрацездатність",
+       "Zwolnienie lekarskie"
+      ],
+      [
+       "контроль за тиждень",
+       "Kontrola za tydzień"
+      ],
+      [
+       "швидке одужання",
+       "Szybki powrót do zdrowia"
+      ]
+     ],
+     "why": "Це про одужання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Leżenie w łóżku. Zwolnienie lekarskie. Kawa jest tutaj.",
+     "statement": "Це про одужання.",
+     "answer": true,
+     "why": "Zwolnienie lekarskie — непрацездатність."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, jak się czujesz?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest zwolnienie lekarskie."
+      ]
+     ],
+     "right": "Ти кажеш: «це непрацездатність».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Zwolnienie lekarskie — непрацездатність."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тиждень» без діакритики.",
+     "sentence": "Cześć, to jest kontrola za ___.",
+     "answers": [
+      "tydzien"
+     ],
+     "hint": "Починається на t, сім літер.",
+     "why": "Kontrola za tydzień — контроль за тиждень."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Швидке одужання.",
+     "sentence": "Cześć, to jest [szybki powrót do zdrowia|leżenie w łóżku].",
+     "why": "Szybki powrót do zdrowia — швидке одужання."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист від лікаря",
+   "goal": "Прочитати листування про візит.",
+   "repeat": [
+    "Ból w plecach",
+    "Gorączka i kaszel",
+    "Silne zmęczenie",
+    "Zapalenie gardła",
+    "Przepisany lek",
+    "Skutki uboczne",
+    "Leczenie w domu",
+    "Kontrola za tydzień"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Лист від лікаря",
+     "fields": [
+      [
+       "Ja",
+       "Ból w plecach. Gorączka i kaszel."
+      ],
+      [
+       "Lekarz",
+       "Silne zmęczenie? Zapalenie gardła?"
+      ],
+      [
+       "Ja",
+       "Przepisany lek. Skutki uboczne."
+      ],
+      [
+       "Lekarz",
+       "Leczenie w domu. Kontrola za tydzień."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "листування про візит до лікаря",
+     "wrong": [
+      "розклад поїздів до великого міста на ранок",
+      "довгий список покупок на весь тиждень у магазині"
+     ],
+     "why": "Ból w plecach: це листування про візит до лікаря."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Lekarz (повідомлення)",
+     "body": "Dzień dobry! Ból w plecach. Gorączka i kaszel. Silne zmęczenie.",
+     "question": "Що пише лікар?",
+     "right": "що пише про симптоми",
+     "wrong": [
+      "що купив нову машину у сусіда з нашого будинку",
+      "що їде на море з усією родиною вже завтра вранці"
+     ],
+     "why": "Ból w plecach — біль у спині."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Silne zmęczenie»?",
+     "right": "сильна втома",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Silne zmęczenie — сильна втома."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "біль у спині",
+       "Ból w plecach"
+      ],
+      [
+       "температура й кашель",
+       "Gorączka i kaszel"
+      ],
+      [
+       "запалення в горлі",
+       "Zapalenie gardła"
+      ],
+      [
+       "побічні ефекти",
+       "Skutki uboczne"
+      ]
+     ],
+     "why": "Це слова про лікаря."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лікування вдома.",
+     "right": "Cześć, to jest leczenie w domu.",
+     "wrong": [
+      "Cześć, w domu leczenie jest to jest.",
+      "Jest cześć to jest leczenie w domu."
+     ],
+     "why": "Leczenie w domu — лікування вдома."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ja (повідомлення)",
+     "body": "Dzień dobry! Przepisany lek, skutki uboczne. Leczenie w domu, kontrola za tydzień, zapalenie gardła.",
+     "question": "Що пишеш ти?",
+     "right": "що пишеш про ліки й лікування",
+     "wrong": [
+      "що вже загубив усі ключі від дому в місті",
+      "що не прийдеш на жодну зустріч цього тижня"
+     ],
+     "why": "Przepisany lek — призначені ліки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ból w plecach. Gorączka i kaszel. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Gorączka i kaszel — температура й кашель."
+    }
+   ]
+  },
+  {
+   "title": "Гра: лікар",
+   "goal": "Закріпити все у грі.",
+   "repeat": [
+    "Prześwietlenie płuc",
+    "USG brzucha",
+    "Leczenie antybiotykami",
+    "Leżenie w łóżku",
+    "Zwolnienie lekarskie",
+    "Szybki powrót do zdrowia",
+    "Badanie u specjalisty",
+    "Leki z apteki"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "рентген легенів",
+       "Prześwietlenie płuc"
+      ],
+      [
+       "УЗД живота",
+       "USG brzucha"
+      ],
+      [
+       "спокій у ліжку",
+       "Leżenie w łóżku"
+      ],
+      [
+       "непрацездатність",
+       "Zwolnienie lekarskie"
+      ],
+      [
+       "швидке одужання",
+       "Szybki powrót do zdrowia"
+      ]
+     ],
+     "why": "Це слова про лікування."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, prześwietlenie płuc. USG brzucha.",
+      "Lekarz: Leczenie antybiotykami. Leżenie w łóżku.",
+      "Ty: Zwolnienie lekarskie.",
+      "Lekarz: Szybki powrót do zdrowia. Badanie u specjalisty. Leki z apteki."
+     ],
+     "why": "Спершу ти, потім лікар."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «спокій у ліжку»?",
+     "right": "Leżenie w łóżku",
+     "wrong": [
+      "Zwolnienie lekarskie",
+      "Prześwietlenie płuc"
+     ],
+     "why": "Leżenie w łóżku — спокій у ліжку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, leżenie w łóżku. Szybki powrót do zdrowia.",
+     "statement": "Це про візит до лікаря.",
+     "answer": true,
+     "why": "Leżenie w łóżku — спокій у ліжку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "УЗД живота.",
+     "right": "Cześć, to jest USG brzucha.",
+     "wrong": [
+      "Cześć, brzucha USG jest to jest.",
+      "Jest cześć to jest USG brzucha."
+     ],
+     "why": "USG brzucha — УЗД живота."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Chcę {rentgen} płuc.",
+      "Mam {służbowy} zwolnienie.",
+      "Życzę {szybki} powrót do zdrowia."
+     ],
+     "extra": [
+      "Tak"
+     ],
+     "why": "Це фрази про лікування."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це швидке одужання». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, to jest szybki powrót do zdrowia.",
+     "why": "Szybki powrót do zdrowia — швидке одужання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ліжко» без діакритики.",
+     "sentence": "Cześć, to jest leżenie w ___.",
+     "answers": [
+      "lozku"
+     ],
+     "hint": "Починається на l, п’ять літер.",
+     "why": "Leżenie w łóżku — спокій у ліжку."
+    }
+   ]
+  }
+ ]
+}

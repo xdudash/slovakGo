@@ -1,0 +1,1334 @@
+{
+ "id": "pl-a2-u019",
+ "lessons": [
+  {
+   "title": "Запис, чекаю, лікар тут",
+   "goal": "Прийти до лікаря й назвати запис.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Mam wizytę",
+     "uk": "маю запис",
+     "say": "мам візите",
+     "exCs": "Dzień dobry, mam wizytę.",
+     "exUk": "Добрий день, маю запис."
+    },
+    {
+     "cs": "Jestem umówiony",
+     "uk": "я записаний",
+     "say": "єстем умувони",
+     "exCs": "Dzień dobry, jestem umówiony.",
+     "exUk": "Добрий день, я записаний."
+    },
+    {
+     "cs": "Czekam na doktora",
+     "uk": "чекаю на лікаря",
+     "say": "чєкам на доктора",
+     "exCs": "Przepraszam, czekam na doktora.",
+     "exUk": "Вибачте, чекаю на лікаря."
+    },
+    {
+     "cs": "Poczekalnia jest pełna",
+     "uk": "зал очікування повний",
+     "say": "почєкальня єст пєуна",
+     "exCs": "Przepraszam, poczekalnia jest pełna.",
+     "exUk": "Вибачте, зал очікування повний."
+    },
+    {
+     "cs": "Doktor jest tutaj",
+     "uk": "лікар тут",
+     "say": "доктор йест тутай",
+     "exCs": "Dziękuję, doktor jest tutaj.",
+     "exUk": "Дякую, лікар тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На рецепції ти кажеш про запис. Що кажеш?",
+     "right": "Mam wizytę.",
+     "wrong": [
+      "Poczekalnia jest pełna.",
+      "Doktor jest tutaj."
+     ],
+     "why": "Mam wizytę — маю запис."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "маю запис",
+       "Mam wizytę"
+      ],
+      [
+       "я записаний",
+       "Jestem umówiony"
+      ],
+      [
+       "чекаю на лікаря",
+       "Czekam na doktora"
+      ],
+      [
+       "зал очікування повний",
+       "Poczekalnia jest pełna"
+      ],
+      [
+       "лікар тут",
+       "Doktor jest tutaj"
+      ]
+     ],
+     "why": "Це фрази для поліклініки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poczekalnia jest pełna. Doktor jest tutaj. Kawa jest tutaj.",
+     "statement": "Це про поліклініку.",
+     "answer": true,
+     "why": "Poczekalnia jest pełna — зал очікування повний."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На рецепції.",
+     "dialogue": [
+      [
+       "Siostra",
+       "Dzień dobry. Czego pan sobie życzy?"
+      ],
+      [
+       "Ty",
+       "Jestem umówiony. Czekam na doktora."
+      ]
+     ],
+     "right": "Ти записаний і чекаєш лікаря.",
+     "wrong": [
+      "Ти не записаний.",
+      "Ти вже в кабінеті."
+     ],
+     "why": "Jestem umówiony — я записаний."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «лікар».",
+     "sentence": "Dziękuję, ___ jest tutaj.",
+     "answers": [
+      "doktor"
+     ],
+     "hint": "Починається на d, шість літер.",
+     "why": "Doktor — лікар."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти чекаєш.",
+     "sentence": "Przepraszam, [czekam na doktora|mam wizytę].",
+     "why": "Czekam na doktora — чекаю на лікаря."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що маєш запис.",
+     "right": "Dzień dobry, mam wizytę.",
+     "wrong": [
+      "Dzień dobry, wizytę mam jest.",
+      "Jest dzień dobry mam wizytę."
+     ],
+     "why": "Mam wizytę — маю запис."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, я записаний». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, jestem umówiony dziś.",
+     "why": "Jestem umówiony — я записаний."
+    }
+   ]
+  },
+  {
+   "title": "До зубного, огляд, картка, можна зайти",
+   "goal": "Прийти на прийом і попросити зайти.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Idę do dentysty",
+     "uk": "іду до зубного",
+     "say": "іде до дентисти",
+     "exCs": "Dzień dobry, idę do dentysty.",
+     "exUk": "Добрий день, іду до зубного."
+    },
+    {
+     "cs": "Idę na kontrolę",
+     "uk": "іду на огляд",
+     "say": "іде на контролє",
+     "exCs": "Dzień dobry, idę na kontrolę.",
+     "exUk": "Добрий день, іду на огляд."
+    },
+    {
+     "cs": "Mam kartę ubezpieczenia",
+     "uk": "маю картку страхувальника",
+     "say": "мам карте убезпєчєня",
+     "exCs": "Przepraszam, mam kartę ubezpieczenia.",
+     "exUk": "Вибачте, маю картку страхувальника."
+    },
+    {
+     "cs": "Mogę już wejść",
+     "uk": "можна зайти",
+     "say": "моґе юж вєйшчь",
+     "exCs": "Przepraszam, mogę już wejść.",
+     "exUk": "Вибачте, можна зайти."
+    },
+    {
+     "cs": "Kiedy mam przyjść",
+     "uk": "коли мені прийти",
+     "say": "кєди мам пшийшчь",
+     "exCs": "Dziękuję, kiedy mam przyjść.",
+     "exUk": "Дякую, коли мені прийти."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Стоїш біля дверей кабінету. Що кажеш?",
+     "right": "Mogę już wejść.",
+     "wrong": [
+      "Idę do dentysty.",
+      "Kiedy mam przyjść."
+     ],
+     "why": "Mogę już wejść — можна зайти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Idę do dentysty. Idę na kontrolę. Kawa jest tutaj.",
+     "statement": "Це про візит до лікаря.",
+     "answer": true,
+     "why": "Idę na kontrolę — іду на огляд."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На рецепції.",
+     "dialogue": [
+      [
+       "Siostra",
+       "Dzień dobry. Czy ma pan kartę?"
+      ],
+      [
+       "Ty",
+       "Mam kartę ubezpieczenia. Mogę już wejść."
+      ]
+     ],
+     "right": "Ти маєш картку й питаєш, чи можна зайти.",
+     "wrong": [
+      "Ти не маєш картки.",
+      "Ти питаєш, коли прийти."
+     ],
+     "why": "Mam kartę ubezpieczenia — маю картку страхувальника."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «картку». Без діакритики.",
+     "sentence": "Przepraszam, mam ___ ubezpieczenia.",
+     "answers": [
+      "karte"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "Kartę — картку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, коли прийти.",
+     "sentence": "Dziękuję, [kiedy mam przyjść|idę do dentysty].",
+     "why": "Kiedy mam przyjść — коли мені прийти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти йдеш на огляд.",
+     "right": "Dzień dobry, idę na kontrolę.",
+     "wrong": [
+      "Dzień dobry, na kontrolę idę jest.",
+      "Jest dzień dobry idę na kontrolę."
+     ],
+     "why": "Idę na kontrolę — іду на огляд."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, можна зайти». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, mogę już wejść proszę dziś.",
+     "why": "Mogę już wejść — можна зайти."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "іду до зубного",
+       "Idę do dentysty"
+      ],
+      [
+       "іду на огляд",
+       "Idę na kontrolę"
+      ],
+      [
+       "маю картку страхувальника",
+       "Mam kartę ubezpieczenia"
+      ],
+      [
+       "можна зайти",
+       "Mogę już wejść"
+      ],
+      [
+       "коли мені прийти",
+       "Kiedy mam przyjść"
+      ]
+     ],
+     "why": "Це фрази для поліклініки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: запис і візит",
+   "goal": "Повторити фрази на рецепції.",
+   "repeat": [
+    "Mam wizytę",
+    "Jestem umówiony",
+    "Czekam na doktora",
+    "Doktor jest tutaj",
+    "Idę do dentysty",
+    "Idę na kontrolę",
+    "Mam kartę ubezpieczenia",
+    "Mogę już wejść"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "маю запис",
+       "Mam wizytę"
+      ],
+      [
+       "чекаю на лікаря",
+       "Czekam na doktora"
+      ],
+      [
+       "іду до зубного",
+       "Idę do dentysty"
+      ],
+      [
+       "маю картку страхувальника",
+       "Mam kartę ubezpieczenia"
+      ],
+      [
+       "можна зайти",
+       "Mogę już wejść"
+      ]
+     ],
+     "why": "Це фрази для поліклініки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Pielęgniarka: Dzień dobry. W czym mogę pomóc?",
+      "Ty: Jestem umówiony. Mam kartę ubezpieczenia.",
+      "Pielęgniarka: Proszę czekać.",
+      "Ty: Dziękuję. Czekam na doktora."
+     ],
+     "why": "Спершу запис, потім чекання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «іду на огляд»?",
+     "right": "Idę na kontrolę",
+     "wrong": [
+      "Doktor jest tutaj dziś",
+      "Poczekalnia jest pełna zaraz"
+     ],
+     "why": "Idę na kontrolę — іду на огляд."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, idę do dentysty. Mam wizytę.",
+     "statement": "Іду до зубного.",
+     "answer": true,
+     "why": "Idę do dentysty — іду до зубного."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Dzień dobry, [jestem umówiony|idę na kontrolę].",
+     "why": "Jestem umówiony — я записаний."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «запис». Без діакритики.",
+     "sentence": "Dzień dobry, mam ___.",
+     "answers": [
+      "wizyte"
+     ],
+     "hint": "Починається на w, шість літер.",
+     "why": "Wizyta — запис. Без діакритики wizytę."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти чекаєш на лікаря.",
+     "right": "Przepraszam, czekam na doktora.",
+     "wrong": [
+      "Przepraszam, na doktora czekam jest.",
+      "Jest przepraszam czekam na doktora."
+     ],
+     "why": "Czekam na doktora — чекаю на лікаря."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, лікар тут». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, doktor jest tutaj dziś.",
+     "why": "Doktor jest tutaj — лікар тут."
+    }
+   ]
+  },
+  {
+   "title": "Роздягніться, відкрийте рот, дихайте",
+   "goal": "Зрозуміти прості команди лікаря.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Proszę się rozebrać",
+     "uk": "роздягніться",
+     "say": "проше шє розебрачь",
+     "exCs": "Doktor mówi: Proszę się rozebrać.",
+     "exUk": "Лікар каже: роздягніться."
+    },
+    {
+     "cs": "Proszę otworzyć usta",
+     "uk": "відкрийте рот",
+     "say": "проше отвожичь уста",
+     "exCs": "Doktor mówi: Proszę otworzyć usta.",
+     "exUk": "Лікар каже: відкрийте рот."
+    },
+    {
+     "cs": "Proszę głęboko oddychać",
+     "uk": "дихайте глибоко",
+     "say": "проше ґуенбоко оддихачь",
+     "exCs": "Doktor mówi: Proszę głęboko oddychać.",
+     "exUk": "Лікар каже: дихайте глибоко."
+    },
+    {
+     "cs": "Proszę wyciągnąć rękę",
+     "uk": "витягніть руку",
+     "say": "проше вицонґнончь ренке",
+     "exCs": "Doktor mówi: Proszę wyciągnąć rękę.",
+     "exUk": "Лікар каже: витягніть руку."
+    },
+    {
+     "cs": "Zmierzę temperaturę",
+     "uk": "виміряю температуру",
+     "say": "змєже темпєратуре",
+     "exCs": "Doktor mówi: Zmierzę temperaturę.",
+     "exUk": "Лікар каже: виміряю температуру."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Лікар просить дихати глибоко. Що він каже?",
+     "right": "Proszę głęboko oddychać.",
+     "wrong": [
+      "Proszę otworzyć usta.",
+      "Proszę wyciągnąć rękę."
+     ],
+     "why": "Proszę głęboko oddychać — дихайте глибоко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Lekarz",
+       "Dzień dobry. Proszę otworzyć usta."
+      ],
+      [
+       "Ty",
+       "Dobrze. Dziękuję."
+      ]
+     ],
+     "right": "Лікар просить відкрити рот.",
+     "wrong": [
+      "Лікар просить роздягнутися.",
+      "Лікар просить витягнути руку."
+     ],
+     "why": "Proszę otworzyć usta — відкрийте рот."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рот».",
+     "sentence": "Doktor mówi: Proszę otworzyć ___.",
+     "answers": [
+      "usta"
+     ],
+     "hint": "Починається на u, чотири літери.",
+     "why": "Usta — рот."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Лікар міряє температуру.",
+     "sentence": "Doktor mówi: [zmierzę temperaturę|proszę się rozebrać].",
+     "why": "Zmierzę temperaturę — виміряю температуру."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лікар просить витягнути руку.",
+     "right": "Doktor mówi: Proszę wyciągnąć rękę.",
+     "wrong": [
+      "Doktor mówi: rękę wyciągnąć jest.",
+      "Jest doktor mówi proszę wyciągnąć rękę."
+     ],
+     "why": "Proszę wyciągnąć rękę — витягніть руку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Лікар каже: роздягніться». Почни зі слова «Doktor».",
+     "sentence": "Doktor mówi: Proszę się rozebrać proszę.",
+     "why": "Proszę się rozebrać — роздягніться."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "роздягніться",
+       "Proszę się rozebrać"
+      ],
+      [
+       "відкрийте рот",
+       "Proszę otworzyć usta"
+      ],
+      [
+       "дихайте глибоко",
+       "Proszę głęboko oddychać"
+      ],
+      [
+       "витягніть руку",
+       "Proszę wyciągnąć rękę"
+      ],
+      [
+       "виміряю температуру",
+       "Zmierzę temperaturę"
+      ]
+     ],
+     "why": "Це фрази лікаря."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Proszę otworzyć usta. Proszę wyciągnąć rękę. Kawa jest tutaj.",
+     "statement": "Це слова лікаря.",
+     "answer": true,
+     "why": "Proszę wyciągnąć rękę — витягніть руку."
+    }
+   ]
+  },
+  {
+   "title": "Тиск, рецепт, прийду знову",
+   "goal": "Зрозуміти, що каже лікар про тиск і візит.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Zmierzę panu ciśnienie",
+     "uk": "виміряю вам тиск",
+     "say": "змєже пану чішнєнє",
+     "exCs": "Doktor mówi: Zmierzę panu ciśnienie.",
+     "exUk": "Лікар каже: виміряю вам тиск."
+    },
+    {
+     "cs": "Mam wysokie ciśnienie",
+     "uk": "маю високий тиск",
+     "say": "мам високє чішнєнє",
+     "exCs": "Dzień dobry, mam wysokie ciśnienie.",
+     "exUk": "Добрий день, маю високий тиск."
+    },
+    {
+     "cs": "Mam niskie ciśnienie",
+     "uk": "маю низький тиск",
+     "say": "мам низкє чішнєнє",
+     "exCs": "Dzień dobry, mam niskie ciśnienie.",
+     "exUk": "Добрий день, маю низький тиск."
+    },
+    {
+     "cs": "Dostanę receptę",
+     "uk": "отримаю рецепт",
+     "say": "достане рецепте",
+     "exCs": "Dziękuję, dostanę receptę.",
+     "exUk": "Дякую, отримаю рецепт."
+    },
+    {
+     "cs": "Przyjdę znowu",
+     "uk": "прийду знову",
+     "say": "пшийде знову",
+     "exCs": "Dziękuję, przyjdę znowu.",
+     "exUk": "Дякую, прийду знову."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Лікар бере апарат для тиску. Що він каже?",
+     "right": "Zmierzę panu ciśnienie.",
+     "wrong": [
+      "Dostanę receptę.",
+      "Przyjdę znowu."
+     ],
+     "why": "Zmierzę panu ciśnienie — виміряю вам тиск."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рецепт».",
+     "sentence": "Dziękuję, dostanę ___.",
+     "answers": [
+      "recepta"
+     ],
+     "hint": "Починається на r, сім літер.",
+     "why": "Recepta — рецепт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти прийдеш знову.",
+     "sentence": "Dziękuję, [przyjdę znowu|dostanę receptę].",
+     "why": "Przyjdę znowu — прийду знову."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш високий тиск.",
+     "right": "Dzień dobry, mam wysokie ciśnienie.",
+     "wrong": [
+      "Dzień dobry, wysokie ciśnienie mam jest.",
+      "Jest dzień dobry mam wysokie ciśnienie."
+     ],
+     "why": "Mam wysokie ciśnienie — маю високий тиск."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, прийду знову». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, przyjdę znowu jutro.",
+     "why": "Przyjdę znowu — прийду знову."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "виміряю вам тиск",
+       "Zmierzę panu ciśnienie"
+      ],
+      [
+       "маю високий тиск",
+       "Mam wysokie ciśnienie"
+      ],
+      [
+       "маю низький тиск",
+       "Mam niskie ciśnienie"
+      ],
+      [
+       "отримаю рецепт",
+       "Dostanę receptę"
+      ],
+      [
+       "прийду знову",
+       "Przyjdę znowu"
+      ]
+     ],
+     "why": "Це фрази про візит."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mam wysokie ciśnienie. Dostanę receptę. Kawa jest tutaj.",
+     "statement": "Це про візит.",
+     "answer": true,
+     "why": "Dostanę receptę — отримаю рецепт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Lekarz",
+       "Zmierzę panu ciśnienie."
+      ],
+      [
+       "Ty",
+       "Mam niskie ciśnienie. Dziękuję."
+      ]
+     ],
+     "right": "Ти кажеш, що маєш низький тиск.",
+     "wrong": [
+      "Ти кажеш, що маєш високий тиск.",
+      "Ти нічого не кажеш."
+     ],
+     "why": "Mam niskie ciśnienie — маю низький тиск."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в кабінеті",
+   "goal": "Закріпити розмову в кабінеті лікаря.",
+   "repeat": [
+    "Proszę się rozebrać",
+    "Proszę otworzyć usta",
+    "Proszę głęboko oddychać",
+    "Proszę wyciągnąć rękę",
+    "Zmierzę temperaturę",
+    "Zmierzę panu ciśnienie",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Doktor: Dzień dobry. Proszę otworzyć usta.",
+      "Ty: Dobrze. Dziękuję.",
+      "Doktor: Proszę głęboko oddychać. Zmierzę temperaturę.",
+      "Ty: Dobrze. Przepraszam."
+     ],
+     "why": "Спершу рот, потім дихання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Lekarz",
+       "Proszę wyciągnąć rękę. Zmierzę panu ciśnienie."
+      ],
+      [
+       "Ty",
+       "Dobrze. Kawa jest tutaj."
+      ]
+     ],
+     "right": "Лікар просить руку й міряє тиск.",
+     "wrong": [
+      "Лікар просить роздягнутися.",
+      "Лікар просить зубну щітку."
+     ],
+     "why": "Proszę wyciągnąć rękę — витягніть руку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Лікар каже: дихайте глибоко». Почни зі слова «Doktor».",
+     "sentence": "Doktor mówi: Proszę głęboko oddychać proszę.",
+     "why": "Proszę głęboko oddychać — дихайте глибоко."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Лікар просить рот",
+       "Proszę otworzyć usta."
+      ],
+      [
+       "Лікар міряє тиск",
+       "Zmierzę panu ciśnienie."
+      ],
+      [
+       "Лікар просить руку",
+       "Proszę wyciągnąć rękę."
+      ],
+      [
+       "Дякуєш",
+       "Dziękuję."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лікар просить відкрити рот.",
+     "right": "Doktor mówi: Proszę otworzyć usta.",
+     "wrong": [
+      "Doktor mówi: usta otworzyć jest.",
+      "Jest doktor mówi proszę otworzyć usta."
+     ],
+     "why": "Proszę otworzyć usta — відкрийте рот."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Doktor mówi: Zmierzę temperaturę. Proszę głęboko oddychać.",
+     "statement": "Лікар міряє температуру.",
+     "answer": true,
+     "why": "Zmierzę temperaturę — виміряю температуру."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «роздягніться»?",
+     "right": "Proszę się rozebrać",
+     "wrong": [
+      "Przyjdę znowu dziś",
+      "Proszę otworzyć usta zaraz"
+     ],
+     "why": "Proszę się rozebrać — роздягніться."
+    }
+   ]
+  },
+  {
+   "title": "Як довго, від учора, болить тут",
+   "goal": "Сказати, коли й де болить.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Jak długo to trwa",
+     "uk": "як довго це триває",
+     "say": "як дууго то трва",
+     "exCs": "Doktor pyta: Jak długo to trwa.",
+     "exUk": "Лікар питає: як довго це триває."
+    },
+    {
+     "cs": "Od wczoraj",
+     "uk": "від учора",
+     "say": "од вчорай",
+     "exCs": "Dzień dobry, od wczoraj.",
+     "exUk": "Добрий день, від учора."
+    },
+    {
+     "cs": "Od rana",
+     "uk": "з ранку",
+     "say": "од рана",
+     "exCs": "Przepraszam, od rana.",
+     "exUk": "Вибачте, з ранку."
+    },
+    {
+     "cs": "Już tydzień",
+     "uk": "вже тиждень",
+     "say": "юж тиджєнь",
+     "exCs": "Przepraszam, już tydzień.",
+     "exUk": "Вибачте, вже тиждень."
+    },
+    {
+     "cs": "Boli tutaj",
+     "uk": "болить тут",
+     "say": "болі тутай",
+     "exCs": "Dziękuję, boli tutaj.",
+     "exUk": "Дякую, болить тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Лікар питає, коли почалося. Ти кажеш «з ранку».",
+     "right": "Od rana.",
+     "wrong": [
+      "Od wczoraj.",
+      "Już tydzień."
+     ],
+     "why": "Od rana — з ранку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це почалося вчора.",
+     "sentence": "Dzień dobry, [od wczoraj|od rana].",
+     "why": "Od wczoraj — від учора."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти показуєш, де болить.",
+     "right": "Dziękuję, boli tutaj.",
+     "wrong": [
+      "Dziękuję, tutaj boli jest.",
+      "Jest dziękuję boli tutaj."
+     ],
+     "why": "Boli tutaj — болить тут."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, з ранку». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, od rana proszę dziś.",
+     "why": "Od rana — з ранку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "як довго це триває",
+       "Jak długo to trwa"
+      ],
+      [
+       "від учора",
+       "Od wczoraj"
+      ],
+      [
+       "з ранку",
+       "Od rana"
+      ],
+      [
+       "вже тиждень",
+       "Już tydzień"
+      ],
+      [
+       "болить тут",
+       "Boli tutaj"
+      ]
+     ],
+     "why": "Це фрази про час і місце."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Od wczoraj. Już tydzień. Kawa jest tutaj.",
+     "statement": "Це про час.",
+     "answer": true,
+     "why": "Już tydzień — вже тиждень."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Lekarz",
+       "Jak długo to trwa?"
+      ],
+      [
+       "Ty",
+       "Już tydzień. Boli tutaj."
+      ]
+     ],
+     "right": "Ти кажеш, що вже тиждень, і показуєш місце.",
+     "wrong": [
+      "Ти кажеш, що від учора.",
+      "Ти кажеш, що з ранку."
+     ],
+     "why": "Już tydzień — вже тиждень."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тиждень». Без діакритики.",
+     "sentence": "Przepraszam, już ___.",
+     "answers": [
+      "tydzien"
+     ],
+     "hint": "Починається на t, сім літер.",
+     "why": "Tydzień — тиждень. Без діакритики tydzień."
+    }
+   ]
+  },
+  {
+   "title": "Сильно, трохи, гірше, краще, без ліків",
+   "goal": "Описати, як болить і чи легше.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Boli bardzo",
+     "uk": "болить сильно",
+     "say": "болі бардзо",
+     "exCs": "Dzień dobry, boli bardzo.",
+     "exUk": "Добрий день, болить сильно."
+    },
+    {
+     "cs": "Boli trochę",
+     "uk": "болить трохи",
+     "say": "болі трохе",
+     "exCs": "Dzień dobry, boli trochę.",
+     "exUk": "Добрий день, болить трохи."
+    },
+    {
+     "cs": "Jest gorzej",
+     "uk": "стало гірше",
+     "say": "єст ґожєй",
+     "exCs": "Przepraszam, jest gorzej.",
+     "exUk": "Вибачте, стало гірше."
+    },
+    {
+     "cs": "Jest lepiej",
+     "uk": "стало краще",
+     "say": "єст лєпьєй",
+     "exCs": "Przepraszam, jest lepiej.",
+     "exUk": "Вибачте, стало краще."
+    },
+    {
+     "cs": "Nie biorę żadnych leków",
+     "uk": "не приймаю жодних ліків",
+     "say": "нє бьоре жадних лєкув",
+     "exCs": "Dziękuję, nie biorę żadnych leków.",
+     "exUk": "Дякую, не приймаю жодних ліків."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Болить дуже. Що кажеш?",
+     "right": "Boli bardzo.",
+     "wrong": [
+      "Boli trochę.",
+      "Jest lepiej."
+     ],
+     "why": "Boli bardzo — болить сильно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти не береш ліків.",
+     "right": "Dziękuję, nie biorę żadnych leków.",
+     "wrong": [
+      "Dziękuję, żadnych leków nie biorę jest.",
+      "Jest dziękuję nie biorę żadnych leków."
+     ],
+     "why": "Nie biorę żadnych leków — не приймаю жодних ліків."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, болить сильно». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, boli bardzo dziś.",
+     "why": "Boli bardzo — болить сильно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "болить сильно",
+       "Boli bardzo"
+      ],
+      [
+       "болить трохи",
+       "Boli trochę"
+      ],
+      [
+       "стало гірше",
+       "Jest gorzej"
+      ],
+      [
+       "стало краще",
+       "Jest lepiej"
+      ],
+      [
+       "не приймаю жодних ліків",
+       "Nie biorę żadnych leków"
+      ]
+     ],
+     "why": "Це фрази про самопочуття."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Jest gorzej. Jest lepiej. Kawa jest tutaj.",
+     "statement": "Це про самопочуття.",
+     "answer": true,
+     "why": "Jest lepiej — стало краще."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Lekarz",
+       "Jak to wygląda?"
+      ],
+      [
+       "Ty",
+       "Jest lepiej. Boli trochę."
+      ]
+     ],
+     "right": "Ти кажеш, що стало краще й болить трохи.",
+     "wrong": [
+      "Ти кажеш, що стало гірше.",
+      "Ти кажеш, що болить сильно."
+     ],
+     "why": "Jest lepiej — стало краще."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «гірше».",
+     "sentence": "Przepraszam, jest ___.",
+     "answers": [
+      "gorzej"
+     ],
+     "hint": "Починається на g, шість літер.",
+     "why": "Gorzej — гірше. Без діакритики gorzej."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі гірше.",
+     "sentence": "Przepraszam, [jest gorzej|jest lepiej].",
+     "why": "Jest gorzej — стало гірше."
+    }
+   ]
+  },
+  {
+   "title": "З життя: картка, SMS, табличка",
+   "goal": "Прочитати запис, SMS і табличку в поліклініці.",
+   "repeat": [
+    "Czekam na doktora",
+    "Zmierzę panu ciśnienie",
+    "Boli tutaj",
+    "Od wczoraj",
+    "Jest lepiej",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запис.",
+     "title": "Wizyta",
+     "fields": [
+      [
+       "Dnia",
+       "poniedziałek"
+      ],
+      [
+       "Czas",
+       "przed południem"
+      ],
+      [
+       "Dokąd",
+       "do dentysty"
+      ]
+     ],
+     "question": "Куди запис?",
+     "right": "до зубного",
+     "wrong": [
+      "до дитячого садка зранку та після обіду",
+      "у кінотеатр на вечірній сеанс у суботу"
+     ],
+     "why": "Запис: до зубного, в понеділок."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Gabinet (SMS)",
+     "body": "Dzień dobry. Ma pan wizytę jutro o ósmej. Proszę przyjść punktualnie.",
+     "question": "Що в SMS?",
+     "right": "завтра о восьмій запис, треба прийти вчасно",
+     "wrong": [
+      "лікар каже, що запис скасовано на цілий місяць",
+      "завтра нічого немає й можна вдома відпочивати"
+     ],
+     "why": "Ma pan wizytę — ви маєте запис."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У SMS «Ma pan wizytę jutro». Що це?",
+     "right": "завтра маєте запис",
+     "wrong": [
+      "завтра маєте вихідний на роботі",
+      "завтра маєте дощ і сильний вітер"
+     ],
+     "why": "Ma pan wizytę — ви маєте запис."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "виміряю вам тиск",
+       "Zmierzę panu ciśnienie"
+      ],
+      [
+       "болить тут",
+       "Boli tutaj"
+      ],
+      [
+       "від учора",
+       "Od wczoraj"
+      ],
+      [
+       "лікар тут",
+       "Doktor jest tutaj"
+      ]
+     ],
+     "why": "Це фрази про візит."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тобі стало краще.",
+     "right": "Przepraszam, jest lepiej.",
+     "wrong": [
+      "Przepraszam, lepiej jest jest.",
+      "Jest przepraszam jest lepiej."
+     ],
+     "why": "Jest lepiej — стало краще."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай табличку.",
+     "sender": "Poczekalnia (tabliczka)",
+     "body": "Proszę czekać. Doktor pana zawoła.",
+     "question": "Що це?",
+     "right": "табличка: чекайте, лікар вас покличе",
+     "wrong": [
+      "табличка: вхід заборонено всім без дозволу охорони",
+      "табличка: тут продають каву, булочки й квитки"
+     ],
+     "why": "Proszę czekać — чекайте."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, czekam na doktora. Kawa jest tutaj.",
+     "statement": "Чекаю на лікаря.",
+     "answer": true,
+     "why": "Czekam na doktora — чекаю на лікаря."
+    }
+   ]
+  },
+  {
+   "title": "Гра: у лікаря",
+   "goal": "Закріпити фрази у лікаря в грі.",
+   "repeat": [
+    "Mam wizytę",
+    "Czekam na doktora",
+    "Proszę otworzyć usta",
+    "Proszę głęboko oddychać",
+    "Boli tutaj",
+    "Jest lepiej",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт у поліклініці. З’єднай.",
+     "pairs": [
+      [
+       "маю запис",
+       "Mam wizytę"
+      ],
+      [
+       "чекаю на лікаря",
+       "Czekam na doktora"
+      ],
+      [
+       "відкрийте рот",
+       "Proszę otworzyć usta"
+      ],
+      [
+       "дихайте глибоко",
+       "Proszę głęboko oddychać"
+      ],
+      [
+       "болить тут",
+       "Boli tutaj"
+      ]
+     ],
+     "why": "Це фрази для поліклініки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kot: Miau. Mam wizytę.",
+      "Ty: Przepraszam, czekam na doktora.",
+      "Doktor: Proszę otworzyć usta.",
+      "Ty: Dziękuję. Boli tutaj."
+     ],
+     "why": "Спершу запис, потім біль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «стало краще»?",
+     "right": "Jest lepiej",
+     "wrong": [
+      "Boli tutaj dziś",
+      "Czekam na doktora zaraz"
+     ],
+     "why": "Jest lepiej — стало краще."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, boli tutaj. Jest lepiej.",
+     "statement": "Болить тут.",
+     "answer": true,
+     "why": "Boli tutaj — болить тут."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш запис.",
+     "right": "Dzień dobry, mam wizytę.",
+     "wrong": [
+      "Dzień dobry, wizytę mam jest.",
+      "Jest dzień dobry mam wizytę."
+     ],
+     "why": "Mam wizytę — маю запис."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Mam} wizyta.",
+      "{Czekam} na doktora.",
+      "{Boli} tutaj."
+     ],
+     "extra": [
+      "idę"
+     ],
+     "why": "Це фрази для поліклініки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, чекаю на лікаря». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, czekam na doktora proszę dziś.",
+     "why": "Czekam na doktora — чекаю на лікаря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «краще».",
+     "sentence": "Przepraszam, jest ___.",
+     "answers": [
+      "lepiej"
+     ],
+     "hint": "Починається на l, шість літер.",
+     "why": "Lepiej — краще. Без діакритики lepiej."
+    }
+   ]
+  }
+ ]
+}

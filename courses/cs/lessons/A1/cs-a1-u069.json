@@ -1,0 +1,1340 @@
+{
+  "id": "cs-a1-u069",
+  "lessons": [
+    {
+      "title": "Чат, група, контакт, голосове",
+      "goal": "Попросити написати вам.",
+      "repeat": [
+        "zpráva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "chat",
+          "uk": "чат",
+          "say": "чет",
+          "exCs": "Chat je tady.",
+          "exUk": "Чат тут."
+        },
+        {
+          "cs": "skupina",
+          "uk": "група",
+          "say": "скупіна",
+          "exCs": "Tohle je skupina.",
+          "exUk": "Це група."
+        },
+        {
+          "cs": "kontakt",
+          "uk": "контакт",
+          "say": "контакт",
+          "exCs": "Kontakt je tady.",
+          "exUk": "Контакт тут."
+        },
+        {
+          "cs": "hlasovka",
+          "uk": "голосове повідомлення",
+          "say": "гласовка",
+          "exCs": "Hlasovka je tady.",
+          "exUk": "Голосове повідомлення тут."
+        },
+        {
+          "cs": "Napiš mi",
+          "uk": "напиши мені",
+          "say": "напіш мі",
+          "exCs": "Dobrý den, napiš mi.",
+          "exUk": "Добрий день, напиши мені."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Просиш написати. Що кажеш?",
+          "right": "Napiš mi.",
+          "wrong": [
+            "Chat a skupina jsou tady.",
+            "Kontakt a hlasovka jsou dobré."
+          ],
+          "why": "Napiš mi — напиши мені."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чат",
+              "chat"
+            ],
+            [
+              "група",
+              "skupina"
+            ],
+            [
+              "контакт",
+              "kontakt"
+            ],
+            [
+              "голосове повідомлення",
+              "hlasovka"
+            ],
+            [
+              "напиши мені",
+              "Napiš mi"
+            ]
+          ],
+          "why": "Це слова про чат."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Chat, skupina, kontakt, hlasovka. Zpráva je tady.",
+          "statement": "Це про чат.",
+          "answer": true,
+          "why": "Hlasovka — голосове повідомлення."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Kamarád",
+              "Dobrý den. Co chceš?"
+            ],
+            [
+              "Ty",
+              "Napiš mi."
+            ]
+          ],
+          "right": "Ти просиш написати.",
+          "wrong": [
+            "Ти просиш не писати.",
+            "Ти питаєш, де зупинка."
+          ],
+          "why": "Napiš mi — напиши мені."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «група».",
+          "sentence": "Tohle je ___.",
+          "answers": [
+            "skupina"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Skupina — група."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що чат тут.",
+          "sentence": "[Chat|Kontakt] je tady.",
+          "why": "Chat — чат."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш написати.",
+          "right": "Dobrý den, napiš mi.",
+          "wrong": [
+            "Dobrý den, mi napiš je.",
+            "Je dobrý den napiš mi."
+          ],
+          "why": "Napiš mi — напиши мені."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, контакт тут». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, kontakt je tady.",
+          "why": "Kontakt — контакт."
+        }
+      ]
+    },
+    {
+      "title": "Відповісти, надіслати, прочитати, видалити",
+      "goal": "Попросити надіслати фото.",
+      "repeat": [
+        "zpráva",
+        "Dobrý den",
+        "kamarád",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "odpovědět",
+          "uk": "відповісти",
+          "say": "одповєдєт",
+          "exCs": "Chci odpovědět.",
+          "exUk": "Хочу відповісти."
+        },
+        {
+          "cs": "poslat",
+          "uk": "надіслати",
+          "say": "послат",
+          "exCs": "Chci poslat zprávu.",
+          "exUk": "Хочу надіслати повідомлення."
+        },
+        {
+          "cs": "přečíst",
+          "uk": "прочитати",
+          "say": "пршечіст",
+          "exCs": "Chci přečíst zprávu.",
+          "exUk": "Хочу прочитати повідомлення."
+        },
+        {
+          "cs": "smazat",
+          "uk": "видалити",
+          "say": "смазат",
+          "exCs": "Chci smazat zprávu.",
+          "exUk": "Хочу видалити повідомлення."
+        },
+        {
+          "cs": "Pošli mi fotku",
+          "uk": "надішли мені фото",
+          "say": "пошлі мі фотку",
+          "exCs": "Dobrý den, pošli mi fotku.",
+          "exUk": "Добрий день, надішли мені фото."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Просиш фото. Що кажеш?",
+          "right": "Pošli mi fotku.",
+          "wrong": [
+            "Chci odpovědět a poslat.",
+            "Chci přečíst a smazat zprávu."
+          ],
+          "why": "Pošli mi fotku — надішли мені фото."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Odpovědět, poslat, přečíst, smazat. Zpráva je tady.",
+          "statement": "Це про чат.",
+          "answer": true,
+          "why": "Smazat — видалити."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Kamarád",
+              "Dobrý den. Co chceš?"
+            ],
+            [
+              "Ty",
+              "Pošli mi fotku."
+            ]
+          ],
+          "right": "Ти просиш надіслати фото.",
+          "wrong": [
+            "Ти просиш видалити чат.",
+            "Ти просиш не відповідати."
+          ],
+          "why": "Pošli mi fotku — надішли мені фото."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «надіслати».",
+          "sentence": "Chci ___ zprávu.",
+          "answers": [
+            "poslat"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Poslat — надіслати."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш відповісти.",
+          "sentence": "Chci [odpovědět|smazat].",
+          "why": "Odpovědět — відповісти."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш надіслати фото.",
+          "right": "Dobrý den, pošli mi fotku.",
+          "wrong": [
+            "Dobrý den, fotku pošli mi je.",
+            "Je dobrý den pošli mi fotku."
+          ],
+          "why": "Pošli mi fotku — надішли мені фото."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Хочу прочитати повідомлення». Почни зі слова «Chci».",
+          "sentence": "Chci přečíst zprávu dnes.",
+          "why": "Přečíst — прочитати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відповісти",
+              "odpovědět"
+            ],
+            [
+              "надіслати",
+              "poslat"
+            ],
+            [
+              "прочитати",
+              "přečíst"
+            ],
+            [
+              "видалити",
+              "smazat"
+            ],
+            [
+              "надішли мені фото",
+              "Pošli mi fotku"
+            ]
+          ],
+          "why": "Це слова про чат."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: чат",
+      "goal": "Повторити слова про чат.",
+      "repeat": [
+        "chat",
+        "skupina",
+        "kontakt",
+        "hlasovka",
+        "Napiš mi",
+        "odpovědět",
+        "poslat",
+        "Pošli mi fotku"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чат",
+              "chat"
+            ],
+            [
+              "контакт",
+              "kontakt"
+            ],
+            [
+              "голосове повідомлення",
+              "hlasovka"
+            ],
+            [
+              "відповісти",
+              "odpovědět"
+            ],
+            [
+              "надішли мені фото",
+              "Pošli mi fotku"
+            ]
+          ],
+          "why": "Це слова про чат."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Dobrý den. Co chceš?",
+            "Ty: Napiš mi. Pošli mi fotku.",
+            "Kamarád: Dobře.",
+            "Ty: Děkuju."
+          ],
+          "why": "Спершу прохання, потім відповідь."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «група»?",
+          "right": "skupina",
+          "wrong": [
+            "poslat a chat",
+            "odpovědět doma"
+          ],
+          "why": "Skupina — група."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, napiš mi. Chci poslat zprávu.",
+          "statement": "Хочу надіслати повідомлення.",
+          "answer": true,
+          "why": "Poslat — надіслати."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Chci [poslat|odpovědět] zprávu.",
+          "why": "Poslat — надіслати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «чат».",
+          "sentence": "Promiňte, ___ je tady.",
+          "answers": [
+            "chat"
+          ],
+          "hint": "Чотири літери, починається на c.",
+          "why": "Chat — чат."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш написати.",
+          "right": "Promiňte, napiš mi.",
+          "wrong": [
+            "Promiňte, mi napiš je.",
+            "Je promiňte napiš mi."
+          ],
+          "why": "Napiš mi — напиши мені."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, пошли мені фото». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, pošli mi fotku dnes.",
+          "why": "Pošli mi fotku — надішли мені фото."
+        }
+      ]
+    },
+    {
+      "title": "Смайлик, онлайн, офлайн, заблокувати",
+      "goal": "Запитати, чи є час.",
+      "repeat": [
+        "telefon",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "smajlík",
+          "uk": "смайлик",
+          "say": "смайлік",
+          "exCs": "Smajlík je tady.",
+          "exUk": "Смайлик тут."
+        },
+        {
+          "cs": "online",
+          "uk": "онлайн",
+          "say": "онлайн",
+          "exCs": "Jsem online.",
+          "exUk": "Я онлайн."
+        },
+        {
+          "cs": "offline",
+          "uk": "офлайн",
+          "say": "офлайн",
+          "exCs": "Jsem offline.",
+          "exUk": "Я офлайн."
+        },
+        {
+          "cs": "zablokovat",
+          "uk": "заблокувати",
+          "say": "заблокоуат",
+          "exCs": "Chci zablokovat kontakt.",
+          "exUk": "Хочу заблокувати контакт."
+        },
+        {
+          "cs": "Máš čas",
+          "uk": "маєш час",
+          "say": "маш час",
+          "exCs": "Dobrý den, máš čas?",
+          "exUk": "Добрий день, маєш час?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш, чи є час. Що кажеш?",
+          "right": "Máš čas?",
+          "wrong": [
+            "Smajlík a online jsou tady.",
+            "Offline a zablokovat dnes."
+          ],
+          "why": "Máš čas — маєш час."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Máš čas?"
+            ],
+            [
+              "Kamarád",
+              "Ano. Jsem online."
+            ]
+          ],
+          "right": "Ти питаєш, чи є час.",
+          "wrong": [
+            "Ти питаєш, де аптека.",
+            "Ти просиш рахунок."
+          ],
+          "why": "Máš čas — маєш час."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «смайлик».",
+          "sentence": "Chci ___.",
+          "answers": [
+            "smajlik"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Smajlík — смайлик. Без діакритики smajlik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що ти онлайн.",
+          "sentence": "Jsem [online|offline].",
+          "why": "Online — онлайн."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи є час.",
+          "right": "Dobrý den, máš čas?",
+          "wrong": [
+            "Dobrý den, čas máš je?",
+            "Je dobrý den máš čas?"
+          ],
+          "why": "Máš čas — маєш час."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, смайлик тут». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, smajlík je tady.",
+          "why": "Smajlík — смайлик."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "смайлик",
+              "smajlík"
+            ],
+            [
+              "онлайн",
+              "online"
+            ],
+            [
+              "офлайн",
+              "offline"
+            ],
+            [
+              "заблокувати",
+              "zablokovat"
+            ],
+            [
+              "маєш час",
+              "Máš čas"
+            ]
+          ],
+          "why": "Це слова про чат."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Smajlík, online, offline, zablokovat. Telefon je tady.",
+          "statement": "Це про чат.",
+          "answer": true,
+          "why": "Online — онлайн."
+        }
+      ]
+    },
+    {
+      "title": "Відписати, емодзі, гаразд, супер",
+      "goal": "Запитати, чи ти онлайн.",
+      "repeat": [
+        "telefon",
+        "Dobrý den",
+        "Promiňte",
+        "kamarád"
+      ],
+      "words": [
+        {
+          "cs": "odepsat",
+          "uk": "відписати",
+          "say": "одепсат",
+          "exCs": "Chci odepsat.",
+          "exUk": "Хочу відписати."
+        },
+        {
+          "cs": "emoji",
+          "uk": "емодзі",
+          "say": "емоджі",
+          "exCs": "Emoji je tady.",
+          "exUk": "Емодзі тут."
+        },
+        {
+          "cs": "fajn",
+          "uk": "гаразд",
+          "say": "файн",
+          "exCs": "To je fajn.",
+          "exUk": "Це гаразд."
+        },
+        {
+          "cs": "super",
+          "uk": "супер",
+          "say": "супер",
+          "exCs": "To je super.",
+          "exUk": "Це супер."
+        },
+        {
+          "cs": "Jsi online",
+          "uk": "ти онлайн",
+          "say": "йсі онлайн",
+          "exCs": "Dobrý den, jsi online?",
+          "exUk": "Добрий день, ти онлайн?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш, чи він онлайн. Що кажеш?",
+          "right": "Jsi online?",
+          "wrong": [
+            "Odepsat a emoji jsou tady.",
+            "To je fajn a super."
+          ],
+          "why": "Jsi online — ти онлайн."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «гаразд».",
+          "sentence": "To je ___.",
+          "answers": [
+            "fajn"
+          ],
+          "hint": "Чотири літери, починається на f.",
+          "why": "Fajn — гаразд."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що це супер.",
+          "sentence": "To je [super|fajn].",
+          "why": "Super — супер."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи він онлайн.",
+          "right": "Dobrý den, jsi online?",
+          "wrong": [
+            "Dobrý den, online jsi je?",
+            "Je dobrý den jsi online?"
+          ],
+          "why": "Jsi online — ти онлайн."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, хочу відписати». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, chci odepsat dnes.",
+          "why": "Odepsat — відписати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відписати",
+              "odepsat"
+            ],
+            [
+              "емодзі",
+              "emoji"
+            ],
+            [
+              "гаразд",
+              "fajn"
+            ],
+            [
+              "супер",
+              "super"
+            ],
+            [
+              "ти онлайн",
+              "Jsi online"
+            ]
+          ],
+          "why": "Це слова про чат."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Odepsat, emoji, fajn, super. Telefon je tady.",
+          "statement": "Це про чат.",
+          "answer": true,
+          "why": "Fajn — гаразд."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Jsi online?"
+            ],
+            [
+              "Kamarád",
+              "Ano. To je super."
+            ]
+          ],
+          "right": "Ти питаєш, чи він онлайн.",
+          "wrong": [
+            "Ти питаєш про ціну.",
+            "Ти питаєш про погоду."
+          ],
+          "why": "Jsi online — ти онлайн."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в чаті",
+      "goal": "Закріпити чат у розмові.",
+      "repeat": [
+        "Napiš mi",
+        "Pošli mi fotku",
+        "Máš čas",
+        "Jsi online",
+        "chat",
+        "skupina",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Dobrý den. Jsi online?",
+            "Ty: Jsem online. Máš čas?",
+            "Kamarád: Ano. Napiš mi.",
+            "Ty: Děkuju."
+          ],
+          "why": "Спершу онлайн, потім час."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Kamarád",
+              "Dobrý den. Co chceš?"
+            ],
+            [
+              "Ty",
+              "Máš čas? Pošli mi fotku."
+            ]
+          ],
+          "right": "Ти питаєш про час і просиш фото.",
+          "wrong": [
+            "Ти просиш видалити чат.",
+            "Ти прощаєшся і йдеш спати."
+          ],
+          "why": "Máš čas — маєш час."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, чат тут». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, chat je tady dnes.",
+          "why": "Chat — чат."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Просиш написати",
+              "Napiš mi."
+            ],
+            [
+              "Просиш фото",
+              "Pošli mi fotku."
+            ],
+            [
+              "Питаєш про час",
+              "Máš čas?"
+            ],
+            [
+              "Питаєш про онлайн",
+              "Jsi online?"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш надіслати фото.",
+          "right": "Promiňte, pošli mi fotku.",
+          "wrong": [
+            "Promiňte, fotku pošli mi je.",
+            "Je promiňte pošli mi fotku."
+          ],
+          "why": "Pošli mi fotku — надішли мені фото."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, chat je tady. Skupina je tam.",
+          "statement": "Група там.",
+          "answer": true,
+          "why": "Skupina — група."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «ти онлайн»?",
+          "right": "Jsi online",
+          "wrong": [
+            "Napiš mi dnes",
+            "Pošli mi fotku"
+          ],
+          "why": "Jsi online — ти онлайн."
+        }
+      ]
+    },
+    {
+      "title": "Надішлю тобі, відпиши, зателефонуй",
+      "goal": "Попросити зателефонувати.",
+      "repeat": [
+        "mobil",
+        "Dobrý den",
+        "Promiňte",
+        "kamarád"
+      ],
+      "words": [
+        {
+          "cs": "Pošlu ti",
+          "uk": "надішлю тобі",
+          "say": "пошлу ті",
+          "exCs": "Dobrý den, pošlu ti fotku.",
+          "exUk": "Добрий день, надішлю тобі фото."
+        },
+        {
+          "cs": "Přečtu si to",
+          "uk": "прочитаю це",
+          "say": "пршечту сі то",
+          "exCs": "Dobrý den, přečtu si to.",
+          "exUk": "Добрий день, прочитаю це."
+        },
+        {
+          "cs": "Odepiš mi",
+          "uk": "відпиши мені",
+          "say": "одепіш мі",
+          "exCs": "Prosím, odepiš mi.",
+          "exUk": "Будь ласка, відпиши мені."
+        },
+        {
+          "cs": "Zavolej mi",
+          "uk": "зателефонуй мені",
+          "say": "заволей мі",
+          "exCs": "Prosím, zavolej mi.",
+          "exUk": "Будь ласка, зателефонуй мені."
+        },
+        {
+          "cs": "Co se děje",
+          "uk": "що сталося",
+          "say": "цо се дєє",
+          "exCs": "Dobrý den, co se děje?",
+          "exUk": "Добрий день, що сталося?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Просиш зателефонувати. Що кажеш?",
+          "right": "Zavolej mi.",
+          "wrong": [
+            "Pošlu ti a přečtu si to.",
+            "Odepiš mi a co se děje."
+          ],
+          "why": "Zavolej mi — зателефонуй мені."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти просиш відписати.",
+          "sentence": "[Odepiš mi|Zavolej mi].",
+          "why": "Odepiš mi — відпиши мені."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що надішлеш.",
+          "right": "Dobrý den, pošlu ti fotku.",
+          "wrong": [
+            "Dobrý den, fotku pošlu ti je.",
+            "Je dobrý den pošlu ti fotku."
+          ],
+          "why": "Pošlu ti — надішлю тобі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, що сталося?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, co se děje dnes?",
+          "why": "Co se děje — що сталося?"
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "надішлю тобі",
+              "Pošlu ti"
+            ],
+            [
+              "прочитаю це",
+              "Přečtu si to"
+            ],
+            [
+              "відпиши мені",
+              "Odepiš mi"
+            ],
+            [
+              "зателефонуй мені",
+              "Zavolej mi"
+            ],
+            [
+              "що сталося",
+              "Co se děje"
+            ]
+          ],
+          "why": "Це фрази чату."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pošlu ti fotku. Přečtu si to. Mobil je tady.",
+          "statement": "Це про чат.",
+          "answer": true,
+          "why": "Pošlu ti — надішлю тобі."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Kamarád",
+              "Dobrý den. Co se děje?"
+            ],
+            [
+              "Ty",
+              "Zavolej mi."
+            ]
+          ],
+          "right": "Ти просиш зателефонувати.",
+          "wrong": [
+            "Ти просиш не телефонувати.",
+            "Ти питаєш, де вихід."
+          ],
+          "why": "Zavolej mi — зателефонуй мені."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши фразу.",
+          "sentence": "Co se ___?",
+          "answers": [
+            "deje"
+          ],
+          "hint": "Чотири літери, починається на d.",
+          "why": "Děje — відбувається. Без діакритики deje."
+        }
+      ]
+    },
+    {
+      "title": "Не бачу повідомлення, я офлайн",
+      "goal": "Сказати, що повідомлення не прийшло.",
+      "repeat": [
+        "telefon",
+        "Dobrý den",
+        "Promiňte",
+        "offline"
+      ],
+      "words": [
+        {
+          "cs": "Nevidím zprávu",
+          "uk": "не бачу повідомлення",
+          "say": "невідім зправу",
+          "exCs": "Dobrý den, nevidím zprávu.",
+          "exUk": "Добрий день, не бачу повідомлення."
+        },
+        {
+          "cs": "Nepřišla mi zpráva",
+          "uk": "мені не прийшло повідомлення",
+          "say": "непршішла мі зправа",
+          "exCs": "Dobrý den, nepřišla mi zpráva.",
+          "exUk": "Добрий день, мені не прийшло повідомлення."
+        },
+        {
+          "cs": "Kdy budeš online",
+          "uk": "коли ти будеш онлайн",
+          "say": "кді будеш онлайн",
+          "exCs": "Dobrý den, kdy budeš online?",
+          "exUk": "Добрий день, коли ти будеш онлайн?"
+        },
+        {
+          "cs": "Jsem offline",
+          "uk": "я офлайн",
+          "say": "йсем офлайн",
+          "exCs": "Promiňte, jsem offline.",
+          "exUk": "Вибачте, я офлайн."
+        },
+        {
+          "cs": "Ach jo",
+          "uk": "ой леле",
+          "say": "ах йо",
+          "exCs": "Promiňte, ach jo.",
+          "exUk": "Вибачте, ой леле."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Повідомлення не прийшло. Що кажеш?",
+          "right": "Nepřišla mi zpráva.",
+          "wrong": [
+            "Jsem offline a ach jo.",
+            "Kdy budeš online a nevidím."
+          ],
+          "why": "Nepřišla mi zpráva — мені не прийшло повідомлення."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що ти офлайн.",
+          "right": "Promiňte, jsem offline.",
+          "wrong": [
+            "Promiňte, offline jsem je.",
+            "Je promiňte jsem offline."
+          ],
+          "why": "Jsem offline — я офлайн."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, не бачу повідомлення». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, nevidím zprávu dnes.",
+          "why": "Nevidím zprávu — не бачу повідомлення."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "не бачу повідомлення",
+              "Nevidím zprávu"
+            ],
+            [
+              "мені не прийшло повідомлення",
+              "Nepřišla mi zpráva"
+            ],
+            [
+              "коли ти будеш онлайн",
+              "Kdy budeš online"
+            ],
+            [
+              "я офлайн",
+              "Jsem offline"
+            ],
+            [
+              "ой леле",
+              "Ach jo"
+            ]
+          ],
+          "why": "Це фрази чату."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nevidím zprávu. Jsem offline. Telefon je tady.",
+          "statement": "Це про чат.",
+          "answer": true,
+          "why": "Jsem offline — я офлайн."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У чаті.",
+          "dialogue": [
+            [
+              "Kamarád",
+              "Dobrý den. Poslal jsem zprávu."
+            ],
+            [
+              "Ty",
+              "Nevidím zprávu."
+            ]
+          ],
+          "right": "Ти кажеш, що не бачиш повідомлення.",
+          "wrong": [
+            "Ти кажеш, що все прочитав.",
+            "Ти кажеш, що видалив чат."
+          ],
+          "why": "Nevidím zprávu — не бачу повідомлення."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши фразу.",
+          "sentence": "Jsem ___.",
+          "answers": [
+            "offline"
+          ],
+          "hint": "Сім літер, починається на o.",
+          "why": "Offline — офлайн."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш, коли він онлайн.",
+          "sentence": "[Kdy budeš online|Jsem offline]?",
+          "why": "Kdy budeš online — коли ти будеш онлайн."
+        }
+      ]
+    },
+    {
+      "title": "З життя: група, SMS і табличка",
+      "goal": "Прочитати групу, SMS і табличку.",
+      "repeat": [
+        "Máš čas",
+        "Zavolej mi",
+        "Jsem offline",
+        "Promiňte",
+        "zablokovat",
+        "Odepiš mi",
+        "Dobrý den",
+        "Pošlu ti"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай опис групи.",
+          "title": "Skupina",
+          "fields": [
+            [
+              "Kdo",
+              "kamarádi z kurzu"
+            ],
+            [
+              "Kdy",
+              "každý večer"
+            ],
+            [
+              "Co",
+              "fotky a hlasovky"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "група друзів у чаті",
+          "wrong": [
+            "список покупок на цілий тиждень вперед",
+            "оголошення про роботу в далекому місті"
+          ],
+          "why": "Skupina — група."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Kamarád (SMS)",
+          "body": "Dobrý den! Pošlu ti fotku. Odepiš mi. Máš čas?",
+          "question": "Що в SMS?",
+          "right": "обіцяє надіслати фото",
+          "wrong": [
+            "просить видалити всі повідомлення негайно",
+            "скаржиться, що телефон зламаний уже тиждень"
+          ],
+          "why": "Pošlu ti — надішлю тобі."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У чаті «Jsem offline». Що це?",
+          "right": "я офлайн",
+          "wrong": [
+            "я вже на зупинці біля дому",
+            "я не маю вільного часу ввечері"
+          ],
+          "why": "Jsem offline — я офлайн."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "смайлик",
+              "smajlík"
+            ],
+            [
+              "онлайн",
+              "online"
+            ],
+            [
+              "офлайн",
+              "offline"
+            ],
+            [
+              "заблокувати",
+              "zablokovat"
+            ]
+          ],
+          "why": "Це слова про чат."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш зателефонувати.",
+          "right": "Promiňte, zavolej mi.",
+          "wrong": [
+            "Promiňte, mi zavolej je.",
+            "Je promiňte zavolej mi."
+          ],
+          "why": "Zavolej mi — зателефонуй мені."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку.",
+          "sender": "Kavárna (tabule)",
+          "body": "Internet je zdarma. Děkujeme.",
+          "question": "Що це означає?",
+          "right": "інтернет безкоштовний",
+          "wrong": [
+            "інтернет працює лише вночі для всіх",
+            "інтернет коштує дуже дорого для гостей"
+          ],
+          "why": "Internet — інтернет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, chat je tady. Hlasovka je tam.",
+          "statement": "Чат тут.",
+          "answer": true,
+          "why": "Chat — чат."
+        }
+      ]
+    },
+    {
+      "title": "Гра: чат",
+      "goal": "Закріпити чат у грі.",
+      "repeat": [
+        "Napiš mi",
+        "Pošli mi fotku",
+        "Máš čas",
+        "Jsi online",
+        "Zavolej mi",
+        "Jsem offline",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт ходить по клавіатурі. З’єднай.",
+          "pairs": [
+            [
+              "напиши мені",
+              "Napiš mi"
+            ],
+            [
+              "надішли мені фото",
+              "Pošli mi fotku"
+            ],
+            [
+              "маєш час",
+              "Máš čas"
+            ],
+            [
+              "ти онлайн",
+              "Jsi online"
+            ],
+            [
+              "зателефонуй мені",
+              "Zavolej mi"
+            ]
+          ],
+          "why": "Це фрази чату."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Dobrý den. Jsi online?",
+            "Ty: Jsem offline. Zavolej mi.",
+            "Kamarád: Dobře.",
+            "Ty: Děkuju."
+          ],
+          "why": "Спершу офлайн, потім дзвінок."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я офлайн»?",
+          "right": "Jsem offline",
+          "wrong": [
+            "Jsi online dnes",
+            "Máš čas večer"
+          ],
+          "why": "Jsem offline — я офлайн."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, chat je tady. Zavolej mi.",
+          "statement": "Зателефонуй мені.",
+          "answer": true,
+          "why": "Zavolej mi — зателефонуй мені."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи є час.",
+          "right": "Promiňte, máš čas?",
+          "wrong": [
+            "Promiňte, čas máš je?",
+            "Je promiňte máš čas?"
+          ],
+          "why": "Máš čas — маєш час."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Napiš} mi.",
+            "{Pošli} mi fotku.",
+            "Jsem {offline}."
+          ],
+          "extra": [
+            "super"
+          ],
+          "why": "Це фрази чату."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, ти онлайн?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, jsi online dnes?",
+          "why": "Jsi online — ти онлайн."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «група».",
+          "sentence": "Promiňte, ___ je tady.",
+          "answers": [
+            "skupina"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Skupina — група."
+        }
+      ]
+    }
+  ]
+}

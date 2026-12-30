@@ -3,9 +3,10 @@
  *
  *   npx tsx scripts/deploy-course.ts            # dry run: backup + plan, changes nothing
  *   npx tsx scripts/deploy-course.ts --apply    # backup, delete old lessons, upsert the course
- *   npx tsx scripts/deploy-course.ts --app=cs   # another app's course from courses/cs/lessons
+ *   npx tsx scripts/deploy-course.ts --app=cs   # another app's course from courses/cs/dist
  *
  * Needs TURSO_DATABASE_URL / TURSO_AUTH_TOKEN in .env.local (same as backup:lessons).
+ * Other courses keep the publication state they have in the database; new lessons arrive hidden.
  * Every lesson goes through the same normalizeLessonPayload() as the admin bulk import.
  * Only lessons of the chosen app are read, replaced or deleted (Slovak by default).
  * "Old" lessons = its rows whose id is not part of the course; they are written to
@@ -13,10 +14,9 @@
  */
 import { createClient } from "@libsql/client";
 import { config } from "dotenv";
-import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
-import { join, resolve } from "node:path";
-import { courseDir } from "../api/_lib/course";
-import { normalizeLessonPayload } from "../api/_lib/lessonValidation";
+import { mkdir, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { courseSource } from "../api/_lib/course";
 import { DEFAULT_APP, isAppId } from "../shared/apps";
 
 config({ path: ".env.local" });
@@ -24,26 +24,13 @@ const apply = process.argv.includes("--apply");
 const app = process.argv.find((a) => a.startsWith("--app="))?.slice("--app=".length) ?? DEFAULT_APP;
 if (!isAppId(app)) throw new Error(`Unknown app "${app}"`);
 
-async function walk(dir: string): Promise<string[]> {
-  const out: string[] = [];
-  for (const e of await readdir(dir, { withFileTypes: true })) {
-    const p = join(dir, e.name);
-    if (e.isDirectory()) out.push(...(await walk(p)));
-    else if (e.name.endsWith(".json")) out.push(p);
-  }
-  return out;
-}
-
-const files = (await walk(courseDir(app))).sort();
-const course = [];
-for (const f of files) {
-  const parsed = JSON.parse(await readFile(f, "utf8"));
-  for (const raw of parsed.lessons ?? [parsed]) course.push(normalizeLessonPayload(raw));
-}
+const source = await courseSource(app);
+const total = Object.values(source.levels).flat().length;
+if (!total) throw new Error("The course is empty; nothing was changed");
+const course = await source.slice(0, total);
 const courseIds = new Set(course.map((l) => String(l.id)));
 if (courseIds.size !== course.length) throw new Error("duplicate lesson ids in the course");
-if (!course.length) throw new Error("The course is empty; nothing was changed");
-console.log(`${app} course: ${course.length} lessons from ${files.length} files`);
+console.log(`${app} course: ${course.length} lessons`);
 
 const databaseUrl = process.env.TURSO_DATABASE_URL;
 if (!databaseUrl) throw new Error("TURSO_DATABASE_URL is required (.env.local); nothing was changed");
@@ -74,6 +61,11 @@ await writeFile(
   )
 );
 console.log(`backup: ${existing.rows.length} existing lessons -> ${backupPath}`);
+
+if (app !== DEFAULT_APP) {
+  const visible = new Set(existing.rows.filter((r) => Number(r.published)).map((r) => String(r.id)));
+  for (const l of course) l.isPublished = visible.has(String(l.id));
+}
 
 const oldIds = existing.rows.map((r) => String(r.id)).filter((id) => !courseIds.has(id));
 const updates = course.filter((l) => existing.rows.some((r) => String(r.id) === String(l.id))).length;

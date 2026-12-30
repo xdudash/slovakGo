@@ -1,0 +1,1342 @@
+{
+ "id": "de-a2-u074",
+ "lessons": [
+  {
+   "title": "WLAN й інтернет",
+   "goal": "Попросити пароль і підключитися.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Kellner",
+    "Passwort"
+   ],
+   "words": [
+    {
+     "cs": "Passwort fürs WLAN",
+     "uk": "пароль до WLAN",
+     "say": "пасворт фюрс влан",
+     "exCs": "Guten Tag, Passwort fürs WLAN.",
+     "exUk": "Добрий день, пароль до WLAN."
+    },
+    {
+     "cs": "Sich verbinden",
+     "uk": "підключитися",
+     "say": "зіх фербінден",
+     "exCs": "Hallo, sich verbinden.",
+     "exUk": "Привіт, підключитися."
+    },
+    {
+     "cs": "Das Internet geht nicht",
+     "uk": "інтернет не працює",
+     "say": "дас інтернет ґеєт ніхт",
+     "exCs": "Entschuldigung, das Internet geht nicht.",
+     "exUk": "Вибачте, інтернет не працює."
+    },
+    {
+     "cs": "Langsames Internet",
+     "uk": "повільний інтернет",
+     "say": "лангзамес інтернет",
+     "exCs": "Danke, langsames Internet.",
+     "exUk": "Дякую, повільний інтернет."
+    },
+    {
+     "cs": "Schnelles Internet",
+     "uk": "швидкий інтернет",
+     "say": "шнеллес інтернет",
+     "exCs": "Hallo, schnelles Internet.",
+     "exUk": "Привіт, швидкий інтернет."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У кафе не вантажиться сторінка. Що кажеш?",
+     "right": "Das Internet geht nicht.",
+     "wrong": [
+      "Schnelles Internet.",
+      "Passwort fürs WLAN."
+     ],
+     "why": "Das Internet geht nicht — інтернет не працює."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пароль до WLAN",
+       "Passwort fürs WLAN"
+      ],
+      [
+       "підключитися",
+       "Sich verbinden"
+      ],
+      [
+       "інтернет не працює",
+       "Das Internet geht nicht"
+      ],
+      [
+       "повільний інтернет",
+       "Langsames Internet"
+      ],
+      [
+       "швидкий інтернет",
+       "Schnelles Internet"
+      ]
+     ],
+     "why": "Це слова про інтернет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Langsames Internet. Schnelles Internet. Der Kaffee ist hier.",
+     "statement": "Це про інтернет.",
+     "answer": true,
+     "why": "Langsames Internet — повільний інтернет."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Ти",
+       "Guten Tag, Passwort fürs WLAN?"
+      ],
+      [
+       "Kellner",
+       "Es steht auf dem Kassenbon."
+      ]
+     ],
+     "right": "Ти питаєш пароль до WLAN.",
+     "wrong": [
+      "Ти замовляєш каву.",
+      "Ти просиш рахунок."
+     ],
+     "why": "Passwort fürs WLAN — пароль до WLAN."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «WLAN» латиницею.",
+     "sentence": "Guten Tag, Passwort fürs ___.",
+     "answers": [
+      "WLAN"
+     ],
+     "hint": "Починається на W, чотири літери.",
+     "why": "WLAN — бездротовий інтернет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підключитися.",
+     "sentence": "Hallo, [sich verbinden|langsames Internet].",
+     "why": "Sich verbinden — підключитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Швидкий інтернет.",
+     "right": "Guten Tag, schnelles Internet.",
+     "wrong": [
+      "Guten Tag, Internet schnelles ist.",
+      "Ist guten Tag schnelles Internet."
+     ],
+     "why": "Schnelles Internet — швидкий інтернет."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, підключитися». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich muss mich mit dem WLAN verbinden.",
+     "why": "Sich verbinden — підключитися."
+    }
+   ]
+  },
+  {
+   "title": "Мій телефон",
+   "goal": "Розповісти, що з телефоном.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was ist passiert",
+    "Bildschirm"
+   ],
+   "words": [
+    {
+     "cs": "Das Handy aufladen",
+     "uk": "зарядити телефон",
+     "say": "дас генді ауфладен",
+     "exCs": "Guten Tag, das Handy aufladen.",
+     "exUk": "Добрий день, зарядити телефон."
+    },
+    {
+     "cs": "Der Akku ist leer",
+     "uk": "розряджена батарея",
+     "say": "дер акку іст лєр",
+     "exCs": "Hallo, der Akku ist leer.",
+     "exUk": "Привіт, розряджена батарея."
+    },
+    {
+     "cs": "Kaputter Bildschirm",
+     "uk": "розбитий екран",
+     "say": "каппутер більдшірм",
+     "exCs": "Entschuldigung, kaputter Bildschirm.",
+     "exUk": "Вибачте, розбитий екран."
+    },
+    {
+     "cs": "Neu starten",
+     "uk": "перезапустити",
+     "say": "нойштартен",
+     "exCs": "Danke, neu starten.",
+     "exUk": "Дякую, перезапустити."
+    },
+    {
+     "cs": "Update",
+     "uk": "оновлення",
+     "say": "апдейт",
+     "exCs": "Hallo, Update.",
+     "exUk": "Привіт, оновлення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Телефон вимкнувся. Що кажеш?",
+     "right": "Der Akku ist leer.",
+     "wrong": [
+      "Update.",
+      "Neu starten."
+     ],
+     "why": "Der Akku ist leer — розряджена батарея."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kaputter Bildschirm. Das Handy aufladen. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Kaputter Bildschirm — розбитий екран."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У майстерні.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Was ist passiert?"
+      ],
+      [
+       "Ти",
+       "Neu starten geht nicht. Das Update dauert zu lange."
+      ]
+     ],
+     "right": "Ти кажеш, що перезапуск і оновлення не допомагають.",
+     "wrong": [
+      "Ти просиш піцу.",
+      "Ти купуєш новий чохол."
+     ],
+     "why": "Neu starten — перезапустити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «екран» без діакритики.",
+     "sentence": "Hallo, kaputter ___.",
+     "answers": [
+      "Bildschirm"
+     ],
+     "hint": "Починається на B, 10 літер.",
+     "why": "Bildschirm — екран."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зарядити телефон.",
+     "sentence": "Guten Tag, [das Handy aufladen|Update].",
+     "why": "Das Handy aufladen — зарядити телефон."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розряджена батарея.",
+     "right": "Entschuldigung, der Akku ist leer.",
+     "wrong": [
+      "Entschuldigung, Akku leer ist.",
+      "Ist Entschuldigung der Akku ist leer."
+     ],
+     "why": "Der Akku ist leer — розряджена батарея."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, перезапустити». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich muss das Handy sofort neu starten.",
+     "why": "Neu starten — перезапустити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зарядити телефон",
+       "Das Handy aufladen"
+      ],
+      [
+       "розряджена батарея",
+       "Der Akku ist leer"
+      ],
+      [
+       "розбитий екран",
+       "Kaputter Bildschirm"
+      ],
+      [
+       "перезапустити",
+       "Neu starten"
+      ],
+      [
+       "оновлення",
+       "Update"
+      ]
+     ],
+     "why": "Це слова про телефон."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: мережа",
+   "goal": "Повторити слова про WLAN й телефон.",
+   "repeat": [
+    "Passwort fürs WLAN",
+    "Das Internet geht nicht",
+    "Sich verbinden",
+    "Das Handy aufladen",
+    "Der Akku ist leer",
+    "Neu starten",
+    "Update",
+    "Schnelles Internet"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пароль до WLAN",
+       "Passwort fürs WLAN"
+      ],
+      [
+       "підключитися",
+       "Sich verbinden"
+      ],
+      [
+       "інтернет не працює",
+       "Das Internet geht nicht"
+      ],
+      [
+       "зарядити телефон",
+       "Das Handy aufladen"
+      ],
+      [
+       "перезапустити",
+       "Neu starten"
+      ]
+     ],
+     "why": "Це слова про телефон і мережу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Das Internet geht nicht.",
+      "Freund: Passwort fürs WLAN?",
+      "Du: Sich verbinden. Der Akku ist leer.",
+      "Freund: Das Handy aufladen."
+     ],
+     "why": "Спершу проблема, потім рішення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «швидкий інтернет»?",
+     "right": "Schnelles Internet",
+     "wrong": [
+      "Das Internet geht sofort nicht",
+      "Update heute"
+     ],
+     "why": "Schnelles Internet — швидкий інтернет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, der Akku ist leer. Update.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Der Akku ist leer — розряджена батарея."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [neu starten|das Internet geht nicht].",
+     "why": "Neu starten — перезапустити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «інтернет» без діакритики.",
+     "sentence": "Hallo, schnelles ___.",
+     "answers": [
+      "Internet"
+     ],
+     "hint": "Починається на I, вісім літер.",
+     "why": "Internet — мережа."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Підключитися.",
+     "right": "Hallo, sich verbinden.",
+     "wrong": [
+      "Hallo, sich verbinden ist.",
+      "Ist hallo sich verbinden."
+     ],
+     "why": "Sich verbinden — підключитися."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, оновлення». Почни зі слова «Danke».",
+     "sentence": "Danke, das Update ist heute fertig.",
+     "why": "Update — оновлення."
+    }
+   ]
+  },
+  {
+   "title": "Програми",
+   "goal": "Завантажити, встановити, увійти.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was ist passiert",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Die App herunterladen",
+     "uk": "завантажити програму",
+     "say": "ді епп херунтерладен",
+     "exCs": "Guten Tag, die App herunterladen.",
+     "exUk": "Добрий день, завантажити програму."
+    },
+    {
+     "cs": "Installieren",
+     "uk": "встановити",
+     "say": "інсталірен",
+     "exCs": "Hallo, installieren.",
+     "exUk": "Привіт, встановити."
+    },
+    {
+     "cs": "Deinstallieren",
+     "uk": "видалити програму",
+     "say": "дайнсталірен",
+     "exCs": "Entschuldigung, deinstallieren.",
+     "exUk": "Вибачте, видалити програму."
+    },
+    {
+     "cs": "Sich anmelden",
+     "uk": "увійти в акаунт",
+     "say": "зіх анмельден",
+     "exCs": "Danke, sich anmelden.",
+     "exUk": "Дякую, увійти в акаунт."
+    },
+    {
+     "cs": "Ich habe das Passwort vergessen",
+     "uk": "я забув пароль",
+     "say": "іх габе дас пасворт ферґессен",
+     "exCs": "Hallo, ich habe das Passwort vergessen.",
+     "exUk": "Привіт, я забув пароль."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш нову програму. Що кажеш?",
+     "right": "Die App herunterladen.",
+     "wrong": [
+      "Deinstallieren.",
+      "Sich anmelden."
+     ],
+     "why": "Die App herunterladen — завантажити програму."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was ist passiert?"
+      ],
+      [
+       "Ти",
+       "Ich habe das Passwort vergessen. Anmelden geht nicht."
+      ]
+     ],
+     "right": "Ти кажеш, що забув пароль.",
+     "wrong": [
+      "Ти просиш каву.",
+      "Ти купуєш квиток."
+     ],
+     "why": "Ich habe das Passwort vergessen — я забув пароль."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «програму» без діакритики.",
+     "sentence": "Guten Tag, die ___ herunterladen.",
+     "answers": [
+      "App"
+     ],
+     "hint": "Починається на A, три літери.",
+     "why": "App — програму."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Видалити програму.",
+     "sentence": "Guten Tag, [deinstallieren|installieren].",
+     "why": "Deinstallieren — видалити програму."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Увійти в акаунт.",
+     "right": "Entschuldigung, sich anmelden.",
+     "wrong": [
+      "Entschuldigung, sich anmelden ist.",
+      "Ist Entschuldigung sich anmelden."
+     ],
+     "why": "Sich anmelden — увійти в акаунт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я забув пароль». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe gestern das Passwort vergessen.",
+     "why": "Ich habe das Passwort vergessen — я забув пароль."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "завантажити програму",
+       "Die App herunterladen"
+      ],
+      [
+       "встановити",
+       "Installieren"
+      ],
+      [
+       "видалити програму",
+       "Deinstallieren"
+      ],
+      [
+       "увійти в акаунт",
+       "Sich anmelden"
+      ],
+      [
+       "я забув пароль",
+       "Ich habe das Passwort vergessen"
+      ]
+     ],
+     "why": "Це про програми."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Installieren. Deinstallieren. Der Kaffee ist hier.",
+     "statement": "Це про програми.",
+     "answer": true,
+     "why": "Installieren — встановити."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення й дзвінки",
+   "goal": "Написати, зателефонувати, зберегти номер.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Ich habe"
+   ],
+   "words": [
+    {
+     "cs": "Eine Nachricht senden",
+     "uk": "надіслати повідомлення",
+     "say": "айне нахріхт зенден",
+     "exCs": "Guten Tag, eine Nachricht senden.",
+     "exUk": "Добрий день, надіслати повідомлення."
+    },
+    {
+     "cs": "Videoanruf",
+     "uk": "відеодзвінок",
+     "say": "відеоанруф",
+     "exCs": "Hallo, Videoanruf.",
+     "exUk": "Привіт, відеодзвінок."
+    },
+    {
+     "cs": "Mailbox",
+     "uk": "голосова скринька",
+     "say": "мейлбокс",
+     "exCs": "Entschuldigung, Mailbox.",
+     "exUk": "Вибачте, голосова скринька."
+    },
+    {
+     "cs": "Die Nummer speichern",
+     "uk": "зберегти номер",
+     "say": "ді нуммер шпайхерн",
+     "exCs": "Danke, die Nummer speichern.",
+     "exUk": "Дякую, зберегти номер."
+    },
+    {
+     "cs": "Stummschalten",
+     "uk": "приглушити",
+     "say": "штуммшальтен",
+     "exCs": "Hallo, stummschalten.",
+     "exUk": "Привіт, приглушити."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти пишеш повідомлення. Що кажеш?",
+     "right": "Eine Nachricht senden.",
+     "wrong": [
+      "Videoanruf.",
+      "Stummschalten."
+     ],
+     "why": "Eine Nachricht senden — надіслати повідомлення."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «приглушити» без діакритики.",
+     "sentence": "Hallo, ___.",
+     "answers": [
+      "Stummschalten"
+     ],
+     "hint": "Починається на S, 13 літер.",
+     "why": "Stummschalten — приглушити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Відеодзвінок.",
+     "sentence": "Guten Tag, [Videoanruf|eine Nachricht senden].",
+     "why": "Videoanruf — відеодзвінок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Голосова скринька.",
+     "right": "Entschuldigung, Mailbox.",
+     "wrong": [
+      "Entschuldigung, Box Mail ist.",
+      "Ist Entschuldigung Mailbox."
+     ],
+     "why": "Mailbox — голосова скринька."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, зберегти номер». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Nummer im Handy speichern.",
+     "why": "Die Nummer speichern — зберегти номер."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "надіслати повідомлення",
+       "Eine Nachricht senden"
+      ],
+      [
+       "відеодзвінок",
+       "Videoanruf"
+      ],
+      [
+       "голосова скринька",
+       "Mailbox"
+      ],
+      [
+       "зберегти номер",
+       "Die Nummer speichern"
+      ],
+      [
+       "приглушити",
+       "Stummschalten"
+      ]
+     ],
+     "why": "Це про дзвінки й повідомлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Videoanruf. Mailbox. Der Kaffee ist hier.",
+     "statement": "Це про дзвінки.",
+     "answer": true,
+     "why": "Videoanruf — відеодзвінок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Друг",
+       "Ich habe eine neue Nummer."
+      ],
+      [
+       "Ти",
+       "Gut, die Nummer speichern."
+      ]
+     ],
+     "right": "Ти зберігаєш новий номер друга.",
+     "wrong": [
+      "Ти стираєш номер.",
+      "Ти просиш рахунок."
+     ],
+     "why": "Die Nummer speichern — зберегти номер."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про телефон",
+   "goal": "Домовитися про допомогу з телефоном.",
+   "repeat": [
+    "Passwort fürs WLAN",
+    "Das Internet geht nicht",
+    "Das Handy aufladen",
+    "Der Akku ist leer",
+    "Neu starten",
+    "Die App herunterladen",
+    "Sich anmelden",
+    "Ich habe das Passwort vergessen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Das Internet geht nicht. Passwort fürs WLAN?",
+      "Freund: Neu starten. Der Akku ist leer?",
+      "Du: Ja, das Handy aufladen.",
+      "Freund: Die App herunterladen. Sich anmelden."
+     ],
+     "why": "Спершу проблема, потім що робити."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Sich anmelden?"
+      ],
+      [
+       "Ти",
+       "Ich habe das Passwort vergessen."
+      ]
+     ],
+     "right": "Ти кажеш, що забув пароль.",
+     "wrong": [
+      "Ти кажеш, що все добре.",
+      "Ти просиш каву."
+     ],
+     "why": "Ich habe das Passwort vergessen — я забув пароль."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, зарядити телефон». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo kann ich das Handy aufladen?",
+     "why": "Das Handy aufladen — зарядити телефон."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Розряджена батарея",
+       "Der Akku ist leer."
+      ],
+      [
+       "Перезапуск",
+       "Neu starten."
+      ],
+      [
+       "Зарядка",
+       "Das Handy aufladen."
+      ],
+      [
+       "Пароль до WLAN",
+       "Passwort fürs WLAN."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Інтернет не працює.",
+     "right": "Guten Tag, das Internet geht nicht.",
+     "wrong": [
+      "Guten Tag, geht nicht Internet ist.",
+      "Ist guten Tag das Internet geht nicht."
+     ],
+     "why": "Das Internet geht nicht — інтернет не працює."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Passwort fürs WLAN. Sich anmelden.",
+     "statement": "Це про мережу.",
+     "answer": true,
+     "why": "Sich anmelden — увійти в акаунт."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «завантажити програму»?",
+     "right": "Die App herunterladen",
+     "wrong": [
+      "Der Akku ist heute leer",
+      "Sofort neu starten"
+     ],
+     "why": "Die App herunterladen — завантажити програму."
+    }
+   ]
+  },
+  {
+   "title": "Тариф і сигнал",
+   "goal": "Поговорити про зв’язок.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was brauchen Sie",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Mobile Daten",
+     "uk": "мобільні дані",
+     "say": "мобіле датен",
+     "exCs": "Guten Tag, mobile Daten.",
+     "exUk": "Добрий день, мобільні дані."
+    },
+    {
+     "cs": "Guthaben aufladen",
+     "uk": "поповнити рахунок",
+     "say": "ґутхабен ауфладен",
+     "exCs": "Hallo, Guthaben aufladen.",
+     "exUk": "Привіт, поповнити рахунок."
+    },
+    {
+     "cs": "SIM-Karte",
+     "uk": "сім-картка",
+     "say": "зім-карте",
+     "exCs": "Entschuldigung, SIM-Karte.",
+     "exUk": "Вибачте, сім-картка."
+    },
+    {
+     "cs": "Schwacher Empfang",
+     "uk": "слабкий сигнал",
+     "say": "швахер емпфанг",
+     "exCs": "Danke, schwacher Empfang.",
+     "exUk": "Дякую, слабкий сигнал."
+    },
+    {
+     "cs": "Roaming",
+     "uk": "роумінг",
+     "say": "роумінг",
+     "exCs": "Hallo, Roaming.",
+     "exUk": "Привіт, роумінг."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У тебе немає зв’язку. Що кажеш?",
+     "right": "Schwacher Empfang.",
+     "wrong": [
+      "Roaming.",
+      "SIM-Karte."
+     ],
+     "why": "Schwacher Empfang — слабкий сигнал."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Роумінг.",
+     "sentence": "Guten Tag, [Roaming|schwacher Empfang].",
+     "why": "Roaming — роумінг."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сім-картка.",
+     "right": "Entschuldigung, SIM-Karte.",
+     "wrong": [
+      "Entschuldigung, Karte SIM ist.",
+      "Ist Entschuldigung SIM-Karte."
+     ],
+     "why": "SIM-Karte — сім-картка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, мобільні дані». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die mobilen Daten sind eingeschaltet.",
+     "why": "Mobile Daten — мобільні дані."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мобільні дані",
+       "Mobile Daten"
+      ],
+      [
+       "поповнити рахунок",
+       "Guthaben aufladen"
+      ],
+      [
+       "сім-картка",
+       "SIM-Karte"
+      ],
+      [
+       "слабкий сигнал",
+       "Schwacher Empfang"
+      ],
+      [
+       "роумінг",
+       "Roaming"
+      ]
+     ],
+     "why": "Це про зв’язок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mobile Daten. Guthaben aufladen. Der Kaffee ist hier.",
+     "statement": "Це про зв’язок.",
+     "answer": true,
+     "why": "Mobile Daten — мобільні дані."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Was brauchen Sie?"
+      ],
+      [
+       "Ти",
+       "Guthaben aufladen. SIM-Karte."
+      ]
+     ],
+     "right": "Ти поповнюєш рахунок на сім-картці.",
+     "wrong": [
+      "Ти купуєш хліб.",
+      "Ти просиш рахунок."
+     ],
+     "why": "Guthaben aufladen — поповнити рахунок."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «дані» латиницею.",
+     "sentence": "Hallo, mobile ___.",
+     "answers": [
+      "Daten"
+     ],
+     "hint": "Починається на D, п’ять літер.",
+     "why": "Daten — дані."
+    }
+   ]
+  },
+  {
+   "title": "Пошук в інтернеті",
+   "goal": "Знайти, відкрити, надіслати.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Rezept",
+    "Wo ist"
+   ],
+   "words": [
+    {
+     "cs": "Suchmaschine",
+     "uk": "пошуковик",
+     "say": "зухмашіне",
+     "exCs": "Guten Tag, Suchmaschine.",
+     "exUk": "Добрий день, пошуковик."
+    },
+    {
+     "cs": "Im Internet suchen",
+     "uk": "знайти в інтернеті",
+     "say": "ім інтернет зухен",
+     "exCs": "Hallo, im Internet suchen.",
+     "exUk": "Привіт, знайти в інтернеті."
+    },
+    {
+     "cs": "Link",
+     "uk": "посилання",
+     "say": "лінк",
+     "exCs": "Entschuldigung, Link.",
+     "exUk": "Вибачте, посилання."
+    },
+    {
+     "cs": "Anklicken",
+     "uk": "клікнути",
+     "say": "анклікен",
+     "exCs": "Danke, anklicken.",
+     "exUk": "Дякую, клікнути."
+    },
+    {
+     "cs": "Absenden",
+     "uk": "надіслати",
+     "say": "абзенден",
+     "exCs": "Hallo, absenden.",
+     "exUk": "Привіт, надіслати."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш рецепт. Що кажеш?",
+     "right": "Im Internet suchen.",
+     "wrong": [
+      "Absenden.",
+      "Anklicken."
+     ],
+     "why": "Im Internet suchen — знайти в інтернеті."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Клікнути.",
+     "right": "Guten Tag, anklicken.",
+     "wrong": [
+      "Guten Tag, anklicken ist ist.",
+      "Ist guten Tag anklicken."
+     ],
+     "why": "Anklicken — клікнути."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, знайти в інтернеті». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ein Rezept im Internet suchen heute.",
+     "why": "Im Internet suchen — знайти в інтернеті."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пошуковик",
+       "Suchmaschine"
+      ],
+      [
+       "знайти в інтернеті",
+       "Im Internet suchen"
+      ],
+      [
+       "посилання",
+       "Link"
+      ],
+      [
+       "клікнути",
+       "Anklicken"
+      ],
+      [
+       "надіслати",
+       "Absenden"
+      ]
+     ],
+     "why": "Це про інтернет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Suchmaschine. Link. Der Kaffee ist hier.",
+     "statement": "Це про інтернет.",
+     "answer": true,
+     "why": "Link — посилання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wo ist der Artikel?"
+      ],
+      [
+       "Ти",
+       "Link. Hier anklicken."
+      ]
+     ],
+     "right": "Ти кажеш клікнути на посилання.",
+     "wrong": [
+      "Ти кажеш видалити програму.",
+      "Ти просиш чай."
+     ],
+     "why": "Anklicken — клікнути."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «надіслати» без діакритики.",
+     "sentence": "Guten Tag, ___.",
+     "answers": [
+      "Absenden"
+     ],
+     "hint": "Починається на A, вісім літер.",
+     "why": "Absenden — надіслати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Пошуковик.",
+     "sentence": "Hallo, [Suchmaschine|Link].",
+     "why": "Suchmaschine — пошуковик."
+    }
+   ]
+  },
+  {
+   "title": "З життя: WLAN в кафе",
+   "goal": "Прочитати оголошення й повідомлення.",
+   "repeat": [
+    "Passwort fürs WLAN",
+    "Das Internet geht nicht",
+    "Der Akku ist leer",
+    "Update",
+    "Die App herunterladen",
+    "Eine Nachricht senden",
+    "Mobile Daten",
+    "Schwacher Empfang"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення в кафе.",
+     "title": "Kostenloses WLAN",
+     "fields": [
+      [
+       "Passwort fürs WLAN",
+       "auf dem Kassenbon"
+      ],
+      [
+       "Schnelles Internet",
+       "gratis"
+      ],
+      [
+       "Schwacher Empfang",
+       "an der Tür"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "оголошення про WLAN в кафе",
+     "wrong": [
+      "розклад потягів на вихідні по всій країні",
+      "список цін на квитки до театру на вечір"
+     ],
+     "why": "Passwort fürs WLAN, schnelles Internet: оголошення про WLAN."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Das Internet geht nicht und ich habe schwachen Empfang. Der Akku ist leer. Mobile Daten habe ich nicht. Ich schreibe später.",
+     "question": "Що в повідомленні?",
+     "right": "у друга поганий зв’язок",
+     "wrong": [
+      "друг запрошує тебе на вечірку у ресторані",
+      "друг питає, як дістатися до вокзалу у місті"
+     ],
+     "why": "Das Internet geht nicht, schwacher Empfang: поганий зв’язок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Das Internet geht nicht»?",
+     "right": "інтернет не працює",
+     "wrong": [
+      "пароль до WLAN",
+      "розряджена батарея телефону"
+     ],
+     "why": "Das Internet geht nicht — інтернет не працює."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "пароль до WLAN",
+       "Passwort fürs WLAN"
+      ],
+      [
+       "слабкий сигнал",
+       "Schwacher Empfang"
+      ],
+      [
+       "мобільні дані",
+       "Mobile Daten"
+      ],
+      [
+       "оновлення",
+       "Update"
+      ]
+     ],
+     "why": "Це слова про зв’язок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Надіслати повідомлення.",
+     "right": "Guten Tag, eine Nachricht senden.",
+     "wrong": [
+      "Guten Tag, Nachricht senden ist.",
+      "Ist guten Tag eine Nachricht senden."
+     ],
+     "why": "Eine Nachricht senden — надіслати повідомлення."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Hallo! Die App herunterladen ist kostenlos. Das Update dauert eine Weile. Danke für den Tipp und bis bald.",
+     "question": "Що в повідомленні?",
+     "right": "друг радить безкоштовну програму",
+     "wrong": [
+      "друг просить позичити гроші на новий телефон",
+      "друг скаржиться на гучну музику в будинку"
+     ],
+     "why": "Die App herunterladen — завантажити програму."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eine Nachricht senden. Update. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Eine Nachricht senden — надіслати повідомлення."
+    }
+   ]
+  },
+  {
+   "title": "Гра: телефон і мережа",
+   "goal": "Закріпити слова про телефон у грі.",
+   "repeat": [
+    "Passwort fürs WLAN",
+    "Das Internet geht nicht",
+    "Sich verbinden",
+    "Der Akku ist leer",
+    "Neu starten",
+    "Eine Nachricht senden",
+    "Mobile Daten",
+    "Die App herunterladen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сидить на клавіатурі. З’єднай.",
+     "pairs": [
+      [
+       "пароль до WLAN",
+       "Passwort fürs WLAN"
+      ],
+      [
+       "інтернет не працює",
+       "Das Internet geht nicht"
+      ],
+      [
+       "підключитися",
+       "Sich verbinden"
+      ],
+      [
+       "розряджена батарея",
+       "Der Akku ist leer"
+      ],
+      [
+       "перезапустити",
+       "Neu starten"
+      ]
+     ],
+     "why": "Це фрази про телефон."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Das Internet geht nicht!",
+      "Du: Neu starten. Mobile Daten.",
+      "Freund: Eine Nachricht senden.",
+      "Du: Die App herunterladen. Passwort fürs WLAN."
+     ],
+     "why": "Спершу проблема, потім рішення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «надіслати повідомлення»?",
+     "right": "Eine Nachricht senden",
+     "wrong": [
+      "Der Akku ist heute leer",
+      "Sofort sich verbinden"
+     ],
+     "why": "Eine Nachricht senden — надіслати повідомлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, mobile Daten? Die App herunterladen.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Mobile Daten — мобільні дані."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перезапустити.",
+     "right": "Guten Tag, neu starten.",
+     "wrong": [
+      "Guten Tag, neu starten ist ist.",
+      "Ist guten Tag neu starten."
+     ],
+     "why": "Neu starten — перезапустити."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Passwort} fürs WLAN.",
+      "{Verbinden} mich an.",
+      "{Abschicken} Nachricht."
+     ],
+     "extra": [
+      "Handy"
+     ],
+     "why": "Це фрази про телефон."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, інтернет не працює». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das Internet geht schon eine Stunde nicht.",
+     "why": "Das Internet geht nicht — інтернет не працює."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «пароль» без діакритики.",
+     "sentence": "Guten Tag, Passwort fürs ___.",
+     "answers": [
+      "Passwort"
+     ],
+     "hint": "Починається на P, вісім літер.",
+     "why": "Passwort — пароль."
+    }
+   ]
+  }
+ ]
+}

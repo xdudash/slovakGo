@@ -413,6 +413,43 @@ type CourseRun =
   | { phase: "done"; deleted: number; lessons: number; backupId: string }
   | { phase: "error"; message: string };
 
+/** Packed courses arrive hidden; whole levels are opened and closed for learners here. */
+function CourseLevels({ app, plan, disabled, onChange }: { app: AppId; plan: CoursePlan; disabled: boolean; onChange: () => void }) {
+  const [saving, setSaving] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function publish(level: string, published: boolean) {
+    setSaving(level); setError(null);
+    try {
+      await apiClient.courseStep(app, { step: "publish", level, published });
+      await useAppStore.getState().refreshLessons();
+      onChange();
+    } catch (e) { setError((e as Error).message); }
+    finally { setSaving(null); }
+  }
+
+  return (
+    <>
+      <table className="admin-apps-table">
+        <thead><tr><th scope="col">Рівень</th><th scope="col">Уроків у курсі</th><th scope="col">Завантажено</th><th scope="col">Бачать учні</th><th scope="col"><span className="sr-only">Дія</span></th></tr></thead>
+        <tbody>
+          {Object.entries(plan.state).map(([level, { loaded, published }]) => (
+            <tr key={level}>
+              <th scope="row"><LevelPill level={level as UserLevel} /></th><td>{plan.levels[level]}</td><td>{loaded}</td><td>{published}</td>
+              <td>
+                <button type="button" className="chip chip--sm" disabled={disabled || saving !== null || loaded === 0} onClick={() => publish(level, published < loaded)}>
+                  {saving === level ? "Зберігаємо…" : loaded > 0 && published === loaded ? "Приховати" : "Опублікувати"}
+                </button>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {error && <p className="error-text">{error}</p>}
+    </>
+  );
+}
+
 function CourseDeployCard() {
   // Fixed for the whole run: switching apps mid-deploy must not redirect the remaining steps.
   const [app] = useState(getAdminLessonApp);
@@ -469,6 +506,7 @@ function CourseDeployCard() {
             <li>Старих уроків, яких немає в курсі: <strong>{plan.toDelete}</strong> (спершу збережуться в резервну копію)</li>
             {plan.lastBackup && <li>Остання резервна копія: {new Date(plan.lastBackup.at).toLocaleString()} · {plan.lastBackup.lessons} уроків</li>}
           </ul>
+          {app !== "sk" && <CourseLevels app={app} plan={plan} disabled={busy} onChange={load} />}
           {plan.toInsert === 0 && plan.toDelete === 0 && run.phase !== "done" && <p>✓ Курс уже розгорнуто.</p>}
           {(plan.toInsert > 0 || plan.toDelete > 0 || plan.toUpdate > 0) && (
             <Button disabled={busy} onClick={() => setConfirming(true)}>Розгорнути курс</Button>
@@ -489,7 +527,7 @@ function CourseDeployCard() {
           <Card className="modal-card">
             <h2>Розгорнути курс «{APPS[app].name}»?</h2>
             <p>Буде завантажено {plan.course} уроків курсу. {plan.toDelete > 0 ? `${plan.toDelete} старих уроків буде видалено після резервної копії.` : ""}</p>
-            <p>Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт.</p>
+            <p>{app !== "sk" && "Нові уроки завантажаться прихованими: відкрий потрібні рівні після завантаження. "}Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт.</p>
             <Button onClick={deploy}>Так, розгорнути</Button>
             <Button variant="secondary" onClick={() => setConfirming(false)}>Скасувати</Button>
           </Card>

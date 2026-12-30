@@ -1,0 +1,1347 @@
+{
+ "id": "pl-c1-u005",
+ "lessons": [
+  {
+   "title": "Купити чи винайняти",
+   "goal": "Розповісти про купівлю чи оренду.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "umowa",
+    "kupić"
+   ],
+   "words": [
+    {
+     "cs": "Kupić mieszkanie na kredyt",
+     "uk": "купити квартиру в іпотеку",
+     "say": "купічь мєшканє на кредит",
+     "exCs": "Cześć, chcę kupić mieszkanie na kredyt.",
+     "exUk": "Привіт, хочу купити квартиру в іпотеку."
+    },
+    {
+     "cs": "Wynająć kawalerkę",
+     "uk": "винайняти квартиру-студію",
+     "say": "винайончь кавалерке",
+     "exCs": "Cześć, wynająć kawalerkę.",
+     "exUk": "Привіт, винайняти квартиру-студію."
+    },
+    {
+     "cs": "Umowa na czas określony",
+     "uk": "договір на визначений термін",
+     "say": "умова на час окрешлони",
+     "exCs": "Cześć, to jest umowa na czas określony.",
+     "exUk": "Привіт, це договір на визначений термін."
+    },
+    {
+     "cs": "Rozwiązanie umowy najmu",
+     "uk": "розірвання оренди",
+     "say": "розвозанє умови найму",
+     "exCs": "Cześć, to jest rozwiązanie umowy najmu.",
+     "exUk": "Привіт, це розірвання оренди."
+    },
+    {
+     "cs": "Cena za metr kwadratowy",
+     "uk": "ціна за квадратний метр",
+     "say": "цена за метр квадратови",
+     "exCs": "Cześć, to jest cena za metr kwadratowy.",
+     "exUk": "Привіт, це ціна за квадратний метр."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «купити квартиру в іпотеку»?",
+     "right": "Chcę kupić mieszkanie na kredyt.",
+     "wrong": [
+      "Wynająć kawalerkę.",
+      "To jest umowa na czas określony."
+     ],
+     "why": "Kupić mieszkanie na kredyt — купити квартиру в іпотеку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "купити квартиру в іпотеку",
+       "Kupić mieszkanie na kredyt"
+      ],
+      [
+       "винайняти квартиру-студію",
+       "Wynająć kawalerkę"
+      ],
+      [
+       "договір на визначений термін",
+       "Umowa na czas określony"
+      ],
+      [
+       "розірвання оренди",
+       "Rozwiązanie umowy najmu"
+      ],
+      [
+       "ціна за квадратний метр",
+       "Cena za metr kwadratowy"
+      ]
+     ],
+     "why": "Це про житло."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wynająć kawalerkę. Umowa na czas określony. Kawa jest tutaj.",
+     "statement": "Це про житло.",
+     "answer": true,
+     "why": "Umowa na czas określony — договір на визначений термін."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В агенції.",
+     "dialogue": [
+      [
+       "Друг",
+       "Dzień dobry, szukam mieszkania."
+      ],
+      [
+       "Ty",
+       "Cześć, to jest umowa na czas określony."
+      ]
+     ],
+     "right": "Ти кажеш: «це договір на визначений термін».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Umowa na czas określony — договір на визначений термін."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «оренди» без діакритики.",
+     "sentence": "Cześć, to jest rozwiązanie umowy ___.",
+     "answers": [
+      "najmu"
+     ],
+     "hint": "Починається на n, п’ять літер.",
+     "why": "Rozwiązanie umowy najmu — розірвання оренди."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ціна за квадратний метр.",
+     "sentence": "Cześć, to jest [cena za metr kwadratowy|wynająć kawalerkę].",
+     "why": "Cena za metr kwadratowy — ціна за квадратний метр."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ціна за квадратний метр.",
+     "right": "Cześć, to jest cena za metr kwadratowy.",
+     "wrong": [
+      "Cześć, kwadratowy metr za cena jest to jest.",
+      "Jest cześć to jest cena za metr kwadratowy."
+     ],
+     "why": "Cena za metr kwadratowy — ціна за квадратний метр."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, винайняти квартиру-студію». Почни зі слова «Cześć».",
+     "sentence": "Cześć, wynająć kawalerkę.",
+     "why": "Wynająć kawalerkę — винайняти квартиру-студію."
+    }
+   ]
+  },
+  {
+   "title": "Види квартир",
+   "goal": "Описати квартиру.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "blok",
+    "widok"
+   ],
+   "words": [
+    {
+     "cs": "Mieszkanie na poddaszu",
+     "uk": "мансардна квартира",
+     "say": "мєшканє на поддашу",
+     "exCs": "Cześć, to jest mieszkanie na poddaszu.",
+     "exUk": "Привіт, це мансардна квартира."
+    },
+    {
+     "cs": "Mieszkanie z balkonem",
+     "uk": "квартира з балконом",
+     "say": "мєшканє з балконем",
+     "exCs": "Cześć, to jest mieszkanie z balkonem.",
+     "exUk": "Привіт, це квартира з балконом."
+    },
+    {
+     "cs": "Mieszkanie po remoncie",
+     "uk": "квартира після ремонту",
+     "say": "мєшканє по ремонцє",
+     "exCs": "Cześć, to jest mieszkanie po remoncie.",
+     "exUk": "Привіт, це квартира після ремонту."
+    },
+    {
+     "cs": "Blok z wielkiej płyty na osiedlu",
+     "uk": "панельний дім на мікрорайоні",
+     "say": "блок з вєлькєй пвити на осєдльу",
+     "exCs": "Cześć, to jest blok z wielkiej płyty na osiedlu.",
+     "exUk": "Привіт, це панельний дім на мікрорайоні."
+    },
+    {
+     "cs": "Widok na zieleń",
+     "uk": "вид на зелень",
+     "say": "відок на зєлень",
+     "exCs": "Cześć, to jest widok na zieleń.",
+     "exUk": "Привіт, це вид на зелень."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «мансардна квартира»?",
+     "right": "To jest mieszkanie na poddaszu.",
+     "wrong": [
+      "To jest mieszkanie z balkonem.",
+      "To jest mieszkanie po remoncie."
+     ],
+     "why": "Mieszkanie na poddaszu — мансардна квартира."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mieszkanie z balkonem. Mieszkanie po remoncie. Kawa jest tutaj.",
+     "statement": "Це про квартиру.",
+     "answer": true,
+     "why": "Mieszkanie po remoncie — квартира після ремонту."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На огляді.",
+     "dialogue": [
+      [
+       "Друг",
+       "Dzień dobry, jakie jest to mieszkanie?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest mieszkanie po remoncie."
+      ]
+     ],
+     "right": "Ти кажеш: «це квартира після ремонту».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Mieszkanie po remoncie — квартира після ремонту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «мікрорайоні» без діакритики.",
+     "sentence": "Cześć, to jest blok z wielkiej płyty na ___.",
+     "answers": [
+      "osiedlu"
+     ],
+     "hint": "Починається на o, сім літер.",
+     "why": "Blok z wielkiej płyty na osiedlu — панельний дім на мікрорайоні."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вид на зелень.",
+     "sentence": "Cześć, to jest [widok na zieleń|mieszkanie z balkonem].",
+     "why": "Widok na zieleń — вид на зелень."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Вид на зелень.",
+     "right": "Cześć, to jest widok na zieleń.",
+     "wrong": [
+      "Cześć, zieleń na widok jest to jest.",
+      "Jest cześć to jest widok na zieleń."
+     ],
+     "why": "Widok na zieleń — вид на зелень."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це квартира з балконом». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest mieszkanie z balkonem.",
+     "why": "Mieszkanie z balkonem — квартира з балконом."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мансардна квартира",
+       "Mieszkanie na poddaszu"
+      ],
+      [
+       "квартира з балконом",
+       "Mieszkanie z balkonem"
+      ],
+      [
+       "квартира після ремонту",
+       "Mieszkanie po remoncie"
+      ],
+      [
+       "панельний дім на мікрорайоні",
+       "Blok z wielkiej płyty na osiedlu"
+      ],
+      [
+       "вид на зелень",
+       "Widok na zieleń"
+      ]
+     ],
+     "why": "Це про квартиру."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: купівля й оренда",
+   "goal": "Повторити слова про купівлю й оренду.",
+   "repeat": [
+    "Kupić mieszkanie na kredyt",
+    "Wynająć kawalerkę",
+    "Umowa na czas określony",
+    "Rozwiązanie umowy najmu",
+    "Mieszkanie na poddaszu",
+    "Mieszkanie z balkonem",
+    "Mieszkanie po remoncie",
+    "Widok na zieleń"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "купити квартиру в іпотеку",
+       "Kupić mieszkanie na kredyt"
+      ],
+      [
+       "винайняти квартиру-студію",
+       "Wynająć kawalerkę"
+      ],
+      [
+       "договір на визначений термін",
+       "Umowa na czas określony"
+      ],
+      [
+       "мансардна квартира",
+       "Mieszkanie na poddaszu"
+      ],
+      [
+       "квартира з балконом",
+       "Mieszkanie z balkonem"
+      ]
+     ],
+     "why": "Це про житло."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, kupić mieszkanie na kredyt. Wynająć kawalerkę.",
+      "Kolega: Umowa na czas określony. Rozwiązanie umowy najmu.",
+      "Ty: Mieszkanie na poddaszu. Mieszkanie z balkonem.",
+      "Kolega: Mieszkanie po remoncie. Widok na zieleń."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «квартира після ремонту»?",
+     "right": "Mieszkanie po remoncie",
+     "wrong": [
+      "Wynająć kawalerkę",
+      "Widok na zieleń"
+     ],
+     "why": "Mieszkanie po remoncie — квартира після ремонту."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kupić mieszkanie na kredyt. Wynająć kawalerkę. Kawa jest tutaj.",
+     "statement": "Це про житло.",
+     "answer": true,
+     "why": "Wynająć kawalerkę — винайняти квартиру-студію."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Купити квартиру в іпотеку.",
+     "sentence": "Cześć, [kupić mieszkanie na kredyt|mieszkanie na poddaszu].",
+     "why": "Kupić mieszkanie na kredyt — купити квартиру в іпотеку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «термін» без діакритики.",
+     "sentence": "Cześć, to jest umowa na czas ___.",
+     "answers": [
+      "okreslony"
+     ],
+     "hint": "Починається на o, дев’ять літер.",
+     "why": "Kupić mieszkanie na kredyt — купити квартиру в іпотеку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Купити квартиру в іпотеку.",
+     "right": "Cześć, chcę kupić mieszkanie na kredyt.",
+     "wrong": [
+      "Cześć, kredyt na mieszkanie kupić chcę jest.",
+      "Jest cześć chcę kupić mieszkanie na kredyt."
+     ],
+     "why": "Kupić mieszkanie na kredyt — купити квартиру в іпотеку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це квартира після ремонту». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest mieszkanie po remoncie.",
+     "why": "Mieszkanie po remoncie — квартира після ремонту."
+    }
+   ]
+  },
+  {
+   "title": "Де жити",
+   "goal": "Обрати місце для життя.",
+   "repeat": [
+    "kawa",
+    "daleko",
+    "blisko",
+    "co"
+   ],
+   "words": [
+    {
+     "cs": "Znaleźć odpowiedni dom",
+     "uk": "знайти потрібний дім",
+     "say": "значечь одповєдні дом",
+     "exCs": "Cześć, chcę znaleźć odpowiedni dom.",
+     "exUk": "Привіт, хочу знайти потрібний дім."
+    },
+    {
+     "cs": "Blisko metra",
+     "uk": "близько до метро",
+     "say": "блїско метра",
+     "exCs": "Cześć, to jest blisko metra.",
+     "exUk": "Привіт, це близько до метро."
+    },
+    {
+     "cs": "Daleko od centrum",
+     "uk": "далеко від центру",
+     "say": "далеко од центрум",
+     "exCs": "Cześć, to jest daleko od centrum.",
+     "exUk": "Привіт, це далеко від центру."
+    },
+    {
+     "cs": "Umeblowane mieszkanie",
+     "uk": "мебльована квартира",
+     "say": "умебловане мєшканє",
+     "exCs": "Cześć, to jest umeblowane mieszkanie.",
+     "exUk": "Привіт, це мебльована квартира."
+    },
+    {
+     "cs": "Puste mieszkanie",
+     "uk": "порожня квартира",
+     "say": "пусте мєшканє",
+     "exCs": "Cześć, to jest puste mieszkanie.",
+     "exUk": "Привіт, це порожня квартира."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «знайти потрібний дім»?",
+     "right": "Chcę znaleźć odpowiedni dom.",
+     "wrong": [
+      "To jest blisko metra.",
+      "To jest daleko od centrum."
+     ],
+     "why": "Znaleźć odpowiedni dom — знайти потрібний дім."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На огляді.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, co sądzisz o tej dzielnicy?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest daleko od centrum."
+      ]
+     ],
+     "right": "Ти кажеш: «це далеко від центру».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Daleko od centrum — далеко від центру."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «квартира» без діакритики.",
+     "sentence": "Cześć, to jest umeblowane ___.",
+     "answers": [
+      "mieszkanie"
+     ],
+     "hint": "Починається на m, 10 літер.",
+     "why": "Umeblowane mieszkanie — мебльована квартира."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Порожня квартира.",
+     "sentence": "Cześć, to jest [puste mieszkanie|blisko metra].",
+     "why": "Puste mieszkanie — порожня квартира."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Порожня квартира.",
+     "right": "Cześć, to jest puste mieszkanie.",
+     "wrong": [
+      "Cześć, mieszkanie puste jest to jest.",
+      "Jest cześć to jest puste mieszkanie."
+     ],
+     "why": "Puste mieszkanie — порожня квартира."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це близько до метро». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest blisko metra.",
+     "why": "Blisko metra — близько до метро."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "знайти потрібний дім",
+       "Znaleźć odpowiedni dom"
+      ],
+      [
+       "близько до метро",
+       "Blisko metra"
+      ],
+      [
+       "далеко від центру",
+       "Daleko od centrum"
+      ],
+      [
+       "мебльована квартира",
+       "Umeblowane mieszkanie"
+      ],
+      [
+       "порожня квартира",
+       "Puste mieszkanie"
+      ]
+     ],
+     "why": "Це про місце."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Blisko metra. Daleko od centrum. Kawa jest tutaj.",
+     "statement": "Це про місце.",
+     "answer": true,
+     "why": "Daleko od centrum — далеко від центру."
+    }
+   ]
+  },
+  {
+   "title": "Обставляємо",
+   "goal": "Розповісти про меблі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "gabinet",
+    "meble"
+   ],
+   "words": [
+    {
+     "cs": "Wyposażyć kuchnię",
+     "uk": "обладнати кухню",
+     "say": "випосажичь кухнє",
+     "exCs": "Cześć, chcę wyposażyć kuchnię.",
+     "exUk": "Привіт, хочу обладнати кухню."
+    },
+    {
+     "cs": "Kupić nowe meble",
+     "uk": "купити нові меблі",
+     "say": "купічь нове меблє",
+     "exCs": "Cześć, chcę kupić nowe meble.",
+     "exUk": "Привіт, хочу купити нові меблі."
+    },
+    {
+     "cs": "Meble z komisu",
+     "uk": "меблі з комісійки",
+     "say": "меблє з комісу",
+     "exCs": "Cześć, to są meble z komisu.",
+     "exUk": "Привіт, це меблі з комісійки."
+    },
+    {
+     "cs": "Urządzić salon",
+     "uk": "облаштувати вітальню",
+     "say": "ужондзічь салон",
+     "exCs": "Cześć, chcę urządzić salon.",
+     "exUk": "Привіт, хочу облаштувати вітальню."
+    },
+    {
+     "cs": "Gabinet w domu",
+     "uk": "робочий кабінет удома",
+     "say": "ґабінет в дому",
+     "exCs": "Cześć, to jest gabinet w domu.",
+     "exUk": "Привіт, це робочий кабінет удома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «обладнати кухню»?",
+     "right": "Chcę wyposażyć kuchnię.",
+     "wrong": [
+      "Chcę kupić nowe meble.",
+      "To są meble z komisu."
+     ],
+     "why": "Wyposażyć kuchnię — обладнати кухню."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вітальню» без діакритики.",
+     "sentence": "Cześć, chcę urządzić ___.",
+     "answers": [
+      "salon"
+     ],
+     "hint": "Починається на s, п’ять літер.",
+     "why": "Urządzić salon — облаштувати вітальню."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Робочий кабінет удома.",
+     "sentence": "Cześć, [to jest gabinet w domu|chcę kupić nowe meble].",
+     "why": "Gabinet w domu — робочий кабінет удома."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Робочий кабінет удома.",
+     "right": "Cześć, to jest gabinet w domu.",
+     "wrong": [
+      "Cześć, w domu gabinet jest to jest.",
+      "Jest cześć to jest gabinet w domu."
+     ],
+     "why": "Gabinet w domu — робочий кабінет удома."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу купити нові меблі». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę kupić nowe meble.",
+     "why": "Kupić nowe meble — купити нові меблі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "обладнати кухню",
+       "Wyposażyć kuchnię"
+      ],
+      [
+       "купити нові меблі",
+       "Kupić nowe meble"
+      ],
+      [
+       "меблі з комісійки",
+       "Meble z komisu"
+      ],
+      [
+       "облаштувати вітальню",
+       "Urządzić salon"
+      ],
+      [
+       "робочий кабінет удома",
+       "Gabinet w domu"
+      ]
+     ],
+     "why": "Це про меблі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kupić nowe meble. Meble z komisu. Kawa jest tutaj.",
+     "statement": "Це про меблі.",
+     "answer": true,
+     "why": "Meble z komisu — меблі з комісійки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині меблів.",
+     "dialogue": [
+      [
+       "Друг",
+       "Dzień dobry, szukamy kanapy."
+      ],
+      [
+       "Ty",
+       "Cześć, to są meble z komisu."
+      ]
+     ],
+     "right": "Ти кажеш: «це меблі з комісійки».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Meble z komisu — меблі з комісійки."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про житло",
+   "goal": "Поговорити з другом про житло.",
+   "repeat": [
+    "Kupić mieszkanie na kredyt",
+    "Znaleźć odpowiedni dom",
+    "Blisko metra",
+    "Daleko od centrum",
+    "Umeblowane mieszkanie",
+    "Wyposażyć kuchnię",
+    "Kupić nowe meble",
+    "Meble z komisu"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Cześć, czego szukasz?",
+      "Ty: Znaleźć odpowiedni dom. Blisko metra.",
+      "Kolega: Daleko od centrum? Umeblowane mieszkanie?",
+      "Ty: Wyposażyć kuchnię. Kupić nowe meble.",
+      "Kolega: Meble z komisu. Gabinet w domu."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В агенції.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, co ci poradził?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest blisko metra."
+      ]
+     ],
+     "right": "Ти кажеш: «це близько до метро».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Blisko metra — близько до метро."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це далеко від центру». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest daleko od centrum.",
+     "why": "Daleko od centrum — далеко від центру."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Хочеш купити квартиру",
+       "Znaleźć odpowiedni dom"
+      ],
+      [
+       "Квартира з балконом",
+       "Wyposażyć kuchnię"
+      ],
+      [
+       "Квартира далеко",
+       "Kupić nowe meble"
+      ],
+      [
+       "Нові меблі",
+       "Meble z komisu"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Меблі з комісійки.",
+     "right": "Cześć, to są meble z komisu.",
+     "wrong": [
+      "Cześć, komisu z meble jest to jest.",
+      "Jest cześć to są meble z komisu."
+     ],
+     "why": "Meble z komisu — меблі з комісійки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Blisko metra. Meble z komisu. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Meble z komisu — меблі з комісійки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «обладнати кухню»?",
+     "right": "Wyposażyć kuchnię",
+     "wrong": [
+      "Znaleźć odpowiedni dom",
+      "Kupić mieszkanie na kredyt"
+     ],
+     "why": "Wyposażyć kuchnię — обладнати кухню."
+    }
+   ]
+  },
+  {
+   "title": "Новий дім",
+   "goal": "Розповісти про переїзд.",
+   "repeat": [
+    "kawa",
+    "przeprowadzka",
+    "powiesić",
+    "Zgłosić"
+   ],
+   "words": [
+    {
+     "cs": "Wybrać kolor ścian",
+     "uk": "вибрати колір стін",
+     "say": "вибрачь колор шчян",
+     "exCs": "Cześć, chcę wybrać kolor ścian.",
+     "exUk": "Привіт, хочу вибрати колір стін."
+    },
+    {
+     "cs": "Powiesić obrazy",
+     "uk": "повісити картини",
+     "say": "повєшічь образи",
+     "exCs": "Cześć, chcę powiesić obrazy.",
+     "exUk": "Привіт, хочу повісити картини."
+    },
+    {
+     "cs": "Komórka i piwnica",
+     "uk": "комора й підвал",
+     "say": "комурка і півніца",
+     "exCs": "Cześć, to jest komórka i piwnica.",
+     "exUk": "Привіт, це комора й підвал."
+    },
+    {
+     "cs": "Przeprowadzka do nowego mieszkania",
+     "uk": "переїзд у нову квартиру",
+     "say": "пшепровадзка до новеґо мєшкання",
+     "exCs": "Cześć, to jest przeprowadzka do nowego mieszkania.",
+     "exUk": "Привіт, це переїзд у нову квартиру."
+    },
+    {
+     "cs": "Zgłosić zmianę adresu",
+     "uk": "повідомити про зміну адреси",
+     "say": "зґвосічь змєне адресу",
+     "exCs": "Cześć, chcę zgłosić zmianę adresu.",
+     "exUk": "Привіт, хочу повідомити про зміну адреси."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «вибрати колір стін»?",
+     "right": "Chcę wybrać kolor ścian.",
+     "wrong": [
+      "Chcę powiesić obrazy.",
+      "To jest komórka i piwnica."
+     ],
+     "why": "Wybrać kolor ścian — вибрати колір стін."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Повідомити про зміну адреси.",
+     "sentence": "Cześć, chcę [zgłosić zmianę adresu|powiesić obrazy].",
+     "why": "Zgłosić zmianę adresu — повідомити про зміну адреси."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Повідомити про зміну адреси.",
+     "right": "Cześć, chcę zgłosić zmianę adresu.",
+     "wrong": [
+      "Cześć, adresu zmianę zgłosić chcę jest.",
+      "Jest cześć chcę zgłosić zmianę adresu."
+     ],
+     "why": "Zgłosić zmianę adresu — повідомити про зміну адреси."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу повісити картини». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę powiesić obrazy.",
+     "why": "Powiesić obrazy — повісити картини."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вибрати колір стін",
+       "Wybrać kolor ścian"
+      ],
+      [
+       "повісити картини",
+       "Powiesić obrazy"
+      ],
+      [
+       "комора й підвал",
+       "Komórka i piwnica"
+      ],
+      [
+       "переїзд у нову квартиру",
+       "Przeprowadzka do nowego mieszkania"
+      ],
+      [
+       "повідомити про зміну адреси",
+       "Zgłosić zmianę adresu"
+      ]
+     ],
+     "why": "Це про переїзд."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Powiesić obrazy. Komórka i piwnica. Kawa jest tutaj.",
+     "statement": "Це про переїзд.",
+     "answer": true,
+     "why": "Komórka i piwnica — комора й підвал."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У новій квартирі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, jak ci się tu podoba?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest komórka i piwnica."
+      ]
+     ],
+     "right": "Ти кажеш: «це комора й підвал».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Komórka i piwnica — комора й підвал."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «квартиру» без діакритики.",
+     "sentence": "Cześć, to jest przeprowadzka do nowego ___.",
+     "answers": [
+      "mieszkania"
+     ],
+     "hint": "Починається на m, 10 літер.",
+     "why": "Przeprowadzka do nowego mieszkania — переїзд у нову квартиру."
+    }
+   ]
+  },
+  {
+   "title": "Рахунки за дім",
+   "goal": "Розповісти про рахунки за житло.",
+   "repeat": [
+    "kawa",
+    "tutaj",
+    "Cześć",
+    "chcę"
+   ],
+   "words": [
+    {
+     "cs": "Wpłata na fundusz remontowy",
+     "uk": "внесок у фонд ремонту",
+     "say": "впвата на фундуш ремонтови",
+     "exCs": "Cześć, to jest wpłata na fundusz remontowy.",
+     "exUk": "Привіт, це внесок у фонд ремонту."
+    },
+    {
+     "cs": "Wodomierze i liczniki prądu",
+     "uk": "лічильники води й електрики",
+     "say": "водомєже і лічнікі пронду",
+     "exCs": "Cześć, to są wodomierze i liczniki prądu.",
+     "exUk": "Привіт, це лічильники води й електрики."
+    },
+    {
+     "cs": "Zaliczki na media",
+     "uk": "аванси за енергію",
+     "say": "залічкі на медья",
+     "exCs": "Cześć, to są zaliczki na media.",
+     "exUk": "Привіт, це аванси за енергію."
+    },
+    {
+     "cs": "Rozliczenie opłat",
+     "uk": "розрахунок за послуги",
+     "say": "розліченє опват",
+     "exCs": "Cześć, to jest rozliczenie opłat.",
+     "exUk": "Привіт, це розрахунок за послуги."
+    },
+    {
+     "cs": "Przepisać liczniki",
+     "uk": "переписати лічильники",
+     "say": "пшепісачь лічнікі",
+     "exCs": "Cześć, chcę przepisać liczniki.",
+     "exUk": "Привіт, хочу переписати лічильники."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «внесок у фонд ремонту»?",
+     "right": "To jest wpłata na fundusz remontowy.",
+     "wrong": [
+      "To są wodomierze i liczniki prądu.",
+      "To są zaliczki na media."
+     ],
+     "why": "Wpłata na fundusz remontowy — внесок у фонд ремонту."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Переписати лічильники.",
+     "right": "Cześć, chcę przepisać liczniki.",
+     "wrong": [
+      "Cześć, liczniki przepisać chcę jest.",
+      "Jest cześć chcę przepisać liczniki."
+     ],
+     "why": "Przepisać liczniki — переписати лічильники."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це лічильники води й електрики». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to są wodomierze i liczniki prądu.",
+     "why": "Wodomierze i liczniki prądu — лічильники води й електрики."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "внесок у фонд ремонту",
+       "Wpłata na fundusz remontowy"
+      ],
+      [
+       "лічильники води й електрики",
+       "Wodomierze i liczniki prądu"
+      ],
+      [
+       "аванси за енергію",
+       "Zaliczki na media"
+      ],
+      [
+       "розрахунок за послуги",
+       "Rozliczenie opłat"
+      ],
+      [
+       "переписати лічильники",
+       "Przepisać liczniki"
+      ]
+     ],
+     "why": "Це про рахунки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wodomierze i liczniki prądu. Zaliczki na media. Kawa jest tutaj.",
+     "statement": "Це про рахунки.",
+     "answer": true,
+     "why": "Zaliczki na media — аванси за енергію."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, przyszło rozliczenie."
+      ],
+      [
+       "Ty",
+       "Cześć, to są zaliczki na media."
+      ]
+     ],
+     "right": "Ти кажеш: «це аванси за енергію».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Zaliczki na media — аванси за енергію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «послуги» без діакритики.",
+     "sentence": "Cześć, to jest rozliczenie ___.",
+     "answers": [
+      "oplat"
+     ],
+     "hint": "Починається на o, п’ять літер.",
+     "why": "Rozliczenie opłat — розрахунок за послуги."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Переписати лічильники.",
+     "sentence": "Cześć, chcę [przepisać liczniki|wodomierze i liczniki prądu].",
+     "why": "Przepisać liczniki — переписати лічильники."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист про житло",
+   "goal": "Прочитати листування про житло.",
+   "repeat": [
+    "Kupić mieszkanie na kredyt",
+    "Wynająć kawalerkę",
+    "Mieszkanie na poddaszu",
+    "Znaleźć odpowiedni dom",
+    "Wyposażyć kuchnię",
+    "Przeprowadzka do nowego mieszkania",
+    "Wpłata na fundusz remontowy",
+    "Rozliczenie opłat"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Лист про житло",
+     "fields": [
+      [
+       "Ja",
+       "Kupić mieszkanie na kredyt. Wynająć kawalerkę. Mieszkanie na poddaszu."
+      ],
+      [
+       "Kolega",
+       "Znaleźć odpowiedni dom? Wyposażyć kuchnię?"
+      ],
+      [
+       "Ja",
+       "Przeprowadzka do nowego mieszkania. Wpłata na fundusz remontowy."
+      ],
+      [
+       "Kolega",
+       "Rozliczenie opłat."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "листування про житло",
+     "wrong": [
+      "розклад поїздів до великого міста на ранок",
+      "довгий список покупок на весь тиждень у магазині"
+     ],
+     "why": "Kupić mieszkanie na kredyt: це листування про житло."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Kolega (повідомлення)",
+     "body": "Cześć! Kupić mieszkanie na kredyt. Wynająć kawalerkę. Mieszkanie na poddaszu.",
+     "question": "Що пише друг?",
+     "right": "що пише про оренду",
+     "wrong": [
+      "що купив нову машину у сусіда з нашого будинку",
+      "що їде на море з усією родиною вже завтра вранці"
+     ],
+     "why": "Kupić mieszkanie na kredyt — купити квартиру в іпотеку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Widok na zieleń»?",
+     "right": "вид на зелень",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Widok na zieleń — вид на зелень."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "купити квартиру в іпотеку",
+       "Kupić mieszkanie na kredyt"
+      ],
+      [
+       "винайняти квартиру-студію",
+       "Wynająć kawalerkę"
+      ],
+      [
+       "знайти потрібний дім",
+       "Znaleźć odpowiedni dom"
+      ],
+      [
+       "обладнати кухню",
+       "Wyposażyć kuchnię"
+      ]
+     ],
+     "why": "Це слова про житло."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Внесок у фонд ремонту.",
+     "right": "Cześć, to jest wpłata na fundusz remontowy.",
+     "wrong": [
+      "Cześć, remontowy fundusz na wpłata jest to jest.",
+      "Jest cześć to jest wpłata na fundusz remontowy."
+     ],
+     "why": "Wpłata na fundusz remontowy — внесок у фонд ремонту."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ja (повідомлення)",
+     "body": "Cześć! Znaleźć odpowiedni dom, wyposażyć kuchnię. Przeprowadzka do nowego mieszkania, wpłata na fundusz remontowy, rozliczenie opłat.",
+     "question": "Що пишеш ти?",
+     "right": "що пишеш про переїзд і рахунки",
+     "wrong": [
+      "що вже загубив усі ключі від дому в місті",
+      "що не прийдеш на жодну зустріч цього тижня"
+     ],
+     "why": "Znaleźć odpowiedni dom — знайти потрібний дім."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kupić mieszkanie na kredyt. Wynająć kawalerkę. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Kupić mieszkanie na kredyt — купити квартиру в іпотеку."
+    }
+   ]
+  },
+  {
+   "title": "Гра: купівля й оренда",
+   "goal": "Закріпити все у грі.",
+   "repeat": [
+    "Wodomierze i liczniki prądu",
+    "Zaliczki na media",
+    "Rozliczenie opłat",
+    "Przepisać liczniki",
+    "Powiesić obrazy",
+    "Przeprowadzka do nowego mieszkania",
+    "Wpłata na fundusz remontowy",
+    "Zgłosić zmianę adresu"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "лічильники води й електрики",
+       "Wodomierze i liczniki prądu"
+      ],
+      [
+       "аванси за енергію",
+       "Zaliczki na media"
+      ],
+      [
+       "розрахунок за послуги",
+       "Rozliczenie opłat"
+      ],
+      [
+       "переписати лічильники",
+       "Przepisać liczniki"
+      ],
+      [
+       "повісити картини",
+       "Powiesić obrazy"
+      ]
+     ],
+     "why": "Це слова про рахунки за дім."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, wodomierze i liczniki prądu. Zaliczki na media.",
+      "Kolega: Rozliczenie opłat. Przepisać liczniki.",
+      "Ty: Powiesić obrazy.",
+      "Kolega: Przeprowadzka do nowego mieszkania. Zgłosić zmianę adresu. Wpłata na fundusz remontowy."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «аванси за енергію»?",
+     "right": "Zaliczki na media",
+     "wrong": [
+      "Wodomierze i liczniki prądu",
+      "Powiesić obrazy"
+     ],
+     "why": "Zaliczki na media — аванси за енергію."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, wodomierze i liczniki prądu. Rozliczenie opłat.",
+     "statement": "Це про рахунки.",
+     "answer": true,
+     "why": "Wodomierze i liczniki prądu — лічильники води й електрики."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Переїзд у нову квартиру.",
+     "right": "Cześć, to jest przeprowadzka do nowego mieszkania.",
+     "wrong": [
+      "Cześć, mieszkania nowego do przeprowadzka jest to jest.",
+      "Jest cześć to jest przeprowadzka do nowego mieszkania."
+     ],
+     "why": "Przeprowadzka do nowego mieszkania — переїзд у нову квартиру."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "To jest {mieszkanie} mieszkanie.",
+      "Chcę {powiesić} obrazy.",
+      "To jest {puste} mieszkanie."
+     ],
+     "extra": [
+      "Tak"
+     ],
+     "why": "Це фрази про житло."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це розрахунок за послуги». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, to jest rozliczenie opłat.",
+     "why": "Wpłata na fundusz remontowy — внесок у фонд ремонту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «квартира» без діакритики.",
+     "sentence": "Cześć, to jest ___ na poddaszu.",
+     "answers": [
+      "mieszkanie"
+     ],
+     "hint": "Починається на m, 10 літер.",
+     "why": "Wodomierze i liczniki prądu — лічильники води й електрики."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1323 @@
+{
+  "id": "cs-a0-u008",
+  "lessons": [
+    {
+      "title": "Ліворуч і праворуч",
+      "goal": "Спитати, де туалет, і зрозуміти «ліворуч» чи «праворуч».",
+      "repeat": [
+        "Promiňte",
+        "vchod",
+        "východ"
+      ],
+      "words": [
+        {
+          "cs": "vlevo",
+          "uk": "ліворуч",
+          "say": "влево",
+          "exCs": "Vchod je vlevo.",
+          "exUk": "Вхід ліворуч."
+        },
+        {
+          "cs": "vpravo",
+          "uk": "праворуч",
+          "say": "вправо",
+          "exCs": "Východ je vpravo.",
+          "exUk": "Вихід праворуч."
+        },
+        {
+          "cs": "Kde je toaleta",
+          "uk": "де туалет",
+          "say": "кде є тоалета",
+          "exCs": "Promiňte, kde je toaleta?",
+          "exUk": "Вибачте, де туалет?"
+        },
+        {
+          "cs": "Je to vlevo",
+          "uk": "це ліворуч",
+          "say": "є то влево",
+          "exCs": "Toaleta? Je to vlevo.",
+          "exUk": "Туалет? Це ліворуч."
+        },
+        {
+          "cs": "Je to vpravo",
+          "uk": "це праворуч",
+          "say": "є то вправо",
+          "exCs": "Pokladna? Je to vpravo.",
+          "exUk": "Каса? Це праворуч."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Тобі показують пальцем на ліву сторону. Що кажуть?",
+          "right": "vlevo",
+          "wrong": [
+            "vpravo",
+            "rovně"
+          ],
+          "why": "Vlevo — ліворуч."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "ліворуч",
+              "vlevo"
+            ],
+            [
+              "праворуч",
+              "vpravo"
+            ],
+            [
+              "де туалет",
+              "Kde je toaleta"
+            ],
+            [
+              "це ліворуч",
+              "Je to vlevo"
+            ]
+          ],
+          "why": "Це слова для напрямку."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про туалет. Продавець відповідає «Je to vlevo». Що це?",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kde je toaleta?"
+            ],
+            [
+              "Prodavač",
+              "Je to vlevo."
+            ]
+          ],
+          "right": "Туалет ліворуч.",
+          "wrong": [
+            "Туалет праворуч.",
+            "Туалет зачинено."
+          ],
+          "why": "Je to vlevo — це ліворуч."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kde je toaleta? — Vpravo.",
+          "statement": "Туалет ліворуч.",
+          "answer": false,
+          "why": "Vpravo — праворуч, тому туалет праворуч."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «праворуч».",
+          "sentence": "Východ je ___.",
+          "answers": [
+            "vpravo"
+          ],
+          "hint": "Шість літер, починається на v.",
+          "why": "Vpravo — праворуч."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Вхід з лівого боку.",
+          "sentence": "Vchod je [vlevo|vpravo].",
+          "why": "Vlevo — ліворуч."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш туалет у кафе.",
+          "right": "Promiňte, kde je toaleta?",
+          "wrong": [
+            "Promiňte, toaleta kde vlevo?",
+            "Kde toaleta je promiňte?"
+          ],
+          "why": "Kde je toaleta — де туалет?"
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де туалет?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je toaleta?",
+          "why": "Promiňte — вибачте, kde je toaleta — де туалет."
+        }
+      ]
+    },
+    {
+      "title": "Прямо, тут і там",
+      "goal": "Показати «прямо», «тут» і «там».",
+      "repeat": [
+        "pokladna",
+        "východ",
+        "vpravo"
+      ],
+      "words": [
+        {
+          "cs": "rovně",
+          "uk": "прямо",
+          "say": "ровне",
+          "exCs": "Jděte rovně.",
+          "exUk": "Йдіть прямо."
+        },
+        {
+          "cs": "tady",
+          "uk": "тут",
+          "say": "тади",
+          "exCs": "Pokladna je tady.",
+          "exUk": "Каса тут."
+        },
+        {
+          "cs": "tam",
+          "uk": "там",
+          "say": "там",
+          "exCs": "Východ je tam.",
+          "exUk": "Вихід там."
+        },
+        {
+          "cs": "Jděte rovně",
+          "uk": "йдіть прямо",
+          "say": "йдьте ровне",
+          "exCs": "Jděte rovně a pak vlevo.",
+          "exUk": "Йдіть прямо, а потім ліворуч."
+        },
+        {
+          "cs": "Jděte vpravo",
+          "uk": "йдіть праворуч",
+          "say": "йдьте вправо",
+          "exCs": "Jděte vpravo, prosím.",
+          "exUk": "Йдіть праворуч, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прямо",
+              "rovně"
+            ],
+            [
+              "тут",
+              "tady"
+            ],
+            [
+              "там",
+              "tam"
+            ],
+            [
+              "йдіть прямо",
+              "Jděte rovně"
+            ]
+          ],
+          "why": "Це слова для дороги."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Тобі кажуть «Jděte rovně». Куди йти?",
+          "right": "прямо",
+          "wrong": [
+            "ліворуч",
+            "назад"
+          ],
+          "why": "Rovně — прямо."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pokladna je tady. Východ je tam.",
+          "statement": "Каса там.",
+          "answer": false,
+          "why": "Pokladna je tady — каса тут."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про вихід.",
+          "dialogue": [
+            [
+              "Ty",
+              "Kde je východ?"
+            ],
+            [
+              "Prodavač",
+              "Jděte rovně."
+            ]
+          ],
+          "right": "Іди прямо.",
+          "wrong": [
+            "Іди ліворуч.",
+            "Стій тут."
+          ],
+          "why": "Jděte rovně — йдіть прямо."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «там».",
+          "sentence": "Východ je ___.",
+          "answers": [
+            "tam"
+          ],
+          "hint": "Три літери, починається на t.",
+          "why": "Tam — там."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти вже на місці.",
+          "sentence": "Pokladna je [tady|tam].",
+          "why": "Tady — тут."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Хтось питає, де вихід. Він далеко прямо.",
+          "right": "Jděte rovně.",
+          "wrong": [
+            "Rovně jděte tady.",
+            "Jděte rovně tam vpravo ano."
+          ],
+          "why": "Jděte rovně — йдіть прямо."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Йдіть прямо, будь ласка». Почни зі слова «Jděte».",
+          "sentence": "Jděte rovně, prosím.",
+          "why": "Jděte rovně — йдіть прямо."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: напрямки",
+      "goal": "Повторити напрямки й питання «де».",
+      "repeat": [
+        "Promiňte",
+        "vlevo",
+        "vpravo",
+        "rovně",
+        "tady",
+        "tam",
+        "Kde je toaleta",
+        "vchod",
+        "východ",
+        "Děkuju"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "ліворуч",
+              "vlevo"
+            ],
+            [
+              "праворуч",
+              "vpravo"
+            ],
+            [
+              "прямо",
+              "rovně"
+            ],
+            [
+              "тут",
+              "tady"
+            ],
+            [
+              "там",
+              "tam"
+            ]
+          ],
+          "why": "Це слова напрямків, які ти вже знаєш."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Promiňte, kde je toaleta?",
+            "Prodavač: Jděte rovně.",
+            "Ty: A pak vlevo?",
+            "Prodavač: Ano. Je to tam.",
+            "Ty: Děkuju."
+          ],
+          "why": "Спершу питання, потім шлях і подяка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «праворуч»?",
+          "right": "vpravo",
+          "wrong": [
+            "vlevo",
+            "rovně"
+          ],
+          "why": "Vpravo — праворуч."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vchod je vlevo. Východ je vpravo.",
+          "statement": "Вихід праворуч.",
+          "answer": true,
+          "why": "Východ je vpravo — вихід праворуч."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Jděte [rovně|tady], pak vlevo.",
+          "why": "Rovně — прямо."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «ліворуч».",
+          "sentence": "Vchod je ___.",
+          "answers": [
+            "vlevo"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Vlevo — ліворуч."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де вхід.",
+          "right": "Promiňte, kde je vchod?",
+          "wrong": [
+            "Promiňte, vchod je kde?",
+            "Kde promiňte vchod vlevo?"
+          ],
+          "why": "Kde je vchod — де вхід?"
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Йдіть прямо, а потім ліворуч». Почни зі слова «Jděte».",
+          "sentence": "Jděte rovně a pak vlevo.",
+          "why": "Jděte rovně a pak vlevo — йдіть прямо, а потім ліворуч."
+        }
+      ]
+    },
+    {
+      "title": "Близько чи далеко?",
+      "goal": "Сказати, чи місце близько, чи далеко.",
+      "repeat": [
+        "rovně",
+        "Jděte rovně",
+        "zavřeno"
+      ],
+      "words": [
+        {
+          "cs": "blízko",
+          "uk": "близько",
+          "say": "близко",
+          "exCs": "Pošta je blízko.",
+          "exUk": "Пошта близько."
+        },
+        {
+          "cs": "daleko",
+          "uk": "далеко",
+          "say": "далеко",
+          "exCs": "Nádraží je daleko.",
+          "exUk": "Вокзал далеко."
+        },
+        {
+          "cs": "Je to blízko",
+          "uk": "це близько",
+          "say": "є то близко",
+          "exCs": "Pekárna? Je to blízko.",
+          "exUk": "Пекарня? Це близько."
+        },
+        {
+          "cs": "Je to daleko",
+          "uk": "це далеко",
+          "say": "є то далеко",
+          "exCs": "Banka? Je to daleko.",
+          "exUk": "Банк? Це далеко."
+        },
+        {
+          "cs": "Kde je",
+          "uk": "де є",
+          "say": "кде є",
+          "exCs": "Kde je pekárna?",
+          "exUk": "Де пекарня?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Пекарня за рогом, зовсім поруч. Що кажеш?",
+          "right": "Je to blízko.",
+          "wrong": [
+            "Je to daleko.",
+            "Je to zavřeno."
+          ],
+          "why": "Blízko — близько."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "близько",
+              "blízko"
+            ],
+            [
+              "далеко",
+              "daleko"
+            ],
+            [
+              "це близько",
+              "Je to blízko"
+            ],
+            [
+              "це далеко",
+              "Je to daleko"
+            ]
+          ],
+          "why": "Це слова про відстань."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kde je pošta? — Je to daleko. Jděte rovně.",
+          "statement": "Пошта далеко.",
+          "answer": true,
+          "why": "Daleko — далеко."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про банк.",
+          "dialogue": [
+            [
+              "Ty",
+              "Kde je banka?"
+            ],
+            [
+              "Soused",
+              "Je to blízko."
+            ]
+          ],
+          "right": "Банк близько.",
+          "wrong": [
+            "Банк далеко.",
+            "Банк зачинений."
+          ],
+          "why": "Je to blízko — це близько."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «далеко».",
+          "sentence": "Nádraží je ___.",
+          "answers": [
+            "daleko"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Daleko — далеко."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "До кав’ярні п’ять хвилин пішки.",
+          "sentence": "Je to [blízko|daleko].",
+          "why": "Blízko — близько."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де пекарня.",
+          "right": "Kde je pekárna?",
+          "wrong": [
+            "Kde pekárna je je?",
+            "Pekárna kde je blízko dobrý?"
+          ],
+          "why": "Kde je pekárna — де пекарня?"
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Це далеко, йдіть прямо». Почни зі слова «Je».",
+          "sentence": "Je to daleko, jděte rovně.",
+          "why": "Je to daleko — це далеко, jděte rovně — йдіть прямо."
+        }
+      ]
+    },
+    {
+      "title": "Нагорі, внизу, поруч",
+      "goal": "Сказати, що місце нагорі, внизу чи поруч.",
+      "repeat": [
+        "pokladna",
+        "toalety",
+        "Kde je",
+        "výtah"
+      ],
+      "words": [
+        {
+          "cs": "nahoře",
+          "uk": "нагорі",
+          "say": "нагорже",
+          "exCs": "Toalety jsou nahoře.",
+          "exUk": "Туалет нагорі."
+        },
+        {
+          "cs": "dole",
+          "uk": "внизу",
+          "say": "доле",
+          "exCs": "Pokladna je dole.",
+          "exUk": "Каса внизу."
+        },
+        {
+          "cs": "vedle",
+          "uk": "поруч",
+          "say": "ведле",
+          "exCs": "Pekárna je vedle.",
+          "exUk": "Пекарня поруч."
+        },
+        {
+          "cs": "Za rohem",
+          "uk": "за рогом",
+          "say": "за рогем",
+          "exCs": "Pošta je za rohem.",
+          "exUk": "Пошта за рогом."
+        },
+        {
+          "cs": "Je to nahoře",
+          "uk": "це нагорі",
+          "say": "є то нагорже",
+          "exCs": "Kavárna? Je to nahoře.",
+          "exUk": "Кав’ярня? Це нагорі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "нагорі",
+              "nahoře"
+            ],
+            [
+              "внизу",
+              "dole"
+            ],
+            [
+              "поруч",
+              "vedle"
+            ],
+            [
+              "за рогом",
+              "Za rohem"
+            ]
+          ],
+          "why": "Це слова про місце."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Toalety jsou nahoře. Výtah je tady.",
+          "statement": "Туалет внизу.",
+          "answer": false,
+          "why": "Nahoře — нагорі."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про пошту.",
+          "dialogue": [
+            [
+              "Ty",
+              "Kde je pošta?"
+            ],
+            [
+              "Soused",
+              "Za rohem."
+            ]
+          ],
+          "right": "Пошта за рогом.",
+          "wrong": [
+            "Пошта далеко.",
+            "Пошта зачинена."
+          ],
+          "why": "Za rohem — за рогом."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «внизу».",
+          "sentence": "Pokladna je ___.",
+          "answers": [
+            "dole"
+          ],
+          "hint": "Чотири літери, починається на d.",
+          "why": "Dole — внизу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Кав’ярня на другому поверсі.",
+          "sentence": "Kavárna je [nahoře|dole].",
+          "why": "Nahoře — нагорі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти показуєш, що пекарня поруч.",
+          "right": "Pekárna je vedle.",
+          "wrong": [
+            "Pekárna vedle je dole za.",
+            "Vedle pekárna rohem."
+          ],
+          "why": "Vedle — поруч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Пошта за рогом». Почни зі слова «Pošta».",
+          "sentence": "Pošta je za rohem.",
+          "why": "Pošta je za rohem — пошта за рогом."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Каса на нижньому поверсі. Що кажеш?",
+          "right": "Pokladna je dole.",
+          "wrong": [
+            "Pokladna je nahoře.",
+            "Pokladna je vedle."
+          ],
+          "why": "Dole — внизу."
+        }
+      ]
+    },
+    {
+      "title": "Розмова на вулиці",
+      "goal": "Спитати дорогу й подякувати.",
+      "repeat": [
+        "Promiňte",
+        "Kde je",
+        "vlevo",
+        "rovně",
+        "Je to blízko",
+        "Za rohem",
+        "Děkuju",
+        "Prosím",
+        "Na shledanou"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Promiňte, kde je pošta?",
+            "Soused: Jděte rovně a pak vlevo.",
+            "Ty: Je to blízko?",
+            "Soused: Ano, za rohem.",
+            "Ty: Děkuju. Na shledanou."
+          ],
+          "why": "Порядок: питання, шлях, уточнення, подяка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти подякував. Що відповість сусід?",
+          "dialogue": [
+            [
+              "Ty",
+              "Děkuju!"
+            ]
+          ],
+          "right": "Prosím.",
+          "wrong": [
+            "Kde je?",
+            "Je to daleko."
+          ],
+          "why": "Prosím тут означає «будь ласка», відповідь на подяку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де банк?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je banka?",
+          "why": "Promiňte — вибачте, kde je banka — де банк."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Питаєш, де вхід",
+              "Kde je vchod?"
+            ],
+            [
+              "Тобі кажуть прямо",
+              "Jděte rovně."
+            ],
+            [
+              "Це за рогом",
+              "Je to za rohem."
+            ],
+            [
+              "Дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш уточнити, чи близько.",
+          "right": "Je to blízko?",
+          "wrong": [
+            "Blízko je to jde?",
+            "Je daleko to blízko?"
+          ],
+          "why": "Je to blízko — це близько?"
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pošta je za rohem. Jděte vlevo.",
+          "statement": "Пошта близько.",
+          "answer": true,
+          "why": "Za rohem — за рогом, тобто близько."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «де є пошта»?",
+          "right": "Kde je pošta?",
+          "wrong": [
+            "Je to blízko",
+            "Jděte rovně"
+          ],
+          "why": "Kde je pošta — де пошта?"
+        }
+      ]
+    },
+    {
+      "title": "Місця: пошта, банк, аптека",
+      "goal": "Назвати місця, які шукаєш у місті.",
+      "repeat": [
+        "Kde je",
+        "Je to blízko",
+        "Promiňte",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "obchod",
+          "uk": "магазин",
+          "say": "обхот",
+          "exCs": "Obchod je vedle.",
+          "exUk": "Магазин поруч."
+        },
+        {
+          "cs": "pekárna",
+          "uk": "пекарня",
+          "say": "пекарна",
+          "exCs": "Pekárna je tady.",
+          "exUk": "Пекарня тут."
+        },
+        {
+          "cs": "lékárna",
+          "uk": "аптека",
+          "say": "лекарна",
+          "exCs": "Lékárna je daleko.",
+          "exUk": "Аптека далеко."
+        },
+        {
+          "cs": "pošta",
+          "uk": "пошта",
+          "say": "пошта",
+          "exCs": "Pošta je za rohem.",
+          "exUk": "Пошта за рогом."
+        },
+        {
+          "cs": "Kde je pošta",
+          "uk": "де пошта",
+          "say": "кде є пошта",
+          "exCs": "Promiňte, kde je pošta?",
+          "exUk": "Вибачте, де пошта?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти шукаєш місце, де купують ліки. Що це?",
+          "right": "lékárna",
+          "wrong": [
+            "pekárna",
+            "pošta"
+          ],
+          "why": "Lékárna — аптека."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kde je lékárna? — Je to blízko. Pekárna je vedle.",
+          "statement": "Аптека близько.",
+          "answer": true,
+          "why": "Je to blízko — це близько."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про пошту.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kde je pošta?"
+            ],
+            [
+              "Soused",
+              "Je to tam."
+            ]
+          ],
+          "right": "Пошта там.",
+          "wrong": [
+            "Пошта тут.",
+            "Пошта зачинена."
+          ],
+          "why": "Je to tam — це там."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «аптека» без діакритики.",
+          "sentence": "Kde je ___?",
+          "answers": [
+            "lekarna"
+          ],
+          "hint": "Вісім літер, починається на l.",
+          "why": "Lékárna — аптека. Без діакритики lekarna."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі потрібен хліб.",
+          "sentence": "Jdu do [pekárny|pošty].",
+          "why": "Pekárna — де купують хліб."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де магазин.",
+          "right": "Promiňte, kde je obchod?",
+          "wrong": [
+            "Promiňte, obchod je kde?",
+            "Kde promiňte obchod?"
+          ],
+          "why": "Kde je obchod — де магазин?"
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Де аптека?». Почни зі слова «Kde».",
+          "sentence": "Kde je lékárna, prosím?",
+          "why": "Kde je lékárna — де аптека."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "магазин",
+              "obchod"
+            ],
+            [
+              "пекарня",
+              "pekárna"
+            ],
+            [
+              "аптека",
+              "lékárna"
+            ],
+            [
+              "пошта",
+              "pošta"
+            ]
+          ],
+          "why": "Це місця в місті."
+        }
+      ]
+    },
+    {
+      "title": "Я загубився",
+      "goal": "Сказати, що загубився, і попросити показати дорогу.",
+      "repeat": [
+        "Promiňte",
+        "rovně",
+        "Je to blízko",
+        "Jděte rovně"
+      ],
+      "words": [
+        {
+          "cs": "Ztratil jsem se",
+          "uk": "я загубився",
+          "say": "стратил есем се",
+          "exCs": "Promiňte, ztratil jsem se.",
+          "exUk": "Вибачте, я загубився."
+        },
+        {
+          "cs": "Jdu správně",
+          "uk": "я йду правильно",
+          "say": "йду справне",
+          "exCs": "Jdu správně?",
+          "exUk": "Я йду правильно?"
+        },
+        {
+          "cs": "Jak se tam dostanu",
+          "uk": "як туди дістатися",
+          "say": "як се там достану",
+          "exCs": "Jak se tam dostanu?",
+          "exUk": "Як туди дістатися?"
+        },
+        {
+          "cs": "Můžete mi ukázat",
+          "uk": "можете мені показати",
+          "say": "можете мі указат",
+          "exCs": "Můžete mi ukázat cestu?",
+          "exUk": "Можете мені показати дорогу?"
+        },
+        {
+          "cs": "cesta",
+          "uk": "дорога",
+          "say": "цеста",
+          "exCs": "Cesta je rovně.",
+          "exUk": "Дорога прямо."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти загубився й підходиш до людини. Що скажеш?",
+          "right": "Ztratil jsem se.",
+          "wrong": [
+            "Jdu rovně.",
+            "Je to blízko."
+          ],
+          "why": "Ztratil jsem se — я загубився."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш, чи правильно йдеш.",
+          "dialogue": [
+            [
+              "Ty",
+              "Jdu správně?"
+            ],
+            [
+              "Soused",
+              "Ano, jděte rovně."
+            ]
+          ],
+          "right": "Так, іди прямо.",
+          "wrong": [
+            "Ні, зачинено.",
+            "Ні, там пес."
+          ],
+          "why": "Ano — так, rovně — прямо."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, ztratil jsem se. Jak se tam dostanu?",
+          "statement": "Людина загубилася.",
+          "answer": true,
+          "why": "Ztratil jsem se — я загубився."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «дорога» без діакритики.",
+          "sentence": "Můžete mi ukázat ___?",
+          "answers": [
+            "cestu"
+          ],
+          "hint": "П’ять літер, починається на c. Пиши «cestu».",
+          "why": "Cesta — дорога. У фразі пишемо cestu."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш, як туди дістатися.",
+          "sentence": "Jak se tam [dostanu|ztratil]?",
+          "why": "Dostanu — дістанусь."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш показати дорогу.",
+          "right": "Můžete mi ukázat cestu?",
+          "wrong": [
+            "Můžete mi cesta ukázat jde?",
+            "Ukázat mi můžete ztratil?"
+          ],
+          "why": "Můžete mi ukázat — можете мені показати."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, я загубився». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, ztratil jsem se.",
+          "why": "Promiňte, ztratil jsem se — вибачте, я загубився."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я загубився",
+              "Ztratil jsem se"
+            ],
+            [
+              "я йду правильно",
+              "Jdu správně"
+            ],
+            [
+              "як туди дістатися",
+              "Jak se tam dostanu"
+            ],
+            [
+              "дорога",
+              "cesta"
+            ]
+          ],
+          "why": "Це фрази, коли шукаєш дорогу."
+        }
+      ]
+    },
+    {
+      "title": "З життя: план, SMS, чат",
+      "goal": "Прочитати план магазину, SMS і чат про дорогу.",
+      "repeat": [
+        "vlevo",
+        "vpravo",
+        "rovně",
+        "pokladna",
+        "toalety",
+        "pošta",
+        "lékárna",
+        "Za rohem"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай план поверху.",
+          "title": "Plán",
+          "fields": [
+            [
+              "Nahoře",
+              "toalety"
+            ],
+            [
+              "Dole",
+              "pokladna"
+            ],
+            [
+              "Vlevo",
+              "lékárna"
+            ],
+            [
+              "Vpravo",
+              "pošta"
+            ]
+          ],
+          "question": "Де каса?",
+          "right": "внизу",
+          "wrong": [
+            "нагорі",
+            "ліворуч"
+          ],
+          "why": "Dole — внизу, і поруч слово pokladna."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від друга.",
+          "sender": "Kamarád (SMS)",
+          "body": "Ahoj! Jsem na poště. Lékárna je za rohem vlevo. Jděte rovně.",
+          "question": "Де аптека?",
+          "right": "за рогом ліворуч",
+          "wrong": [
+            "праворуч",
+            "далеко"
+          ],
+          "why": "Za rohem vlevo — за рогом ліворуч."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На вказівнику «Východ → rovně». Куди йти?",
+          "right": "прямо",
+          "wrong": [
+            "ліворуч",
+            "праворуч"
+          ],
+          "why": "Rovně — прямо."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "нагорі",
+              "nahoře"
+            ],
+            [
+              "внизу",
+              "dole"
+            ],
+            [
+              "пошта",
+              "pošta"
+            ],
+            [
+              "аптека",
+              "lékárna"
+            ]
+          ],
+          "why": "Це слова з плану."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Друг питає, де ти. Ти поруч із поштою.",
+          "right": "Jsem vedle pošty.",
+          "wrong": [
+            "Vedle pošty jsem je.",
+            "Pošta jsem vedle."
+          ],
+          "why": "Jsem vedle pošty — я поруч із поштою."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із сусідом.",
+          "sender": "Soused (chat)",
+          "body": "Obchod je vedle pekárny. Je to blízko. Jděte vpravo.",
+          "question": "Куди йти?",
+          "right": "праворуч",
+          "wrong": [
+            "ліворуч",
+            "прямо"
+          ],
+          "why": "Jděte vpravo — йдіть праворуч."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Toalety jsou nahoře. Pokladna je dole.",
+          "statement": "Каса нагорі.",
+          "answer": false,
+          "why": "Dole — внизу."
+        }
+      ]
+    },
+    {
+      "title": "Гра: куди йти?",
+      "goal": "Закріпити напрямки й місця в грі.",
+      "repeat": [
+        "Promiňte",
+        "Kde je",
+        "vlevo",
+        "vpravo",
+        "rovně",
+        "blízko",
+        "daleko",
+        "Děkuju",
+        "pošta",
+        "lékárna"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда переплутав стрілки. З’єднай.",
+          "pairs": [
+            [
+              "ліворуч",
+              "vlevo"
+            ],
+            [
+              "праворуч",
+              "vpravo"
+            ],
+            [
+              "прямо",
+              "rovně"
+            ],
+            [
+              "близько",
+              "blízko"
+            ],
+            [
+              "далеко",
+              "daleko"
+            ]
+          ],
+          "why": "Це слова напрямків і відстані."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Promiňte, kde je lékárna?",
+            "Soused: Jděte rovně a pak vpravo.",
+            "Ty: Je to daleko?",
+            "Soused: Ne, je to blízko.",
+            "Ty: Děkuju."
+          ],
+          "why": "Спершу питання, потім шлях, уточнення й подяка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «де пошта»?",
+          "right": "Kde je pošta?",
+          "wrong": [
+            "Jdu správně?",
+            "Je to blízko."
+          ],
+          "why": "Kde je pošta — де пошта?"
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pošta je blízko. Lékárna je daleko.",
+          "statement": "Пошта далеко.",
+          "answer": false,
+          "why": "Blízko — близько."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш аптеку й питаєш.",
+          "right": "Promiňte, kde je lékárna?",
+          "wrong": [
+            "Lékárna promiňte kde je?",
+            "Promiňte lékárna blízko kde?"
+          ],
+          "why": "Kde je lékárna — де аптека?"
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Jděte {rovně}.",
+            "Je to {blízko}.",
+            "{Promiňte}, kde je banka?"
+          ],
+          "extra": [
+            "dole"
+          ],
+          "why": "Rovně — прямо, blízko — близько, promiňte — вибачте."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Йдіть праворуч, пошта близько». Почни зі слова «Jděte».",
+          "sentence": "Jděte vpravo, pošta je blízko.",
+          "why": "Jděte vpravo — йдіть праворуч, pošta je blízko — пошта близько."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «прямо».",
+          "sentence": "Jděte ___, prosím.",
+          "answers": [
+            "rovne"
+          ],
+          "hint": "Пʼять літер, починається на r. Пиши без діакритики.",
+          "why": "Rovně — прямо. Без діакритики rovne."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1301 @@
+{
+ "id": "de-a0-u005",
+ "lessons": [
+  {
+   "title": "У магазині: хліб, молоко, вода",
+   "goal": "Попросити хліб, молоко або воду й не загубитися біля прилавка.",
+   "repeat": [
+    "Guten Tag",
+    "Was kostet das"
+   ],
+   "words": [
+    {
+     "cs": "Brot",
+     "uk": "хліб",
+     "say": "брот",
+     "exCs": "Brot ist billig.",
+     "exUk": "Хліб дешевий."
+    },
+    {
+     "cs": "Milch",
+     "uk": "молоко",
+     "say": "мільх",
+     "exCs": "Milch, bitte.",
+     "exUk": "Молоко, будь ласка."
+    },
+    {
+     "cs": "Wasser",
+     "uk": "вода",
+     "say": "вассер",
+     "exCs": "Wasser ist gratis.",
+     "exUk": "Вода безкоштовна."
+    },
+    {
+     "cs": "Ich nehme",
+     "uk": "візьму",
+     "say": "іх нехме",
+     "exCs": "Ich nehme Wasser.",
+     "exUk": "Візьму воду."
+    },
+    {
+     "cs": "Brot, bitte",
+     "uk": "хліб будь ласка",
+     "say": "брот, бітте",
+     "exCs": "Guten Tag, Brot, bitte.",
+     "exUk": "Добрий день, хліб, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти в магазині й хочеш хліб. Що скажеш?",
+     "right": "Brot, bitte.",
+     "wrong": [
+      "Wasser, bitte.",
+      "Milch, null."
+     ],
+     "why": "Brot — хліб, bitte — будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хліб",
+       "Brot"
+      ],
+      [
+       "молоко",
+       "Milch"
+      ],
+      [
+       "вода",
+       "Wasser"
+      ],
+      [
+       "візьму",
+       "Ich nehme"
+      ]
+     ],
+     "why": "Brot — хліб, Milch — молоко, Wasser — вода, ich nehme — візьму."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти зайшов у магазин і хочеш молоко.",
+     "right": "Guten Tag. Milch, bitte.",
+     "wrong": [
+      "Guten Tag. Milch, ich habe nicht.",
+      "Milch, wie viel guten Tag."
+     ],
+     "why": "Привітання, потім Milch, bitte."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, що ти хочеш. Що відповіси?",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Guten Tag. Was darf es sein?"
+      ]
+     ],
+     "right": "Ich nehme Brot.",
+     "wrong": [
+      "Das Brot kostet zwei.",
+      "Ich habe kein Brot."
+     ],
+     "why": "Ich nehme Brot — візьму хліб. Was darf es sein питає, що ти візьмеш."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «молоко» без діакритики.",
+     "sentence": "Guten Tag, ___, bitte.",
+     "answers": [
+      "Milch"
+     ],
+     "hint": "Починається на M, п’ять літер.",
+     "why": "Milch — молоко. Без діакритики пишемо Milch."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag. Ich nehme Wasser. Was kostet das?",
+     "statement": "Людина хоче купити воду.",
+     "answer": true,
+     "why": "Ich nehme Wasser — візьму воду, was kostet das — скільки це коштує."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хліб, будь ласка». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, Brot, bitte.",
+     "why": "Привітання, а потім Brot, bitte."
+    }
+   ]
+  },
+  {
+   "title": "Пакет, картка й чек",
+   "goal": "Сказати, що платиш карткою, що пакет не потрібен, і попросити чек.",
+   "repeat": [
+    "Brot, bitte",
+    "Was kostet das"
+   ],
+   "words": [
+    {
+     "cs": "Tüte",
+     "uk": "пакет",
+     "say": "тюте",
+     "exCs": "Eine Tüte, bitte.",
+     "exUk": "Пакет, будь ласка."
+    },
+    {
+     "cs": "Ohne Tüte",
+     "uk": "без пакета",
+     "say": "охне тюте",
+     "exCs": "Brot, bitte. Ohne Tüte.",
+     "exUk": "Хліб, будь ласка. Без пакета."
+    },
+    {
+     "cs": "Mit Karte, bitte",
+     "uk": "карткою будь ласка",
+     "say": "міт карте, бітте",
+     "exCs": "Was kostet das? Mit Karte, bitte.",
+     "exUk": "Скільки це коштує? Карткою, будь ласка."
+    },
+    {
+     "cs": "bar",
+     "uk": "готівкою",
+     "say": "бар",
+     "exCs": "Ich zahle bar.",
+     "exUk": "Плачу готівкою."
+    },
+    {
+     "cs": "Kassenbon",
+     "uk": "чек",
+     "say": "кассенбон",
+     "exCs": "Den Kassenbon, bitte.",
+     "exUk": "Чек, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш заплатити карткою. Що скажеш?",
+     "right": "Mit Karte, bitte.",
+     "wrong": [
+      "Bar ist mit Karte.",
+      "Eine Tüte, bitte."
+     ],
+     "why": "Mit Karte, bitte — карткою, будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "пакет",
+       "Tüte"
+      ],
+      [
+       "без пакета",
+       "Ohne Tüte"
+      ],
+      [
+       "готівкою",
+       "bar"
+      ],
+      [
+       "чек",
+       "Kassenbon"
+      ]
+     ],
+     "why": "Tüte — пакет, ohne Tüte — без пакета, bar — готівкою, Kassenbon — чек."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає про пакет. Тобі він не потрібен.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Möchten Sie eine Tüte?"
+      ]
+     ],
+     "right": "Nein. Ohne Tüte.",
+     "wrong": [
+      "Ja, ohne Tüte.",
+      "Mit Karte, Tüte."
+     ],
+     "why": "Ohne Tüte — без пакета. Möchten Sie eine Tüte питає, чи потрібен пакет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Was kostet das? Brot, bitte. Mit Karte. Ohne Tüte.",
+     "statement": "Людина платить карткою й пакета не бере.",
+     "answer": true,
+     "why": "Mit Karte — карткою, ohne Tüte — без пакета."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець питає, як платиш. Ти даєш готівку.",
+     "sentence": "Ich zahle [bar|mit Karte].",
+     "why": "Bar — готівкою. Платиш готівкою, тож bar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «пакет» без діакритики.",
+     "sentence": "Brot, bitte. ___, bitte.",
+     "answers": [
+      "Tuete"
+     ],
+     "hint": "Починається на T, п’ять літер.",
+     "why": "Tüte — пакет. Без діакритики пишемо Tuete."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти заплатив і хочеш чек.",
+     "right": "Den Kassenbon, bitte.",
+     "wrong": [
+      "Eine Tüte, bitte.",
+      "Bar, bitte."
+     ],
+     "why": "Kassenbon — чек, а bitte — будь ласка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Карткою, будь ласка, без пакета». Почни зі слова «Mit».",
+     "sentence": "Mit Karte, bitte, ohne Tüte.",
+     "why": "Mit Karte, bitte — карткою, будь ласка, ohne Tüte — без пакета."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: магазин",
+   "goal": "Повторити слова з магазину й числа.",
+   "repeat": [
+    "Guten Tag",
+    "Brot",
+    "Milch",
+    "Wasser",
+    "Ich nehme",
+    "Tüte",
+    "Mit Karte, bitte",
+    "Was kostet das",
+    "Zwanzig Euro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хліб",
+       "Brot"
+      ],
+      [
+       "пакет",
+       "Tüte"
+      ],
+      [
+       "вода",
+       "Wasser"
+      ],
+      [
+       "чек",
+       "Kassenbon"
+      ],
+      [
+       "молоко",
+       "Milch"
+      ]
+     ],
+     "why": "Це слова, які ти вже знаєш із магазину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Brot, bitte.",
+      "Verkäufer: Zwanzig Euro.",
+      "Du: Mit Karte, bitte.",
+      "Verkäufer: Möchten Sie eine Tüte?",
+      "Du: Nein. Auf Wiedersehen."
+     ],
+     "why": "Привітання, прохання, ціна, оплата й пакет, прощання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag. Ich nehme Milch. Was kostet das? Zwanzig Euro.",
+     "statement": "Молоко коштує двадцять крон.",
+     "answer": true,
+     "why": "Zwanzig Euro — двадцять крон."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «без пакета»?",
+     "right": "Ohne Tüte",
+     "wrong": [
+      "Mit Karte, bitte",
+      "Ich nehme Wasser"
+     ],
+     "why": "Ohne Tüte — без пакета."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Ich nehme [Wasser|eine Tüte], bitte. Ich habe Durst.",
+     "why": "Wasser — це те, що п’ють, коли хочеться пити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «вода».",
+     "sentence": "Was kostet ___? Fünf Euro.",
+     "answers": [
+      "Wasser"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Wasser — вода."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш хліб і платиш карткою.",
+     "right": "Brot, bitte. Mit Karte.",
+     "wrong": [
+      "Brot, bitte. Bar mit Karte.",
+      "Mit Karte, bitte, Brot Wasser."
+     ],
+     "why": "Спершу товар, потім спосіб оплати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму молоко». Почни зі слова «Ich».",
+     "sentence": "Ich nehme Milch.",
+     "why": "Ich nehme — візьму, Milch — молоко."
+    }
+   ]
+  },
+  {
+   "title": "Дякую, прошу, вибачте",
+   "goal": "Подякувати, відповісти на подяку й вибачитися.",
+   "repeat": [
+    "Auf Wiedersehen",
+    "Was kostet das"
+   ],
+   "words": [
+    {
+     "cs": "Danke",
+     "uk": "дякую",
+     "say": "данке",
+     "exCs": "Danke, auf Wiedersehen.",
+     "exUk": "Дякую, до побачення."
+    },
+    {
+     "cs": "Bitte",
+     "uk": "прошу",
+     "say": "бітте",
+     "exCs": "Bitte sehr, hier ist das Brot.",
+     "exUk": "Прошу, ось хліб."
+    },
+    {
+     "cs": "Gern geschehen",
+     "uk": "нема за що",
+     "say": "ґерн геше:ен",
+     "exCs": "Danke. Gern geschehen.",
+     "exUk": "Дякую. Нема за що."
+    },
+    {
+     "cs": "Entschuldigung",
+     "uk": "вибачте",
+     "say": "ентшульдіґунґ",
+     "exCs": "Entschuldigung, was kostet das?",
+     "exUk": "Вибачте, скільки це коштує?"
+    },
+    {
+     "cs": "Sonst noch etwas",
+     "uk": "ще щось",
+     "say": "зонст нох етвас",
+     "exCs": "Sonst noch etwas? Nein, danke.",
+     "exUk": "Ще щось? Ні, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Продавець дав тобі хліб. Що скажеш?",
+     "right": "Danke.",
+     "wrong": [
+      "Entschuldigung.",
+      "Gern geschehen."
+     ],
+     "why": "Danke — дякую."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "дякую",
+       "Danke"
+      ],
+      [
+       "прошу",
+       "Bitte"
+      ],
+      [
+       "нема за що",
+       "Gern geschehen"
+      ],
+      [
+       "вибачте",
+       "Entschuldigung"
+      ],
+      [
+       "ще щось",
+       "Sonst noch etwas"
+      ]
+     ],
+     "why": "Це п’ять коротких слів ввічливості."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти сказав «Danke». Продавець відповідає. Що це означає?",
+     "dialogue": [
+      [
+       "Du",
+       "Danke."
+      ],
+      [
+       "Verkäufer",
+       "Gern geschehen."
+      ]
+     ],
+     "right": "Нема за що.",
+     "wrong": [
+      "Вибачте.",
+      "Скільки це коштує?"
+     ],
+     "why": "Gern geschehen — нема за що, відповідь на подяку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти наступив комусь на ногу в черзі.",
+     "right": "Entschuldigung!",
+     "wrong": [
+      "Danke!",
+      "Gern geschehen!"
+     ],
+     "why": "Entschuldigung — вибачте."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Verkäufer: Bitte sehr, Brot. Du: Danke. Verkäufer: Gern geschehen.",
+     "statement": "Покупець подякував.",
+     "answer": true,
+     "why": "Danke — дякую, не geschehen — відповідь."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець питає, чи ще щось.",
+     "sentence": "[Sonst noch etwas|Gute Nacht]? Nein, danke.",
+     "why": "Sonst noch etwas — ще щось. Це питання продавця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «дякую» без діакритики.",
+     "sentence": "___. Auf Wiedersehen.",
+     "answers": [
+      "danke"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Danke — дякую. Без діакритики пишемо danke."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, скільки це коштує?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, was kostet das?",
+     "why": "Entschuldigung — вибачте, а далі звичне питання про ціну."
+    }
+   ]
+  },
+  {
+   "title": "Це все. У вас є?",
+   "goal": "Спитати, чи є товар, і сказати, що це все.",
+   "repeat": [
+    "Danke",
+    "Ich nehme",
+    "Brot"
+   ],
+   "words": [
+    {
+     "cs": "Das ist alles",
+     "uk": "це все",
+     "say": "даз ішт аллез",
+     "exCs": "Das ist alles, danke.",
+     "exUk": "Це все, дякую."
+    },
+    {
+     "cs": "Haben Sie",
+     "uk": "у вас є",
+     "say": "хабен зі",
+     "exCs": "Haben Sie Milch?",
+     "exUk": "У вас є молоко?"
+    },
+    {
+     "cs": "Haben wir nicht",
+     "uk": "у нас немає",
+     "say": "хабен віа ніхт",
+     "exCs": "Milch haben wir nicht.",
+     "exUk": "Молока в нас немає."
+    },
+    {
+     "cs": "Käse",
+     "uk": "сир",
+     "say": "кезе",
+     "exCs": "Ich nehme Käse.",
+     "exUk": "Візьму сир."
+    },
+    {
+     "cs": "Butter",
+     "uk": "масло",
+     "say": "бутте",
+     "exCs": "Haben Sie Butter?",
+     "exUk": "У вас є масло?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи є молоко. Що скажеш?",
+     "right": "Haben Sie Milch?",
+     "wrong": [
+      "Milch haben wir nicht da?",
+      "Das ist alles?"
+     ],
+     "why": "Haben Sie — у вас є."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "це все",
+       "Das ist alles"
+      ],
+      [
+       "у вас є",
+       "Haben Sie"
+      ],
+      [
+       "у нас немає",
+       "Haben wir nicht"
+      ],
+      [
+       "сир",
+       "Käse"
+      ],
+      [
+       "масло",
+       "Butter"
+      ]
+     ],
+     "why": "Це слова й фрази для розмови біля прилавка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про масло. Продавець каже «Haben wir nicht». Що це означає?",
+     "dialogue": [
+      [
+       "Du",
+       "Haben Sie Butter?"
+      ],
+      [
+       "Verkäufer",
+       "Haben wir nicht."
+      ]
+     ],
+     "right": "Масла немає.",
+     "wrong": [
+      "Масло є.",
+      "Масло дорого."
+     ],
+     "why": "Haben wir nicht — у нас немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти купив усе, що хотів.",
+     "right": "Das ist alles, danke.",
+     "wrong": [
+      "Sie haben alles, danke.",
+      "Haben wir nicht, danke."
+     ],
+     "why": "Das ist alles — це все."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець каже, що молока немає.",
+     "sentence": "Milch [haben wir nicht|haben Sie].",
+     "why": "Haben wir nicht — у нас немає."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «сир» без діакритики.",
+     "sentence": "Ich nehme ___ und Brot.",
+     "answers": [
+      "Kaese"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Käse — сир. Без діакритики пишемо Kaese."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Haben Sie Käse? — Ja. Ich nehme Käse. Das ist alles.",
+     "statement": "Людина купує сир.",
+     "answer": true,
+     "why": "Ich nehme Käse — візьму сир."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «У вас є масло й сир?». Почни зі слова «Haben».",
+     "sentence": "Haben Sie Butter und Käse?",
+     "why": "Haben Sie Butter und Käse — у вас є масло й сир."
+    }
+   ]
+  },
+  {
+   "title": "Розмова біля прилавка",
+   "goal": "Пройти всю розмову в магазині від привітання до прощання.",
+   "repeat": [
+    "Guten Tag",
+    "Ich nehme",
+    "Haben Sie",
+    "Haben wir nicht",
+    "Das ist alles",
+    "Mit Karte, bitte",
+    "Danke",
+    "Auf Wiedersehen",
+    "Brot"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Haben Sie Milch?",
+      "Verkäufer: Ja. Was darf es sein?",
+      "Du: Ich nehme Milch und Brot.",
+      "Verkäufer: Ist das alles?",
+      "Du: Ja, danke. Mit Karte, bitte."
+     ],
+     "why": "Розмова іде за порядком: привітання, питання, вибір, оплата."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, чи це все.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Sonst noch etwas?"
+      ]
+     ],
+     "right": "Das ist alles, danke.",
+     "wrong": [
+      "Ich nehme mit Karte.",
+      "Das ist billig."
+     ],
+     "why": "Das ist alles — це все."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хто сказав «Brot haben wir nicht»?",
+     "right": "Продавець",
+     "wrong": [
+      "Покупець",
+      "Обидва"
+     ],
+     "why": "Haben wir nicht — у нас немає, так каже продавець про свій магазин."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Verkäufer: Guten Tag. Du: Haben Sie Käse? Verkäufer: Haben wir nicht.",
+     "statement": "Сиру в магазині немає.",
+     "answer": true,
+     "why": "Haben wir nicht — у нас немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Продавець дав тобі здачу й чек.",
+     "right": "Danke. Auf Wiedersehen.",
+     "wrong": [
+      "Haben wir nicht. Auf Wiedersehen.",
+      "Haben Sie. Danke."
+     ],
+     "why": "Після покупки дякуємо й прощаємося."
+    },
+    {
+     "type": "matching",
+     "instruction": "Хто що каже?",
+     "pairs": [
+      [
+       "Ти питаєш про товар",
+       "Haben Sie Butter?"
+      ],
+      [
+       "Продавець: нема",
+       "Haben wir nicht."
+      ],
+      [
+       "Ти кажеш, що це все",
+       "Das ist alles."
+      ],
+      [
+       "Ти дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна репліка має свого автора."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму сир, це все». Почни зі слова «Ich».",
+     "sentence": "Ich nehme Käse, das ist alles.",
+     "why": "Ich nehme Käse — візьму сир, das ist alles — це все."
+    }
+   ]
+  },
+  {
+   "title": "Сіль, цукор, яйця, пиво",
+   "goal": "Назвати ще п’ять товарів із полиці.",
+   "repeat": [
+    "Haben Sie",
+    "Ich nehme",
+    "Was kostet das"
+   ],
+   "words": [
+    {
+     "cs": "Salz",
+     "uk": "сіль",
+     "say": "зальц",
+     "exCs": "Haben Sie Salz?",
+     "exUk": "У вас є сіль?"
+    },
+    {
+     "cs": "Zucker",
+     "uk": "цукор",
+     "say": "цукер",
+     "exCs": "Zucker haben wir nicht.",
+     "exUk": "Цукру в нас немає."
+    },
+    {
+     "cs": "Eier",
+     "uk": "яйця",
+     "say": "айер",
+     "exCs": "Ich nehme Eier.",
+     "exUk": "Візьму яйця."
+    },
+    {
+     "cs": "Bier",
+     "uk": "пиво",
+     "say": "бір",
+     "exCs": "Bier ist teuer.",
+     "exUk": "Пиво дороге."
+    },
+    {
+     "cs": "Ich nehme einen Saft",
+     "uk": "візьму сік",
+     "say": "іх неме айнен зафт",
+     "exCs": "Ich nehme einen Saft.",
+     "exUk": "Візьму сік."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму яйця й сік». Почни зі слова «Ich».",
+     "sentence": "Ich nehme Eier und einen Saft.",
+     "why": "Ich nehme Eier und einen Saft — візьму яйця й сік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи є яйця.",
+     "right": "Haben Sie Eier?",
+     "wrong": [
+      "Haben Sie Bier Eier?",
+      "Eier haben Sie nicht?"
+     ],
+     "why": "Haben Sie Eier — у вас є яйця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «сіль» без діакритики.",
+     "sentence": "Haben Sie ___?",
+     "answers": [
+      "Salz"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Salz — сіль. Без діакритики пишемо Salz."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово до пирога.",
+     "sentence": "Ich nehme [Eier|Bier] und Zucker.",
+     "why": "Яйця й цукор потрібні для пирога."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich nehme Zucker. Was kostet das? Zwanzig Euro.",
+     "statement": "Цукор коштує двадцять крон.",
+     "answer": true,
+     "why": "Zwanzig Euro — двадцять крон."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про сіль. Продавець не має.",
+     "dialogue": [
+      [
+       "Du",
+       "Haben Sie Salz?"
+      ],
+      [
+       "Verkäufer",
+       "Salz haben wir nicht."
+      ]
+     ],
+     "right": "Солі немає.",
+     "wrong": [
+      "Сіль дорога.",
+      "Сіль безкоштовна."
+     ],
+     "why": "Salz haben wir nicht — солі в нас немає."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сіль",
+       "Salz"
+      ],
+      [
+       "цукор",
+       "Zucker"
+      ],
+      [
+       "яйця",
+       "Eier"
+      ],
+      [
+       "пиво",
+       "Bier"
+      ],
+      [
+       "візьму сік",
+       "Ich nehme einen Saft"
+      ]
+     ],
+     "why": "Це товари з полиці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що ти кажеш, якщо хочеш сік?",
+     "right": "Ich nehme einen Saft.",
+     "wrong": [
+      "Ich nehme Salz.",
+      "Ich nehme Eier."
+     ],
+     "why": "Saft — сік."
+    }
+   ]
+  },
+  {
+   "title": "Скільки разом?",
+   "goal": "Спитати суму, показати картку й взяти решту.",
+   "repeat": [
+    "Mit Karte, bitte",
+    "Zwanzig Euro"
+   ],
+   "words": [
+    {
+     "cs": "Was macht das zusammen",
+     "uk": "скільки це разом",
+     "say": "вас махт дас цузаммен",
+     "exCs": "Was macht das zusammen? Vierzig.",
+     "exUk": "Скільки це разом? Сорок."
+    },
+    {
+     "cs": "Rückgeld",
+     "uk": "решта",
+     "say": "рюкґельд",
+     "exCs": "Das Rückgeld, bitte.",
+     "exUk": "Решту, будь ласка."
+    },
+    {
+     "cs": "Karte",
+     "uk": "картка",
+     "say": "карте",
+     "exCs": "Ich habe eine Karte.",
+     "exUk": "У мене є картка."
+    },
+    {
+     "cs": "Ich habe eine Karte",
+     "uk": "у мене є картка",
+     "say": "іх хабе айне карте",
+     "exCs": "Ich habe eine Karte, nicht bar.",
+     "exUk": "У мене є картка, не готівка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти купив кілька речей і хочеш знати суму.",
+     "right": "Was macht das zusammen?",
+     "wrong": [
+      "Wie viel ist das Rückgeld?",
+      "Haben Sie eine Karte?"
+     ],
+     "why": "Was macht das zusammen — скільки це разом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «картка» без діакритики.",
+     "sentence": "Ich habe ___. Mit Karte, bitte.",
+     "answers": [
+      "eine Karte"
+     ],
+     "hint": "Починається на e, 10 літер.",
+     "why": "Ich habe eine Karte — у мене є картка. Тут eine Karte."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Каса показує двадцять крон. Ти питаєш суму.",
+     "right": "Was macht das zusammen?",
+     "wrong": [
+      "Wie viel ist das billig?",
+      "Zusammen wie viel teuer?"
+     ],
+     "why": "Was macht das zusammen — скільки це разом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «У мене є картка, карткою, будь ласка». Почни зі слова «Ich».",
+     "sentence": "Ich habe eine Karte, mit Karte, bitte.",
+     "why": "Ich habe eine Karte — у мене є картка, mit Karte, bitte — карткою, будь ласка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі дали більшу купюру. Що кажеш?",
+     "sentence": "[Das Rückgeld|Eine Tüte], bitte.",
+     "why": "Rückgeld — решта."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Du: Was macht das zusammen? Verkäufer: Zwanzig Euro. Du: Ich habe eine Karte.",
+     "statement": "Покупець платитиме карткою.",
+     "answer": true,
+     "why": "Ich habe eine Karte — у мене є картка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "скільки це разом",
+       "Was macht das zusammen"
+      ],
+      [
+       "решта",
+       "Rückgeld"
+      ],
+      [
+       "картка",
+       "Karte"
+      ],
+      [
+       "у мене є картка",
+       "Ich habe eine Karte"
+      ]
+     ],
+     "why": "Це фрази для каси."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, як платиш.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Bar oder mit Karte?"
+      ]
+     ],
+     "right": "Ich habe eine Karte.",
+     "wrong": [
+      "Das Rückgeld, bitte.",
+      "Zusammen zwanzig."
+     ],
+     "why": "Ich habe eine Karte — у мене є картка."
+    }
+   ]
+  },
+  {
+   "title": "З життя: чек, SMS, чат",
+   "goal": "Прочитати чек, повідомлення від магазину й чат із сусідом.",
+   "repeat": [
+    "Brot",
+    "Milch",
+    "Wasser",
+    "Tüte",
+    "Ich nehme",
+    "Zwanzig Euro",
+    "gratis"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай чек.",
+     "title": "Kassenbon",
+     "fields": [
+      [
+       "Brot",
+       "20 €"
+      ],
+      [
+       "Milch",
+       "20 €"
+      ],
+      [
+       "Wasser",
+       "10 €"
+      ],
+      [
+       "Tüte",
+       "5 €"
+      ]
+     ],
+     "question": "Що на чеку дешевше за все?",
+     "right": "Tüte",
+     "wrong": [
+      "Brot",
+      "Milch"
+     ],
+     "why": "Tüte — пакет, п’ять крон, найдешевше на чеку."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від магазину.",
+     "sender": "Laden (SMS)",
+     "body": "Guten Tag. Brot haben wir. Milch haben wir nicht. Danke.",
+     "question": "Чого в магазині немає?",
+     "right": "молока",
+     "wrong": [
+      "хліба",
+      "води"
+     ],
+     "why": "Milch haben wir nicht — молока в нас немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти відповідаєш сусідові, що тобі треба молоко.",
+     "right": "Ich nehme Milch, danke.",
+     "wrong": [
+      "Milch haben wir nicht, danke.",
+      "Milch ist Kassenbon."
+     ],
+     "why": "Ich nehme — візьму, danke — дякую."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Nachbar (Chat)",
+     "body": "Hallo! Ich gehe in den Laden. Ich nehme Brot und Wasser. Willst du etwas?",
+     "question": "Що сусід купить?",
+     "right": "хліб і воду",
+     "wrong": [
+      "молоко й сир",
+      "воду й пиво"
+     ],
+     "why": "Ich nehme Brot und Wasser — візьму хліб і воду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kassenbon: Brot 20 €, Wasser 10 €.",
+     "statement": "Хліб дорожчий за воду.",
+     "answer": true,
+     "why": "Двадцять крон більше за десять."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай ціну зі словами.",
+     "pairs": [
+      [
+       "5 €",
+       "fünf Euro"
+      ],
+      [
+       "10 €",
+       "zehn Euro"
+      ],
+      [
+       "20 €",
+       "zwanzig Euro"
+      ],
+      [
+       "0 €",
+       "gratis"
+      ]
+     ],
+     "why": "Це ціни, які ти вже вмієш читати."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях написано «Tüten haben wir nicht». Що це означає?",
+     "right": "пакетів немає",
+     "wrong": [
+      "пакети безкоштовні",
+      "пакети дорогі"
+     ],
+     "why": "Tüten haben wir nicht — пакетів у нас немає."
+    }
+   ]
+  },
+  {
+   "title": "Гра: що в кошику?",
+   "goal": "Закріпити все з магазину в грі.",
+   "repeat": [
+    "Guten Tag",
+    "Brot",
+    "Milch",
+    "Wasser",
+    "Ich nehme",
+    "Haben Sie",
+    "Haben wir nicht",
+    "Mit Karte, bitte",
+    "Danke",
+    "Was macht das zusammen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда висипав кошик. З’єднай.",
+     "pairs": [
+      [
+       "сир",
+       "Käse"
+      ],
+      [
+       "масло",
+       "Butter"
+      ],
+      [
+       "яйця",
+       "Eier"
+      ],
+      [
+       "сік",
+       "Saft"
+      ],
+      [
+       "пиво",
+       "Bier"
+      ]
+     ],
+     "why": "Це товари, які ти вчив у цих уроках."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Haben Sie Käse?",
+      "Verkäufer: Haben wir. Was darf es sein?",
+      "Du: Ich nehme Käse und Wasser.",
+      "Verkäufer: Fünfundzwanzig Euro.",
+      "Du: Mit Karte, bitte."
+     ],
+     "why": "Спершу привітання й питання, потім вибір, ціна й оплата."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш знати суму за все.",
+     "right": "Was macht das zusammen?",
+     "wrong": [
+      "Wie viel haben Sie zusammen?",
+      "Zusammen wie viel danke?"
+     ],
+     "why": "Was macht das zusammen — скільки це разом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Haben Sie Butter? — Haben wir nicht. Ich nehme Käse.",
+     "statement": "Людина купить сир.",
+     "answer": true,
+     "why": "Ich nehme Käse — візьму сир."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Продавець каже «Haben wir nicht». Що це?",
+     "right": "немає в наявності",
+     "wrong": [
+      "це все",
+      "дякую"
+     ],
+     "why": "Haben wir nicht — у нас немає."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich nehme} Brot.",
+      "Haben Sie {Milch}?",
+      "Das ist {alles}."
+     ],
+     "extra": [
+      "Tüte"
+     ],
+     "why": "Ich nehme — візьму, haben Sie — у вас є, das ist alles — це все."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, візьму хліб і молоко». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich nehme Brot und Milch.",
+     "why": "Привітання й те, що береш: Brot und Milch."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «дякую» без діакритики.",
+     "sentence": "Mit Karte, bitte. ___.",
+     "answers": [
+      "danke"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Danke — дякую. Без діакритики danke."
+    }
+   ]
+  }
+ ]
+}

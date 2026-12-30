@@ -1,0 +1,1342 @@
+{
+ "id": "de-b1-u005",
+ "lessons": [
+  {
+   "title": "Ранок",
+   "goal": "Розповісти, як починається ранок.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Zähne putzen"
+   ],
+   "words": [
+    {
+     "cs": "Den Wecker stellen",
+     "uk": "поставити будильник",
+     "say": "ден векер штеллен",
+     "exCs": "Hallo, ich will den Wecker stellen.",
+     "exUk": "Привіт, хочу поставити будильник."
+    },
+    {
+     "cs": "Aus dem Bett steigen",
+     "uk": "встати",
+     "say": "ауз дем бетт штайген",
+     "exCs": "Guten Tag, ich muss früh aus dem Bett steigen.",
+     "exUk": "Добрий день, мушу встати рано."
+    },
+    {
+     "cs": "Zeit zum Aufwachen",
+     "uk": "прокинутися",
+     "say": "цайт цум ауфвахен",
+     "exCs": "Entschuldigung, Zeit zum Aufwachen.",
+     "exUk": "Вибачте, час прокинутися."
+    },
+    {
+     "cs": "Verschlafen",
+     "uk": "проспати",
+     "say": "фершлафен",
+     "exCs": "Danke, ich will nicht verschlafen.",
+     "exUk": "Дякую, не хочу проспати."
+    },
+    {
+     "cs": "Sich die Zähne putzen",
+     "uk": "почистити зуби",
+     "say": "зіх ді цейне путцен",
+     "exCs": "Hallo, ich muss mir die Zähne putzen.",
+     "exUk": "Привіт, мушу почистити зуби."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ставиш будильник. Що кажеш?",
+     "right": "Ich will den Wecker stellen.",
+     "wrong": [
+      "Verschlafen.",
+      "Aus dem Bett steigen."
+     ],
+     "why": "Den Wecker stellen — поставити будильник."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "поставити будильник",
+       "Den Wecker stellen"
+      ],
+      [
+       "встати",
+       "Aus dem Bett steigen"
+      ],
+      [
+       "прокинутися",
+       "Zeit zum Aufwachen"
+      ],
+      [
+       "проспати",
+       "Verschlafen"
+      ],
+      [
+       "почистити зуби",
+       "Sich die Zähne putzen"
+      ]
+     ],
+     "why": "Це слова про ранок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Aus dem Bett steigen. Zeit zum Aufwachen. Der Kaffee ist hier.",
+     "statement": "Це про ранок.",
+     "answer": true,
+     "why": "Zeit zum Aufwachen — прокинутися."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ввечері.",
+     "dialogue": [
+      [
+       "Мама",
+       "Wann stehst du auf?"
+      ],
+      [
+       "Ти",
+       "Früh. Ich will den Wecker stellen."
+      ]
+     ],
+     "right": "Ти кажеш, що встанеш рано й ставиш будильник.",
+     "wrong": [
+      "Ти кажеш, що спиш до обіду.",
+      "Ти не маєш будильника."
+     ],
+     "why": "Den Wecker stellen — поставити будильник."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «проспати» без діакритики.",
+     "sentence": "Hallo, ich will nicht ___.",
+     "answers": [
+      "verschlafen"
+     ],
+     "hint": "Починається на v, 11 літер.",
+     "why": "Verschlafen — проспати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Встати.",
+     "sentence": "Guten Tag, [aus dem Bett steigen|verschlafen].",
+     "why": "Aus dem Bett steigen — встати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Почистити зуби.",
+     "right": "Entschuldigung, sich die Zähne putzen.",
+     "wrong": [
+      "Entschuldigung, Zähne putzen sich ist.",
+      "Ist Entschuldigung sich die Zähne putzen."
+     ],
+     "why": "Sich die Zähne putzen — почистити зуби."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу поставити будильник». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will den Wecker stellen, danke.",
+     "why": "Den Wecker stellen — поставити будильник."
+    }
+   ]
+  },
+  {
+   "title": "Сніданок і дорога",
+   "goal": "Розповісти про сніданок і дорогу на роботу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was machst du",
+    "Was"
+   ],
+   "words": [
+    {
+     "cs": "Frühstücken",
+     "uk": "поснідати",
+     "say": "фрюштюкен",
+     "exCs": "Hallo, ich gehe frühstücken.",
+     "exUk": "Привіт, іду поснідати."
+    },
+    {
+     "cs": "Frühstück machen",
+     "uk": "приготувати сніданок",
+     "say": "фрюштюк махен",
+     "exCs": "Entschuldigung, ich muss Frühstück machen.",
+     "exUk": "Вибачте, мушу приготувати сніданок."
+    },
+    {
+     "cs": "Zur Arbeit gehen",
+     "uk": "піти на роботу",
+     "say": "цур арбайт гехен",
+     "exCs": "Danke, ich muss zur Arbeit gehen.",
+     "exUk": "Дякую, мушу піти на роботу."
+    },
+    {
+     "cs": "Pendeln",
+     "uk": "добиратися",
+     "say": "пенделн",
+     "exCs": "Guten Tag, ich muss jeden Tag pendeln.",
+     "exUk": "Добрий день, мушу добиратися щодня."
+    },
+    {
+     "cs": "Weg zur Arbeit",
+     "uk": "дорога на роботу",
+     "say": "вег цур арбайт",
+     "exCs": "Hallo, der Weg zur Arbeit ist lang.",
+     "exUk": "Привіт, дорога на роботу довга."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ідеш на роботу. Що кажеш?",
+     "right": "Ich muss zur Arbeit gehen.",
+     "wrong": [
+      "Frühstücken.",
+      "Pendeln."
+     ],
+     "why": "Zur Arbeit gehen — піти на роботу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pendeln. Weg zur Arbeit. Der Kaffee ist hier.",
+     "statement": "Це про дорогу.",
+     "answer": true,
+     "why": "Pendeln — добиратися."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вранці.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was machst du morgens?"
+      ],
+      [
+       "Ти",
+       "Frühstück machen. Dann zur Arbeit gehen."
+      ]
+     ],
+     "right": "Ти кажеш, що готуєш сніданок і йдеш на роботу.",
+     "wrong": [
+      "Ти кажеш, що ще спиш.",
+      "Ти не працюєш."
+     ],
+     "why": "Frühstück machen — приготувати сніданок."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «добиратися» без діакритики.",
+     "sentence": "Guten Tag, ich muss ___.",
+     "answers": [
+      "pendeln"
+     ],
+     "hint": "Починається на p, сім літер.",
+     "why": "Pendeln — добиратися."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дорога на роботу.",
+     "sentence": "Hallo, [Weg zur Arbeit|frühstücken].",
+     "why": "Weg zur Arbeit — дорога на роботу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Піти на роботу.",
+     "right": "Entschuldigung, zur Arbeit gehen.",
+     "wrong": [
+      "Entschuldigung, zur Arbeit gehen ist.",
+      "Ist Entschuldigung zur Arbeit gehen."
+     ],
+     "why": "Zur Arbeit gehen — піти на роботу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, приготувати сніданок». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich muss Frühstück machen.",
+     "why": "Frühstück machen — приготувати сніданок."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "поснідати",
+       "Frühstücken"
+      ],
+      [
+       "приготувати сніданок",
+       "Frühstück machen"
+      ],
+      [
+       "піти на роботу",
+       "Zur Arbeit gehen"
+      ],
+      [
+       "добиратися",
+       "Pendeln"
+      ],
+      [
+       "дорога на роботу",
+       "Weg zur Arbeit"
+      ]
+     ],
+     "why": "Це про ранок."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: ранок",
+   "goal": "Повторити слова про ранок і дорогу.",
+   "repeat": [
+    "Den Wecker stellen",
+    "Aus dem Bett steigen",
+    "Zeit zum Aufwachen",
+    "Verschlafen",
+    "Sich die Zähne putzen",
+    "Frühstücken",
+    "Zur Arbeit gehen",
+    "Weg zur Arbeit"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "поставити будильник",
+       "Den Wecker stellen"
+      ],
+      [
+       "встати",
+       "Aus dem Bett steigen"
+      ],
+      [
+       "проспати",
+       "Verschlafen"
+      ],
+      [
+       "поснідати",
+       "Frühstücken"
+      ],
+      [
+       "дорога на роботу",
+       "Weg zur Arbeit"
+      ]
+     ],
+     "why": "Це слова про ранок."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Morgens ist Zeit zum Aufwachen.",
+      "Freund: Dann sich die Zähne putzen.",
+      "Du: Und dann zur Arbeit gehen.",
+      "Freund: Gut."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дорога на роботу»?",
+     "right": "Weg zur Arbeit",
+     "wrong": [
+      "Zur Arbeit gehen",
+      "Frühstücken"
+     ],
+     "why": "Weg zur Arbeit — дорога на роботу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, aus dem Bett steigen. Verschlafen.",
+     "statement": "Це про ранок.",
+     "answer": true,
+     "why": "Verschlafen — проспати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Entschuldigung, [verschlafen|aus dem Bett steigen].",
+     "why": "Verschlafen — проспати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «встати» без діакритики.",
+     "sentence": "Hallo, ich muss ___.",
+     "answers": [
+      "aufstehen"
+     ],
+     "hint": "Починається на a, дев’ять літер.",
+     "why": "Aus dem Bett steigen — встати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Поснідати.",
+     "right": "Guten Tag, frühstücken.",
+     "wrong": [
+      "Guten Tag, frühstücken sich ist.",
+      "Ist guten Tag frühstücken."
+     ],
+     "why": "Frühstücken — поснідати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, я піду на роботу». Почни зі слова «Danke».",
+     "sentence": "Danke, ich muss zur Arbeit gehen.",
+     "why": "Zur Arbeit gehen — піти на роботу."
+    }
+   ]
+  },
+  {
+   "title": "Робочий день",
+   "goal": "Розповісти про день на роботі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Ich habe viel zu tun"
+   ],
+   "words": [
+    {
+     "cs": "Rückweg",
+     "uk": "дорога назад",
+     "say": "рюкьвег",
+     "exCs": "Hallo, der Rückweg ist lang.",
+     "exUk": "Привіт, дорога назад довга."
+    },
+    {
+     "cs": "Mittagspause",
+     "uk": "перерва на обід",
+     "say": "міттаґспаузе",
+     "exCs": "Guten Tag, die Mittagspause ist mittags.",
+     "exUk": "Добрий день, перерва на обід опівдні."
+    },
+    {
+     "cs": "Nach der Arbeit",
+     "uk": "після роботи",
+     "say": "нах дер арбайт",
+     "exCs": "Entschuldigung, nach der Arbeit gehe ich nach Hause.",
+     "exUk": "Вибачте, після роботи іду додому."
+    },
+    {
+     "cs": "Ich habe einen vollen Tag",
+     "uk": "у мене напружений день",
+     "say": "іх габе айнен фоллен таґ",
+     "exCs": "Danke, ich habe einen vollen Tag.",
+     "exUk": "Дякую, у мене напружений день."
+    },
+    {
+     "cs": "Ich habe viel Arbeit",
+     "uk": "у мене багато роботи",
+     "say": "іх хабе філ арбайт",
+     "exCs": "Hallo, ich habe viel zu tun.",
+     "exUk": "Привіт, у мене багато роботи."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У тебе багато справ. Що кажеш?",
+     "right": "Ich habe einen vollen Tag.",
+     "wrong": [
+      "Nach der Arbeit.",
+      "Rückweg."
+     ],
+     "why": "Ich habe einen vollen Tag — у мене напружений день."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У колеги.",
+     "dialogue": [
+      [
+       "Колега",
+       "Gehst du zum Mittagessen?"
+      ],
+      [
+       "Ти",
+       "Ich habe viel zu tun. Die Mittagspause ist kurz."
+      ]
+     ],
+     "right": "Ти кажеш, що багато роботи й перерва коротка.",
+     "wrong": [
+      "Ти кажеш, що вільний цілий день.",
+      "Ти вже пообідав."
+     ],
+     "why": "Ich habe viel Arbeit — у мене багато роботи."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «роботи» без діакритики.",
+     "sentence": "Hallo, nach der ___.",
+     "answers": [
+      "Fitnessstudio"
+     ],
+     "hint": "Починається на F, 13 літер.",
+     "why": "Nach der Arbeit — після роботи."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дорога назад.",
+     "sentence": "Guten Tag, [Rückweg|ich habe einen vollen Tag].",
+     "why": "Rückweg — дорога назад."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перерва на обід.",
+     "right": "Entschuldigung, Mittagspause.",
+     "wrong": [
+      "Entschuldigung, Mittag Pause ist.",
+      "Ist Entschuldigung Mittagspause."
+     ],
+     "why": "Mittagspause — перерва на обід."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, у мене багато роботи». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe heute viel zu tun.",
+     "why": "Ich habe viel Arbeit — у мене багато роботи."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дорога назад",
+       "Rückweg"
+      ],
+      [
+       "перерва на обід",
+       "Mittagspause"
+      ],
+      [
+       "після роботи",
+       "Nach der Arbeit"
+      ],
+      [
+       "у мене напружений день",
+       "Ich habe einen vollen Tag"
+      ],
+      [
+       "у мене багато роботи",
+       "Ich habe viel Arbeit"
+      ]
+     ],
+     "why": "Це про робочий день."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Nach der Arbeit. Rückweg. Der Kaffee ist hier.",
+     "statement": "Це про день.",
+     "answer": true,
+     "why": "Nach der Arbeit — після роботи."
+    }
+   ]
+  },
+  {
+   "title": "Вечір удома",
+   "goal": "Розповісти, що робиш удома ввечері.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was machst du",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Das Abendessen kochen",
+     "uk": "приготувати вечерю",
+     "say": "даз абендеззен кохен",
+     "exCs": "Hallo, ich will das Abendessen kochen.",
+     "exUk": "Привіт, хочу приготувати вечерю."
+    },
+    {
+     "cs": "Wäsche waschen",
+     "uk": "випрати білизну",
+     "say": "веше вашен",
+     "exCs": "Guten Tag, ich muss Wäsche waschen.",
+     "exUk": "Добрий день, мушу випрати білизну."
+    },
+    {
+     "cs": "Den Müll rausbringen",
+     "uk": "винести сміття",
+     "say": "ден мюль раусбрінґен",
+     "exCs": "Entschuldigung, ich muss den Müll rausbringen.",
+     "exUk": "Вибачте, мушу винести сміття."
+    },
+    {
+     "cs": "Mit dem Hund Gassi gehen",
+     "uk": "вигуляти пса",
+     "say": "міт дем гунд ґассі ґеєн",
+     "exCs": "Danke, ich muss mit dem Hund Gassi gehen.",
+     "exUk": "Дякую, мушу вигуляти пса."
+    },
+    {
+     "cs": "Ich habe Dienst",
+     "uk": "у мене зміна",
+     "say": "іх габе дінст",
+     "exCs": "Hallo, heute habe ich Dienst.",
+     "exUk": "Привіт, сьогодні в мене зміна."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що готуєш вечерю. Що кажеш?",
+     "right": "Ich will das Abendessen kochen.",
+     "wrong": [
+      "Wäsche waschen.",
+      "Ich habe Dienst."
+     ],
+     "why": "Das Abendessen kochen — приготувати вечерю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «білизну» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, Wäsche ___.",
+     "answers": [
+      "Waesche"
+     ],
+     "hint": "Починається на W, сім літер.",
+     "why": "Wäsche waschen — випрати білизну."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Винести сміття.",
+     "sentence": "Hallo, [den Müll rausbringen|mit dem Hund Gassi gehen].",
+     "why": "Den Müll rausbringen — винести сміття."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "У мене зміна.",
+     "right": "Entschuldigung, ich habe Dienst.",
+     "wrong": [
+      "Entschuldigung, Dienst habe ich ist.",
+      "Ist Entschuldigung ich habe Dienst."
+     ],
+     "why": "Ich habe Dienst — у мене зміна."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, вигуляти пса». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich muss mit dem Hund Gassi gehen.",
+     "why": "Mit dem Hund Gassi gehen — вигуляти пса."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "приготувати вечерю",
+       "Das Abendessen kochen"
+      ],
+      [
+       "випрати білизну",
+       "Wäsche waschen"
+      ],
+      [
+       "винести сміття",
+       "Den Müll rausbringen"
+      ],
+      [
+       "вигуляти пса",
+       "Mit dem Hund Gassi gehen"
+      ],
+      [
+       "у мене зміна",
+       "Ich habe Dienst"
+      ]
+     ],
+     "why": "Це про вечір удома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Den Müll rausbringen. Mit dem Hund Gassi gehen. Der Kaffee ist hier.",
+     "statement": "Це про побут.",
+     "answer": true,
+     "why": "Mit dem Hund Gassi gehen — вигуляти пса."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was machst du abends?"
+      ],
+      [
+       "Ти",
+       "Das Abendessen kochen und Wäsche waschen."
+      ]
+     ],
+     "right": "Ти кажеш, що готуєш вечерю й переш білизну.",
+     "wrong": [
+      "Ти кажеш, що йдеш у кіно.",
+      "Ти нічого не робиш."
+     ],
+     "why": "Wäsche waschen — випрати білизну."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про день",
+   "goal": "Розповісти колезі про свій день.",
+   "repeat": [
+    "Den Wecker stellen",
+    "Zeit zum Aufwachen",
+    "Zur Arbeit gehen",
+    "Rückweg",
+    "Mittagspause",
+    "Ich habe einen vollen Tag",
+    "Das Abendessen kochen",
+    "Mit dem Hund Gassi gehen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kollege: Hallo. Hast du einen vollen Tag?",
+      "Du: Ja. Ich habe einen vollen Tag. Die Mittagspause ist kurz.",
+      "Kollege: Und der Rückweg?",
+      "Du: Zu Hause muss ich das Abendessen kochen und mit dem Hund Gassi gehen."
+     ],
+     "why": "Спершу колега, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вранці.",
+     "dialogue": [
+      [
+       "Колега",
+       "Wie geht's dir?"
+      ],
+      [
+       "Ти",
+       "Ich habe einen vollen Tag."
+      ]
+     ],
+     "right": "Ти кажеш, що в тебе напружений день.",
+     "wrong": [
+      "Ти кажеш, що вільний.",
+      "Ти не знаєш."
+     ],
+     "why": "Ich habe einen vollen Tag — у мене напружений день."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, перерва на обід». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, die Mittagspause ist heute.",
+     "why": "Mittagspause — перерва на обід."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Поставити будильник",
+       "Den Wecker stellen."
+      ],
+      [
+       "Прокинутися",
+       "Zeit zum Aufwachen."
+      ],
+      [
+       "Піти на роботу",
+       "Zur Arbeit gehen."
+      ],
+      [
+       "Дорога назад",
+       "Rückweg."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Приготувати вечерю.",
+     "right": "Guten Tag, das Abendessen kochen.",
+     "wrong": [
+      "Guten Tag, Abendessen kochen ist.",
+      "Ist guten Tag das Abendessen kochen."
+     ],
+     "why": "Das Abendessen kochen — приготувати вечерю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zeit zum Aufwachen. Den Wecker stellen.",
+     "statement": "Це про ранок.",
+     "answer": true,
+     "why": "Zeit zum Aufwachen — прокинутися."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дорога назад»?",
+     "right": "Rückweg",
+     "wrong": [
+      "Zur Arbeit gehen",
+      "Mit dem Hund Gassi gehen"
+     ],
+     "why": "Rückweg — дорога назад."
+    }
+   ]
+  },
+  {
+   "title": "Відпочинок",
+   "goal": "Розповісти, як відпочиваєш ввечері.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was machst du",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Fernsehen schauen",
+     "uk": "дивитися телевізор",
+     "say": "фернзеєн шауен",
+     "exCs": "Hallo, abends ist Zeit, Fernsehen zu schauen.",
+     "exUk": "Привіт, ввечері час дивитися телевізор."
+    },
+    {
+     "cs": "Lesen zum Entspannen",
+     "uk": "почитати",
+     "say": "лезен цум ентшпаннен",
+     "exCs": "Entschuldigung, ich will vor dem Schlafen lesen zum Entspannen.",
+     "exUk": "Вибачте, хочу почитати перед сном."
+    },
+    {
+     "cs": "Einen Film anmachen",
+     "uk": "увімкнути фільм",
+     "say": "айнен фільм анмахен",
+     "exCs": "Danke, ich will einen Film anmachen.",
+     "exUk": "Дякую, хочу увімкнути фільм."
+    },
+    {
+     "cs": "Mit Freunden schreiben",
+     "uk": "листуватися з друзями",
+     "say": "міт фройнден шрайбен",
+     "exCs": "Hallo, ich will mit Freunden schreiben.",
+     "exUk": "Привіт, хочу листуватися з друзями."
+    },
+    {
+     "cs": "Entspannen",
+     "uk": "розслаблятися",
+     "say": "ентшпаннен",
+     "exCs": "Guten Tag, ich will entspannen.",
+     "exUk": "Добрий день, хочу розслабитися."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дивишся фільм. Що кажеш?",
+     "right": "Ich will einen Film anmachen.",
+     "wrong": [
+      "Lesen zum Entspannen.",
+      "Entspannen."
+     ],
+     "why": "Einen Film anmachen — увімкнути фільм."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дивитися телевізор.",
+     "sentence": "Hallo, [Fernsehen schauen|Lesen zum Entspannen].",
+     "why": "Fernsehen schauen — дивитися телевізор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Листуватися з друзями.",
+     "right": "Entschuldigung, mit Freunden schreiben.",
+     "wrong": [
+      "Entschuldigung, mit schreiben Freunden ist.",
+      "Ist Entschuldigung mit Freunden schreiben."
+     ],
+     "why": "Mit Freunden schreiben — листуватися з друзями."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу розслабитися». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will entspannen, danke.",
+     "why": "Entspannen — розслаблятися."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дивитися телевізор",
+       "Fernsehen schauen"
+      ],
+      [
+       "почитати",
+       "Lesen zum Entspannen"
+      ],
+      [
+       "увімкнути фільм",
+       "Einen Film anmachen"
+      ],
+      [
+       "листуватися з друзями",
+       "Mit Freunden schreiben"
+      ],
+      [
+       "розслаблятися",
+       "Entspannen"
+      ]
+     ],
+     "why": "Це про відпочинок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Lesen zum Entspannen. Entspannen. Der Kaffee ist hier.",
+     "statement": "Це про відпочинок.",
+     "answer": true,
+     "why": "Lesen zum Entspannen — почитати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ввечері.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was machst du abends?"
+      ],
+      [
+       "Ти",
+       "Ich will entspannen und einen Film anmachen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш розслабитися й дивитися фільм.",
+     "wrong": [
+      "Ти кажеш, що працюєш.",
+      "Ти ідеш на зустріч."
+     ],
+     "why": "Entspannen — розслаблятися."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «розслаблятися» без діакритики.",
+     "sentence": "Guten Tag, ich will ___.",
+     "answers": [
+      "entspannen"
+     ],
+     "hint": "Починається на e, 10 літер.",
+     "why": "Entspannen — розслаблятися."
+    }
+   ]
+  },
+  {
+   "title": "Режим дня",
+   "goal": "Розповісти про звичний режим.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "einschlafen"
+   ],
+   "words": [
+    {
+     "cs": "Gut einschlafen",
+     "uk": "заснути",
+     "say": "ґут айншлафен",
+     "exCs": "Hallo, ich will früh gut einschlafen.",
+     "exUk": "Привіт, хочу заснути рано."
+    },
+    {
+     "cs": "Früh am Morgen",
+     "uk": "рано вранці",
+     "say": "фрюх ам морген",
+     "exCs": "Guten Tag, ich muss früh am Morgen aus dem Bett steigen.",
+     "exUk": "Добрий день, мушу встати рано вранці."
+    },
+    {
+     "cs": "Jeden Morgen",
+     "uk": "щоранку",
+     "say": "єден морґен",
+     "exCs": "Entschuldigung, jeden Morgen trinke ich Kaffee.",
+     "exUk": "Вибачте, щоранку п’ю каву."
+    },
+    {
+     "cs": "Regelmäßig",
+     "uk": "регулярно",
+     "say": "реґельмесіх",
+     "exCs": "Danke, ich esse regelmäßig.",
+     "exUk": "Дякую, я їм регулярно."
+    },
+    {
+     "cs": "Meistens",
+     "uk": "здебільшого",
+     "say": "майстенс",
+     "exCs": "Hallo, meistens esse ich zu Hause.",
+     "exUk": "Привіт, здебільшого їм удома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що так щоранку. Що кажеш?",
+     "right": "Jeden Morgen.",
+     "wrong": [
+      "Früh am Morgen.",
+      "Meistens."
+     ],
+     "why": "Jeden Morgen — щоранку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Рано вранці.",
+     "right": "Entschuldigung, früh am Morgen.",
+     "wrong": [
+      "Entschuldigung, Morgen früh ist.",
+      "Ist Entschuldigung früh am Morgen."
+     ],
+     "why": "Früh am Morgen — рано вранці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, здебільшого». Почни зі слова «Hallo».",
+     "sentence": "Hallo, meistens esse ich zu Hause.",
+     "why": "Meistens — здебільшого."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "заснути",
+       "Gut einschlafen"
+      ],
+      [
+       "рано вранці",
+       "Früh am Morgen"
+      ],
+      [
+       "щоранку",
+       "Jeden Morgen"
+      ],
+      [
+       "регулярно",
+       "Regelmäßig"
+      ],
+      [
+       "здебільшого",
+       "Meistens"
+      ]
+     ],
+     "why": "Це про режим дня."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Regelmäßig. Meistens. Der Kaffee ist hier.",
+     "statement": "Це про режим.",
+     "answer": true,
+     "why": "Meistens — здебільшого."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про режим.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wie ist dein Tag?"
+      ],
+      [
+       "Ти",
+       "Meistens früh am Morgen. Regelmäßig."
+      ]
+     ],
+     "right": "Ти кажеш, що здебільшого встаєш рано й регулярно.",
+     "wrong": [
+      "Ти кажеш, що встаєш опівдні.",
+      "Ти не маєш режиму."
+     ],
+     "why": "Regelmäßig — регулярно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «заснути» без діакритики.",
+     "sentence": "Hallo, ich will ___ früh.",
+     "answers": [
+      "Gut einschlafen"
+     ],
+     "hint": "Починається на G, 15 літер.",
+     "why": "Gut einschlafen — заснути."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Щоранку.",
+     "sentence": "Guten Tag, [jeden Morgen|meistens].",
+     "why": "Jeden Morgen — щоранку."
+    }
+   ]
+  },
+  {
+   "title": "З життя: розпорядок дня",
+   "goal": "Прочитати розпорядок дня й повідомлення колеги.",
+   "repeat": [
+    "Wäsche waschen",
+    "Ich habe einen vollen Tag",
+    "Mittagspause",
+    "Den Müll rausbringen",
+    "Mit dem Hund Gassi gehen",
+    "Ich habe Dienst",
+    "Entspannen",
+    "Einen Film anmachen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай розпорядок дня.",
+     "title": "Mein Tag",
+     "fields": [
+      [
+       "7:00",
+       "Aus dem Bett steigen"
+      ],
+      [
+       "8:00",
+       "zur Arbeit gehen"
+      ],
+      [
+       "18:00",
+       "das Abendessen kochen"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "розпорядок дня",
+     "wrong": [
+      "меню на вечерю для великої компанії",
+      "оголошення про знижки в магазині одягу"
+     ],
+     "why": "Aus dem Bett steigen, zur Arbeit gehen, das Abendessen kochen: розпорядок дня."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Kollege (Nachricht)",
+     "body": "Hallo! Heute habe ich einen vollen Tag. Die Mittagspause ist kurz. Nach der Arbeit muss ich den Müll rausbringen und mit dem Hund Gassi gehen.",
+     "question": "Що пише колега?",
+     "right": "що в нього напружений день",
+     "wrong": [
+      "що він сьогодні не прийде на роботу взагалі",
+      "що перерва на обід буде цілу годину"
+     ],
+     "why": "Ich habe einen vollen Tag: у колеги напружений день."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Ich habe viel Arbeit»?",
+     "right": "у мене багато роботи",
+     "wrong": [
+      "у мене немає жодної роботи",
+      "у мене відпустка на тиждень"
+     ],
+     "why": "Ich habe viel Arbeit — у мене багато роботи."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "вигуляти пса",
+       "Mit dem Hund Gassi gehen"
+      ],
+      [
+       "перерва на обід",
+       "Mittagspause"
+      ],
+      [
+       "заснути",
+       "Gut einschlafen"
+      ],
+      [
+       "щоранку",
+       "Jeden Morgen"
+      ]
+     ],
+     "why": "Це слова про день."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прати білизну.",
+     "right": "Entschuldigung, Wäsche waschen.",
+     "wrong": [
+      "Entschuldigung, Wäsche waschen ist.",
+      "Ist Entschuldigung Wäsche waschen."
+     ],
+     "why": "Wäsche waschen — випрати білизну."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Hallo! Ich habe früh am Morgen Dienst. Abends will ich entspannen und einen Film anmachen.",
+     "question": "Що відповідаєш ти?",
+     "right": "що в тебе зміна й потім відпочинок",
+     "wrong": [
+      "що ввечері підеш на концерт з друзями",
+      "що завтра їдеш у відпустку на тиждень"
+     ],
+     "why": "Ich habe Dienst, entspannen: у тебе зміна й потім відпочинок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Den Müll rausbringen. Mit dem Hund Gassi gehen. Der Kaffee ist hier.",
+     "statement": "Це про сніданок.",
+     "answer": false,
+     "why": "Den Müll rausbringen — винести сміття."
+    }
+   ]
+  },
+  {
+   "title": "Гра: мій день",
+   "goal": "Закріпити слова про день у грі.",
+   "repeat": [
+    "Den Wecker stellen",
+    "Aus dem Bett steigen",
+    "Frühstücken",
+    "Rückweg",
+    "Das Abendessen kochen",
+    "Gut einschlafen",
+    "Regelmäßig",
+    "einschlafen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у розкладі.",
+     "pairs": [
+      [
+       "поставити будильник",
+       "Den Wecker stellen"
+      ],
+      [
+       "встати",
+       "Aus dem Bett steigen"
+      ],
+      [
+       "поснідати",
+       "Frühstücken"
+      ],
+      [
+       "заснути",
+       "Gut einschlafen"
+      ],
+      [
+       "приготувати вечерю",
+       "Das Abendessen kochen"
+      ]
+     ],
+     "why": "Це слова про день."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Wie ist dein Tag?",
+      "Du: Der Rückweg ist lang.",
+      "Freund: Und am Abend?",
+      "Du: Abends will ich lesen und regelmäßig schlafen."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «встати»?",
+     "right": "Aus dem Bett steigen",
+     "wrong": [
+      "Gut einschlafen",
+      "Verschlafen"
+     ],
+     "why": "Aus dem Bett steigen — встати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, frühstücken. Das Abendessen kochen.",
+     "statement": "Це про день.",
+     "answer": true,
+     "why": "Frühstücken — поснідати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Заснути.",
+     "right": "Guten Tag, gut einschlafen.",
+     "wrong": [
+      "Guten Tag, gut gut einschlafen ist ist.",
+      "Ist guten Tag gut einschlafen."
+     ],
+     "why": "Gut einschlafen — заснути."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Aus dem Bett steigen} früh am Morgen.",
+      "{Lesen} abends.",
+      "{Gut einschlafen} gut."
+     ],
+     "extra": [
+      "verschlafen"
+     ],
+     "why": "Це фрази про день."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, встати». Почни зі слова «Danke».",
+     "sentence": "Danke, ich muss früh aus dem Bett steigen.",
+     "why": "Aus dem Bett steigen — встати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «будильник» без діакритики.",
+     "sentence": "Hallo, den ___ stellen.",
+     "answers": [
+      "Wecker"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Den Wecker stellen — поставити будильник."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1318 @@
+{
+ "id": "pl-a0-u009",
+ "lessons": [
+  {
+   "title": "Котра година?",
+   "goal": "Спитати час і назвати цілу годину.",
+   "repeat": [
+    "Przepraszam",
+    "Ile to kosztuje",
+    "Gdzie jest"
+   ],
+   "words": [
+    {
+     "cs": "godzina",
+     "uk": "година",
+     "say": "годжина",
+     "exCs": "Jedna godzina.",
+     "exUk": "Одна година."
+    },
+    {
+     "cs": "Która godzina",
+     "uk": "котра година",
+     "say": "ктура ґодзьна",
+     "exCs": "Przepraszam, która jest godzina?",
+     "exUk": "Вибачте, котра година?"
+    },
+    {
+     "cs": "Jest ósma",
+     "uk": "восьма година",
+     "say": "єст усма",
+     "exCs": "Jest ósma, dziękuję.",
+     "exUk": "Восьма, дякую."
+    },
+    {
+     "cs": "Jest dziesiąta",
+     "uk": "десята година",
+     "say": "єст джешонта",
+     "exCs": "Jest dziesiąta, idę.",
+     "exUk": "Десята, іду."
+    },
+    {
+     "cs": "Jest dwunasta",
+     "uk": "дванадцята година",
+     "say": "єст двунаста",
+     "exCs": "Jest dwunasta, proszę wejść.",
+     "exUk": "Дванадцята, ходімо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш знати, котра година. Що скажеш?",
+     "right": "Która godzina?",
+     "wrong": [
+      "Ile to kosztuje?",
+      "Gdzie jest godzina?"
+     ],
+     "why": "Która godzina — котра година?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "котра година",
+       "Która godzina"
+      ],
+      [
+       "восьма",
+       "Jest ósma"
+      ],
+      [
+       "десята",
+       "Jest dziesiąta"
+      ],
+      [
+       "дванадцята",
+       "Jest dwunasta"
+      ]
+     ],
+     "why": "Так відповідають, коли питають час."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш час. Сусід відповідає «Jest ósma». Що це?",
+     "dialogue": [
+      [
+       "Ty",
+       "Przepraszam, która jest godzina?"
+      ],
+      [
+       "Sąsiad",
+       "Jest ósma."
+      ]
+     ],
+     "right": "Восьма година.",
+     "wrong": [
+      "Вісім крон.",
+      "Восьме число."
+     ],
+     "why": "Jest ósma — восьма година."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, która jest godzina? — Jest dziesiąta.",
+     "statement": "Зараз десята година.",
+     "answer": true,
+     "why": "Jest dziesiąta — десята година."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «година».",
+     "sentence": "Która jest ___?",
+     "answers": [
+      "godzina"
+     ],
+     "hint": "Починається на g, сім літер.",
+     "why": "Która godzina — котра година."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "На годиннику 12.",
+     "sentence": "Jest [dwunasta|ósma].",
+     "why": "Dwanaście — дванадцять."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, котра година.",
+     "right": "Przepraszam, która jest godzina?",
+     "wrong": [
+      "Przepraszam, godzina jest która?",
+      "Która godzina przepraszam jest?"
+     ],
+     "why": "Która godzina — котра година?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, котра година?». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, która jest godzina?",
+     "why": "Przepraszam, która jest godzina — вибачте, котра година?"
+    }
+   ]
+  },
+  {
+   "title": "Ранок, вечір, ніч",
+   "goal": "Назвати частини дня й побажати щось у відповідний час.",
+   "repeat": [
+    "Poproszę kawę",
+    "Poproszę"
+   ],
+   "words": [
+    {
+     "cs": "rano",
+     "uk": "вранці",
+     "say": "рано",
+     "exCs": "Rano pracuję.",
+     "exUk": "Вранці працюю."
+    },
+    {
+     "cs": "przed południem",
+     "uk": "до обіду",
+     "say": "пшед полудньєм",
+     "exCs": "Przed południem idę do pracy.",
+     "exUk": "До обіду йду на роботу."
+    },
+    {
+     "cs": "po południu",
+     "uk": "по обіді",
+     "say": "по полудню",
+     "exCs": "Po południu idę do domu.",
+     "exUk": "По обіді йду додому."
+    },
+    {
+     "cs": "wieczorem",
+     "uk": "увечері",
+     "say": "вєчорєм",
+     "exCs": "Wieczorem idę do domu.",
+     "exUk": "Увечері йду додому."
+    },
+    {
+     "cs": "w nocy",
+     "uk": "уночі",
+     "say": "в ноци",
+     "exCs": "W nocy śpię.",
+     "exUk": "Уночі сплю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вранці",
+       "rano"
+      ],
+      [
+       "до обіду",
+       "przed południem"
+      ],
+      [
+       "по обіді",
+       "po południu"
+      ],
+      [
+       "увечері",
+       "wieczorem"
+      ],
+      [
+       "уночі",
+       "w nocy"
+      ]
+     ],
+     "why": "Це частини дня."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти йдеш спати. Коли це?",
+     "right": "w nocy",
+     "wrong": [
+      "rano",
+      "po południu"
+     ],
+     "why": "W nocy — уночі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rano pracuję. Przed południem kawa. Wieczorem idę do domu.",
+     "statement": "Увечері людина вдома.",
+     "answer": true,
+     "why": "Wieczorem idę do domu — увечері йду додому."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш сказати, що працюєш вранці.",
+     "right": "Rano pracuję.",
+     "wrong": [
+      "Pracuję rano jest.",
+      "Rano dobry pracuję."
+     ],
+     "why": "Rano pracuję — вранці працюю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «увечері».",
+     "sentence": "___ idę do domu.",
+     "answers": [
+      "wieczorem"
+     ],
+     "hint": "Починається на w, дев’ять літер.",
+     "why": "Wieczorem — увечері. Без діакритики wieczorem."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це сніданок.",
+     "sentence": "[Rano|W nocy] poproszę kawę.",
+     "why": "Rano — вранці, тоді п’ємо каву."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Друг питає, коли ти вдома.",
+     "dialogue": [
+      [
+       "Kolega",
+       "Kiedy jesteś w domu?"
+      ],
+      [
+       "Ty",
+       "Wieczorem."
+      ]
+     ],
+     "right": "Увечері.",
+     "wrong": [
+      "Вранці.",
+      "Уночі."
+     ],
+     "why": "Wieczorem — увечері."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вранці п’ю каву». Почни зі слова «Rano».",
+     "sentence": "Rano poproszę kawę.",
+     "why": "Rano poproszę kawę — вранці візьму каву."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: година й день",
+   "goal": "Повторити час і частини дня.",
+   "repeat": [
+    "Przepraszam",
+    "Która godzina",
+    "rano",
+    "wieczorem",
+    "Jest ósma",
+    "Jest dziesiąta",
+    "Dziękuję",
+    "Dobry poranek"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "котра година",
+       "Która godzina"
+      ],
+      [
+       "вранці",
+       "rano"
+      ],
+      [
+       "увечері",
+       "wieczorem"
+      ],
+      [
+       "восьма",
+       "Jest ósma"
+      ],
+      [
+       "десята",
+       "Jest dziesiąta"
+      ]
+     ],
+     "why": "Це слова про час, які ти вже знаєш."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dobry poranek. Przepraszam, która jest godzina?",
+      "Sąsiad: Jest ósma.",
+      "Ty: Dziękuję. Rano idę do pracy.",
+      "Sąsiad: Trzymaj się."
+     ],
+     "why": "Спершу привітання й питання, потім відповідь."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка відповідь означає «десята година»?",
+     "right": "Jest dziesiąta.",
+     "wrong": [
+      "Jest ósma.",
+      "Jest dwunasta."
+     ],
+     "why": "Jest dziesiąta — десята година."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rano jest ósma. Wieczorem jest dziesiąta.",
+     "statement": "Увечері десята година.",
+     "answer": true,
+     "why": "Wieczorem — увечері, dziesięć — десять."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Rano|Wieczorem] mówimy Dobry poranek.",
+     "why": "Dobry poranek кажемо вранці."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «вранці» без діакритики.",
+     "sentence": "___ poproszę kawę.",
+     "answers": [
+      "rano"
+     ],
+     "hint": "Починається на r, чотири літери.",
+     "why": "Rano — вранці. Без діакритики rano."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш знати час.",
+     "right": "Przepraszam, która jest godzina?",
+     "wrong": [
+      "Przepraszam, jest godzina która?",
+      "Która przepraszam jest?"
+     ],
+     "why": "Która godzina — котра година?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Зараз восьма година». Почни зі слова «Jest».",
+     "sentence": "Jest ósma, dziękuję.",
+     "why": "Jest ósma — восьма година."
+    }
+   ]
+  },
+  {
+   "title": "Сьогодні, завтра, зараз",
+   "goal": "Сказати «сьогодні», «завтра», «вчора» і «зараз».",
+   "repeat": [
+    "Przepraszam",
+    "Cześć"
+   ],
+   "words": [
+    {
+     "cs": "dziś",
+     "uk": "сьогодні",
+     "say": "дзьсь",
+     "exCs": "Dziś pracuję.",
+     "exUk": "Сьогодні працюю."
+    },
+    {
+     "cs": "jutro",
+     "uk": "завтра",
+     "say": "йутро",
+     "exCs": "Jutro idę do domu.",
+     "exUk": "Завтра йду додому."
+    },
+    {
+     "cs": "wczoraj",
+     "uk": "вчора",
+     "say": "вчорай",
+     "exCs": "Wczoraj pracowałem.",
+     "exUk": "Вчора я працював."
+    },
+    {
+     "cs": "teraz",
+     "uk": "зараз",
+     "say": "тераз",
+     "exCs": "Teraz idę do domu.",
+     "exUk": "Зараз іду додому."
+    },
+    {
+     "cs": "Dziś nie mam czasu",
+     "uk": "сьогодні в мене немає часу",
+     "say": "дзісь нє мам часу",
+     "exCs": "Dziś nie mam czasu, przepraszam.",
+     "exUk": "Сьогодні в мене немає часу, вибачте."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш про завтрашній день. Яке слово?",
+     "right": "jutro",
+     "wrong": [
+      "dziś",
+      "wczoraj"
+     ],
+     "why": "Jutro — завтра."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сьогодні",
+       "dziś"
+      ],
+      [
+       "завтра",
+       "jutro"
+      ],
+      [
+       "вчора",
+       "wczoraj"
+      ],
+      [
+       "зараз",
+       "teraz"
+      ]
+     ],
+     "why": "Це слова про час."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dziś jest poniedziałek. Jutro jest wtorek.",
+     "statement": "Завтра вівторок.",
+     "answer": true,
+     "why": "Jutro — завтра."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Друг запрошує тебе на каву.",
+     "dialogue": [
+      [
+       "Kolega",
+       "Cześć! Napijmy się kawy?"
+      ],
+      [
+       "Ty",
+       "Dziś nie mam czasu."
+      ]
+     ],
+     "right": "Сьогодні в мене немає часу.",
+     "wrong": [
+      "Сьогодні я вільний.",
+      "Завтра зачинено."
+     ],
+     "why": "Dziś nie mam czasu — сьогодні немає часу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «зараз» без діакритики.",
+     "sentence": "___ idę do domu.",
+     "answers": [
+      "teraz"
+     ],
+     "hint": "Починається на t, п’ять літер.",
+     "why": "Teraz — зараз. Без діакритики teraz."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це було вчора.",
+     "sentence": "[Wczoraj|Jutro] pracowałem.",
+     "why": "Wczoraj — вчора, минуле."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти не можеш сьогодні.",
+     "right": "Dziś nie mam czasu, przepraszam.",
+     "wrong": [
+      "Dziś nie mam przepraszam czasu jestem.",
+      "Czas dziś nie mam przepraszam tak."
+     ],
+     "why": "Dziś nie mam czasu — сьогодні немає часу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Завтра йду на роботу». Почни зі слова «Jutro».",
+     "sentence": "Jutro idę do pracy.",
+     "why": "Jutro idę do pracy — завтра йду на роботу."
+    }
+   ]
+  },
+  {
+   "title": "Понеділок, вівторок, середа",
+   "goal": "Назвати перші дні тижня.",
+   "repeat": [
+    "dziś",
+    "jutro",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "poniedziałek",
+     "uk": "понеділок",
+     "say": "понеджяуек",
+     "exCs": "Dziś jest poniedziałek.",
+     "exUk": "Сьогодні понеділок."
+    },
+    {
+     "cs": "wtorek",
+     "uk": "вівторок",
+     "say": "вторек",
+     "exCs": "Jutro jest wtorek.",
+     "exUk": "Завтра вівторок."
+    },
+    {
+     "cs": "środa",
+     "uk": "середа",
+     "say": "срода",
+     "exCs": "Dziś jest środa.",
+     "exUk": "Сьогодні середа."
+    },
+    {
+     "cs": "czwartek",
+     "uk": "четвер",
+     "say": "чвартек",
+     "exCs": "Jutro jest czwartek.",
+     "exUk": "Завтра четвер."
+    },
+    {
+     "cs": "Dziś jest poniedziałek",
+     "uk": "сьогодні понеділок",
+     "say": "дзьсь йест поніедзьауек",
+     "exCs": "Dziś jest poniedziałek, idę do pracy.",
+     "exUk": "Сьогодні понеділок, іду на роботу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "понеділок",
+       "poniedziałek"
+      ],
+      [
+       "вівторок",
+       "wtorek"
+      ],
+      [
+       "середа",
+       "środa"
+      ],
+      [
+       "четвер",
+       "czwartek"
+      ]
+     ],
+     "why": "Це дні тижня."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Після понеділка йде...",
+     "right": "wtorek",
+     "wrong": [
+      "środa",
+      "czwartek"
+     ],
+     "why": "Wtorek — вівторок, наступний день."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dziś jest poniedziałek. Jutro jest wtorek.",
+     "statement": "Сьогодні понеділок.",
+     "answer": true,
+     "why": "Dziś jest poniedziałek — сьогодні понеділок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Друг питає, який сьогодні день.",
+     "dialogue": [
+      [
+       "Kolega",
+       "Jaki jest dziś dzień?"
+      ],
+      [
+       "Ty",
+       "Dziś jest środa."
+      ]
+     ],
+     "right": "Сьогодні середа.",
+     "wrong": [
+      "Сьогодні четвер.",
+      "Завтра середа."
+     ],
+     "why": "Dziś jest środa — сьогодні середа."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «середа» без діакритики.",
+     "sentence": "Dziś jest ___.",
+     "answers": [
+      "sroda"
+     ],
+     "hint": "Починається на s, п’ять літер.",
+     "why": "Środa — середа. Без діакритики środa."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Сьогодні четвер.",
+     "sentence": "Dziś jest [czwartek|poniedziałek].",
+     "why": "Czwartek — четвер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що сьогодні понеділок.",
+     "right": "Dziś jest poniedziałek.",
+     "wrong": [
+      "Poniedziałek jest dziś dzień jest.",
+      "Dziś poniedziałek dzień jest jest."
+     ],
+     "why": "Dziś jest poniedziałek — сьогодні понеділок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Завтра вівторок». Почни зі слова «Jutro».",
+     "sentence": "Jutro jest wtorek, dziękuję.",
+     "why": "Jutro jest wtorek — завтра вівторок."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про розклад",
+   "goal": "Домовитися про час: коли й о котрій.",
+   "repeat": [
+    "Przepraszam",
+    "Która godzina",
+    "dziś",
+    "jutro",
+    "rano",
+    "poniedziałek",
+    "Dziękuję",
+    "Dzień dobry",
+    "wieczorem"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dzień dobry. Przepraszam, która jest godzina?",
+      "Sąsiad: Jest dziesiąta.",
+      "Ty: Dziękuję. Dziś jest poniedziałek?",
+      "Sąsiad: Tak. Jutro jest wtorek."
+     ],
+     "why": "Спершу час, потім день."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає, коли ти вільний.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Kiedy masz czas?"
+      ]
+     ],
+     "right": "Jutro wieczorem.",
+     "wrong": [
+      "Wczoraj rano.",
+      "Dziś w nocy."
+     ],
+     "why": "Jutro wieczorem — завтра ввечері."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Завтра вранці йду на роботу». Почни зі слова «Jutro».",
+     "sentence": "Jutro rano idę do pracy.",
+     "why": "Jutro rano idę do pracy — завтра вранці йду на роботу."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Питаєш час",
+       "Która godzina?"
+      ],
+      [
+       "Кажеш, що сьогодні понеділок",
+       "Dziś jest poniedziałek."
+      ],
+      [
+       "Кажеш про завтра",
+       "Jutro idę do pracy."
+      ],
+      [
+       "Дякуєш",
+       "Dziękuję."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи завтра відчинено.",
+     "right": "Czy jutro jest otwarte?",
+     "wrong": [
+      "Jutro otwarte jest jest?",
+      "Otwarte jest jutro dziś?"
+     ],
+     "why": "Czy jutro jest otwarte — чи завтра відчинено?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dziś jest środa. Jutro jest czwartek.",
+     "statement": "Завтра середа.",
+     "answer": false,
+     "why": "Czwartek — четвер, тож завтра четвер."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «завтра вранці»?",
+     "right": "jutro rano",
+     "wrong": [
+      "dziś wieczorem",
+      "wczoraj rano"
+     ],
+     "why": "Jutro rano — завтра вранці."
+    }
+   ]
+  },
+  {
+   "title": "П’ятниця, субота, неділя",
+   "goal": "Назвати кінець тижня й вихідні.",
+   "repeat": [
+    "poniedziałek",
+    "dziś",
+    "Dziękuję",
+    "jutro"
+   ],
+   "words": [
+    {
+     "cs": "piątek",
+     "uk": "п’ятниця",
+     "say": "пьонтек",
+     "exCs": "Dziś jest piątek.",
+     "exUk": "Сьогодні п’ятниця."
+    },
+    {
+     "cs": "sobota",
+     "uk": "субота",
+     "say": "собота",
+     "exCs": "Jutro jest sobota.",
+     "exUk": "Завтра субота."
+    },
+    {
+     "cs": "niedziela",
+     "uk": "неділя",
+     "say": "ньєдзєля",
+     "exCs": "Dziś jest niedziela.",
+     "exUk": "Сьогодні неділя."
+    },
+    {
+     "cs": "weekend",
+     "uk": "вихідні",
+     "say": "вікенд",
+     "exCs": "Weekend jest jutro.",
+     "exUk": "Вихідні завтра."
+    },
+    {
+     "cs": "Mam wolne",
+     "uk": "у мене вихідний",
+     "say": "мам вольне",
+     "exCs": "W niedzielę mam wolne.",
+     "exUk": "У неділю в мене вихідний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "п’ятниця",
+       "piątek"
+      ],
+      [
+       "субота",
+       "sobota"
+      ],
+      [
+       "неділя",
+       "niedziela"
+      ],
+      [
+       "вихідні",
+       "weekend"
+      ]
+     ],
+     "why": "Це кінець тижня."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dziś jest sobota. Jutro jest niedziela. Mam wolne.",
+     "statement": "Завтра неділя.",
+     "answer": true,
+     "why": "Jutro jest niedziela — завтра неділя."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, чи завтра працюєш.",
+     "dialogue": [
+      [
+       "Ty",
+       "Pracuję jutro?"
+      ],
+      [
+       "Szef",
+       "Nie. Jutro masz wolne."
+      ]
+     ],
+     "right": "Завтра в тебе вихідний.",
+     "wrong": [
+      "Завтра ти працюєш.",
+      "Завтра зачинено."
+     ],
+     "why": "Masz wolne — у тебе вихідний."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «п’ятниця» без діакритики.",
+     "sentence": "Dziś jest ___.",
+     "answers": [
+      "piatek"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Piątek — п’ятниця. Без діакритики piątek."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це вихідний день.",
+     "sentence": "Mam [wolne|poniedziałek].",
+     "why": "Wolne — вихідний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що в неділю вихідний.",
+     "right": "W niedzielę mam wolne.",
+     "wrong": [
+      "Niedzielę w wolne mam jest.",
+      "Mam niedziela w wolne dziś."
+     ],
+     "why": "W niedzielę mam wolne — у неділю в мене вихідний."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Сьогодні п’ятниця». Почни зі слова «Dziś».",
+     "sentence": "Dziś jest piątek, dziękuję.",
+     "why": "Dziś jest piątek — сьогодні п’ятниця."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «вихідні»?",
+     "right": "weekend",
+     "wrong": [
+      "piątek",
+      "niedziela"
+     ],
+     "why": "Weekend — вихідні."
+    }
+   ]
+  },
+  {
+   "title": "Коли відчинено?",
+   "goal": "Спитати, коли відчиняють і до котрої працюють.",
+   "repeat": [
+    "Otwarte",
+    "poniedziałek",
+    "Czy jest"
+   ],
+   "words": [
+    {
+     "cs": "Kiedy",
+     "uk": "коли",
+     "say": "кєди",
+     "exCs": "Kiedy jest otwarte?",
+     "exUk": "Коли у вас відчинено?"
+    },
+    {
+     "cs": "Od której",
+     "uk": "від котрої",
+     "say": "од которєй",
+     "exCs": "Od której jest otwarte?",
+     "exUk": "Від котрої у вас відчинено?"
+    },
+    {
+     "cs": "Do której",
+     "uk": "до котрої",
+     "say": "до которєй",
+     "exCs": "Do której jest otwarte?",
+     "exUk": "До котрої у вас відчинено?"
+    },
+    {
+     "cs": "Czy jest otwarte",
+     "uk": "у вас відчинено",
+     "say": "чи єст отварте",
+     "exCs": "Czy jest otwarte w niedzielę?",
+     "exUk": "У вас відчинено в неділю?"
+    },
+    {
+     "cs": "Otwarte do ósmej",
+     "uk": "відчинено до восьмої",
+     "say": "отварте до усмєй",
+     "exCs": "Otwarte do ósmej.",
+     "exUk": "Відчинено до восьмої."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш знати, до котрої працює магазин. Що спитаєш?",
+     "right": "Do której jest otwarte?",
+     "wrong": [
+      "Od której jest otwarte?",
+      "Kiedy jest poniedziałek?"
+     ],
+     "why": "Do której — до котрої."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про час роботи.",
+     "dialogue": [
+      [
+       "Ty",
+       "Do której jest otwarte?"
+      ],
+      [
+       "Sprzedawca",
+       "Otwarte do ósmej."
+      ]
+     ],
+     "right": "Відчинено до восьмої.",
+     "wrong": [
+      "Відчинено від восьмої.",
+      "Зачинено."
+     ],
+     "why": "Do ósmej — до восьмої."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kiedy jest otwarte? — Od ósmej do dwunastej.",
+     "statement": "Магазин відчинений до дванадцятої.",
+     "answer": true,
+     "why": "Do dwunastej — до дванадцятої."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «коли».",
+     "sentence": "___ jest otwarte?",
+     "answers": [
+      "kiedy"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "Kiedy — коли."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, коли відчиняють.",
+     "sentence": "[Od której|Do której] jest otwarte?",
+     "why": "Od której — від котрої, коли відчиняють."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи відчинено в неділю.",
+     "right": "Czy jest otwarte w niedzielę?",
+     "wrong": [
+      "Jest niedziela otwarte w jest?",
+      "Otwarte jest w niedzielę tak?"
+     ],
+     "why": "Czy jest otwarte — чи відчинено?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «До котрої у вас відчинено?». Почни зі слова «Do».",
+     "sentence": "Do której jest otwarte?",
+     "why": "Do której jest otwarte — до котрої у вас відчинено?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "коли",
+       "Kiedy"
+      ],
+      [
+       "від котрої",
+       "Od której"
+      ],
+      [
+       "до котрої",
+       "Do której"
+      ],
+      [
+       "у вас відчинено",
+       "Czy jest otwarte"
+      ]
+     ],
+     "why": "Це питання про час роботи."
+    }
+   ]
+  },
+  {
+   "title": "З життя: розклад, SMS, чат",
+   "goal": "Прочитати розклад, SMS і чат про час.",
+   "repeat": [
+    "poniedziałek",
+    "piątek",
+    "Otwarte",
+    "zamknięte",
+    "Mam wolne",
+    "dziś",
+    "jutro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай розклад магазину.",
+     "title": "Godziny otwarcia",
+     "fields": [
+      [
+       "Poniedziałek",
+       "8–20"
+      ],
+      [
+       "Piątek",
+       "8–20"
+      ],
+      [
+       "Sobota",
+       "8–12"
+      ],
+      [
+       "Niedziela",
+       "zamknięte"
+      ]
+     ],
+     "question": "Коли зачинено?",
+     "right": "у неділю",
+     "wrong": [
+      "у суботу",
+      "у понеділок"
+     ],
+     "why": "Niedziela zamknięte — у неділю зачинено."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від шефа.",
+     "sender": "Szef (SMS)",
+     "body": "Dzień dobry. Jutro jest piątek. Zaczynamy o ósmej. W poniedziałek masz wolne.",
+     "question": "Коли в тебе вихідний?",
+     "right": "у понеділок",
+     "wrong": [
+      "у п’ятницю",
+      "завтра"
+     ],
+     "why": "W poniedziałek masz wolne — у понеділок вихідний."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях «Otwarte od 8 do 20». Коли зачиняють?",
+     "right": "о двадцятій",
+     "wrong": [
+      "о восьмій",
+      "о дванадцятій"
+     ],
+     "why": "Do 20 — до двадцятої."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "понеділок",
+       "poniedziałek"
+      ],
+      [
+       "середа",
+       "środa"
+      ],
+      [
+       "п’ятниця",
+       "piątek"
+      ],
+      [
+       "неділя",
+       "niedziela"
+      ]
+     ],
+     "why": "Це дні тижня."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Друг питає, чи вільний ти в суботу.",
+     "right": "W sobotę mam wolne.",
+     "wrong": [
+      "Sobotę wolne w mam jest.",
+      "Mam sobota wolne w."
+     ],
+     "why": "W sobotę mam wolne — у суботу в мене вихідний."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із другом.",
+     "sender": "Kolega (chat)",
+     "body": "Cześć! Dziś jest środa. Jutro mamy czwartek. Napijmy się kawy wieczorem?",
+     "question": "Коли кава?",
+     "right": "завтра ввечері",
+     "wrong": [
+      "сьогодні вранці",
+      "у суботу"
+     ],
+     "why": "Jutro czwartek, wieczór — завтра ввечері."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sobota 8–12. Niedziela zamknięte.",
+     "statement": "У неділю відчинено.",
+     "answer": false,
+     "why": "Niedziela zamknięte — у неділю зачинено."
+    }
+   ]
+  },
+  {
+   "title": "Гра: який день, котра година?",
+   "goal": "Закріпити час і дні в грі.",
+   "repeat": [
+    "Przepraszam",
+    "Która godzina",
+    "dziś",
+    "jutro",
+    "poniedziałek",
+    "rano",
+    "wieczorem",
+    "Mam wolne",
+    "Do której",
+    "Dziękuję"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда з’їв календар. З’єднай.",
+     "pairs": [
+      [
+       "понеділок",
+       "poniedziałek"
+      ],
+      [
+       "вівторок",
+       "wtorek"
+      ],
+      [
+       "середа",
+       "środa"
+      ],
+      [
+       "четвер",
+       "czwartek"
+      ],
+      [
+       "п’ятниця",
+       "piątek"
+      ]
+     ],
+     "why": "Це дні тижня."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Przepraszam, która jest godzina?",
+      "Sąsiad: Jest ósma. Rano.",
+      "Ty: A do której jest otwarte?",
+      "Sąsiad: Do ósmej. Wieczorem.",
+      "Ty: Dziękuję."
+     ],
+     "why": "Спершу час, потім питання про роботу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «сьогодні понеділок»?",
+     "right": "Dziś jest poniedziałek.",
+     "wrong": [
+      "Jutro jest poniedziałek.",
+      "Dziś jest piątek."
+     ],
+     "why": "Dziś jest poniedziałek — сьогодні понеділок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dziś jest sobota. Jutro jest niedziela.",
+     "statement": "Завтра понеділок.",
+     "answer": false,
+     "why": "Jutro jest niedziela — завтра неділя."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш знати, котра година.",
+     "right": "Przepraszam, która jest godzina?",
+     "wrong": [
+      "Przepraszam, godzin która jest?",
+      "Jest godzin przepraszam która?"
+     ],
+     "why": "Która godzina — котра година?"
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Dziś} jest piątek.",
+      "{Jutro} jest sobota.",
+      "Mam {wolne}."
+     ],
+     "extra": [
+      "wczoraj"
+     ],
+     "why": "Dziś — сьогодні, jutro — завтра, wolne — вихідний."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Завтра в мене вихідний». Почни зі слова «Jutro».",
+     "sentence": "Jutro mam wolne, dziękuję.",
+     "why": "Jutro mam wolne — завтра в мене вихідний."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «завтра» без діакритики.",
+     "sentence": "___ mam wolne.",
+     "answers": [
+      "jutro"
+     ],
+     "hint": "Починається на j, п’ять літер.",
+     "why": "Jutro — завтра. Без діакритики jutro."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1337 @@
+{
+ "id": "de-a2-u056",
+ "lessons": [
+  {
+   "title": "Шукаю курс",
+   "goal": "Назвати курс, який шукаєш.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Rezeption"
+   ],
+   "words": [
+    {
+     "cs": "Sprachschule",
+     "uk": "мовна школа",
+     "say": "шпрахшуле",
+     "exCs": "Hallo, Sprachschule.",
+     "exUk": "Привіт, мовна школа."
+    },
+    {
+     "cs": "Deutschkurs",
+     "uk": "курс англійської",
+     "say": "ройчкурс",
+     "exCs": "Guten Tag, Deutschkurs.",
+     "exUk": "Добрий день, курс англійської."
+    },
+    {
+     "cs": "Abendkurs",
+     "uk": "вечірній курс",
+     "say": "абенткурс",
+     "exCs": "Entschuldigung, Abendkurs.",
+     "exUk": "Вибачте, вечірній курс."
+    },
+    {
+     "cs": "Online-Kurs",
+     "uk": "онлайн-курс",
+     "say": "онлайн курс",
+     "exCs": "Danke, Online-Kurs.",
+     "exUk": "Дякую, онлайн-курс."
+    },
+    {
+     "cs": "Anmeldung zum Kurs",
+     "uk": "запис на курс",
+     "say": "анмельдунґ цум курс",
+     "exCs": "Hallo, Anmeldung zum Kurs.",
+     "exUk": "Привіт, запис на курс."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш, де вчити мову. Що кажеш?",
+     "right": "Sprachschule.",
+     "wrong": [
+      "Abendkurs.",
+      "Online-Kurs."
+     ],
+     "why": "Sprachschule — мовна школа."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мовна школа",
+       "Sprachschule"
+      ],
+      [
+       "курс англійської",
+       "Deutschkurs"
+      ],
+      [
+       "вечірній курс",
+       "Abendkurs"
+      ],
+      [
+       "онлайн-курс",
+       "Online-Kurs"
+      ],
+      [
+       "запис на курс",
+       "Anmeldung zum Kurs"
+      ]
+     ],
+     "why": "Це фрази про курси."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sprachschule. Online-Kurs. Der Kaffee ist hier.",
+     "statement": "Це про курси.",
+     "answer": true,
+     "why": "Online-Kurs — онлайн-курс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У мовній школі.",
+     "dialogue": [
+      [
+       "Rezeption",
+       "Was suchen Sie?"
+      ],
+      [
+       "Du",
+       "Deutschkurs. Abendkurs."
+      ]
+     ],
+     "right": "Ти шукаєш вечірній курс англійської.",
+     "wrong": [
+      "Ти шукаєш онлайн-курс.",
+      "Ти нічого не шукаєш."
+     ],
+     "why": "Abendkurs — вечірній курс."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «курс».",
+     "sentence": "Hallo, Online-___.",
+     "answers": [
+      "Kurs"
+     ],
+     "hint": "Починається на K, чотири літери.",
+     "why": "Kurs — курс."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Запис на курс.",
+     "sentence": "Guten Tag, [Anmeldung zum Kurs|Online-Kurs].",
+     "why": "Anmeldung zum Kurs — запис на курс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мовна школа.",
+     "right": "Hallo, Sprachschule.",
+     "wrong": [
+      "Hallo, Schule Sprach ist.",
+      "Ist hallo Sprachschule."
+     ],
+     "why": "Sprachschule — мовна школа."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, вечірній курс». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, der Abendkurs ist hier.",
+     "why": "Abendkurs — вечірній курс."
+    }
+   ]
+  },
+  {
+   "title": "Викладач і рівень",
+   "goal": "Назвати викладача й рівень.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Kursleiter",
+     "uk": "лектор",
+     "say": "курслайтер",
+     "exCs": "Hallo, Kursleiter.",
+     "exUk": "Привіт, лектор."
+    },
+    {
+     "cs": "Kursleiterin",
+     "uk": "лекторка",
+     "say": "курзлайтерін",
+     "exCs": "Guten Tag, Kursleiterin.",
+     "exUk": "Добрий день, лекторка."
+    },
+    {
+     "cs": "Ich bin Anfänger",
+     "uk": "я початківець",
+     "say": "іх бін анфенґер",
+     "exCs": "Hallo, ich bin Anfänger.",
+     "exUk": "Привіт, я початківець."
+    },
+    {
+     "cs": "Fortgeschrittener",
+     "uk": "просунутий",
+     "say": "фортґешріттенер",
+     "exCs": "Danke, Fortgeschrittener.",
+     "exUk": "Дякую, просунутий."
+    },
+    {
+     "cs": "Kursbuch",
+     "uk": "підручник",
+     "say": "курсбух",
+     "exCs": "Hallo, Kursbuch.",
+     "exUk": "Привіт, підручник."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Жінка веде заняття. Що кажеш?",
+     "right": "Kursleiterin.",
+     "wrong": [
+      "Kursleiter.",
+      "Kursbuch."
+     ],
+     "why": "Kursleiterin — лекторка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kursleiter. Ich bin Anfänger. Der Kaffee ist hier.",
+     "statement": "Це про курс.",
+     "answer": true,
+     "why": "Ich bin Anfänger — я початківець."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед заняттям.",
+     "dialogue": [
+      [
+       "Kursleiterin",
+       "Sind Sie Anfänger?"
+      ],
+      [
+       "Du",
+       "Ja, ich bin Anfänger. Das Kursbuch ist hier."
+      ]
+     ],
+     "right": "Ти початківець і маєш підручник.",
+     "wrong": [
+      "Ти просунутий.",
+      "Ти не маєш підручника."
+     ],
+     "why": "Ich bin Anfänger — я початківець."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «підручник».",
+     "sentence": "Danke, ___.",
+     "answers": [
+      "Kursbuch"
+     ],
+     "hint": "Починається на K, вісім літер.",
+     "why": "Kursbuch — підручник. Без діакритики Kursbuch."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Просунутий.",
+     "sentence": "Guten Tag, [Fortgeschrittener|Kursleiter].",
+     "why": "Fortgeschrittener — просунутий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я початківець.",
+     "right": "Entschuldigung, ich bin Anfänger.",
+     "wrong": [
+      "Entschuldigung, Anfänger ich bin ist.",
+      "Ist Entschuldigung ich bin Anfänger."
+     ],
+     "why": "Ich bin Anfänger — я початківець."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, лектор». Почни зі слова «Hallo».",
+     "sentence": "Hallo, der Kursleiter ist hier.",
+     "why": "Kursleiter — лектор."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лектор",
+       "Kursleiter"
+      ],
+      [
+       "лекторка",
+       "Kursleiterin"
+      ],
+      [
+       "я початківець",
+       "Ich bin Anfänger"
+      ],
+      [
+       "просунутий",
+       "Fortgeschrittener"
+      ],
+      [
+       "підручник",
+       "Kursbuch"
+      ]
+     ],
+     "why": "Це слова про курс."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: курси",
+   "goal": "Повторити слова про курси.",
+   "repeat": [
+    "Sprachschule",
+    "Deutschkurs",
+    "Abendkurs",
+    "Online-Kurs",
+    "Kursleiterin",
+    "Ich bin Anfänger",
+    "Kursbuch"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мовна школа",
+       "Sprachschule"
+      ],
+      [
+       "вечірній курс",
+       "Abendkurs"
+      ],
+      [
+       "лекторка",
+       "Kursleiterin"
+      ],
+      [
+       "я початківець",
+       "Ich bin Anfänger"
+      ],
+      [
+       "підручник",
+       "Kursbuch"
+      ]
+     ],
+     "why": "Це слова про курси."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kursleiterin: Guten Tag. Sind Sie Anfänger?",
+      "Du: Ja. Deutschkurs.",
+      "Kursleiterin: Abendkurs?",
+      "Du: Ja. Danke."
+     ],
+     "why": "Спершу рівень, потім курс."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «онлайн-курс»?",
+     "right": "Online-Kurs",
+     "wrong": [
+      "Abendkurs heute",
+      "Kursleiterin sofort"
+     ],
+     "why": "Online-Kurs — онлайн-курс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Sprachschule. Ich bin Anfänger.",
+     "statement": "Це про курс.",
+     "answer": true,
+     "why": "Sprachschule — мовна школа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [Kursbuch|Kursleiter].",
+     "why": "Kursbuch — підручник."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «початківець». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, ich bin ___.",
+     "answers": [
+      "Anfaenger"
+     ],
+     "hint": "Починається на A, дев’ять літер.",
+     "why": "Anfänger — початківець. Без діакритики Anfänger."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Курс англійської.",
+     "right": "Hallo, Deutschkurs.",
+     "wrong": [
+      "Hallo, Deutsch Kurs ist.",
+      "Ist hallo Deutschkurs."
+     ],
+     "why": "Deutschkurs — курс англійської."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, лекторка». Почни зі слова «Danke».",
+     "sentence": "Danke, die Kursleiterin ist nett.",
+     "why": "Kursleiterin — лекторка."
+    }
+   ]
+  },
+  {
+   "title": "Запис і оплата",
+   "goal": "Записатися й домовитися про оплату.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "beginnt"
+   ],
+   "words": [
+    {
+     "cs": "Was kostet der Kurs",
+     "uk": "скільки коштує курс",
+     "say": "вас костет дер курс",
+     "exCs": "Hallo, was kostet der Kurs?",
+     "exUk": "Привіт, скільки коштує курс?"
+    },
+    {
+     "cs": "Anmeldeformular",
+     "uk": "заявка",
+     "say": "анмельдеформуляр",
+     "exCs": "Guten Tag, Anmeldeformular.",
+     "exUk": "Добрий день, заявка."
+    },
+    {
+     "cs": "Ich melde mich an",
+     "uk": "запишуся",
+     "say": "іх мельде міх ан",
+     "exCs": "Entschuldigung, ich melde mich an.",
+     "exUk": "Вибачте, запишуся."
+    },
+    {
+     "cs": "Ich bezahle den Kurs",
+     "uk": "оплачу курс",
+     "say": "іх безале дер курс",
+     "exCs": "Danke, ich bezahle den Kurs.",
+     "exUk": "Дякую, оплачу курс."
+    },
+    {
+     "cs": "Wann beginnt der Kurs",
+     "uk": "коли починається курс",
+     "say": "ван беґінт дер курс",
+     "exCs": "Hallo, wann beginnt der Kurs?",
+     "exUk": "Привіт, коли починається курс?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш дізнатися ціну. Що кажеш?",
+     "right": "Was kostet der Kurs?",
+     "wrong": [
+      "Anmeldeformular.",
+      "Ich bezahle den Kurs."
+     ],
+     "why": "Was kostet der Kurs — скільки коштує курс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На рецепції.",
+     "dialogue": [
+      [
+       "Rezeption",
+       "Das Anmeldeformular ist hier."
+      ],
+      [
+       "Du",
+       "Ich melde mich an. Wann beginnt der Kurs?"
+      ]
+     ],
+     "right": "Ти записуєшся й питаєш про початок.",
+     "wrong": [
+      "Ти відмовляєшся.",
+      "Ти вже закінчив курс."
+     ],
+     "why": "Wann beginnt der Kurs — коли починається курс."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «заявка».",
+     "sentence": "Guten Tag, ___.",
+     "answers": [
+      "Anmeldeformular"
+     ],
+     "hint": "Починається на A, 15 літер.",
+     "why": "Anmeldeformular — заявка. Без діакритики Anmeldeformular."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Оплачу курс.",
+     "sentence": "Hallo, [ich bezahle den Kurs|ich melde mich an].",
+     "why": "Ich bezahle den Kurs — оплачу курс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Запишуся.",
+     "right": "Entschuldigung, ich melde mich an.",
+     "wrong": [
+      "Entschuldigung, mich melde ich an ist.",
+      "Ist Entschuldigung ich melde mich an."
+     ],
+     "why": "Ich melde mich an — запишуся."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, скільки коштує курс». Почни зі слова «Hallo».",
+     "sentence": "Hallo, was kostet der Kurs pro Monat?",
+     "why": "Was kostet der Kurs — скільки коштує курс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки коштує курс",
+       "Was kostet der Kurs"
+      ],
+      [
+       "заявка",
+       "Anmeldeformular"
+      ],
+      [
+       "запишуся",
+       "Ich melde mich an"
+      ],
+      [
+       "оплачу курс",
+       "Ich bezahle den Kurs"
+      ],
+      [
+       "коли починається курс",
+       "Wann beginnt der Kurs"
+      ]
+     ],
+     "why": "Це фрази про запис."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Anmeldeformular. Ich melde mich an. Der Kaffee ist hier.",
+     "statement": "Це про запис.",
+     "answer": true,
+     "why": "Ich melde mich an — запишуся."
+    }
+   ]
+  },
+  {
+   "title": "Розклад курсу",
+   "goal": "Домовитися про час і посилання.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Wann endet der Kurs",
+     "uk": "коли закінчується курс",
+     "say": "ван ендет дер курс",
+     "exCs": "Hallo, wann endet der Kurs?",
+     "exUk": "Привіт, коли закінчується курс?"
+    },
+    {
+     "cs": "Am Montagabend",
+     "uk": "у понеділок увечері",
+     "say": "ам монтагабенд",
+     "exCs": "Guten Tag, am Montagabend.",
+     "exUk": "Добрий день, у понеділок увечері."
+    },
+    {
+     "cs": "Link zum Kurs",
+     "uk": "посилання на курс",
+     "say": "лінк цум курс",
+     "exCs": "Entschuldigung, Link zum Kurs.",
+     "exUk": "Вибачте, посилання на курс."
+    },
+    {
+     "cs": "Ich schalte mich zu",
+     "uk": "під’єднаюся",
+     "say": "іх шальте міх цу",
+     "exCs": "Danke, ich schalte mich zu.",
+     "exUk": "Дякую, під’єднаюся."
+    },
+    {
+     "cs": "Zertifikat",
+     "uk": "сертифікат",
+     "say": "цертіфікат",
+     "exCs": "Hallo, Zertifikat.",
+     "exUk": "Привіт, сертифікат."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Курс онлайн. Що просиш?",
+     "right": "Link zum Kurs.",
+     "wrong": [
+      "Zertifikat.",
+      "Am Montagabend."
+     ],
+     "why": "Link zum Kurs — посилання на курс."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «посилання».",
+     "sentence": "Guten Tag, ___ zum Kurs.",
+     "answers": [
+      "Link"
+     ],
+     "hint": "Починається на L, чотири літери.",
+     "why": "Link — посилання."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Сертифікат.",
+     "sentence": "Hallo, [Zertifikat|Link zum Kurs].",
+     "why": "Zertifikat — сертифікат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Під’єднаюся.",
+     "right": "Danke, ich schalte mich zu.",
+     "wrong": [
+      "Danke, mich schalte ich zu ist.",
+      "Ist danke ich schalte mich zu."
+     ],
+     "why": "Ich schalte mich zu — під’єднаюся."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, коли закінчується курс». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wann endet der Kurs im Juni?",
+     "why": "Wann endet der Kurs — коли закінчується курс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "коли закінчується курс",
+       "Wann endet der Kurs"
+      ],
+      [
+       "у понеділок увечері",
+       "Am Montagabend"
+      ],
+      [
+       "посилання на курс",
+       "Link zum Kurs"
+      ],
+      [
+       "під’єднаюся",
+       "Ich schalte mich zu"
+      ],
+      [
+       "сертифікат",
+       "Zertifikat"
+      ]
+     ],
+     "why": "Це фрази про розклад."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Link zum Kurs. Ich schalte mich zu. Der Kaffee ist hier.",
+     "statement": "Це про онлайн-курс.",
+     "answer": true,
+     "why": "Ich schalte mich zu — під’єднаюся."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Онлайн.",
+     "dialogue": [
+      [
+       "Kursleiterin",
+       "Wann schalten Sie sich zu?"
+      ],
+      [
+       "Du",
+       "Am Montagabend. Der Link zum Kurs ist hier."
+      ]
+     ],
+     "right": "Ти під’єднаєшся в понеділок увечері.",
+     "wrong": [
+      "Ти не під’єднаєшся.",
+      "Ти вже закінчив курс."
+     ],
+     "why": "Am Montagabend — у понеділок увечері."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про курс",
+   "goal": "Закріпити розмову про запис.",
+   "repeat": [
+    "Was kostet der Kurs",
+    "Anmeldeformular",
+    "Ich melde mich an",
+    "Ich bezahle den Kurs",
+    "Wann beginnt der Kurs",
+    "Deutschkurs",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Empfang: Guten Tag. Deutschkurs?",
+      "Du: Ja. Was kostet der Kurs?",
+      "Empfang: Das Anmeldeformular ist hier.",
+      "Du: Danke. Ich melde mich an. Entschuldigung, wann beginnt der Kurs?"
+     ],
+     "why": "Спершу ціна, потім запис."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На рецепції.",
+     "dialogue": [
+      [
+       "Rezeption",
+       "Melden Sie sich an?"
+      ],
+      [
+       "Du",
+       "Ja, ich melde mich an. Danke."
+      ]
+     ],
+     "right": "Ти погоджуєшся записатися й дякуєш.",
+     "wrong": [
+      "Ти відмовляєшся.",
+      "Ти не розумієш."
+     ],
+     "why": "Ich melde mich an — запишуся."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, запишуся». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich melde mich sofort an.",
+     "why": "Ich melde mich an — запишуся."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Скільки коштує",
+       "Was kostet der Kurs?"
+      ],
+      [
+       "Запишуся",
+       "Ich melde mich an."
+      ],
+      [
+       "Оплачу",
+       "Ich bezahle den Kurs."
+      ],
+      [
+       "Заявка",
+       "Anmeldeformular."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Коли починається курс.",
+     "right": "Danke, wann beginnt der Kurs?",
+     "wrong": [
+      "Danke, beginnt wann Kurs ist?",
+      "Ist danke wann beginnt der Kurs."
+     ],
+     "why": "Wann beginnt der Kurs — коли починається курс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, Anmeldeformular. Danke.",
+     "statement": "Це про запис.",
+     "answer": true,
+     "why": "Anmeldeformular — заявка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «оплачу курс»?",
+     "right": "Ich bezahle den Kurs",
+     "wrong": [
+      "Anmeldeformular heute",
+      "Wann beginnt der Kurs sofort"
+     ],
+     "why": "Ich bezahle den Kurs — оплачу курс."
+    }
+   ]
+  },
+  {
+   "title": "Університет",
+   "goal": "Назвати місця й слова університету.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "beginnt"
+   ],
+   "words": [
+    {
+     "cs": "Fakultät",
+     "uk": "факультет",
+     "say": "факультет",
+     "exCs": "Hallo, Fakultät.",
+     "exUk": "Привіт, факультет."
+    },
+    {
+     "cs": "Vorlesung",
+     "uk": "лекція",
+     "say": "форлезунґ",
+     "exCs": "Guten Tag, Vorlesung.",
+     "exUk": "Добрий день, лекція."
+    },
+    {
+     "cs": "Mein Seminar",
+     "uk": "семінар",
+     "say": "майн земінар",
+     "exCs": "Entschuldigung, mein Seminar.",
+     "exUk": "Вибачте, семінар."
+    },
+    {
+     "cs": "Studierendensekretariat",
+     "uk": "навчальний відділ",
+     "say": "штудіренденсекретаріат",
+     "exCs": "Danke, Studierendensekretariat.",
+     "exUk": "Дякую, навчальний відділ."
+    },
+    {
+     "cs": "Semester",
+     "uk": "семестр",
+     "say": "земестер",
+     "exCs": "Hallo, Semester.",
+     "exUk": "Привіт, семестр."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти йдеш на лекцію. Що кажеш?",
+     "right": "Vorlesung.",
+     "wrong": [
+      "Mein Seminar.",
+      "Fakultät."
+     ],
+     "why": "Vorlesung — лекція."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Семінар.",
+     "sentence": "Guten Tag, [mein Seminar|Semester].",
+     "why": "Mein Seminar — семінар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Факультет.",
+     "right": "Hallo, Fakultät.",
+     "wrong": [
+      "Hallo, ist Fakultät.",
+      "Ist hallo Fakultät."
+     ],
+     "why": "Fakultät — факультет."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, семінар». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, mein Seminar beginnt schon.",
+     "why": "Mein Seminar — семінар."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "факультет",
+       "Fakultät"
+      ],
+      [
+       "лекція",
+       "Vorlesung"
+      ],
+      [
+       "семінар",
+       "Mein Seminar"
+      ],
+      [
+       "навчальний відділ",
+       "Studierendensekretariat"
+      ],
+      [
+       "семестр",
+       "Semester"
+      ]
+     ],
+     "why": "Це слова про університет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fakultät. Vorlesung. Der Kaffee ist hier.",
+     "statement": "Це про університет.",
+     "answer": true,
+     "why": "Vorlesung — лекція."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На факультеті.",
+     "dialogue": [
+      [
+       "Student",
+       "Wohin gehst du?"
+      ],
+      [
+       "Du",
+       "Studierendensekretariat. Dann Vorlesung."
+      ]
+     ],
+     "right": "Ти йдеш у навчальний відділ, потім на лекцію.",
+     "wrong": [
+      "Ти йдеш додому.",
+      "Ти йдеш у кафе."
+     ],
+     "why": "Studierendensekretariat — навчальний відділ."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «лекція».",
+     "sentence": "Hallo, ___.",
+     "answers": [
+      "Vorlesung"
+     ],
+     "hint": "Починається на V, дев’ять літер.",
+     "why": "Vorlesung — лекція. Без діакритики Vorlesung."
+    }
+   ]
+  },
+  {
+   "title": "Книги для навчання",
+   "goal": "Шукати й позичати книги.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich suche ein Buch zum Thema",
+     "uk": "шукаю книгу",
+     "say": "іх зухе айн бух цум тема",
+     "exCs": "Hallo, ich suche ein Buch zum Thema.",
+     "exUk": "Привіт, шукаю книгу."
+    },
+    {
+     "cs": "Ich leihe das Buch aus",
+     "uk": "позичу книгу",
+     "say": "іх лайе дас бух аус",
+     "exCs": "Guten Tag, ich leihe das Buch aus.",
+     "exUk": "Добрий день, позичу книгу."
+    },
+    {
+     "cs": "Ich gebe das Buch zurück",
+     "uk": "поверну книгу",
+     "say": "іх ґебе дас бух цурюк",
+     "exCs": "Entschuldigung, ich gebe das Buch zurück.",
+     "exUk": "Вибачте, поверну книгу."
+    },
+    {
+     "cs": "Wörterbuch",
+     "uk": "словник",
+     "say": "вртербух",
+     "exCs": "Danke, Wörterbuch.",
+     "exUk": "Дякую, словник."
+    },
+    {
+     "cs": "Arbeitsheft",
+     "uk": "робочий зошит",
+     "say": "арбайтсхефт",
+     "exCs": "Hallo, Arbeitsheft.",
+     "exUk": "Привіт, робочий зошит."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти в бібліотеці й шукаєш підручник. Що кажеш?",
+     "right": "Ich suche ein Buch zum Thema.",
+     "wrong": [
+      "Ich gebe das Buch zurück.",
+      "Wörterbuch."
+     ],
+     "why": "Ich suche ein Buch zum Thema — шукаю книгу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Робочий зошит.",
+     "right": "Hallo, Arbeitsheft.",
+     "wrong": [
+      "Hallo, Heft Arbeits ist.",
+      "Ist hallo Arbeitsheft."
+     ],
+     "why": "Arbeitsheft — робочий зошит."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, шукаю книгу». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich suche ein Buch über Geschichte.",
+     "why": "Ich suche ein Buch zum Thema — шукаю книгу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "шукаю книгу",
+       "Ich suche ein Buch zum Thema"
+      ],
+      [
+       "позичу книгу",
+       "Ich leihe das Buch aus"
+      ],
+      [
+       "поверну книгу",
+       "Ich gebe das Buch zurück"
+      ],
+      [
+       "словник",
+       "Wörterbuch"
+      ],
+      [
+       "робочий зошит",
+       "Arbeitsheft"
+      ]
+     ],
+     "why": "Це фрази про книги."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich suche ein Buch zum Thema. Wörterbuch. Der Kaffee ist hier.",
+     "statement": "Це про книги.",
+     "answer": true,
+     "why": "Wörterbuch — словник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У бібліотеці.",
+     "dialogue": [
+      [
+       "Bibliothekarin",
+       "Was suchen Sie?"
+      ],
+      [
+       "Du",
+       "Ich suche ein Buch zum Thema. Ich leihe das Buch aus."
+      ]
+     ],
+     "right": "Ти шукаєш книгу й хочеш її позичити.",
+     "wrong": [
+      "Ти повертаєш книгу.",
+      "Ти нічого не шукаєш."
+     ],
+     "why": "Ich leihe das Buch aus — позичу книгу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «словник». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Danke, ___.",
+     "answers": [
+      "Woerterbuch"
+     ],
+     "hint": "Починається на W, 11 літер.",
+     "why": "Wörterbuch — словник. Без діакритики Wörterbuch."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Поверну книгу.",
+     "sentence": "Guten Tag, [ich gebe das Buch zurück|ich suche ein Buch zum Thema].",
+     "why": "Ich gebe das Buch zurück — поверну книгу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: SMS про курс",
+   "goal": "Прочитати повідомлення про курс.",
+   "repeat": [
+    "Deutschkurs",
+    "Anmeldeformular",
+    "Ich melde mich an",
+    "Link zum Kurs",
+    "Ich schalte mich zu",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення мовної школи.",
+     "title": "Sprachschule",
+     "fields": [
+      [
+       "Kurs",
+       "Deutsch"
+      ],
+      [
+       "Wann",
+       "am Montagabend"
+      ],
+      [
+       "Anmeldeformular",
+       "am Empfang"
+      ]
+     ],
+     "question": "Що пропонує школа?",
+     "right": "вечірній курс англійської з заявкою на рецепції",
+     "wrong": [
+      "онлайн-лекцію з історії вранці",
+      "курс німецької для початківців щодня"
+     ],
+     "why": "Deutschkurs am Montagabend: вечірній курс англійської."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Kursleiterin (SMS)",
+     "body": "Guten Tag! Der Kurs beginnt am Montagabend. Der Link zum Kurs ist hier. Das Anmeldeformular ist fertig.",
+     "question": "Що в SMS?",
+     "right": "лекторка надсилає посилання на курс",
+     "wrong": [
+      "лекторка скасовує курс і повертає гроші",
+      "лекторка просить принести підручник і словник"
+     ],
+     "why": "Link zum Kurs — посилання на курс."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Fakultät»?",
+     "right": "факультет",
+     "wrong": [
+      "заявка",
+      "словник"
+     ],
+     "why": "Fakultät — факультет."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лекція",
+       "Vorlesung"
+      ],
+      [
+       "словник",
+       "Wörterbuch"
+      ],
+      [
+       "сертифікат",
+       "Zertifikat"
+      ],
+      [
+       "семестр",
+       "Semester"
+      ]
+     ],
+     "why": "Це слова про навчання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Шукаю книгу.",
+     "right": "Hallo, ich suche ein Buch zum Thema.",
+     "wrong": [
+      "Hallo, Buch suche ich ist.",
+      "Ist hallo ich suche ein Buch zum Thema."
+     ],
+     "why": "Ich suche ein Buch zum Thema — шукаю книгу."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Guten Tag! Danke. Ich melde mich an. Am Montagabend schalte ich mich zu. Ich bezahle den Kurs.",
+     "question": "Що в SMS?",
+     "right": "ти записуєшся й оплатиш курс",
+     "wrong": [
+      "ти відмовляєшся від курсу й просиш заявку",
+      "ти питаєш, де лекція й семінар"
+     ],
+     "why": "Ich schalte mich zu — під’єднаюся."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich melde mich an. Online-Kurs.",
+     "statement": "Це про курс.",
+     "answer": true,
+     "why": "Ich melde mich an — запишуся."
+    }
+   ]
+  },
+  {
+   "title": "Гра: перший день на курсі",
+   "goal": "Закріпити слова про курси у грі.",
+   "repeat": [
+    "Sprachschule",
+    "Deutschkurs",
+    "Kursleiterin",
+    "Ich melde mich an",
+    "Vorlesung",
+    "Ich suche ein Buch zum Thema",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт-студент. З’єднай.",
+     "pairs": [
+      [
+       "мовна школа",
+       "Sprachschule"
+      ],
+      [
+       "курс англійської",
+       "Deutschkurs"
+      ],
+      [
+       "лекторка",
+       "Kursleiterin"
+      ],
+      [
+       "запишуся",
+       "Ich melde mich an"
+      ],
+      [
+       "шукаю книгу",
+       "Ich suche ein Buch zum Thema"
+      ]
+     ],
+     "why": "Це фрази про курс."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Sprachschule.",
+      "Du: Hallo. Ich melde mich an.",
+      "Katze: Kursleiterin. Vorlesung.",
+      "Du: Gut. Ich suche ein Buch zum Thema. Danke."
+     ],
+     "why": "Спершу запис, потім заняття."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «курс англійської»?",
+     "right": "Deutschkurs",
+     "wrong": [
+      "Vorlesung heute",
+      "Kursleiterin sofort"
+     ],
+     "why": "Deutschkurs — курс англійської."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich melde mich an. Die Kursleiterin ist hier.",
+     "statement": "Це про курс.",
+     "answer": true,
+     "why": "Kursleiterin — лекторка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лекція.",
+     "right": "Hallo, Vorlesung.",
+     "wrong": [
+      "Hallo, ist Vorlesung.",
+      "Ist hallo Vorlesung."
+     ],
+     "why": "Vorlesung — лекція."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Sprach} Schule.",
+      "{Melde an} mich an.",
+      "{Ich suche} Buch."
+     ],
+     "extra": [
+      "Wörterbuch"
+     ],
+     "why": "Це фрази про курс."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, запишуся». Почни зі слова «Danke».",
+     "sentence": "Danke, ich melde mich morgen an.",
+     "why": "Ich melde mich an — запишуся."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Закінчи фразу словом «лекторка».",
+     "sentence": "Guten Tag, ich ___ gern.",
+     "answers": [
+      "Kursleiterin"
+     ],
+     "hint": "Починається на K, 12 літер.",
+     "why": "Kursleiterin — лекторка."
+    }
+   ]
+  }
+ ]
+}

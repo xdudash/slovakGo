@@ -1,0 +1,1339 @@
+{
+ "id": "de-a2-u005",
+ "lessons": [
+  {
+   "title": "Сніданок: хліб, пластівці, яйце",
+   "goal": "Розповісти, що ви їсте на сніданок.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich frühstücke Brot mit Butter",
+     "uk": "на сніданок їм хліб з маслом",
+     "say": "іх фрюштюкке брот міт бутер",
+     "exCs": "Guten Tag, ich frühstücke Brot mit Butter.",
+     "exUk": "Добрий день, на сніданок їм хліб з маслом."
+    },
+    {
+     "cs": "Ich frühstücke Haferflocken",
+     "uk": "на сніданок їм пластівці",
+     "say": "іх фрюштюкке гаферфлокен",
+     "exCs": "Guten Tag, ich frühstücke Haferflocken.",
+     "exUk": "Добрий день, на сніданок їм пластівці."
+    },
+    {
+     "cs": "Ich nehme ein Frühstücksei",
+     "uk": "візьму яйце",
+     "say": "іх неме айн фрюштюксай",
+     "exCs": "Danke, ich nehme ein Frühstücksei.",
+     "exUk": "Дякую, візьму яйце."
+    },
+    {
+     "cs": "Was gibt es bei dir zum Frühstück",
+     "uk": "що в тебе на сніданок",
+     "say": "вас ґіпт ес бай дір цум фрюштюк",
+     "exCs": "Guten Tag, was gibt es bei dir zum Frühstück?",
+     "exUk": "Добрий день, що в тебе на сніданок?"
+    },
+    {
+     "cs": "Heute esse ich zu Hause zu Mittag",
+     "uk": "сьогодні обідаю вдома",
+     "say": "хойте еззе іх цу хаузе цу міттаг",
+     "exCs": "Guten Tag, heute esse ich zu Hause zu Mittag.",
+     "exUk": "Добрий день, сьогодні обідаю вдома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш про сніданок. Що кажеш?",
+     "right": "Was gibt es bei dir zum Frühstück?",
+     "wrong": [
+      "Heute esse ich zu Hause zu Mittag.",
+      "Ich frühstücke Haferflocken."
+     ],
+     "why": "Was gibt es bei dir zum Frühstück — що в тебе на сніданок."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "на сніданок їм хліб з маслом",
+       "Ich frühstücke Brot mit Butter"
+      ],
+      [
+       "на сніданок їм пластівці",
+       "Ich frühstücke Haferflocken"
+      ],
+      [
+       "візьму яйце",
+       "Ich nehme ein Frühstücksei"
+      ],
+      [
+       "що в тебе на сніданок",
+       "Was gibt es bei dir zum Frühstück"
+      ],
+      [
+       "сьогодні обідаю вдома",
+       "Heute esse ich zu Hause zu Mittag"
+      ]
+     ],
+     "why": "Це фрази про їжу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich frühstücke Haferflocken. Ich nehme ein Frühstücksei. Der Kaffee ist hier.",
+     "statement": "Це про сніданок.",
+     "answer": true,
+     "why": "Ich nehme ein Frühstücksei — візьму яйце."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вранці.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was gibt es bei dir zum Frühstück?"
+      ],
+      [
+       "Du",
+       "Ich frühstücke Brot mit Butter."
+      ]
+     ],
+     "right": "Ти кажеш, що їси хліб з маслом.",
+     "wrong": [
+      "Ти кажеш, що не снідаєш.",
+      "Ти кажеш, що їси суп."
+     ],
+     "why": "Ich frühstücke Brot mit Butter — на сніданок їм хліб з маслом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пластівці».",
+     "sentence": "Guten Tag, ich frühstücke ___.",
+     "answers": [
+      "Haferflocken"
+     ],
+     "hint": "Починається на H, 12 літер.",
+     "why": "Haferflocken — пластівці. Без діакритики Haferflocken."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що обідаєш вдома.",
+     "sentence": "Guten Tag, [heute esse ich zu Hause zu Mittag|ich frühstücke Haferflocken].",
+     "why": "Heute esse ich zu Hause zu Mittag — сьогодні обідаю вдома."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що візьмеш яйце.",
+     "right": "Danke, ich nehme ein Frühstücksei.",
+     "wrong": [
+      "Danke, mir nehme ich Frühstücksei ist.",
+      "Ist danke ich nehme ein Frühstücksei."
+     ],
+     "why": "Ich nehme ein Frühstücksei — візьму яйце."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, що в тебе на сніданок». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, was gibt es bei dir zum Frühstück?",
+     "why": "Was gibt es bei dir zum Frühstück — що в тебе на сніданок."
+    }
+   ]
+  },
+  {
+   "title": "Обід і вечеря: що сьогодні",
+   "goal": "Спитати й сказати, що на обід і вечерю.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich esse Suppe zu Mittag",
+     "uk": "на обід їм суп",
+     "say": "іх ессе зуппе цу міттаґ",
+     "exCs": "Guten Tag, ich esse Suppe zu Mittag.",
+     "exUk": "Добрий день, на обід їм суп."
+    },
+    {
+     "cs": "Was gibt es heute zum Mittagessen",
+     "uk": "що сьогодні на обід",
+     "say": "вас ґіпт ес гойте цум міттаґессен",
+     "exCs": "Entschuldigung, was gibt es heute zum Mittagessen?",
+     "exUk": "Вибачте, що сьогодні на обід?"
+    },
+    {
+     "cs": "Zum Mittagessen gibt es Schnitzel",
+     "uk": "на обід шніцель",
+     "say": "цум міттаґессен ґіпт ес шніцель",
+     "exCs": "Danke, zum Mittagessen gibt es Schnitzel.",
+     "exUk": "Дякую, на обід шніцель."
+    },
+    {
+     "cs": "Zum Mittagessen gibt es Nudeln",
+     "uk": "на обід макарони",
+     "say": "цум міттаґессен ґіпт ес нудельн",
+     "exCs": "Danke, zum Mittagessen gibt es Nudeln.",
+     "exUk": "Дякую, на обід макарони."
+    },
+    {
+     "cs": "Zum Abendessen gibt es Salat",
+     "uk": "на вечерю салат",
+     "say": "цум абентессен ґіпт ес залат",
+     "exCs": "Danke, zum Abendessen gibt es Salat.",
+     "exUk": "Дякую, на вечерю салат."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш про обід. Що кажеш?",
+     "right": "Was gibt es heute zum Mittagessen?",
+     "wrong": [
+      "Zum Mittagessen gibt es Schnitzel.",
+      "Zum Abendessen gibt es Salat."
+     ],
+     "why": "Was gibt es heute zum Mittagessen — що сьогодні на обід."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zum Mittagessen gibt es Schnitzel. Zum Abendessen gibt es Salat. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Zum Abendessen gibt es Salat — на вечерю салат."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, was gibt es heute zum Mittagessen?"
+      ],
+      [
+       "Nachbar",
+       "Zum Mittagessen gibt es Nudeln."
+      ]
+     ],
+     "right": "Тобі кажуть, що на обід макарони.",
+     "wrong": [
+      "Тобі кажуть, що обіду не буде.",
+      "Тобі кажуть, що на обід суп."
+     ],
+     "why": "Zum Mittagessen gibt es Nudeln — на обід макарони."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «салат».",
+     "sentence": "Danke, zum Abendessen gibt es ___.",
+     "answers": [
+      "Salat"
+     ],
+     "hint": "Починається на S, п’ять літер.",
+     "why": "Salat — салат. Без діакритики Salat."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що на обід шніцель.",
+     "sentence": "Danke, [zum Mittagessen gibt es Schnitzel|ich esse Suppe zu Mittag].",
+     "why": "Zum Mittagessen gibt es Schnitzel — на обід шніцель."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що їси суп.",
+     "right": "Guten Tag, ich esse Suppe zu Mittag.",
+     "wrong": [
+      "Guten Tag, Suppe esse ich zu Mittag ist.",
+      "Ist guten Tag ich esse Suppe zu Mittag."
+     ],
+     "why": "Ich esse Suppe zu Mittag — на обід їм суп."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, що сьогодні на обід». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, was gibt es heute zu Hause zum Mittagessen?",
+     "why": "Was gibt es heute zum Mittagessen — що сьогодні на обід."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "на обід їм суп",
+       "Ich esse Suppe zu Mittag"
+      ],
+      [
+       "що сьогодні на обід",
+       "Was gibt es heute zum Mittagessen"
+      ],
+      [
+       "на обід шніцель",
+       "Zum Mittagessen gibt es Schnitzel"
+      ],
+      [
+       "на обід макарони",
+       "Zum Mittagessen gibt es Nudeln"
+      ],
+      [
+       "на вечерю салат",
+       "Zum Abendessen gibt es Salat"
+      ]
+     ],
+     "why": "Це фрази про їжу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: їжа протягом дня",
+   "goal": "Повторити фрази про їжу.",
+   "repeat": [
+    "Ich frühstücke Haferflocken",
+    "Ich nehme ein Frühstücksei",
+    "Was gibt es bei dir zum Frühstück",
+    "Ich esse Suppe zu Mittag",
+    "Zum Mittagessen gibt es Schnitzel",
+    "Zum Abendessen gibt es Salat",
+    "Heute esse ich zu Hause zu Mittag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "на сніданок їм пластівці",
+       "Ich frühstücke Haferflocken"
+      ],
+      [
+       "на обід їм суп",
+       "Ich esse Suppe zu Mittag"
+      ],
+      [
+       "на обід шніцель",
+       "Zum Mittagessen gibt es Schnitzel"
+      ],
+      [
+       "на вечерю салат",
+       "Zum Abendessen gibt es Salat"
+      ],
+      [
+       "візьму яйце",
+       "Ich nehme ein Frühstücksei"
+      ]
+     ],
+     "why": "Це фрази про їжу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was gibt es bei dir zum Frühstück?",
+      "Du: Ich frühstücke Haferflocken. Ich nehme ein Frühstücksei.",
+      "Nachbar: Und was gibt es heute zum Mittagessen?",
+      "Du: Zum Mittagessen gibt es Schnitzel."
+     ],
+     "why": "Спершу сніданок, потім обід."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «на вечерю салат»?",
+     "right": "Zum Abendessen gibt es Salat",
+     "wrong": [
+      "Heute esse ich heute zu Hause zu Mittag",
+      "Ich frühstücke sofort Haferflocken"
+     ],
+     "why": "Zum Abendessen gibt es Salat — на вечерю салат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich esse Suppe zu Mittag. Ich nehme ein Frühstücksei.",
+     "statement": "На обід їм суп.",
+     "answer": true,
+     "why": "Ich esse Suppe zu Mittag — на обід їм суп."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [heute esse ich zu Hause zu Mittag|ich frühstücke Haferflocken].",
+     "why": "Heute esse ich zu Hause zu Mittag — сьогодні обідаю вдома."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «шніцель».",
+     "sentence": "Entschuldigung, zum Mittagessen gibt es ___.",
+     "answers": [
+      "Schnitzel"
+     ],
+     "hint": "Починається на S, дев’ять літер.",
+     "why": "Schnitzel — шніцель. Без діакритики Schnitzel."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про сніданок.",
+     "right": "Entschuldigung, was gibt es bei dir zum Frühstück?",
+     "wrong": [
+      "Entschuldigung, gibt du was zum Frühstück ist?",
+      "Ist Entschuldigung was gibt es bei dir zum Frühstück."
+     ],
+     "why": "Was gibt es bei dir zum Frühstück — що в тебе на сніданок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, на обід макарони». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, heute gibt es zum Mittagessen Nudeln.",
+     "why": "Zum Mittagessen gibt es Nudeln — на обід макарони."
+    }
+   ]
+  },
+  {
+   "title": "До столу, вечеря готова",
+   "goal": "Покликати до столу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Das Abendessen ist fertig",
+     "uk": "вечеря готова",
+     "say": "дас абентессен іст фертіх",
+     "exCs": "Guten Tag, das Abendessen ist fertig.",
+     "exUk": "Добрий день, вечеря готова."
+    },
+    {
+     "cs": "Komm essen",
+     "uk": "ходи їсти",
+     "say": "комм ессен",
+     "exCs": "Bitte, komm essen.",
+     "exUk": "Будь ласка, ходи їсти."
+    },
+    {
+     "cs": "Der Tisch ist gedeckt",
+     "uk": "стіл накритий",
+     "say": "дер тіш іст ґедект",
+     "exCs": "Danke, der Tisch ist gedeckt.",
+     "exUk": "Дякую, стіл накритий."
+    },
+    {
+     "cs": "Deck den Tisch",
+     "uk": "накрий на стіл",
+     "say": "дек ден тіш",
+     "exCs": "Bitte, deck den Tisch.",
+     "exUk": "Будь ласка, накрий на стіл."
+    },
+    {
+     "cs": "Trag die Teller weg",
+     "uk": "віднеси тарілки",
+     "say": "траґ ді теллер векк",
+     "exCs": "Bitte, trag die Teller weg.",
+     "exUk": "Будь ласка, віднеси тарілки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Кличеш до столу. Що кажеш?",
+     "right": "Komm essen.",
+     "wrong": [
+      "Deck den Tisch.",
+      "Trag die Teller weg."
+     ],
+     "why": "Komm essen — ходи їсти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Das Abendessen ist fertig."
+      ],
+      [
+       "Nachbar",
+       "Gut. Und der Tisch?"
+      ],
+      [
+       "Du",
+       "Deck den Tisch, bitte."
+      ]
+     ],
+     "right": "Ти просиш накрити на стіл.",
+     "wrong": [
+      "Ти просиш піти геть.",
+      "Ти просиш вимити підлогу."
+     ],
+     "why": "Deck den Tisch — накрий на стіл."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тарілки».",
+     "sentence": "Bitte, trag die ___ weg.",
+     "answers": [
+      "Teller"
+     ],
+     "hint": "Починається на T, шість літер.",
+     "why": "Teller — тарілки. Без діакритики Teller."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що стіл накритий.",
+     "sentence": "Danke, [der Tisch ist gedeckt|das Abendessen ist fertig].",
+     "why": "Der Tisch ist gedeckt — стіл накритий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що вечеря готова.",
+     "right": "Guten Tag, das Abendessen ist fertig.",
+     "wrong": [
+      "Guten Tag, fertig ist das Abendessen ist.",
+      "Ist guten Tag das Abendessen ist fertig."
+     ],
+     "why": "Das Abendessen ist fertig — вечеря готова."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Будь ласка, ходи їсти». Почни зі слова «Bitte».",
+     "sentence": "Bitte, komm sofort essen.",
+     "why": "Komm essen — ходи їсти."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вечеря готова",
+       "Das Abendessen ist fertig"
+      ],
+      [
+       "ходи їсти",
+       "Komm essen"
+      ],
+      [
+       "стіл накритий",
+       "Der Tisch ist gedeckt"
+      ],
+      [
+       "накрий на стіл",
+       "Deck den Tisch"
+      ],
+      [
+       "віднеси тарілки",
+       "Trag die Teller weg"
+      ]
+     ],
+     "why": "Це фрази про вечерю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das Abendessen ist fertig. Komm essen. Der Kaffee ist hier.",
+     "statement": "Це про вечерю.",
+     "answer": true,
+     "why": "Komm essen — ходи їсти."
+    }
+   ]
+  },
+  {
+   "title": "Прибори: тарілка, виделка, ложка",
+   "goal": "Попросити подати прибори.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Bitte",
+    "Tischmesser"
+   ],
+   "words": [
+    {
+     "cs": "Gib mir den Teller",
+     "uk": "подай мені тарілку",
+     "say": "ґіп мір ден теллер",
+     "exCs": "Bitte, gib mir den Teller.",
+     "exUk": "Будь ласка, подай мені тарілку."
+    },
+    {
+     "cs": "Gib mir die Gabel",
+     "uk": "подай мені виделку",
+     "say": "ґіп мір ді ґабель",
+     "exCs": "Bitte, gib mir die Gabel.",
+     "exUk": "Будь ласка, подай мені виделку."
+    },
+    {
+     "cs": "Gib mir den Löffel",
+     "uk": "подай мені ложку",
+     "say": "ґіп мір ден лефель",
+     "exCs": "Bitte, gib mir den Löffel.",
+     "exUk": "Будь ласка, подай мені ложку."
+    },
+    {
+     "cs": "Gib mir das Messer",
+     "uk": "подай мені ніж",
+     "say": "ґіп мір дас мессер",
+     "exCs": "Bitte, gib mir das Messer.",
+     "exUk": "Будь ласка, подай мені ніж."
+    },
+    {
+     "cs": "Gib mir das Trinkglas",
+     "uk": "дай мені склянку",
+     "say": "ґіп мір дас трінкґлас",
+     "exCs": "Bitte, gib mir das Trinkglas.",
+     "exUk": "Будь ласка, дай мені склянку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш виделку. Що кажеш?",
+     "right": "Gib mir die Gabel.",
+     "wrong": [
+      "Gib mir den Löffel.",
+      "Gib mir das Messer."
+     ],
+     "why": "Gib mir die Gabel — подай мені виделку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ніж».",
+     "sentence": "Bitte, gib mir den ___.",
+     "answers": [
+      "Tischmesser"
+     ],
+     "hint": "Починається на T, 11 літер.",
+     "why": "Tischmesser — ніж. Без діакритики Tischmesser."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти просиш склянку.",
+     "sentence": "Bitte, [gib mir das Trinkglas|gib mir den Teller].",
+     "why": "Gib mir das Trinkglas — дай мені склянку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш тарілку.",
+     "right": "Bitte, gib mir den Teller.",
+     "wrong": [
+      "Bitte, mir gib Teller ist.",
+      "Ist bitte gib mir den Teller."
+     ],
+     "why": "Gib mir den Teller — подай мені тарілку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Будь ласка, подай мені виделку». Почни зі слова «Bitte».",
+     "sentence": "Bitte, gib mir sofort die Gabel.",
+     "why": "Gib mir die Gabel — подай мені виделку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "подай мені тарілку",
+       "Gib mir den Teller"
+      ],
+      [
+       "подай мені виделку",
+       "Gib mir die Gabel"
+      ],
+      [
+       "подай мені ложку",
+       "Gib mir den Löffel"
+      ],
+      [
+       "подай мені ніж",
+       "Gib mir das Messer"
+      ],
+      [
+       "дай мені склянку",
+       "Gib mir das Trinkglas"
+      ]
+     ],
+     "why": "Це фрази про прибори."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gib mir den Teller. Gib mir das Messer. Der Kaffee ist hier.",
+     "statement": "Це про прибори.",
+     "answer": true,
+     "why": "Gib mir das Messer — подай мені ніж."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За столом.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was brauchst du?"
+      ],
+      [
+       "Du",
+       "Gib mir den Löffel, bitte."
+      ]
+     ],
+     "right": "Ти просиш подати ложку.",
+     "wrong": [
+      "Ти просиш подати серветку.",
+      "Ти просиш подати хліб."
+     ],
+     "why": "Gib mir den Löffel — подай мені ложку."
+    }
+   ]
+  },
+  {
+   "title": "Розмова за столом",
+   "goal": "Закріпити розмову за столом.",
+   "repeat": [
+    "Komm essen",
+    "Deck den Tisch",
+    "Gib mir den Teller",
+    "Gib mir die Gabel",
+    "Das Abendessen ist fertig",
+    "Kaffee",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Das Abendessen ist fertig.",
+      "Nachbar: Komm essen. Deck den Tisch.",
+      "Du: Gib mir den Teller.",
+      "Nachbar: Hier. Und die Gabel?"
+     ],
+     "why": "Спершу вечеря, потім стіл."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За столом.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Komm essen."
+      ],
+      [
+       "Du",
+       "Danke. Gib mir die Gabel. Der Kaffee ist hier."
+      ]
+     ],
+     "right": "Ти просиш виделку, кава поруч.",
+     "wrong": [
+      "Ти просиш піти в кіно.",
+      "Ти просиш викинути їжу."
+     ],
+     "why": "Gib mir die Gabel — подай мені виделку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, подай мені тарілку». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, gib mir bitte den Teller.",
+     "why": "Gib mir den Teller — подай мені тарілку."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Кличеш до столу",
+       "Komm essen."
+      ],
+      [
+       "Просиш тарілку",
+       "Gib mir den Teller."
+      ],
+      [
+       "Просиш накрити",
+       "Deck den Tisch."
+      ],
+      [
+       "Вечеря готова",
+       "Das Abendessen ist fertig."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що вечеря готова.",
+     "right": "Entschuldigung, das Abendessen ist fertig.",
+     "wrong": [
+      "Entschuldigung, fertig ist das Abendessen ist.",
+      "Ist Entschuldigung das Abendessen ist fertig."
+     ],
+     "why": "Das Abendessen ist fertig — вечеря готова."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, komm essen. Der Kaffee ist hier.",
+     "statement": "Ходи їсти.",
+     "answer": true,
+     "why": "Komm essen — ходи їсти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «накрий на стіл»?",
+     "right": "Deck den Tisch",
+     "wrong": [
+      "Trag heute die Teller weg",
+      "Komm sofort essen"
+     ],
+     "why": "Deck den Tisch — накрий на стіл."
+    }
+   ]
+  },
+  {
+   "title": "Ще трохи, смачно, помити посуд",
+   "goal": "Сказати, що вам смакує або вже досить.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Möchtest du noch etwas",
+     "uk": "хочеш ще",
+     "say": "мехтест ду нох етвас",
+     "exCs": "Guten Tag, möchtest du noch etwas?",
+     "exUk": "Добрий день, хочеш ще?"
+    },
+    {
+     "cs": "Noch ein bisschen",
+     "uk": "ще трохи",
+     "say": "нох айн біссхен",
+     "exCs": "Danke, noch ein bisschen.",
+     "exUk": "Дякую, ще трохи."
+    },
+    {
+     "cs": "Ich möchte nicht mehr",
+     "uk": "вже не хочу",
+     "say": "іх мехте ніхт мер",
+     "exCs": "Danke, ich möchte nicht mehr.",
+     "exUk": "Дякую, вже не хочу."
+    },
+    {
+     "cs": "Das war ausgezeichnet",
+     "uk": "це було чудово",
+     "say": "дас вар аусґецайхнет",
+     "exCs": "Danke, das war ausgezeichnet.",
+     "exUk": "Дякую, це було чудово."
+    },
+    {
+     "cs": "Ich trockne das Geschirr ab",
+     "uk": "витру посуд",
+     "say": "іх трокне дас ґешір аб",
+     "exCs": "Guten Tag, ich trockne das Geschirr ab.",
+     "exUk": "Добрий день, витру посуд."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пропонують ще. Ти наївся. Що кажеш?",
+     "right": "Ich möchte nicht mehr.",
+     "wrong": [
+      "Noch ein bisschen.",
+      "Möchtest du noch etwas?"
+     ],
+     "why": "Ich möchte nicht mehr — вже не хочу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти дякуєш за їжу.",
+     "sentence": "Danke, [das war ausgezeichnet|ich möchte nicht mehr].",
+     "why": "Das war ausgezeichnet — це було чудово."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи хоче він ще.",
+     "right": "Guten Tag, möchtest du noch etwas?",
+     "wrong": [
+      "Guten Tag, möchtest noch du etwas ist?",
+      "Ist guten Tag möchtest du noch etwas."
+     ],
+     "why": "Möchtest du noch etwas — хочеш ще."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, вже не хочу». Почни зі слова «Danke».",
+     "sentence": "Danke, ich möchte heute nicht mehr.",
+     "why": "Ich möchte nicht mehr — вже не хочу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хочеш ще",
+       "Möchtest du noch etwas"
+      ],
+      [
+       "ще трохи",
+       "Noch ein bisschen"
+      ],
+      [
+       "вже не хочу",
+       "Ich möchte nicht mehr"
+      ],
+      [
+       "це було чудово",
+       "Das war ausgezeichnet"
+      ],
+      [
+       "витру посуд",
+       "Ich trockne das Geschirr ab"
+      ]
+     ],
+     "why": "Це фрази за столом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Möchtest du noch etwas? Noch ein bisschen. Der Kaffee ist hier.",
+     "statement": "Це за столом.",
+     "answer": true,
+     "why": "Noch ein bisschen — ще трохи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За столом.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Möchtest du noch etwas?"
+      ],
+      [
+       "Du",
+       "Noch ein bisschen. Das war ausgezeichnet."
+      ]
+     ],
+     "right": "Ти хочеш ще трохи, і було чудово.",
+     "wrong": [
+      "Ти не хочеш їсти зовсім.",
+      "Ти кажеш, що було погано."
+     ],
+     "why": "Das war ausgezeichnet — це було чудово."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «посуд».",
+     "sentence": "Guten Tag, ich trockne das ___ ab.",
+     "answers": [
+      "Abwasch"
+     ],
+     "hint": "Починається на A, сім літер.",
+     "why": "Abwasch — посуд. Без діакритики Abwasch."
+    }
+   ]
+  },
+  {
+   "title": "Що замовити: тост, мюслі, шніцель",
+   "goal": "Сказати, що ви візьмете поїсти.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Schnitzel",
+    "Müsli"
+   ],
+   "words": [
+    {
+     "cs": "Ich nehme einen Toast",
+     "uk": "візьму тост",
+     "say": "іх неме айнен тоуст",
+     "exCs": "Guten Tag, ich nehme einen Toast.",
+     "exUk": "Добрий день, візьму тост."
+    },
+    {
+     "cs": "Ich nehme Müsli",
+     "uk": "візьму мюслі",
+     "say": "іх неме мюзлі",
+     "exCs": "Guten Tag, ich nehme Müsli.",
+     "exUk": "Добрий день, візьму мюслі."
+    },
+    {
+     "cs": "Ich nehme ein Schnitzel",
+     "uk": "візьму шніцель",
+     "say": "іх неме айн шніцель",
+     "exCs": "Guten Tag, ich nehme ein Schnitzel.",
+     "exUk": "Добрий день, візьму шніцель."
+    },
+    {
+     "cs": "Ich nehme einen Pfannkuchen",
+     "uk": "візьму млинець",
+     "say": "іх неме айнен пфанкухен",
+     "exCs": "Guten Tag, ich nehme einen Pfannkuchen.",
+     "exUk": "Добрий день, візьму млинець."
+    },
+    {
+     "cs": "Ich nehme Klöße",
+     "uk": "візьму кнедлики",
+     "say": "іх неме кльозе",
+     "exCs": "Guten Tag, ich nehme Klöße.",
+     "exUk": "Добрий день, візьму кнедлики."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Обираєш млинець. Що кажеш?",
+     "right": "Ich nehme einen Pfannkuchen.",
+     "wrong": [
+      "Ich nehme einen Toast.",
+      "Ich nehme ein Schnitzel."
+     ],
+     "why": "Ich nehme einen Pfannkuchen — візьму млинець."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш шніцель.",
+     "right": "Guten Tag, ich nehme ein Schnitzel.",
+     "wrong": [
+      "Guten Tag, Schnitzel nehme ich ist.",
+      "Ist guten Tag ich nehme ein Schnitzel."
+     ],
+     "why": "Ich nehme ein Schnitzel — візьму шніцель."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, візьму млинець». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich nehme heute einen Pfannkuchen.",
+     "why": "Ich nehme einen Pfannkuchen — візьму млинець."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "візьму тост",
+       "Ich nehme einen Toast"
+      ],
+      [
+       "візьму мюслі",
+       "Ich nehme Müsli"
+      ],
+      [
+       "візьму шніцель",
+       "Ich nehme ein Schnitzel"
+      ],
+      [
+       "візьму млинець",
+       "Ich nehme einen Pfannkuchen"
+      ],
+      [
+       "візьму кнедлики",
+       "Ich nehme Klöße"
+      ]
+     ],
+     "why": "Це фрази про їжу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich nehme einen Toast. Ich nehme Müsli. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Ich nehme Müsli — візьму мюслі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was nimmst du?"
+      ],
+      [
+       "Du",
+       "Ich nehme ein Schnitzel und ich nehme Klöße."
+      ]
+     ],
+     "right": "Ти береш шніцель і кнедлики.",
+     "wrong": [
+      "Ти береш лише воду.",
+      "Ти береш тост."
+     ],
+     "why": "Ich nehme Klöße — візьму кнедлики."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тост».",
+     "sentence": "Guten Tag, ich nehme ___.",
+     "answers": [
+      "Toast"
+     ],
+     "hint": "Починається на T, п’ять літер.",
+     "why": "Toast — тост."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш мюслі.",
+     "sentence": "Guten Tag, [ich nehme Müsli|ich nehme einen Toast].",
+     "why": "Ich nehme Müsli — візьму мюслі."
+    }
+   ]
+  },
+  {
+   "title": "З життя: меню, SMS, запрошення",
+   "goal": "Прочитати меню й SMS про обід.",
+   "repeat": [
+    "Zum Abendessen gibt es Salat",
+    "Komm essen",
+    "Ich nehme einen Pfannkuchen",
+    "Danke",
+    "Entschuldigung",
+    "Das war ausgezeichnet"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай меню.",
+     "title": "Speiseplan",
+     "fields": [
+      [
+       "Frühstück",
+       "Haferflocken"
+      ],
+      [
+       "Mittagessen",
+       "Schnitzel"
+      ],
+      [
+       "Abendessen",
+       "Salat"
+      ]
+     ],
+     "question": "Що на вечерю?",
+     "right": "салат",
+     "wrong": [
+      "шніцель на вечерю",
+      "пластівці на вечерю"
+     ],
+     "why": "Zum Abendessen gibt es Salat — на вечерю салат."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Heute esse ich zu Hause zu Mittag. Zum Mittagessen gibt es Nudeln. Komm essen! Danke!",
+     "question": "Що в SMS?",
+     "right": "обідає вдома, макарони, кличе їсти",
+     "wrong": [
+      "не обідає вдома, іде в кафе",
+      "просить купити макарони"
+     ],
+     "why": "Zum Mittagessen gibt es Nudeln — на обід макарони."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У повідомленні «Noch ein bisschen». Що це?",
+     "right": "ще трохи",
+     "wrong": [
+      "вже не хочу",
+      "дай мені склянку"
+     ],
+     "why": "Noch ein bisschen — ще трохи."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "подай мені ніж",
+       "Gib mir das Messer"
+      ],
+      [
+       "хочеш ще",
+       "Möchtest du noch etwas"
+      ],
+      [
+       "це було чудово",
+       "Das war ausgezeichnet"
+      ],
+      [
+       "витру посуд",
+       "Ich trockne das Geschirr ab"
+      ]
+     ],
+     "why": "Це фрази за столом."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що вже не хочеш.",
+     "right": "Entschuldigung, ich möchte nicht mehr.",
+     "wrong": [
+      "Entschuldigung, möchte ich nicht mehr ist.",
+      "Ist Entschuldigung ich möchte nicht mehr."
+     ],
+     "why": "Ich möchte nicht mehr — вже не хочу."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай записку.",
+     "sender": "Familie (Fahrschein)",
+     "body": "Das Abendessen ist fertig. Der Tisch ist gedeckt. Komm essen. Guten Appetit.",
+     "question": "Що це означає?",
+     "right": "вечеря готова, стіл накритий, ходи їсти",
+     "wrong": [
+      "вечері не буде, стіл вільний",
+      "вечеря в холодильнику, їж сам"
+     ],
+     "why": "Der Tisch ist gedeckt — стіл накритий."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich nehme einen Pfannkuchen. Der Kaffee ist hier.",
+     "statement": "Візьму млинець.",
+     "answer": true,
+     "why": "Ich nehme einen Pfannkuchen — візьму млинець."
+    }
+   ]
+  },
+  {
+   "title": "Гра: за столом",
+   "goal": "Закріпити фрази про їжу в грі.",
+   "repeat": [
+    "Komm essen",
+    "Deck den Tisch",
+    "Gib mir den Teller",
+    "Ich nehme ein Schnitzel",
+    "Zum Abendessen gibt es Salat",
+    "Ich möchte nicht mehr",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт украв шніцель. З’єднай.",
+     "pairs": [
+      [
+       "ходи їсти",
+       "Komm essen"
+      ],
+      [
+       "накрий на стіл",
+       "Deck den Tisch"
+      ],
+      [
+       "подай мені тарілку",
+       "Gib mir den Teller"
+      ],
+      [
+       "візьму шніцель",
+       "Ich nehme ein Schnitzel"
+      ],
+      [
+       "вже не хочу",
+       "Ich möchte nicht mehr"
+      ]
+     ],
+     "why": "Це фрази за столом."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Komm essen.",
+      "Du: Deck den Tisch. Gib mir den Teller.",
+      "Nachbar: Möchtest du noch etwas?",
+      "Du: Ich möchte nicht mehr. Danke."
+     ],
+     "why": "Спершу стіл, потім тарілка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «візьму шніцель»?",
+     "right": "Ich nehme ein Schnitzel",
+     "wrong": [
+      "Komm heute essen",
+      "Ich möchte sofort nicht mehr"
+     ],
+     "why": "Ich nehme ein Schnitzel — візьму шніцель."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, komm essen. Zum Abendessen gibt es Salat.",
+     "statement": "Ходи їсти.",
+     "answer": true,
+     "why": "Komm essen — ходи їсти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш тарілку.",
+     "right": "Entschuldigung, gib mir den Teller.",
+     "wrong": [
+      "Entschuldigung, Teller gib mir ist.",
+      "Ist Entschuldigung gib mir den Teller."
+     ],
+     "why": "Gib mir den Teller — подай мені тарілку."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Komm} essen.",
+      "{Deck} Tisch.",
+      "{Trag} Teller."
+     ],
+     "extra": [
+      "Tischmesser"
+     ],
+     "why": "Це фрази за столом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, на вечерю салат». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, heute gibt es zum Abendessen Salat.",
+     "why": "Zum Abendessen gibt es Salat — на вечерю салат."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «виделка».",
+     "sentence": "Entschuldigung, gib mir den ___.",
+     "answers": [
+      "Gabel"
+     ],
+     "hint": "Починається на G, п’ять літер.",
+     "why": "Gabel — виделку. Без діакритики Gabel."
+    }
+   ]
+  }
+ ]
+}

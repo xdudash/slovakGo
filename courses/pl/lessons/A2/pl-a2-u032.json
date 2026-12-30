@@ -1,0 +1,1337 @@
+{
+ "id": "pl-a2-u032",
+ "lessons": [
+  {
+   "title": "Чекаю автобус на зупинці",
+   "goal": "Сказати, що робиш на зупинці.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Czekam na autobus",
+     "uk": "чекаю на автобус",
+     "say": "чекам на аутобус",
+     "exCs": "Dzień dobry, czekam na autobus.",
+     "exUk": "Добрий день, чекаю на автобус."
+    },
+    {
+     "cs": "Stoję na przystanku",
+     "uk": "стою на зупинці",
+     "say": "стоє на пшистанку",
+     "exCs": "Dzień dobry, stoję na przystanku.",
+     "exUk": "Добрий день, стою на зупинці."
+    },
+    {
+     "cs": "Autobus przyjechał",
+     "uk": "автобус приїхав",
+     "say": "аутобус пшиехал",
+     "exCs": "Przepraszam, autobus przyjechał.",
+     "exUk": "Вибачте, автобус приїхав."
+    },
+    {
+     "cs": "Autobus odjechał",
+     "uk": "автобус поїхав",
+     "say": "аутобус одехал",
+     "exCs": "Przepraszam, autobus odjechał.",
+     "exUk": "Вибачте, автобус поїхав."
+    },
+    {
+     "cs": "Autobus jest pełny",
+     "uk": "автобус повний",
+     "say": "аутобус єст пеуни",
+     "exCs": "Dziękuję, autobus jest pełny.",
+     "exUk": "Дякую, автобус повний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти прийшов на зупинку. Що кажеш?",
+     "right": "Czekam na autobus.",
+     "wrong": [
+      "Autobus odjechał.",
+      "Autobus jest pełny."
+     ],
+     "why": "Czekam na autobus — чекаю на автобус."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чекаю на автобус",
+       "Czekam na autobus"
+      ],
+      [
+       "стою на зупинці",
+       "Stoję na przystanku"
+      ],
+      [
+       "автобус приїхав",
+       "Autobus przyjechał"
+      ],
+      [
+       "автобус поїхав",
+       "Autobus odjechał"
+      ],
+      [
+       "автобус повний",
+       "Autobus jest pełny"
+      ]
+     ],
+     "why": "Це фрази про зупинку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Stoję na przystanku. Autobus przyjechał. Kawa jest tutaj.",
+     "statement": "Це про зупинку.",
+     "answer": true,
+     "why": "Autobus przyjechał — автобус приїхав."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Pani",
+       "Dzień dobry. Gdzie jest autobus?"
+      ],
+      [
+       "Ty",
+       "Autobus odjechał. Czekam na autobus."
+      ]
+     ],
+     "right": "Автобус поїхав, ти чекаєш наступний.",
+     "wrong": [
+      "Автобус вже приїхав.",
+      "Автобус повний."
+     ],
+     "why": "Autobus odjechał — автобус поїхав."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «автобус».",
+     "sentence": "Dzień dobry, czekam na ___.",
+     "answers": [
+      "autobus"
+     ],
+     "hint": "Починається на a, сім літер.",
+     "why": "Autobus — автобус."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Автобус повний.",
+     "sentence": "Dziękuję, [autobus jest pełny|autobus odjechał].",
+     "why": "Autobus jest pełny — автобус повний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Стою на зупинці.",
+     "right": "Dzień dobry, stoję na przystanku.",
+     "wrong": [
+      "Dzień dobry, na przystanku stoję jest.",
+      "Jest dzień dobry stoję na przystanku."
+     ],
+     "why": "Stoję na przystanku — стою на зупинці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, автобус приїхав». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, autobus przyjechał na przystanek teraz.",
+     "why": "Autobus przyjechał — автобус приїхав."
+    }
+   ]
+  },
+  {
+   "title": "Заходжу, виходжу, сиджу біля вікна",
+   "goal": "Поводитися в автобусі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Wsiadam",
+     "uk": "заходжу",
+     "say": "вшадам",
+     "exCs": "Dzień dobry, wsiadam.",
+     "exUk": "Добрий день, заходжу."
+    },
+    {
+     "cs": "Zaraz zaraz wysiadam",
+     "uk": "виходжу",
+     "say": "зараз вишадам",
+     "exCs": "Dzień dobry, zaraz wysiadam.",
+     "exUk": "Добрий день, виходжу."
+    },
+    {
+     "cs": "Siedzę przy oknie",
+     "uk": "сиджу біля вікна",
+     "say": "шєдже пши окнє",
+     "exCs": "Przepraszam, siedzę przy oknie.",
+     "exUk": "Вибачте, сиджу біля вікна."
+    },
+    {
+     "cs": "Stoję w autobusie",
+     "uk": "стою в автобусі",
+     "say": "стоє в аутобусє",
+     "exCs": "Przepraszam, stoję w autobusie.",
+     "exUk": "Вибачте, стою в автобусі."
+    },
+    {
+     "cs": "Drzwi się zamykają",
+     "uk": "двері зачиняються",
+     "say": "джві шє замикайон",
+     "exCs": "Dziękuję, drzwi się zamykają.",
+     "exUk": "Дякую, двері зачиняються."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Автобус зупинився, ти йдеш усередину. Що кажеш?",
+     "right": "Wsiadam.",
+     "wrong": [
+      "Zaraz zaraz wysiadam.",
+      "Siedzę przy oknie."
+     ],
+     "why": "Wsiadam — заходжу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wsiadam. Siedzę przy oknie. Kawa jest tutaj.",
+     "statement": "Це про поїздку.",
+     "answer": true,
+     "why": "Siedzę przy oknie — сиджу біля вікна."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Kierowca",
+       "Drzwi się zamykają."
+      ],
+      [
+       "Ty",
+       "Dziękuję. Stoję w autobusie."
+      ]
+     ],
+     "right": "Двері зачиняються, ти стоїш.",
+     "wrong": [
+      "Ти сидиш біля вікна.",
+      "Ти виходиш."
+     ],
+     "why": "Drzwi się zamykają — двері зачиняються."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вікно».",
+     "sentence": "Przepraszam, siedzę przy ___.",
+     "answers": [
+      "oknie"
+     ],
+     "hint": "Починається на o, п’ять літер.",
+     "why": "Oknie — вікна."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти виходиш.",
+     "sentence": "Dzień dobry, [zaraz wysiadam|wsiadam].",
+     "why": "Zaraz zaraz wysiadam — виходжу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Стою в автобусі.",
+     "right": "Przepraszam, stoję w autobusie.",
+     "wrong": [
+      "Przepraszam, w autobusie stoję jest.",
+      "Jest przepraszam stoję w autobusie."
+     ],
+     "why": "Stoję w autobusie — стою в автобусі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, заходжу». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, wsiadam przednimi drzwiami.",
+     "why": "Wsiadam — заходжу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "заходжу",
+       "Wsiadam"
+      ],
+      [
+       "виходжу",
+       "Zaraz zaraz wysiadam"
+      ],
+      [
+       "сиджу біля вікна",
+       "Siedzę przy oknie"
+      ],
+      [
+       "стою в автобусі",
+       "Stoję w autobusie"
+      ],
+      [
+       "двері зачиняються",
+       "Drzwi się zamykają"
+      ]
+     ],
+     "why": "Це фрази для поїздки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: зупинка й автобус",
+   "goal": "Повторити фрази про автобус.",
+   "repeat": [
+    "Czekam na autobus",
+    "Stoję na przystanku",
+    "Autobus przyjechał",
+    "Autobus jest pełny",
+    "Wsiadam",
+    "Zaraz zaraz wysiadam",
+    "Siedzę przy oknie",
+    "Drzwi się zamykają"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чекаю на автобус",
+       "Czekam na autobus"
+      ],
+      [
+       "стою на зупинці",
+       "Stoję na przystanku"
+      ],
+      [
+       "автобус приїхав",
+       "Autobus przyjechał"
+      ],
+      [
+       "заходжу",
+       "Wsiadam"
+      ],
+      [
+       "виходжу",
+       "Zaraz zaraz wysiadam"
+      ]
+     ],
+     "why": "Це фрази про автобус."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Pani: Dzień dobry. Czekacie na autobus?",
+      "Ty: Tak. Autobus przyjechał. Wsiadam.",
+      "Pani: Autobus jest pełny.",
+      "Ty: Dobrze. Siedzę przy oknie. Dziękuję."
+     ],
+     "why": "Спершу заходиш, потім сідаєш біля вікна."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «двері зачиняються»?",
+     "right": "Drzwi się zamykają",
+     "wrong": [
+      "Wsiadam zaraz",
+      "Autobus odjechał dziś"
+     ],
+     "why": "Drzwi się zamykają — двері зачиняються."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, autobus jest pełny. Stoję na przystanku.",
+     "statement": "Ти ще на зупинці.",
+     "answer": true,
+     "why": "Stoję na przystanku — стою на зупинці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Dzień dobry, [zaraz wysiadam|siedzę przy oknie].",
+     "why": "Zaraz zaraz wysiadam — виходжу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «повний». Без діакритики.",
+     "sentence": "Dziękuję, autobus jest ___.",
+     "answers": [
+      "pelny"
+     ],
+     "hint": "Починається на p, п’ять літер.",
+     "why": "pełny — повний. Без діакритики pełny."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чекаю на автобус.",
+     "right": "Dzień dobry, czekam na autobus.",
+     "wrong": [
+      "Dzień dobry, na autobus czekam jest.",
+      "Jest dzień dobry czekam na autobus."
+     ],
+     "why": "Czekam na autobus — чекаю на автобус."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, сиджу біля вікна». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, siedzę przy oknie w autobusie tutaj.",
+     "why": "Siedzę przy oknie — сиджу біля вікна."
+    }
+   ]
+  },
+  {
+   "title": "Метро, ескалатор, вгору й вниз",
+   "goal": "Орієнтуватися в метро.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Metro jedzie",
+     "uk": "метро їде",
+     "say": "метро єдзє",
+     "exCs": "Dzień dobry, metro jedzie.",
+     "exUk": "Добрий день, метро їде."
+    },
+    {
+     "cs": "Metro jest szybkie",
+     "uk": "метро швидке",
+     "say": "метро єст шипкє",
+     "exCs": "Dzień dobry, metro jest szybkie.",
+     "exUk": "Добрий день, метро швидке."
+    },
+    {
+     "cs": "Jest tu schody ruchome",
+     "uk": "тут є ескалатор",
+     "say": "єст ту сходи рухоме",
+     "exCs": "Przepraszam, jest tu schody ruchome.",
+     "exUk": "Вибачте, тут є ескалатор."
+    },
+    {
+     "cs": "Jadę w górę",
+     "uk": "їду вгору",
+     "say": "яде в гуре",
+     "exCs": "Przepraszam, jadę w górę.",
+     "exUk": "Вибачте, їду вгору."
+    },
+    {
+     "cs": "Jadę w dół",
+     "uk": "їду вниз",
+     "say": "яде в дуў",
+     "exCs": "Dziękuję, jadę w dół.",
+     "exUk": "Дякую, їду вниз."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти стоїш на платформі, поїзд під’їжджає. Що кажеш?",
+     "right": "Metro jedzie.",
+     "wrong": [
+      "Jadę w górę.",
+      "Jadę w dół."
+     ],
+     "why": "Metro jedzie — метро їде."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У метро.",
+     "dialogue": [
+      [
+       "Turysta",
+       "Którędy idziecie?"
+      ],
+      [
+       "Ty",
+       "Są tu schody ruchome. Jadę w górę."
+      ]
+     ],
+     "right": "Ти їдеш ескалатором угору.",
+     "wrong": [
+      "Ти їдеш вниз.",
+      "Ти їдеш на автобусі."
+     ],
+     "why": "Jadę w górę — їду вгору."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ескалатор».",
+     "sentence": "Przepraszam, jest tu ___.",
+     "answers": [
+      "schody ruchome"
+     ],
+     "hint": "Починається на s, 14 літер.",
+     "why": "Schody ruchome — ескалатор. Без діакритики schody ruchome."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Метро швидке.",
+     "sentence": "Dzień dobry, [metro jest szybkie|metro jedzie].",
+     "why": "Metro jest szybkie — метро швидке."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Їду вниз.",
+     "right": "Dziękuję, jadę w dół.",
+     "wrong": [
+      "Dziękuję, w dół jadę jest.",
+      "Jest dziękuję jadę w dół."
+     ],
+     "why": "Jadę w dół — їду вниз."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, їду вгору». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, jadę w górę schodami ruchomymi teraz.",
+     "why": "Jadę w górę — їду вгору."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "метро їде",
+       "Metro jedzie"
+      ],
+      [
+       "метро швидке",
+       "Metro jest szybkie"
+      ],
+      [
+       "тут є ескалатор",
+       "Jest tu schody ruchome"
+      ],
+      [
+       "їду вгору",
+       "Jadę w górę"
+      ],
+      [
+       "їду вниз",
+       "Jadę w dół"
+      ]
+     ],
+     "why": "Це фрази про метро."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Metro jedzie. Jadę w dół. Kawa jest tutaj.",
+     "statement": "Це про метро.",
+     "answer": true,
+     "why": "Jadę w dół — їду вниз."
+    }
+   ]
+  },
+  {
+   "title": "Трамвай, станція, додому, пішки",
+   "goal": "Назвати, чим і як їдеш.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Siedzę w tramwaju",
+     "uk": "сиджу в трамваї",
+     "say": "шєдже в трамваю",
+     "exCs": "Dzień dobry, siedzę w tramwaju.",
+     "exUk": "Добрий день, сиджу в трамваї."
+    },
+    {
+     "cs": "Tramwaj jedzie",
+     "uk": "трамвай їде",
+     "say": "трамвай єдзє",
+     "exCs": "Dzień dobry, tramwaj jedzie.",
+     "exUk": "Добрий день, трамвай їде."
+    },
+    {
+     "cs": "Jest tu stacja",
+     "uk": "тут є станція",
+     "say": "єст ту стацья",
+     "exCs": "Przepraszam, jest tu stacja.",
+     "exUk": "Вибачте, тут є станція."
+    },
+    {
+     "cs": "Jadę do domu",
+     "uk": "їду додому",
+     "say": "яде до дому",
+     "exCs": "Przepraszam, jadę do domu.",
+     "exUk": "Вибачте, їду додому."
+    },
+    {
+     "cs": "Idę pieszo",
+     "uk": "іду пішки",
+     "say": "іде пєшо",
+     "exCs": "Dziękuję, idę pieszo.",
+     "exUk": "Дякую, іду пішки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти їдеш у трамваї. Що кажеш?",
+     "right": "Siedzę w tramwaju.",
+     "wrong": [
+      "Idę pieszo.",
+      "Jadę do domu."
+     ],
+     "why": "Siedzę w tramwaju — сиджу в трамваї."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «трамвай».",
+     "sentence": "Dzień dobry, siedzę w ___.",
+     "answers": [
+      "tramwaju"
+     ],
+     "hint": "Починається на t, вісім літер.",
+     "why": "Tramwaju — у трамваї."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти йдеш пішки.",
+     "sentence": "Przepraszam, [idę pieszo|jadę do domu].",
+     "why": "Idę pieszo — іду пішки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тут є станція.",
+     "right": "Dziękuję, jest tu stacja.",
+     "wrong": [
+      "Dziękuję, stacja jest tu jest.",
+      "Jest dziękuję jest tu stacja."
+     ],
+     "why": "Jest tu stacja — тут є станція."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, їду додому». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, jadę do domu tramwajem po pracy.",
+     "why": "Jadę do domu — їду додому."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сиджу в трамваї",
+       "Siedzę w tramwaju"
+      ],
+      [
+       "трамвай їде",
+       "Tramwaj jedzie"
+      ],
+      [
+       "тут є станція",
+       "Jest tu stacja"
+      ],
+      [
+       "їду додому",
+       "Jadę do domu"
+      ],
+      [
+       "іду пішки",
+       "Idę pieszo"
+      ]
+     ],
+     "why": "Це фрази про дорогу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tramwaj jedzie. Idę pieszo. Kawa jest tutaj.",
+     "statement": "Це про дорогу.",
+     "answer": true,
+     "why": "Idę pieszo — іду пішки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Увечері.",
+     "dialogue": [
+      [
+       "Kolega",
+       "Jak jedziesz do domu?"
+      ],
+      [
+       "Ty",
+       "Siedzę w tramwaju. Jadę do domu."
+      ]
+     ],
+     "right": "Ти їдеш додому трамваєм.",
+     "wrong": [
+      "Ти йдеш пішки.",
+      "Ти стоїш на станції."
+     ],
+     "why": "Jadę do domu — їду додому."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в дорозі",
+   "goal": "Закріпити розмову про транспорт.",
+   "repeat": [
+    "Metro jedzie",
+    "Jest tu schody ruchome",
+    "Jadę w górę",
+    "Siedzę w tramwaju",
+    "Jest tu stacja",
+    "Jadę do domu",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Cześć. Gdzie jesteś?",
+      "Ty: Siedzę w tramwaju. Jest tu stacja.",
+      "Kolega: A potem?",
+      "Ty: Jadę do domu. Dziękuję."
+     ],
+     "why": "Спершу трамвай, потім додому."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У метро.",
+     "dialogue": [
+      [
+       "Turysta",
+       "Którędy do wyjścia?"
+      ],
+      [
+       "Ty",
+       "Przepraszam, są tu schody ruchome. Jadę w górę."
+      ]
+     ],
+     "right": "До виходу — ескалатором угору.",
+     "wrong": [
+      "До виходу — вниз.",
+      "До виходу — пішки."
+     ],
+     "why": "Jadę w górę — їду вгору."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, тут є станція». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, jest tu stacja metra obok.",
+     "why": "Jest tu stacja — тут є станція."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Їдеш вгору",
+       "Jadę w górę."
+      ],
+      [
+       "Є ескалатор",
+       "Jest tu schody ruchome."
+      ],
+      [
+       "Є станція",
+       "Jest tu stacja."
+      ],
+      [
+       "Їдеш у трамваї",
+       "Siedzę w tramwaju."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Їду додому.",
+     "right": "Dziękuję, jadę do domu.",
+     "wrong": [
+      "Dziękuję, do domu jadę jest.",
+      "Jest dziękuję jadę do domu."
+     ],
+     "why": "Jadę do domu — їду додому."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, siedzę w tramwaju. Metro jedzie.",
+     "statement": "Ти в трамваї.",
+     "answer": true,
+     "why": "Siedzę w tramwaju — сиджу в трамваї."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «метро їде»?",
+     "right": "Metro jedzie",
+     "wrong": [
+      "Jadę do domu dziś",
+      "Jest tu stacja zaraz"
+     ],
+     "why": "Metro jedzie — метро їде."
+    }
+   ]
+  },
+  {
+   "title": "Таксі, скутер, водій, квиток",
+   "goal": "Говорити про різні способи поїздки.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Jadę taksówką",
+     "uk": "їду на таксі",
+     "say": "яде таксуфкон",
+     "exCs": "Dzień dobry, jadę taksówką.",
+     "exUk": "Добрий день, їду на таксі."
+    },
+    {
+     "cs": "Jadę na skuterze",
+     "uk": "їду на скутері",
+     "say": "яде на скутеже",
+     "exCs": "Dzień dobry, jadę na skuterze.",
+     "exUk": "Добрий день, їду на скутері."
+    },
+    {
+     "cs": "Kierowca prowadzi",
+     "uk": "водій керує",
+     "say": "кєровца провадзі",
+     "exCs": "Przepraszam, kierowca prowadzi.",
+     "exUk": "Вибачте, водій керує."
+    },
+    {
+     "cs": "Mam bilet",
+     "uk": "в мене є квиток",
+     "say": "мам білет",
+     "exCs": "Przepraszam, mam bilet.",
+     "exUk": "Вибачте, в мене є квиток."
+    },
+    {
+     "cs": "Kupuję bilet",
+     "uk": "купую квиток",
+     "say": "купує білет",
+     "exCs": "Dziękuję, kupuję bilet.",
+     "exUk": "Дякую, купую квиток."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти викликав машину. Що кажеш?",
+     "right": "Jadę taksówką.",
+     "wrong": [
+      "Jadę na skuterze.",
+      "Mam bilet."
+     ],
+     "why": "Jadę taksówką — їду на таксі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти купуєш квиток.",
+     "sentence": "Dzień dobry, [kupuję bilet|mam bilet].",
+     "why": "Kupuję bilet — купую квиток."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Водій керує.",
+     "right": "Przepraszam, kierowca prowadzi.",
+     "wrong": [
+      "Przepraszam, kierowca prowadzi jest.",
+      "Jest przepraszam kierowca prowadzi."
+     ],
+     "why": "Kierowca prowadzi — водій керує."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, їду на таксі». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, jadę taksówką do centrum.",
+     "why": "Jadę taksówką — їду на таксі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "їду на таксі",
+       "Jadę taksówką"
+      ],
+      [
+       "їду на скутері",
+       "Jadę na skuterze"
+      ],
+      [
+       "водій керує",
+       "Kierowca prowadzi"
+      ],
+      [
+       "в мене є квиток",
+       "Mam bilet"
+      ],
+      [
+       "купую квиток",
+       "Kupuję bilet"
+      ]
+     ],
+     "why": "Це фрази про поїздку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Jadę taksówką. Mam bilet. Kawa jest tutaj.",
+     "statement": "Це про поїздку.",
+     "answer": true,
+     "why": "Mam bilet — в мене є квиток."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Kierowca",
+       "Macie bilet?"
+      ],
+      [
+       "Ty",
+       "Mam bilet. Dziękuję."
+      ]
+     ],
+     "right": "Квиток у тебе є.",
+     "wrong": [
+      "Ти купуєш квиток.",
+      "Ти їдеш на таксі."
+     ],
+     "why": "Mam bilet — в мене є квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «квиток».",
+     "sentence": "Przepraszam, mam ___.",
+     "answers": [
+      "bilecik"
+     ],
+     "hint": "Починається на b, сім літер.",
+     "why": "Bilecik — квиток. Без діакритики bilecik."
+    }
+   ]
+  },
+  {
+   "title": "Запізнення, наступна зупинка, лінка, поїзд",
+   "goal": "Розуміти оголошення в дорозі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "opóźnienie",
+    "linia"
+   ],
+   "words": [
+    {
+     "cs": "Autobus ma opóźnienie",
+     "uk": "автобус запізнюється",
+     "say": "аутобус ма опужнєнє",
+     "exCs": "Dzień dobry, autobus ma opóźnienie.",
+     "exUk": "Добрий день, автобус запізнюється."
+    },
+    {
+     "cs": "Zejdę na następnym",
+     "uk": "виходжу на наступній",
+     "say": "зейде на настемпним",
+     "exCs": "Dzień dobry, zejdę na następnym.",
+     "exUk": "Добрий день, виходжу на наступній."
+    },
+    {
+     "cs": "Pozwolę panu usiąść",
+     "uk": "дам вам сісти",
+     "say": "позвуле пану ушонщчь",
+     "exCs": "Przepraszam, pozwolę panu usiąść.",
+     "exUk": "Вибачте, дам вам сісти."
+    },
+    {
+     "cs": "Linia numer pięć",
+     "uk": "лінія номер п’ять",
+     "say": "лінья нумер пєньчь",
+     "exCs": "Przepraszam, linia numer pięć.",
+     "exUk": "Вибачте, лінія номер п’ять."
+    },
+    {
+     "cs": "Pociąg stoi",
+     "uk": "поїзд стоїть",
+     "say": "почонг стої",
+     "exCs": "Dziękuję, pociąg stoi.",
+     "exUk": "Дякую, поїзд стоїть."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Автобус не приїжджає. Що кажеш?",
+     "right": "Autobus ma opóźnienie.",
+     "wrong": [
+      "Pociąg stoi.",
+      "Linia numer pięć."
+     ],
+     "why": "Autobus ma opóźnienie — автобус запізнюється."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Автобус запізнюється.",
+     "right": "Dzień dobry, autobus ma opóźnienie.",
+     "wrong": [
+      "Dzień dobry, autobus opóźnienie ma jest.",
+      "Jest dzień dobry autobus ma opóźnienie."
+     ],
+     "why": "Autobus ma opóźnienie — автобус запізнюється."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, лінія номер п’ять». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, linia numer pięć jedzie do domu.",
+     "why": "Linia numer pięć — лінія номер п’ять."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "автобус запізнюється",
+       "Autobus ma opóźnienie"
+      ],
+      [
+       "виходжу на наступній",
+       "Zejdę na następnym"
+      ],
+      [
+       "дам вам сісти",
+       "Pozwolę panu usiąść"
+      ],
+      [
+       "лінія номер п’ять",
+       "Linia numer pięć"
+      ],
+      [
+       "поїзд стоїть",
+       "Pociąg stoi"
+      ]
+     ],
+     "why": "Це фрази для поїздки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pociąg stoi. Linia numer pięć. Kawa jest tutaj.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Pociąg stoi — поїзд стоїть."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Babcia",
+       "Czy to jedzie na rynek?"
+      ],
+      [
+       "Ty",
+       "Linia numer pięć. Pozwolę panu usiąść."
+      ]
+     ],
+     "right": "Це п’ята лінія, ти даєш місце.",
+     "wrong": [
+      "Ти виходиш на наступній.",
+      "Автобус запізнюється."
+     ],
+     "why": "Pozwolę panu usiąść — дам вам сісти."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сісти». Без діакритики.",
+     "sentence": "Przepraszam, pozwolę panu ___.",
+     "answers": [
+      "usiasc"
+     ],
+     "hint": "Починається на u, шість літер.",
+     "why": "Usiąść — сісти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти виходиш на наступній.",
+     "sentence": "Dzień dobry, [zejdę na następnym|pociąg stoi].",
+     "why": "Zejdę na następnym — виходжу на наступній."
+    }
+   ]
+  },
+  {
+   "title": "З життя: розклад і повідомлення",
+   "goal": "Прочитати табличку й повідомлення.",
+   "repeat": [
+    "Czekam na autobus",
+    "Autobus ma opóźnienie",
+    "Metro jedzie",
+    "Jest tu schody ruchome",
+    "Jadę do domu",
+    "Idę pieszo",
+    "Dziękuję",
+    "Cześć"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай табличку на зупинці.",
+     "title": "Przystanek",
+     "fields": [
+      [
+       "Linia numer pięć",
+       "8:05"
+      ],
+      [
+       "Autobus ma opóźnienie",
+       "10 mniej"
+      ],
+      [
+       "Linia numer siedem",
+       "8:20"
+      ]
+     ],
+     "question": "Що з автобусом?",
+     "right": "запізнюється",
+     "wrong": [
+      "вже поїхав на склад і не зупиняється",
+      "стоїть і чекає водія з кавою"
+     ],
+     "why": "Autobus ma opóźnienie — автобус запізнюється."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Kolega (SMS)",
+     "body": "Cześć! Czekam na autobus. Autobus ma opóźnienie. Metro jedzie szybko. Jadę do domu metrem, tam są schody ruchome.",
+     "question": "Що в SMS?",
+     "right": "друг не дочекався автобуса й їде метро додому",
+     "wrong": [
+      "друг просить купити квиток на потяг до Варшави",
+      "друг каже, що пішов додому пішки під дощем"
+     ],
+     "why": "Autobus ma opóźnienie — автобус запізнюється."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На табличці «przystanek». Що це?",
+     "right": "зупинка",
+     "wrong": [
+      "квиток",
+      "станція"
+     ],
+     "why": "Przystanek — зупинка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чекаю на автобус",
+       "Czekam na autobus"
+      ],
+      [
+       "тут є ескалатор",
+       "Jest tu schody ruchome"
+      ],
+      [
+       "їду додому",
+       "Jadę do domu"
+      ],
+      [
+       "іду пішки",
+       "Idę pieszo"
+      ]
+     ],
+     "why": "Це фрази про дорогу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Метро швидке.",
+     "right": "Cześć, metro jest szybkie.",
+     "wrong": [
+      "Cześć, metro szybkie jest jest.",
+      "Jest cześć metro jest szybkie."
+     ],
+     "why": "Metro jest szybkie — метро швидке."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (SMS)",
+     "body": "Cześć! Dziękuję. Czekam na autobus, ale idę pieszo. Potem jadę do domu tramwajem i mam bilet.",
+     "question": "Що в SMS?",
+     "right": "ти дякуєш, ідеш пішки, потім їдеш додому трамваєм",
+     "wrong": [
+      "ти просиш друга купити тобі квиток на метро",
+      "ти пишеш, що стоїш на зупинці й чекаєш таксі"
+     ],
+     "why": "Mam bilet — в мене є квиток."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, idę pieszo. Metro jedzie.",
+     "statement": "Ти йдеш пішки.",
+     "answer": true,
+     "why": "Idę pieszo — іду пішки."
+    }
+   ]
+  },
+  {
+   "title": "Гра: день у дорозі",
+   "goal": "Закріпити фрази про транспорт у грі.",
+   "repeat": [
+    "Stoję na przystanku",
+    "Wsiadam",
+    "Siedzę przy oknie",
+    "Metro jest szybkie",
+    "Tramwaj jedzie",
+    "Mam bilet",
+    "Dziękuję",
+    "Cześć"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт їде містом. З’єднай.",
+     "pairs": [
+      [
+       "стою на зупинці",
+       "Stoję na przystanku"
+      ],
+      [
+       "заходжу",
+       "Wsiadam"
+      ],
+      [
+       "сиджу біля вікна",
+       "Siedzę przy oknie"
+      ],
+      [
+       "метро швидке",
+       "Metro jest szybkie"
+      ],
+      [
+       "трамвай їде",
+       "Tramwaj jedzie"
+      ]
+     ],
+     "why": "Це фрази про транспорт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kot: Miau. Stoję na przystanku.",
+      "Ty: Cześć. Wsiadam. Mam bilet.",
+      "Kot: Siedzę przy oknie. Tramwaj jedzie.",
+      "Ty: Dobrze. Metro jest szybkie. Dziękuję."
+     ],
+     "why": "Спершу зупинка й квиток, потім поїздка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «в мене є квиток»?",
+     "right": "Mam bilet",
+     "wrong": [
+      "Wsiadam zaraz dziś",
+      "Tramwaj jedzie tutaj"
+     ],
+     "why": "Mam bilet — в мене є квиток."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, wsiadam. Tramwaj jedzie.",
+     "statement": "Ти заходиш.",
+     "answer": true,
+     "why": "Wsiadam — заходжу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сиджу біля вікна.",
+     "right": "Cześć, siedzę przy oknie.",
+     "wrong": [
+      "Cześć, przy oknie siedzę jest.",
+      "Jest cześć siedzę przy oknie."
+     ],
+     "why": "Siedzę przy oknie — сиджу біля вікна."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Wsiadam} do tramwaju.",
+      "{Mam} bilecik.",
+      "{Tramwaj} jedzie."
+     ],
+     "extra": [
+      "zaraz zaraz wysiadam"
+     ],
+     "why": "Це фрази про транспорт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, метро швидке». Почни зі слова «Cześć».",
+     "sentence": "Cześć, metro jest szybkie i wygodne.",
+     "why": "Metro jest szybkie — метро швидке."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «додому».",
+     "sentence": "Cześć, jadę ___.",
+     "answers": [
+      "do domu"
+     ],
+     "hint": "Починається на d, сім літер.",
+     "why": "Do domu — додому. Без діакритики do domu."
+    }
+   ]
+  }
+ ]
+}

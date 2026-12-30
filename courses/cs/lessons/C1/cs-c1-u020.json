@@ -1,0 +1,1347 @@
+{
+  "id": "cs-c1-u020",
+  "lessons": [
+    {
+      "title": "Маршрути",
+      "goal": "Розповісти про маршрут.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Jede to do centra",
+        "zastávka"
+      ],
+      "words": [
+        {
+          "cs": "Metro v centru",
+          "uk": "метро в центрі",
+          "say": "метро в центру",
+          "exCs": "Ahoj, to je metro v centru.",
+          "exUk": "Привіт, це метро в центрі."
+        },
+        {
+          "cs": "Tramvaj číslo pět",
+          "uk": "трамвай номер п’ять",
+          "say": "трамваї чісло пєт",
+          "exCs": "Ahoj, to je tramvaj číslo pět.",
+          "exUk": "Привіт, це трамвай номер п’ять."
+        },
+        {
+          "cs": "Autobus do předměstí",
+          "uk": "автобус на передмістя",
+          "say": "аутобус до пржедмнестї",
+          "exCs": "Ahoj, to je autobus do předměstí.",
+          "exUk": "Привіт, це автобус на передмістя."
+        },
+        {
+          "cs": "Noční linka",
+          "uk": "нічний маршрут",
+          "say": "ночні лінка",
+          "exCs": "Ahoj, to je noční linka.",
+          "exUk": "Привіт, це нічний маршрут."
+        },
+        {
+          "cs": "Zastávka na znamení",
+          "uk": "зупинка за вимогою",
+          "say": "заставка на знамені",
+          "exCs": "Ahoj, to je zastávka na znamení.",
+          "exUk": "Привіт, це зупинка за вимогою."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «метро в центрі»?",
+          "right": "To je metro v centru.",
+          "wrong": [
+            "To je tramvaj číslo pět.",
+            "To je autobus do předměstí."
+          ],
+          "why": "Metro v centru — метро в центрі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "метро в центрі",
+              "Metro v centru"
+            ],
+            [
+              "трамвай номер п’ять",
+              "Tramvaj číslo pět"
+            ],
+            [
+              "автобус на передмістя",
+              "Autobus do předměstí"
+            ],
+            [
+              "нічний маршрут",
+              "Noční linka"
+            ],
+            [
+              "зупинка за вимогою",
+              "Zastávka na znamení"
+            ]
+          ],
+          "why": "Це про маршрут."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Tramvaj číslo pět. Autobus do předměstí. Káva je tady.",
+          "statement": "Це про маршрут.",
+          "answer": true,
+          "why": "Autobus do předměstí — автобус на передмістя."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Dobrý den, jede to do centra?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je autobus do předměstí."
+            ]
+          ],
+          "right": "Ти кажеш: «це автобус на передмістя».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Autobus do předměstí — автобус на передмістя."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «знамені» без діакритики.",
+          "sentence": "Ahoj, to je noční ___.",
+          "answers": [
+            "linka"
+          ],
+          "hint": "П’ять літер, починається на l.",
+          "why": "Noční linka — нічний маршрут."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Зупинка за вимогою.",
+          "sentence": "Ahoj, to je [zastávka na znamení|tramvaj číslo pět].",
+          "why": "Zastávka na znamení — зупинка за вимогою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Зупинка за вимогою.",
+          "right": "Ahoj, to je zastávka na znamení.",
+          "wrong": [
+            "Ahoj, znamení na zastávka je to je.",
+            "Je ahoj to je zastávka na znamení."
+          ],
+          "why": "Zastávka na znamení — зупинка за вимогою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це трамвай номер п’ять». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je tramvaj číslo pět.",
+          "why": "Tramvaj číslo pět — трамвай номер п’ять."
+        }
+      ]
+    },
+    {
+      "title": "Затримки й квитки",
+      "goal": "Розповісти про затримку.",
+      "repeat": [
+        "káva",
+        "zpoždění",
+        "doprava",
+        "jízdné"
+      ],
+      "words": [
+        {
+          "cs": "Zpoždění spoje",
+          "uk": "запізнення рейсу",
+          "say": "зпожджені споє",
+          "exCs": "Ahoj, to je zpoždění spoje.",
+          "exUk": "Привіт, це запізнення рейсу."
+        },
+        {
+          "cs": "Výluka na trati",
+          "uk": "закриття на колії",
+          "say": "віслука на траті",
+          "exCs": "Ahoj, to je výluka na trati.",
+          "exUk": "Привіт, це закриття на колії."
+        },
+        {
+          "cs": "Městská hromadná doprava",
+          "uk": "міський громадський транспорт",
+          "say": "мнестска громадна доправа",
+          "exCs": "Ahoj, to je městská hromadná doprava.",
+          "exUk": "Привіт, це міський громадський транспорт."
+        },
+        {
+          "cs": "Měsíční kupon",
+          "uk": "місячний проїзний",
+          "say": "мнесічні купон",
+          "exCs": "Ahoj, to je měsíční kupon.",
+          "exUk": "Привіт, це місячний проїзний."
+        },
+        {
+          "cs": "Jízdné pro seniory",
+          "uk": "проїзд для літніх",
+          "say": "їздне про сеніорі",
+          "exCs": "Ahoj, to je jízdné pro seniory.",
+          "exUk": "Привіт, це проїзд для літніх."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «запізнення рейсу»?",
+          "right": "To je zpoždění spoje.",
+          "wrong": [
+            "To je výluka na trati.",
+            "To je městská hromadná doprava."
+          ],
+          "why": "Zpoždění spoje — запізнення рейсу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Výluka na trati. Městská hromadná doprava. Káva je tady.",
+          "statement": "Це про затримку.",
+          "answer": true,
+          "why": "Městská hromadná doprava — міський громадський транспорт."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, je zpoždění."
+            ],
+            [
+              "Ty",
+              "Ahoj, to je městská hromadná doprava."
+            ]
+          ],
+          "right": "Ти кажеш: «це міський громадський транспорт».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Městská hromadná doprava — міський громадський транспорт."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «проїзний» без діакритики.",
+          "sentence": "Ahoj, to je měsíční ___.",
+          "answers": [
+            "kupon"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Měsíční kupon — місячний проїзний."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Проїзд для літніх.",
+          "sentence": "Ahoj, to je [jízdné pro seniory|výluka na trati].",
+          "why": "Jízdné pro seniory — проїзд для літніх."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Проїзд для літніх.",
+          "right": "Ahoj, to je jízdné pro seniory.",
+          "wrong": [
+            "Ahoj, seniory pro jízdné je to je.",
+            "Je ahoj to je jízdné pro seniory."
+          ],
+          "why": "Jízdné pro seniory — проїзд для літніх."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це закриття на колії». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je výluka na trati.",
+          "why": "Výluka na trati — закриття на колії."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "запізнення рейсу",
+              "Zpoždění spoje"
+            ],
+            [
+              "закриття на колії",
+              "Výluka na trati"
+            ],
+            [
+              "міський громадський транспорт",
+              "Městská hromadná doprava"
+            ],
+            [
+              "місячний проїзний",
+              "Měsíční kupon"
+            ],
+            [
+              "проїзд для літніх",
+              "Jízdné pro seniory"
+            ]
+          ],
+          "why": "Це про затримку."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: маршрути й квитки",
+      "goal": "Повторити слова про транспорт.",
+      "repeat": [
+        "Metro v centru",
+        "Tramvaj číslo pět",
+        "Autobus do předměstí",
+        "Noční linka",
+        "Zpoždění spoje",
+        "Výluka na trati",
+        "Městská hromadná doprava",
+        "Jízdné pro seniory"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "метро в центрі",
+              "Metro v centru"
+            ],
+            [
+              "трамвай номер п’ять",
+              "Tramvaj číslo pět"
+            ],
+            [
+              "автобус на передмістя",
+              "Autobus do předměstí"
+            ],
+            [
+              "запізнення рейсу",
+              "Zpoždění spoje"
+            ],
+            [
+              "закриття на колії",
+              "Výluka na trati"
+            ]
+          ],
+          "why": "Це про місто."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, metro v centru. Tramvaj číslo pět.",
+            "Kamarád: Autobus do předměstí. Noční linka.",
+            "Ty: Zpoždění spoje. Výluka na trati.",
+            "Kamarád: Městská hromadná doprava. Jízdné pro seniory."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «міський громадський транспорт»?",
+          "right": "Městská hromadná doprava",
+          "wrong": [
+            "Tramvaj číslo pět",
+            "Jízdné pro seniory"
+          ],
+          "why": "Městská hromadná doprava — міський громадський транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Metro v centru. Tramvaj číslo pět. Káva je tady.",
+          "statement": "Це про місто.",
+          "answer": true,
+          "why": "Tramvaj číslo pět — трамвай номер п’ять."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Метро в центрі.",
+          "sentence": "Ahoj, [metro v centru|zpoždění spoje].",
+          "why": "Metro v centru — метро в центрі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «станція» без діакритики.",
+          "sentence": "Ahoj, to je výluka na ___.",
+          "answers": [
+            "trati"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Metro v centru — метро в центрі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Метро в центрі.",
+          "right": "Ahoj, to je metro v centru.",
+          "wrong": [
+            "Ahoj, centru v metro je to je.",
+            "Je ahoj to je metro v centru."
+          ],
+          "why": "Metro v centru — метро в центрі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це міський громадський транспорт». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je městská hromadná doprava.",
+          "why": "Městská hromadná doprava — міський громадський транспорт."
+        }
+      ]
+    },
+    {
+      "title": "Ремонт і затори",
+      "goal": "Розповісти про ремонт доріг.",
+      "repeat": [
+        "káva",
+        "objížďka",
+        "doprava",
+        "silnice"
+      ],
+      "words": [
+        {
+          "cs": "Objížďka kvůli opravě",
+          "uk": "об’їзд через ремонт",
+          "say": "обїжджка квулі оправе",
+          "exCs": "Ahoj, to je objížďka kvůli opravě.",
+          "exUk": "Привіт, це об’їзд через ремонт."
+        },
+        {
+          "cs": "Oprava silnice",
+          "uk": "ремонт дороги",
+          "say": "оправа сілніце",
+          "exCs": "Ahoj, to je oprava silnice.",
+          "exUk": "Привіт, це ремонт дороги."
+        },
+        {
+          "cs": "Stavba nového mostu",
+          "uk": "будівництво нового мосту",
+          "say": "ставба новехо мосту",
+          "exCs": "Ahoj, to je stavba nového mostu.",
+          "exUk": "Привіт, це будівництво нового мосту."
+        },
+        {
+          "cs": "Přeplněná tramvaj",
+          "uk": "переповнений трамвай",
+          "say": "пржеплнена трамваї",
+          "exCs": "Ahoj, to je přeplněná tramvaj.",
+          "exUk": "Привіт, це переповнений трамвай."
+        },
+        {
+          "cs": "Doprava v ranní špičce",
+          "uk": "транспорт у ранковий пік",
+          "say": "доправа в ранні шпічце",
+          "exCs": "Ahoj, to je doprava v ranní špičce.",
+          "exUk": "Привіт, це транспорт у ранковий пік."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «об’їзд через ремонт»?",
+          "right": "To je objížďka kvůli opravě.",
+          "wrong": [
+            "To je oprava silnice.",
+            "To je stavba nového mostu."
+          ],
+          "why": "Objížďka kvůli opravě — об’їзд через ремонт."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вулиці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, kudy pojedeme?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je stavba nového mostu."
+            ]
+          ],
+          "right": "Ти кажеш: «це будівництво нового мосту».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Stavba nového mostu — будівництво нового мосту."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «трамвай» без діакритики.",
+          "sentence": "Ahoj, to je přeplněná ___.",
+          "answers": [
+            "tramvaj"
+          ],
+          "hint": "Сім літер, починається на t.",
+          "why": "Přeplněná tramvaj — переповнений трамвай."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Транспорт у ранковий пік.",
+          "sentence": "Ahoj, to je [doprava v ranní špičce|oprava silnice].",
+          "why": "Doprava v ranní špičce — транспорт у ранковий пік."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Транспорт у ранковий пік.",
+          "right": "Ahoj, to je doprava v ranní špičce.",
+          "wrong": [
+            "Ahoj, špičce ranní v doprava je to je.",
+            "Je ahoj to je doprava v ranní špičce."
+          ],
+          "why": "Doprava v ranní špičce — транспорт у ранковий пік."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це ремонт дороги». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je oprava silnice.",
+          "why": "Oprava silnice — ремонт дороги."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "об’їзд через ремонт",
+              "Objížďka kvůli opravě"
+            ],
+            [
+              "ремонт дороги",
+              "Oprava silnice"
+            ],
+            [
+              "будівництво нового мосту",
+              "Stavba nového mostu"
+            ],
+            [
+              "переповнений трамвай",
+              "Přeplněná tramvaj"
+            ],
+            [
+              "транспорт у ранковий пік",
+              "Doprava v ranní špičce"
+            ]
+          ],
+          "why": "Це про дорогу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Oprava silnice. Stavba nového mostu. Káva je tady.",
+          "statement": "Це про дорогу.",
+          "answer": true,
+          "why": "Stavba nového mostu — будівництво нового мосту."
+        }
+      ]
+    },
+    {
+      "title": "Нові види транспорту",
+      "goal": "Розповісти про нові види транспорту.",
+      "repeat": [
+        "káva",
+        "stanice",
+        "Ahoj",
+        "text"
+      ],
+      "words": [
+        {
+          "cs": "Sdílená kola",
+          "uk": "спільні велосипеди",
+          "say": "сділена кола",
+          "exCs": "Ahoj, to je sdílená kola.",
+          "exUk": "Привіт, це спільні велосипеди."
+        },
+        {
+          "cs": "Cyklistický pruh",
+          "uk": "велосмуга",
+          "say": "циклістіцкі пруг",
+          "exCs": "Ahoj, to je cyklistický pruh.",
+          "exUk": "Привіт, це велосмуга."
+        },
+        {
+          "cs": "Elektrické auto",
+          "uk": "електромобіль",
+          "say": "електріцке ауто",
+          "exCs": "Ahoj, to je elektrické auto.",
+          "exUk": "Привіт, це електромобіль."
+        },
+        {
+          "cs": "Nabíjecí stanice",
+          "uk": "зарядна станція",
+          "say": "набіеці станіце",
+          "exCs": "Ahoj, to je nabíjecí stanice.",
+          "exUk": "Привіт, це зарядна станція."
+        },
+        {
+          "cs": "Parkovací zóna",
+          "uk": "паркувальна зона",
+          "say": "парковаці зона",
+          "exCs": "Ahoj, to je parkovací zóna.",
+          "exUk": "Привіт, це паркувальна зона."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «спільні велосипеди»?",
+          "right": "To je sdílená kola.",
+          "wrong": [
+            "To je cyklistický pruh.",
+            "To je elektrické auto."
+          ],
+          "why": "Sdílená kola — спільні велосипеди."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «станція» без діакритики.",
+          "sentence": "Ahoj, to je nabíjecí ___.",
+          "answers": [
+            "stanice"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Nabíjecí stanice — зарядна станція."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Паркувальна зона.",
+          "sentence": "Ahoj, to je [parkovací zóna|cyklistický pruh].",
+          "why": "Parkovací zóna — паркувальна зона."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Паркувальна зона.",
+          "right": "Ahoj, to je parkovací zóna.",
+          "wrong": [
+            "Ahoj, zóna parkovací je to je.",
+            "Je ahoj to je parkovací zóna."
+          ],
+          "why": "Parkovací zóna — паркувальна зона."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це велосмуга». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je cyklistický pruh.",
+          "why": "Cyklistický pruh — велосмуга."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "спільні велосипеди",
+              "Sdílená kola"
+            ],
+            [
+              "велосмуга",
+              "Cyklistický pruh"
+            ],
+            [
+              "електромобіль",
+              "Elektrické auto"
+            ],
+            [
+              "зарядна станція",
+              "Nabíjecí stanice"
+            ],
+            [
+              "паркувальна зона",
+              "Parkovací zóna"
+            ]
+          ],
+          "why": "Це про транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cyklistický pruh. Elektrické auto. Káva je tady.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Elektrické auto — електромобіль."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В місті.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, jak jezdíš?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je elektrické auto."
+            ]
+          ],
+          "right": "Ти кажеш: «це електромобіль».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Elektrické auto — електромобіль."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про місто",
+      "goal": "Поговорити з другом про місто.",
+      "repeat": [
+        "Metro v centru",
+        "Objížďka kvůli opravě",
+        "Oprava silnice",
+        "Stavba nového mostu",
+        "Přeplněná tramvaj",
+        "Sdílená kola",
+        "Cyklistický pruh",
+        "Elektrické auto"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Ahoj, jak jedeš?",
+            "Ty: Objížďka kvůli opravě. Oprava silnice.",
+            "Kamarád: Stavba nového mostu? Přeplněná tramvaj?",
+            "Ty: Sdílená kola. Cyklistický pruh.",
+            "Kamarád: Elektrické auto. Parkovací zóna."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, co ti poradil?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je oprava silnice."
+            ]
+          ],
+          "right": "Ти кажеш: «це ремонт дороги».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Oprava silnice — ремонт дороги."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це будівництво нового мосту». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je stavba nového mostu.",
+          "why": "Stavba nového mostu — будівництво нового мосту."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Чекаєш на зупинці",
+              "Objížďka kvůli opravě"
+            ],
+            [
+              "Дорогу ремонтують",
+              "Sdílená kola"
+            ],
+            [
+              "Пересідаєш на електрокар",
+              "Cyklistický pruh"
+            ],
+            [
+              "Місто змінюється",
+              "Elektrické auto"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Електромобіль.",
+          "right": "Ahoj, to je elektrické auto.",
+          "wrong": [
+            "Ahoj, auto elektrické je to je.",
+            "Je ahoj to je elektrické auto."
+          ],
+          "why": "Elektrické auto — електромобіль."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Oprava silnice. Elektrické auto. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Elektrické auto — електромобіль."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «спільні велосипеди»?",
+          "right": "Sdílená kola",
+          "wrong": [
+            "Objížďka kvůli opravě",
+            "Metro v centru"
+          ],
+          "why": "Sdílená kola — спільні велосипеди."
+        }
+      ]
+    },
+    {
+      "title": "Дорога й правила",
+      "goal": "Розповісти про правила.",
+      "repeat": [
+        "káva",
+        "přednost",
+        "chodník",
+        "semafor"
+      ],
+      "words": [
+        {
+          "cs": "Řidičský průkaz",
+          "uk": "водійські права",
+          "say": "ржідічскі пруказ",
+          "exCs": "Ahoj, to je řidičský průkaz.",
+          "exUk": "Привіт, це водійські права."
+        },
+        {
+          "cs": "Dopravní nehoda",
+          "uk": "дорожня пригода",
+          "say": "доправні негода",
+          "exCs": "Ahoj, to je dopravní nehoda.",
+          "exUk": "Привіт, це дорожня пригода."
+        },
+        {
+          "cs": "Přednost zprava",
+          "uk": "перевага справа",
+          "say": "пржедност зправа",
+          "exCs": "Ahoj, to je přednost zprava.",
+          "exUk": "Привіт, це перевага справа."
+        },
+        {
+          "cs": "Přechod pro chodce",
+          "uk": "пішохідний перехід",
+          "say": "пржехот про ходце",
+          "exCs": "Ahoj, to je přechod pro chodce.",
+          "exUk": "Привіт, це пішохідний перехід."
+        },
+        {
+          "cs": "Chodník a semafor",
+          "uk": "тротуар і світлофор",
+          "say": "ходнік а семафор",
+          "exCs": "Ahoj, to je chodník a semafor.",
+          "exUk": "Привіт, це тротуар і світлофор."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «водійські права»?",
+          "right": "To je řidičský průkaz.",
+          "wrong": [
+            "To je dopravní nehoda.",
+            "To je přednost zprava."
+          ],
+          "why": "Řidičský průkaz — водійські права."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тротуар і світлофор.",
+          "sentence": "Ahoj, to je [chodník a semafor|dopravní nehoda].",
+          "why": "Chodník a semafor — тротуар і світлофор."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Тротуар і світлофор.",
+          "right": "Ahoj, to je chodník a semafor.",
+          "wrong": [
+            "Ahoj, semafor a chodník je to je.",
+            "Je ahoj to je chodník a semafor."
+          ],
+          "why": "Chodník a semafor — тротуар і світлофор."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це дорожня пригода». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je dopravní nehoda.",
+          "why": "Dopravní nehoda — дорожня пригода."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "водійські права",
+              "Řidičský průkaz"
+            ],
+            [
+              "дорожня пригода",
+              "Dopravní nehoda"
+            ],
+            [
+              "перевага справа",
+              "Přednost zprava"
+            ],
+            [
+              "пішохідний перехід",
+              "Přechod pro chodce"
+            ],
+            [
+              "тротуар і світлофор",
+              "Chodník a semafor"
+            ]
+          ],
+          "why": "Це про правила."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dopravní nehoda. Přednost zprava. Káva je tady.",
+          "statement": "Це про правила.",
+          "answer": true,
+          "why": "Přednost zprava — перевага справа."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На дорозі.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, pozor!"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je přednost zprava."
+            ]
+          ],
+          "right": "Ти кажеш: «це перевага справа».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Přednost zprava — перевага справа."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «пішоходи» без діакритики.",
+          "sentence": "Ahoj, to je přechod pro ___.",
+          "answers": [
+            "chodce"
+          ],
+          "hint": "Шість літер, починається на c.",
+          "why": "Přechod pro chodce — пішохідний перехід."
+        }
+      ]
+    },
+    {
+      "title": "Зміни у місті",
+      "goal": "Розповісти про зміни у місті.",
+      "repeat": [
+        "káva",
+        "náměstí",
+        "ulice",
+        "Ahoj"
+      ],
+      "words": [
+        {
+          "cs": "Čistota ulic",
+          "uk": "чистота вулиць",
+          "say": "чістота уліц",
+          "exCs": "Ahoj, to je čistota ulic.",
+          "exUk": "Привіт, це чистота вулиць."
+        },
+        {
+          "cs": "Přestavba náměstí",
+          "uk": "перебудова площі",
+          "say": "пржестава намнесті",
+          "exCs": "Ahoj, to je přestavba náměstí.",
+          "exUk": "Привіт, це перебудова площі."
+        },
+        {
+          "cs": "Zeleň ve městě",
+          "uk": "зелень у місті",
+          "say": "зелен ве мнесте",
+          "exCs": "Ahoj, to je zeleň ve městě.",
+          "exUk": "Привіт, це зелень у місті."
+        },
+        {
+          "cs": "Hluk z ulice",
+          "uk": "шум з вулиці",
+          "say": "глук з уліце",
+          "exCs": "Ahoj, to je hluk z ulice.",
+          "exUk": "Привіт, це шум з вулиці."
+        },
+        {
+          "cs": "Rozvoj města",
+          "uk": "розвиток міста",
+          "say": "розвой места",
+          "exCs": "Ahoj, to je rozvoj města.",
+          "exUk": "Привіт, це розвиток міста."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «чистота вулиць»?",
+          "right": "To je čistota ulic.",
+          "wrong": [
+            "To je přestavba náměstí.",
+            "To je zeleň ve městě."
+          ],
+          "why": "Čistota ulic — чистота вулиць."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Розвиток міста.",
+          "right": "Ahoj, to je rozvoj města.",
+          "wrong": [
+            "Ahoj, města rozvoj je to je.",
+            "Je ahoj to je rozvoj města."
+          ],
+          "why": "Rozvoj města — розвиток міста."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це перебудова площі». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je přestavba náměstí.",
+          "why": "Přestavba náměstí — перебудова площі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чистота вулиць",
+              "Čistota ulic"
+            ],
+            [
+              "перебудова площі",
+              "Přestavba náměstí"
+            ],
+            [
+              "зелень у місті",
+              "Zeleň ve městě"
+            ],
+            [
+              "шум з вулиці",
+              "Hluk z ulice"
+            ],
+            [
+              "розвиток міста",
+              "Rozvoj města"
+            ]
+          ],
+          "why": "Це про місто."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Přestavba náměstí. Zeleň ve městě. Káva je tady.",
+          "statement": "Це про місто.",
+          "answer": true,
+          "why": "Zeleň ve městě — зелень у місті."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У місті.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, co se tu mění?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je zeleň ve městě."
+            ]
+          ],
+          "right": "Ти кажеш: «це зелень у місті».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Zeleň ve městě — зелень у місті."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вулиці» без діакритики.",
+          "sentence": "Ahoj, to je hluk z ___.",
+          "answers": [
+            "ulice"
+          ],
+          "hint": "П’ять літер, починається на u.",
+          "why": "Hluk z ulice — шум з вулиці."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Розвиток міста.",
+          "sentence": "Ahoj, to je [rozvoj města|přestavba náměstí].",
+          "why": "Rozvoj města — розвиток міста."
+        }
+      ]
+    },
+    {
+      "title": "З життя: лист про місто",
+      "goal": "Прочитати листування про місто.",
+      "repeat": [
+        "Metro v centru",
+        "Tramvaj číslo pět",
+        "Zpoždění spoje",
+        "Objížďka kvůli opravě",
+        "Sdílená kola",
+        "Přechod pro chodce",
+        "Čistota ulic",
+        "Hluk z ulice"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Лист про місто",
+          "fields": [
+            [
+              "Já",
+              "Metro v centru. Tramvaj číslo pět. Zpoždění spoje."
+            ],
+            [
+              "Kamarád",
+              "Objížďka kvůli opravě? Sdílená kola?"
+            ],
+            [
+              "Já",
+              "Přechod pro chodce. Čistota ulic."
+            ],
+            [
+              "Kamarád",
+              "Hluk z ulice."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "листування про місто",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Metro v centru: це листування про місто."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kamarád (повідомлення)",
+          "body": "Ahoj! Metro v centru. Tramvaj číslo pět. Zpoždění spoje.",
+          "question": "Що пише друг?",
+          "right": "що пише про трамвай",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Metro v centru — метро в центрі."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Jízdné pro seniory»?",
+          "right": "проїзд для літніх",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Jízdné pro seniory — проїзд для літніх."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "метро в центрі",
+              "Metro v centru"
+            ],
+            [
+              "трамвай номер п’ять",
+              "Tramvaj číslo pět"
+            ],
+            [
+              "об’їзд через ремонт",
+              "Objížďka kvůli opravě"
+            ],
+            [
+              "спільні велосипеди",
+              "Sdílená kola"
+            ]
+          ],
+          "why": "Це слова про місто."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Чистота вулиць.",
+          "right": "Ahoj, to je čistota ulic.",
+          "wrong": [
+            "Ahoj, ulic čistota je to je.",
+            "Je ahoj to je čistota ulic."
+          ],
+          "why": "Čistota ulic — чистота вулиць."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Já (повідомлення)",
+          "body": "Ahoj! Objížďka kvůli opravě, sdílená kola. Přechod pro chodce, čistota ulic, hluk z ulice.",
+          "question": "Що пишеш ти?",
+          "right": "що пишеш про ремонт і зміни",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Objížďka kvůli opravě — об’їзд через ремонт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Metro v centru. Tramvaj číslo pět. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Metro v centru — метро в центрі."
+        }
+      ]
+    },
+    {
+      "title": "Гра: місто",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Přestavba náměstí",
+        "Zeleň ve městě",
+        "Hluk z ulice",
+        "Rozvoj města",
+        "Dopravní nehoda",
+        "Přechod pro chodce",
+        "Čistota ulic",
+        "Chodník a semafor"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "перебудова площі",
+              "Přestavba náměstí"
+            ],
+            [
+              "зелень у місті",
+              "Zeleň ve městě"
+            ],
+            [
+              "шум з вулиці",
+              "Hluk z ulice"
+            ],
+            [
+              "розвиток міста",
+              "Rozvoj města"
+            ],
+            [
+              "дорожня пригода",
+              "Dopravní nehoda"
+            ]
+          ],
+          "why": "Це слова про вулицю."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, přestavba náměstí. Zeleň ve městě.",
+            "Kamarád: Hluk z ulice. Rozvoj města.",
+            "Ty: Dopravní nehoda.",
+            "Kamarád: Přechod pro chodce. Chodník a semafor. Čistota ulic."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «зелень у місті»?",
+          "right": "Zeleň ve městě",
+          "wrong": [
+            "Přestavba náměstí",
+            "Dopravní nehoda"
+          ],
+          "why": "Zeleň ve městě — зелень у місті."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, přestavba náměstí. Hluk z ulice.",
+          "statement": "Це про вулицю.",
+          "answer": true,
+          "why": "Přestavba náměstí — перебудова площі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пішохідний перехід.",
+          "right": "Ahoj, to je přechod pro chodce.",
+          "wrong": [
+            "Ahoj, chodce pro přechod je to je.",
+            "Je ahoj to je přechod pro chodce."
+          ],
+          "why": "Přechod pro chodce — пішохідний перехід."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "To je {sdílená} kola.",
+            "To je {nabíjecí} stanice.",
+            "To je {parkovací} zóna."
+          ],
+          "extra": [
+            "ano"
+          ],
+          "why": "Це фрази про місто."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це місячний проїзний». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je měsíční kupon.",
+          "why": "Čistota ulic — чистота вулиць."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «місто» без діакритики.",
+          "sentence": "Ahoj, to je rozvoj ___.",
+          "answers": [
+            "mesta"
+          ],
+          "hint": "П’ять літер, починається на m.",
+          "why": "Přestavba náměstí — перебудова площі."
+        }
+      ]
+    }
+  ]
+}

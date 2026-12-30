@@ -1,0 +1,1340 @@
+{
+ "id": "pl-a2-u070",
+ "lessons": [
+  {
+   "title": "Що зламалося",
+   "goal": "Сказати, що вдома зламалося.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Co się stało",
+    "zlew"
+   ],
+   "words": [
+    {
+     "cs": "Jest zepsute",
+     "uk": "воно зламане",
+     "say": "єст зепсуте",
+     "exCs": "Dzień dobry, jest zepsute.",
+     "exUk": "Добрий день, воно зламане."
+    },
+    {
+     "cs": "Cieknie woda",
+     "uk": "тече вода",
+     "say": "чєкнє вода",
+     "exCs": "Cześć, cieknie woda.",
+     "exUk": "Привіт, тече вода."
+    },
+    {
+     "cs": "Kapie kran",
+     "uk": "капає кран",
+     "say": "капє кран",
+     "exCs": "Przepraszam, kapie kran.",
+     "exUk": "Вибачте, капає кран."
+    },
+    {
+     "cs": "Zatkany zlew",
+     "uk": "засмічена раковина",
+     "say": "заткани злєв",
+     "exCs": "Dziękuję, zatkany zlew.",
+     "exUk": "Дякую, засмічена раковина."
+    },
+    {
+     "cs": "Wysiadł prąd",
+     "uk": "зникло світло",
+     "say": "висьядл пронт",
+     "exCs": "Cześć, wysiadł prąd.",
+     "exUk": "Привіт, зникло світло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На кухні тече вода. Що кажеш?",
+     "right": "Cieknie woda.",
+     "wrong": [
+      "Wysiadł prąd.",
+      "Jest zepsute."
+     ],
+     "why": "Cieknie woda — тече вода."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Jest zepsute"
+      ],
+      [
+       "тече вода",
+       "Cieknie woda"
+      ],
+      [
+       "капає кран",
+       "Kapie kran"
+      ],
+      [
+       "засмічена раковина",
+       "Zatkany zlew"
+      ],
+      [
+       "зникло світло",
+       "Wysiadł prąd"
+      ]
+     ],
+     "why": "Це про поломки вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cieknie woda. Wysiadł prąd. Kawa jest tutaj.",
+     "statement": "Це про поломку.",
+     "answer": true,
+     "why": "Wysiadł prąd — зникло світло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Co się stało?"
+      ],
+      [
+       "Ти",
+       "Kapie kran i zatkany zlew."
+      ]
+     ],
+     "right": "Ти кажеш, що капає кран і засмічена раковина.",
+     "wrong": [
+      "Ти кажеш, що все працює.",
+      "Ти просиш каву."
+     ],
+     "why": "Zatkany zlew — засмічена раковина."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вода» без діакритики.",
+     "sentence": "Cześć, cieknie ___.",
+     "answers": [
+      "wode"
+     ],
+     "hint": "Починається на w, чотири літери.",
+     "why": "Woda — вода."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Капає кран.",
+     "sentence": "Dzień dobry, [kapie kran|wysiadł prąd].",
+     "why": "Kapie kran — капає кран."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зникло світло.",
+     "right": "Przepraszam, wysiadł prąd.",
+     "wrong": [
+      "Przepraszam, prąd wysiadł jest.",
+      "Jest przepraszam wysiadł prąd."
+     ],
+     "why": "Wysiadł prąd — зникло світло."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тече вода». Почни зі слова «Cześć».",
+     "sentence": "Cześć, cieknie woda w kuchni.",
+     "why": "Cieknie woda — тече вода."
+    }
+   ]
+  },
+  {
+   "title": "Хто допоможе",
+   "goal": "Назвати майстрів.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Wysiadł prąd",
+    "Przepraszam"
+   ],
+   "words": [
+    {
+     "cs": "Wezwać fachowca",
+     "uk": "викликати майстра",
+     "say": "везвачь фаховца",
+     "exCs": "Dzień dobry, wezwać fachowca.",
+     "exUk": "Добрий день, викликати майстра."
+    },
+    {
+     "cs": "Hydraulik",
+     "uk": "сантехнік",
+     "say": "хидраулік",
+     "exCs": "Cześć, hydraulik.",
+     "exUk": "Привіт, сантехнік."
+    },
+    {
+     "cs": "Elektryk",
+     "uk": "електрик",
+     "say": "електрик",
+     "exCs": "Przepraszam, elektryk.",
+     "exUk": "Вибачте, електрик."
+    },
+    {
+     "cs": "Stolarz",
+     "uk": "столяр",
+     "say": "столаж",
+     "exCs": "Dziękuję, stolarz.",
+     "exUk": "Дякую, столяр."
+    },
+    {
+     "cs": "Ślusarz",
+     "uk": "слюсар",
+     "say": "шьлюсаж",
+     "exCs": "Cześć, ślusarz.",
+     "exUk": "Привіт, слюсар."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тече труба. Кого кликати?",
+     "right": "Hydraulik.",
+     "wrong": [
+      "Stolarz.",
+      "Elektryk."
+     ],
+     "why": "Hydraulik — сантехнік."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hydraulik. Stolarz. Kawa jest tutaj.",
+     "statement": "Це про майстрів.",
+     "answer": true,
+     "why": "Stolarz — столяр."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Kogo wezwiemy?"
+      ],
+      [
+       "Ти",
+       "Elektryk, wysiadł prąd."
+      ]
+     ],
+     "right": "Ти пропонуєш викликати електрика.",
+     "wrong": [
+      "Ти пропонуєш викликати столяра.",
+      "Ти нікого не кличеш."
+     ],
+     "why": "Elektryk — електрик."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «майстра» без діакритики.",
+     "sentence": "Dzień dobry, wezwać ___.",
+     "answers": [
+      "fachowca"
+     ],
+     "hint": "Починається на f, вісім літер.",
+     "why": "Fachowca — майстра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Слюсар.",
+     "sentence": "Cześć, [ślusarz|hydraulik].",
+     "why": "Ślusarz — слюсар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Викликати майстра.",
+     "right": "Przepraszam, wezwać fachowca.",
+     "wrong": [
+      "Przepraszam, fachowca wezwać jest.",
+      "Jest przepraszam wezwać fachowca."
+     ],
+     "why": "Wezwać fachowca — викликати майстра."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, сантехнік». Почни зі слова «Cześć».",
+     "sentence": "Cześć, hydraulik już jedzie do nas.",
+     "why": "Hydraulik — сантехнік."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "викликати майстра",
+       "Wezwać fachowca"
+      ],
+      [
+       "сантехнік",
+       "Hydraulik"
+      ],
+      [
+       "електрик",
+       "Elektryk"
+      ],
+      [
+       "столяр",
+       "Stolarz"
+      ],
+      [
+       "слюсар",
+       "Ślusarz"
+      ]
+     ],
+     "why": "Це майстри."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: поломки",
+   "goal": "Повторити поломки й майстрів.",
+   "repeat": [
+    "Jest zepsute",
+    "Cieknie woda",
+    "Kapie kran",
+    "Zatkany zlew",
+    "Wysiadł prąd",
+    "Wezwać fachowca",
+    "Hydraulik",
+    "Elektryk"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Jest zepsute"
+      ],
+      [
+       "капає кран",
+       "Kapie kran"
+      ],
+      [
+       "викликати майстра",
+       "Wezwać fachowca"
+      ],
+      [
+       "сантехнік",
+       "Hydraulik"
+      ],
+      [
+       "електрик",
+       "Elektryk"
+      ]
+     ],
+     "why": "Це слова про ремонт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dzień dobry. Cieknie woda.",
+      "Fachowiec: Kapie kran?",
+      "Ty: Nie, jest zepsute.",
+      "Fachowiec: Przyjdę zaraz."
+     ],
+     "why": "Спершу проблема, потім уточнення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зникло світло»?",
+     "right": "Wysiadł prąd",
+     "wrong": [
+      "Cieknie woda dziś",
+      "Zatkany zlew zaraz"
+     ],
+     "why": "Wysiadł prąd — зникло світло."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, zatkany zlew. Wezwać fachowca.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Zatkany zlew — засмічена раковина."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Przepraszam, [hydraulik|elektryk].",
+     "why": "Hydraulik — сантехнік."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кран» без діакритики.",
+     "sentence": "Dzień dobry, kapie ___.",
+     "answers": [
+      "kranik"
+     ],
+     "hint": "Починається на k, шість літер.",
+     "why": "Kranik — кран."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тече вода.",
+     "right": "Cześć, cieknie woda.",
+     "wrong": [
+      "Cześć, woda cieknie jest.",
+      "Jest cześć cieknie woda."
+     ],
+     "why": "Cieknie woda — тече вода."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, електрик». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, elektryk jest już tutaj.",
+     "why": "Elektryk — електрик."
+    }
+   ]
+  },
+  {
+   "title": "Техніка й дім",
+   "goal": "Сказати про несправну техніку.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Pralka odmówiła posłuszeństwa",
+     "uk": "пральна машина зламалася",
+     "say": "пралька одмувіва посуушеньства",
+     "exCs": "Dzień dobry, pralka odmówiła posłuszeństwa.",
+     "exUk": "Добрий день, пральна машина зламалася."
+    },
+    {
+     "cs": "Lodówka w rozsypce",
+     "uk": "зламаний холодильник",
+     "say": "лодувка в розсипце",
+     "exCs": "Cześć, lodówka w rozsypce.",
+     "exUk": "Привіт, зламаний холодильник."
+    },
+    {
+     "cs": "Nie działa ogrzewanie",
+     "uk": "не працює опалення",
+     "say": "нє джяува огжеванє",
+     "exCs": "Przepraszam, nie działa ogrzewanie.",
+     "exUk": "Вибачте, не працює опалення."
+    },
+    {
+     "cs": "Cieknie dach",
+     "uk": "тече дах",
+     "say": "чєкнє дах",
+     "exCs": "Dziękuję, cieknie dach.",
+     "exUk": "Дякую, тече дах."
+    },
+    {
+     "cs": "Pęknięta rura",
+     "uk": "тріснула труба",
+     "say": "пекнєнта рура",
+     "exCs": "Cześć, pęknięta rura.",
+     "exUk": "Привіт, тріснула труба."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Не гріє опалення. Що кажеш?",
+     "right": "Nie działa ogrzewanie.",
+     "wrong": [
+      "Cieknie dach.",
+      "Pęknięta rura."
+     ],
+     "why": "Nie działa ogrzewanie — не працює опалення."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Господар",
+       "Co się dzieje?"
+      ],
+      [
+       "Ти",
+       "Pralka odmówiła posłuszeństwa i nie działa ogrzewanie."
+      ]
+     ],
+     "right": "Ти кажеш, що зламалася пральна машина й не гріє опалення.",
+     "wrong": [
+      "Ти кажеш, що все гаразд.",
+      "Ти просиш каву."
+     ],
+     "why": "Pralka odmówiła posłuszeństwa — пральна машина зламалася."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «дах» без діакритики.",
+     "sentence": "Dziękuję, cieknie ___.",
+     "answers": [
+      "dach"
+     ],
+     "hint": "Починається на d, чотири літери.",
+     "why": "Dach — дах."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тріснула труба.",
+     "sentence": "Dzień dobry, [pęknięta rura|lodówka w rozsypce].",
+     "why": "Pęknięta rura — тріснула труба."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зламаний холодильник.",
+     "right": "Przepraszam, lodówka w rozsypce.",
+     "wrong": [
+      "Przepraszam, lodówka w rozsypce jest jest.",
+      "Jest przepraszam lodówka w rozsypce."
+     ],
+     "why": "Lodówka w rozsypce — зламаний холодильник."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тече дах». Почни зі слова «Cześć».",
+     "sentence": "Cześć, cieknie dach nad kuchnią.",
+     "why": "Cieknie dach — тече дах."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пральна машина зламалася",
+       "Pralka odmówiła posłuszeństwa"
+      ],
+      [
+       "зламаний холодильник",
+       "Lodówka w rozsypce"
+      ],
+      [
+       "не працює опалення",
+       "Nie działa ogrzewanie"
+      ],
+      [
+       "тече дах",
+       "Cieknie dach"
+      ],
+      [
+       "тріснула труба",
+       "Pęknięta rura"
+      ]
+     ],
+     "why": "Це про дім і техніку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Lodówka w rozsypce. Cieknie dach. Kawa jest tutaj.",
+     "statement": "Це про дім.",
+     "answer": true,
+     "why": "Cieknie dach — тече дах."
+    }
+   ]
+  },
+  {
+   "title": "Дрібний ремонт",
+   "goal": "Домовитися про дрібний ремонт.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Czego pan potrzebuje",
+    "Przepraszam"
+   ],
+   "words": [
+    {
+     "cs": "Wymienić żarówkę",
+     "uk": "замінити лампочку",
+     "say": "вимєнічь жаруўке",
+     "exCs": "Dzień dobry, wymienić żarówkę.",
+     "exUk": "Добрий день, замінити лампочку."
+    },
+    {
+     "cs": "Wymienić zamek",
+     "uk": "замінити замок",
+     "say": "вимєнічь замек",
+     "exCs": "Cześć, wymienić zamek.",
+     "exUk": "Привіт, замінити замок."
+    },
+    {
+     "cs": "Naprawić gniazdko",
+     "uk": "полагодити розетку",
+     "say": "направічь ґняздко",
+     "exCs": "Przepraszam, naprawić gniazdko.",
+     "exUk": "Вибачте, полагодити розетку."
+    },
+    {
+     "cs": "Nowa bateria",
+     "uk": "нова батарейка",
+     "say": "нова батерья",
+     "exCs": "Dziękuję, nowa bateria.",
+     "exUk": "Дякую, нова батарейка."
+    },
+    {
+     "cs": "Bezpieczniki",
+     "uk": "запобіжники",
+     "say": "беспечьнікі",
+     "exCs": "Cześć, bezpieczniki.",
+     "exUk": "Привіт, запобіжники."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Перегоріла лампочка. Що кажеш?",
+     "right": "Wymienić żarówkę.",
+     "wrong": [
+      "Wymienić zamek.",
+      "Bezpieczniki."
+     ],
+     "why": "Wymienić żarówkę — замінити лампочку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «замок» без діакритики.",
+     "sentence": "Cześć, wymienić ___.",
+     "answers": [
+      "klodka"
+     ],
+     "hint": "Починається на k, шість літер.",
+     "why": "Zamek — замок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нова батарейка.",
+     "sentence": "Dzień dobry, [nowa bateria|bezpieczniki].",
+     "why": "Nowa bateria — нова батарейка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замінити замок.",
+     "right": "Przepraszam, wymienić zamek.",
+     "wrong": [
+      "Przepraszam, zamek wymienić jest.",
+      "Jest przepraszam wymienić zamek."
+     ],
+     "why": "Wymienić zamek — замінити замок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, запобіжники». Почни зі слова «Cześć».",
+     "sentence": "Cześć, bezpieczniki są na korytarzu.",
+     "why": "Bezpieczniki — запобіжники."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замінити лампочку",
+       "Wymienić żarówkę"
+      ],
+      [
+       "замінити замок",
+       "Wymienić zamek"
+      ],
+      [
+       "полагодити розетку",
+       "Naprawić gniazdko"
+      ],
+      [
+       "нова батарейка",
+       "Nowa bateria"
+      ],
+      [
+       "запобіжники",
+       "Bezpieczniki"
+      ]
+     ],
+     "why": "Це дрібний ремонт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Bezpieczniki. Nowa bateria. Kawa jest tutaj.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Bezpieczniki — запобіжники."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Czego pan potrzebuje?"
+      ],
+      [
+       "Ти",
+       "Naprawić gniazdko i wymienić żarówkę."
+      ]
+     ],
+     "right": "Ти просиш полагодити розетку й замінити лампочку.",
+     "wrong": [
+      "Ти просиш замінити замок.",
+      "Ти просиш каву."
+     ],
+     "why": "Naprawić gniazdko — полагодити розетку."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з майстром",
+   "goal": "Пояснити майстру проблему.",
+   "repeat": [
+    "Jest zepsute",
+    "Cieknie woda",
+    "Wysiadł prąd",
+    "Wezwać fachowca",
+    "Hydraulik",
+    "Pralka odmówiła posłuszeństwa",
+    "Nie działa ogrzewanie",
+    "Wymienić żarówkę"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Fachowiec: Dzień dobry, co się stało?",
+      "Ty: Cieknie woda i nie działa ogrzewanie.",
+      "Fachowiec: Wezwać hydraulika?",
+      "Ty: Tak, dziękuję."
+     ],
+     "why": "Спершу питання, потім проблема."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Co nie działa?"
+      ],
+      [
+       "Ти",
+       "Pralka odmówiła posłuszeństwa i wysiadł prąd."
+      ]
+     ],
+     "right": "Ти кажеш, що зламалася пральна машина й зникло світло.",
+     "wrong": [
+      "Ти кажеш, що тече дах.",
+      "Ти просиш каву."
+     ],
+     "why": "Wysiadł prąd — зникло світло."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, воно зламане». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, jest zepsute już długo.",
+     "why": "Jest zepsute — воно зламане."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Вода",
+       "Cieknie woda."
+      ],
+      [
+       "Світло",
+       "Wysiadł prąd."
+      ],
+      [
+       "Майстер",
+       "Wezwać fachowca."
+      ],
+      [
+       "Опалення",
+       "Nie działa ogrzewanie."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замінити лампочку.",
+     "right": "Dzień dobry, wymienić żarówkę.",
+     "wrong": [
+      "Dzień dobry, żarówkę wymienić jest.",
+      "Jest dzień dobry wymienić żarówkę."
+     ],
+     "why": "Wymienić żarówkę — замінити лампочку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, jest zepsute. Cieknie woda.",
+     "statement": "Це про поломку.",
+     "answer": true,
+     "why": "Jest zepsute — воно зламане."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «сантехнік»?",
+     "right": "Hydraulik",
+     "wrong": [
+      "Cieknie woda dziś",
+      "Nie działa ogrzewanie zaraz"
+     ],
+     "why": "Hydraulik — сантехнік."
+    }
+   ]
+  },
+  {
+   "title": "Фарбування й підлога",
+   "goal": "Розповісти про ремонт кімнати.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Pomalować pokój",
+     "uk": "пофарбувати кімнату",
+     "say": "помаловачь покуй",
+     "exCs": "Dzień dobry, pomalować pokój.",
+     "exUk": "Добрий день, пофарбувати кімнату."
+    },
+    {
+     "cs": "Pomalować kuchnię",
+     "uk": "пофарбувати кухню",
+     "say": "помаловачь кухнє",
+     "exCs": "Cześć, pomalować kuchnię.",
+     "exUk": "Привіт, пофарбувати кухню."
+    },
+    {
+     "cs": "Pokryć farbą",
+     "uk": "пофарбувати",
+     "say": "покричь фарбон",
+     "exCs": "Przepraszam, pokryć farbą.",
+     "exUk": "Вибачте, пофарбувати."
+    },
+    {
+     "cs": "Płytki",
+     "uk": "плитка",
+     "say": "пвитки",
+     "exCs": "Dziękuję, płytki.",
+     "exUk": "Дякую, плитка."
+    },
+    {
+     "cs": "Okno się nie zamyka",
+     "uk": "вікно не зачиняється",
+     "say": "окно шє нє замика",
+     "exCs": "Cześć, okno się nie zamyka.",
+     "exUk": "Привіт, вікно не зачиняється."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш пофарбувати кімнату. Що кажеш?",
+     "right": "Pomalować pokój.",
+     "wrong": [
+      "Pomalować kuchnię.",
+      "Płytki."
+     ],
+     "why": "Pomalować pokój — пофарбувати кімнату."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вікно не зачиняється.",
+     "sentence": "Dzień dobry, [okno się nie zamyka|pokryć farbą].",
+     "why": "Okno się nie zamyka — вікно не зачиняється."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пофарбувати.",
+     "right": "Przepraszam, pokryć farbą.",
+     "wrong": [
+      "Przepraszam, pokryć farbą jest jest.",
+      "Jest przepraszam pokryć farbą."
+     ],
+     "why": "Pokryć farbą — пофарбувати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, пофарбувати кухню». Почни зі слова «Cześć».",
+     "sentence": "Cześć, pomalować kuchnię i pokój.",
+     "why": "Pomalować kuchnię — пофарбувати кухню."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пофарбувати кімнату",
+       "Pomalować pokój"
+      ],
+      [
+       "пофарбувати кухню",
+       "Pomalować kuchnię"
+      ],
+      [
+       "пофарбувати",
+       "Pokryć farbą"
+      ],
+      [
+       "плитка",
+       "Płytki"
+      ],
+      [
+       "вікно не зачиняється",
+       "Okno się nie zamyka"
+      ]
+     ],
+     "why": "Це про ремонт кімнати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Płytki. Pokryć farbą. Kawa jest tutaj.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Płytki — плитка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Co robimy?"
+      ],
+      [
+       "Ти",
+       "Pomalować kuchnię i płytki."
+      ]
+     ],
+     "right": "Ти просиш пофарбувати кухню й покласти плитку.",
+     "wrong": [
+      "Ти просиш замінити замок.",
+      "Ти просиш каву."
+     ],
+     "why": "Pomalować kuchnię — пофарбувати кухню."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «плитка» без діакритики.",
+     "sentence": "Dziękuję, ___.",
+     "answers": [
+      "plytki"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Płytki — плитка."
+    }
+   ]
+  },
+  {
+   "title": "Домовитися про ремонт",
+   "goal": "Домовитися про час і ціну.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Przepraszam",
+    "przyjść"
+   ],
+   "words": [
+    {
+     "cs": "Kiedy pan to naprawi",
+     "uk": "коли ви це полагодите",
+     "say": "кєди пан то направи",
+     "exCs": "Dzień dobry, kiedy pan to naprawi?",
+     "exUk": "Добрий день, коли ви це полагодите?"
+    },
+    {
+     "cs": "Przyjdę jutro",
+     "uk": "я прийду завтра",
+     "say": "пжийден йутро",
+     "exCs": "Cześć, przyjdę jutro.",
+     "exUk": "Привіт, я прийду завтра."
+    },
+    {
+     "cs": "Może pan przyjść",
+     "uk": "ви можете прийти",
+     "say": "може пан пшийшьчь",
+     "exCs": "Przepraszam, może pan przyjść?",
+     "exUk": "Вибачте, ви можете прийти?"
+    },
+    {
+     "cs": "Proszę przysłać mi cenę",
+     "uk": "надішліть мені ціну",
+     "say": "проше пшисваьчь мі цене",
+     "exCs": "Dziękuję, proszę przysłać mi cenę.",
+     "exUk": "Дякую, надішліть мені ціну."
+    },
+    {
+     "cs": "Dzięki za naprawę",
+     "uk": "дякую за ремонт",
+     "say": "джєнкі за направе",
+     "exCs": "Cześć, dzięki za naprawę.",
+     "exUk": "Привіт, дякую за ремонт."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про час ремонту. Що кажеш?",
+     "right": "Kiedy pan to naprawi?",
+     "wrong": [
+      "Przyjdę jutro.",
+      "Dzięki za naprawę."
+     ],
+     "why": "Kiedy pan to naprawi — коли ви це полагодите."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ви можете прийти?",
+     "right": "Przepraszam, może pan przyjść?",
+     "wrong": [
+      "Przepraszam, przyjść może pan jest?",
+      "Jest przepraszam może pan przyjść?"
+     ],
+     "why": "Może pan przyjść — ви можете прийти."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, дякую за ремонт». Почни зі слова «Cześć».",
+     "sentence": "Cześć, dzięki za naprawę i cenę.",
+     "why": "Dzięki za naprawę — дякую за ремонт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "коли ви це полагодите",
+       "Kiedy pan to naprawi"
+      ],
+      [
+       "я прийду завтра",
+       "Przyjdę jutro"
+      ],
+      [
+       "ви можете прийти",
+       "Może pan przyjść"
+      ],
+      [
+       "надішліть мені ціну",
+       "Proszę przysłać mi cenę"
+      ],
+      [
+       "дякую за ремонт",
+       "Dzięki za naprawę"
+      ]
+     ],
+     "why": "Це домовленості з майстром."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przyjdę jutro. Proszę przysłać mi cenę. Kawa jest tutaj.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Przyjdę jutro — я прийду завтра."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Kiedy pan chce?"
+      ],
+      [
+       "Ти",
+       "Może pan przyjść jutro? Proszę przysłać mi cenę."
+      ]
+     ],
+     "right": "Ти просиш прийти завтра й надіслати ціну.",
+     "wrong": [
+      "Ти просиш прийти минулого року.",
+      "Ти просиш лише каву."
+     ],
+     "why": "Proszę przysłać mi cenę — надішліть мені ціну."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «завтра» без діакритики.",
+     "sentence": "Cześć, przyjdę ___.",
+     "answers": [
+      "jutro"
+     ],
+     "hint": "Починається на j, п’ять літер.",
+     "why": "Jutro — завтра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дякую за ремонт.",
+     "sentence": "Dzień dobry, [dzięki za naprawę|może pan przyjść].",
+     "why": "Dzięki za naprawę — дякую за ремонт."
+    }
+   ]
+  },
+  {
+   "title": "З життя: повідомлення майстру",
+   "goal": "Прочитати повідомлення про ремонт.",
+   "repeat": [
+    "Jest zepsute",
+    "Cieknie woda",
+    "Nie działa ogrzewanie",
+    "Wezwać fachowca",
+    "Wymienić żarówkę",
+    "Kiedy pan to naprawi",
+    "Proszę przysłać mi cenę",
+    "Dzięki za naprawę"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запис про ремонт.",
+     "title": "Remont mieszkania",
+     "fields": [
+      [
+       "Problem",
+       "cieknie woda"
+      ],
+      [
+       "Fachowiec",
+       "hydraulik"
+      ],
+      [
+       "Kiedy",
+       "przyjdę jutro"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "запис про виклик сантехніка",
+     "wrong": [
+      "рецепт тістечка з маком на п’ятнадцять осіб",
+      "розклад автобусів на вихідні по місту"
+     ],
+     "why": "Cieknie woda, hydraulik, przyjdę jutro: запис про виклик сантехніка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Hydraulik (SMS)",
+     "body": "Dzień dobry! Przyjdę jutro. Kapie kran i zatkany zlew? Ceny nie chcę, powiem na miejscu. Dzięki.",
+     "question": "Що в SMS?",
+     "right": "майстер повідомляє, що прийде завтра",
+     "wrong": [
+      "майстер скасовує візит і їде у відпустку",
+      "майстер просить гроші на новий телефон"
+     ],
+     "why": "Przyjdę jutro — я прийду завтра."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Proszę przysłać mi cenę»?",
+     "right": "надішліть мені ціну",
+     "wrong": [
+      "я прийду завтра",
+      "тече дах"
+     ],
+     "why": "Proszę przysłać mi cenę — надішліть мені ціну."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Jest zepsute"
+      ],
+      [
+       "не працює опалення",
+       "Nie działa ogrzewanie"
+      ],
+      [
+       "замінити лампочку",
+       "Wymienić żarówkę"
+      ],
+      [
+       "дякую за ремонт",
+       "Dzięki za naprawę"
+      ]
+     ],
+     "why": "Це слова про ремонт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Надішліть мені ціну.",
+     "right": "Dzień dobry, proszę przysłać mi cenę.",
+     "wrong": [
+      "Dzień dobry, cenę przysłać mi jest.",
+      "Jest dzień dobry proszę przysłać mi cenę."
+     ],
+     "why": "Proszę przysłać mi cenę — надішліть мені ціну."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (SMS)",
+     "body": "Dzień dobry! Dziękuję. Może pan przyjść jutro o dziewiątej? Cieknie woda i nie działa ogrzewanie. Dzięki za naprawę.",
+     "question": "Що в SMS?",
+     "right": "ти домовляєшся про візит майстра",
+     "wrong": [
+      "ти скасовуєш візит і просиш рахунок",
+      "ти питаєш дорогу до вокзалу в місті"
+     ],
+     "why": "Może pan przyjść — ви можете прийти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kiedy pan to naprawi. Wezwać fachowca. Kawa jest tutaj.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Wezwać fachowca — викликати майстра."
+    }
+   ]
+  },
+  {
+   "title": "Гра: майстер на виклик",
+   "goal": "Закріпити слова про ремонт у грі.",
+   "repeat": [
+    "Jest zepsute",
+    "Cieknie woda",
+    "Nie działa ogrzewanie",
+    "Wezwać fachowca",
+    "Hydraulik",
+    "Wymienić żarówkę",
+    "Kiedy pan to naprawi",
+    "Dzięki za naprawę"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт зламав кран. З’єднай.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Jest zepsute"
+      ],
+      [
+       "тече вода",
+       "Cieknie woda"
+      ],
+      [
+       "не працює опалення",
+       "Nie działa ogrzewanie"
+      ],
+      [
+       "викликати майстра",
+       "Wezwać fachowca"
+      ],
+      [
+       "сантехнік",
+       "Hydraulik"
+      ]
+     ],
+     "why": "Це фрази про ремонт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kot: Miau. Cieknie woda.",
+      "Ty: Wezwać fachowca.",
+      "Hydraulik: Kiedy pan to naprawi? Zaraz.",
+      "Ty: Dzięki za naprawę."
+     ],
+     "why": "Спершу проблема, потім майстер."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «замінити лампочку»?",
+     "right": "Wymienić żarówkę",
+     "wrong": [
+      "Kiedy pan to naprawi dziś",
+      "Cieknie woda zaraz"
+     ],
+     "why": "Wymienić żarówkę — замінити лампочку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, jest zepsute? Hydraulik.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Hydraulik — сантехнік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Дякую за ремонт.",
+     "right": "Dzień dobry, dzięki za naprawę.",
+     "wrong": [
+      "Dzień dobry, naprawę za dzięki jest.",
+      "Jest dzień dobry dzięki za naprawę."
+     ],
+     "why": "Dzięki za naprawę — дякую за ремонт."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Płynie} wodę.",
+      "{Zadzwonić} fachowca.",
+      "{Nie działa} ogrzewanie."
+     ],
+     "extra": [
+      "hydraulik"
+     ],
+     "why": "Це фрази про ремонт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, коли ви це полагодите». Почни зі слова «Cześć».",
+     "sentence": "Cześć, kiedy pan to naprawi, proszę?",
+     "why": "Kiedy pan to naprawi — коли ви це полагодите."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ремонт» без діакритики.",
+     "sentence": "Dzień dobry, dzięki za ___.",
+     "answers": [
+      "naprawe"
+     ],
+     "hint": "Починається на n, сім літер.",
+     "why": "Naprawę — ремонт."
+    }
+   ]
+  }
+ ]
+}

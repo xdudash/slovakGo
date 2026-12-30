@@ -1,0 +1,1347 @@
+{
+  "id": "cs-c1-u014",
+  "lessons": [
+    {
+      "title": "Столик",
+      "goal": "Забронювати столик.",
+      "repeat": [
+        "káva",
+        "Mám rezervaci",
+        "Dobrý večer",
+        "Bez cibule"
+      ],
+      "words": [
+        {
+          "cs": "Rezervace na večer",
+          "uk": "резервація на вечір",
+          "say": "резерваце на вечер",
+          "exCs": "Ahoj, to je rezervace na večer.",
+          "exUk": "Привіт, це резервація на вечір."
+        },
+        {
+          "cs": "Nabídka dne",
+          "uk": "пропозиція дня",
+          "say": "набідка дне",
+          "exCs": "Ahoj, to je nabídka dne.",
+          "exUk": "Привіт, це пропозиція дня."
+        },
+        {
+          "cs": "Doporučení šéfkuchaře",
+          "uk": "рекомендація шеф-кухаря",
+          "say": "допоручені шефкухаже",
+          "exCs": "Ahoj, to je doporučení šéfkuchaře.",
+          "exUk": "Привіт, це рекомендація шеф-кухаря."
+        },
+        {
+          "cs": "Bez cibule prosím",
+          "uk": "без цибулі прошу",
+          "say": "без цібуле просім",
+          "exCs": "Ahoj, bez cibule prosím.",
+          "exUk": "Привіт, без цибулі прошу."
+        },
+        {
+          "cs": "Ještě minutku",
+          "uk": "ще хвилинку",
+          "say": "єште мінутку",
+          "exCs": "Ahoj, ještě minutku.",
+          "exUk": "Привіт, ще хвилинку."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «резервація на вечір»?",
+          "right": "To je rezervace na večer.",
+          "wrong": [
+            "To je nabídka dne.",
+            "To je doporučení šéfkuchaře."
+          ],
+          "why": "Rezervace na večer — резервація на вечір."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "резервація на вечір",
+              "Rezervace na večer"
+            ],
+            [
+              "пропозиція дня",
+              "Nabídka dne"
+            ],
+            [
+              "рекомендація шеф-кухаря",
+              "Doporučení šéfkuchaře"
+            ],
+            [
+              "без цибулі прошу",
+              "Bez cibule prosím"
+            ],
+            [
+              "ще хвилинку",
+              "Ještě minutku"
+            ]
+          ],
+          "why": "Це про столик."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nabídka dne. Doporučení šéfkuchaře. Káva je tady.",
+          "statement": "Це про столик.",
+          "answer": true,
+          "why": "Doporučení šéfkuchaře — рекомендація шеф-кухаря."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У ресторані.",
+          "dialogue": [
+            [
+              "Друг",
+              "Dobrý večer, mám rezervaci."
+            ],
+            [
+              "Ty",
+              "Ahoj, to je doporučení šéfkuchaře."
+            ]
+          ],
+          "right": "Ти кажеш: «це рекомендація шеф-кухаря».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Doporučení šéfkuchaře — рекомендація шеф-кухаря."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «пропозиція» без діакритики.",
+          "sentence": "Ahoj, bez cibule ___.",
+          "answers": [
+            "prosim"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Bez cibule prosím — без цибулі прошу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ще хвилинку.",
+          "sentence": "Ahoj, [ještě minutku|nabídka dne].",
+          "why": "Ještě minutku — ще хвилинку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ще хвилинку.",
+          "right": "Ahoj, ještě minutku.",
+          "wrong": [
+            "Ahoj, minutku ještě je.",
+            "Je ahoj ještě minutku."
+          ],
+          "why": "Ještě minutku — ще хвилинку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це пропозиція дня». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je nabídka dne.",
+          "why": "Nabídka dne — пропозиція дня."
+        }
+      ]
+    },
+    {
+      "title": "Проблема із замовленням",
+      "goal": "Сказати про проблему.",
+      "repeat": [
+        "káva",
+        "Chtěl bych",
+        "objednávka",
+        "přijít"
+      ],
+      "words": [
+        {
+          "cs": "Objednávka se zpozdila",
+          "uk": "замовлення затрималося",
+          "say": "обєднавка се зпозділа",
+          "exCs": "Ahoj, objednávka se zpozdila.",
+          "exUk": "Привіт, замовлення затрималося."
+        },
+        {
+          "cs": "Zapomněli jste na polévku",
+          "uk": "ви забули про суп",
+          "say": "запомнелі єсте на полевку",
+          "exCs": "Ahoj, zapomněli jste na polévku.",
+          "exUk": "Привіт, ви забули про суп."
+        },
+        {
+          "cs": "Chtěl bych reklamovat",
+          "uk": "я хотів би поскаржитися",
+          "say": "хтел біх реклямоват",
+          "exCs": "Ahoj, chtěl bych reklamovat.",
+          "exUk": "Привіт, я хотів би поскаржитися."
+        },
+        {
+          "cs": "Omluva za čekání",
+          "uk": "вибачення за очікування",
+          "say": "омлува за чекані",
+          "exCs": "Ahoj, to je omluva za čekání.",
+          "exUk": "Привіт, це вибачення за очікування."
+        },
+        {
+          "cs": "Příště zase přijdeme",
+          "uk": "наступного разу прийдемо знову",
+          "say": "пржіште зазе пржіідеме",
+          "exCs": "Ahoj, příště zase přijdeme.",
+          "exUk": "Привіт, наступного разу прийдемо знову."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «замовлення затрималося»?",
+          "right": "Objednávka se zpozdila.",
+          "wrong": [
+            "Zapomněli jste na polévku.",
+            "Chtěl bych reklamovat."
+          ],
+          "why": "Objednávka se zpozdila — замовлення затрималося."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zapomněli jste na polévku. Chtěl bych reklamovat. Káva je tady.",
+          "statement": "Це про проблему.",
+          "answer": true,
+          "why": "Chtěl bych reklamovat — я хотів би поскаржитися."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У ресторані.",
+          "dialogue": [
+            [
+              "Друг",
+              "Prosím, můžete přijít?"
+            ],
+            [
+              "Ty",
+              "Ahoj, chtěl bych reklamovat."
+            ]
+          ],
+          "right": "Ти кажеш: «я хотів би поскаржитися».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Chtěl bych reklamovat — я хотів би поскаржитися."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «очікування» без діакритики.",
+          "sentence": "Ahoj, to je omluva za ___.",
+          "answers": [
+            "cekani"
+          ],
+          "hint": "Шість літер, починається на c.",
+          "why": "Omluva za čekání — вибачення за очікування."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Наступного разу прийдемо знову.",
+          "sentence": "Ahoj, [příště zase přijdeme|zapomněli jste na polévku].",
+          "why": "Příště zase přijdeme — наступного разу прийдемо знову."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Наступного разу прийдемо знову.",
+          "right": "Ahoj, příště zase přijdeme.",
+          "wrong": [
+            "Ahoj, přijdeme zase příště je.",
+            "Je ahoj příště zase přijdeme."
+          ],
+          "why": "Příště zase přijdeme — наступного разу прийдемо знову."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, ви забули про суп». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, zapomněli jste na polévku.",
+          "why": "Zapomněli jste na polévku — ви забули про суп."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "замовлення затрималося",
+              "Objednávka se zpozdila"
+            ],
+            [
+              "ви забули про суп",
+              "Zapomněli jste na polévku"
+            ],
+            [
+              "я хотів би поскаржитися",
+              "Chtěl bych reklamovat"
+            ],
+            [
+              "вибачення за очікування",
+              "Omluva za čekání"
+            ],
+            [
+              "наступного разу прийдемо знову",
+              "Příště zase přijdeme"
+            ]
+          ],
+          "why": "Це про проблему."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: столик і замовлення",
+      "goal": "Повторити слова ресторану.",
+      "repeat": [
+        "Rezervace na večer",
+        "Nabídka dne",
+        "Doporučení šéfkuchaře",
+        "Bez cibule prosím",
+        "Objednávka se zpozdila",
+        "Zapomněli jste na polévku",
+        "Chtěl bych reklamovat",
+        "Příště zase přijdeme"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "резервація на вечір",
+              "Rezervace na večer"
+            ],
+            [
+              "пропозиція дня",
+              "Nabídka dne"
+            ],
+            [
+              "рекомендація шеф-кухаря",
+              "Doporučení šéfkuchaře"
+            ],
+            [
+              "замовлення затрималося",
+              "Objednávka se zpozdila"
+            ],
+            [
+              "ви забули про суп",
+              "Zapomněli jste na polévku"
+            ]
+          ],
+          "why": "Це про вечір."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, rezervace na večer. Nabídka dne.",
+            "Kamarád: Doporučení šéfkuchaře. Bez cibule prosím.",
+            "Ty: Objednávka se zpozdila. Zapomněli jste na polévku.",
+            "Kamarád: Chtěl bych reklamovat. Příště zase přijdeme."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я хотів би поскаржитися»?",
+          "right": "Chtěl bych reklamovat",
+          "wrong": [
+            "Nabídka dne",
+            "Příště zase přijdeme"
+          ],
+          "why": "Chtěl bych reklamovat — я хотів би поскаржитися."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Rezervace na večer. Nabídka dne. Káva je tady.",
+          "statement": "Це про вечір.",
+          "answer": true,
+          "why": "Nabídka dne — пропозиція дня."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Резервація на вечір.",
+          "sentence": "Ahoj, [rezervace na večer|objednávka se zpozdila].",
+          "why": "Rezervace na večer — резервація на вечір."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вечір» без діакритики.",
+          "sentence": "Ahoj, to je rezervace na ___.",
+          "answers": [
+            "vecer"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Rezervace na večer — резервація на вечір."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Резервація на вечір.",
+          "right": "Ahoj, to je rezervace na večer.",
+          "wrong": [
+            "Ahoj, večer na rezervace je to je.",
+            "Je ahoj to je rezervace na večer."
+          ],
+          "why": "Rezervace na večer — резервація на вечір."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я хотів би поскаржитися». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chtěl bych reklamovat.",
+          "why": "Chtěl bych reklamovat — я хотів би поскаржитися."
+        }
+      ]
+    },
+    {
+      "title": "Рахунок",
+      "goal": "Розрахуватися за вечерю.",
+      "repeat": [
+        "káva",
+        "Chci platit",
+        "spropitné",
+        "hotovost"
+      ],
+      "words": [
+        {
+          "cs": "Účet dohromady",
+          "uk": "рахунок разом",
+          "say": "учет догромади",
+          "exCs": "Ahoj, to je účet dohromady.",
+          "exUk": "Привіт, це рахунок разом."
+        },
+        {
+          "cs": "Platit zvlášť",
+          "uk": "платити окремо",
+          "say": "платіт звлашт",
+          "exCs": "Ahoj, chci platit zvlášť.",
+          "exUk": "Привіт, хочу платити окремо."
+        },
+        {
+          "cs": "Spropitné číšníkovi",
+          "uk": "чайові офіціанту",
+          "say": "спропітне чішнікові",
+          "exCs": "Ahoj, to je spropitné číšníkovi.",
+          "exUk": "Привіт, це чайові офіціанту."
+        },
+        {
+          "cs": "Zaokrouhlit nahoru",
+          "uk": "округлити вгору",
+          "say": "заокроухліт нагору",
+          "exCs": "Ahoj, chci zaokrouhlit nahoru.",
+          "exUk": "Привіт, хочу округлити вгору."
+        },
+        {
+          "cs": "Hotovost u pokladny",
+          "uk": "готівка біля каси",
+          "say": "готовост у покладні",
+          "exCs": "Ahoj, to je hotovost u pokladny.",
+          "exUk": "Привіт, це готівка біля каси."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «рахунок разом»?",
+          "right": "To je účet dohromady.",
+          "wrong": [
+            "Chci platit zvlášť.",
+            "To je spropitné číšníkovi."
+          ],
+          "why": "Účet dohromady — рахунок разом."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У ресторані.",
+          "dialogue": [
+            [
+              "Друг",
+              "Zaplatíme, prosím."
+            ],
+            [
+              "Ty",
+              "Ahoj, to je spropitné číšníkovi."
+            ]
+          ],
+          "right": "Ти кажеш: «це чайові офіціанту».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Spropitné číšníkovi — чайові офіціанту."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вгору» без діакритики.",
+          "sentence": "Ahoj, chci zaokrouhlit ___.",
+          "answers": [
+            "nahoru"
+          ],
+          "hint": "Шість літер, починається на n.",
+          "why": "Zaokrouhlit nahoru — округлити вгору."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Готівка біля каси.",
+          "sentence": "Ahoj, to je [hotovost u pokladny|platit zvlášť].",
+          "why": "Hotovost u pokladny — готівка біля каси."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Готівка біля каси.",
+          "right": "Ahoj, to je hotovost u pokladny.",
+          "wrong": [
+            "Ahoj, pokladny u hotovost je to je.",
+            "Je ahoj to je hotovost u pokladny."
+          ],
+          "why": "Hotovost u pokladny — готівка біля каси."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хочу платити окремо». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chci platit zvlášť.",
+          "why": "Platit zvlášť — платити окремо."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рахунок разом",
+              "Účet dohromady"
+            ],
+            [
+              "платити окремо",
+              "Platit zvlášť"
+            ],
+            [
+              "чайові офіціанту",
+              "Spropitné číšníkovi"
+            ],
+            [
+              "округлити вгору",
+              "Zaokrouhlit nahoru"
+            ],
+            [
+              "готівка біля каси",
+              "Hotovost u pokladny"
+            ]
+          ],
+          "why": "Це про рахунок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Platit zvlášť. Spropitné číšníkovi. Káva je tady.",
+          "statement": "Це про рахунок.",
+          "answer": true,
+          "why": "Spropitné číšníkovi — чайові офіціанту."
+        }
+      ]
+    },
+    {
+      "title": "З собою й доставка",
+      "goal": "Замовити їжу додому.",
+      "repeat": [
+        "káva",
+        "objednat",
+        "zabalit",
+        "text"
+      ],
+      "words": [
+        {
+          "cs": "Nechat si zabalit",
+          "uk": "попросити запакувати",
+          "say": "нехат сі забалит",
+          "exCs": "Ahoj, chci nechat si zabalit.",
+          "exUk": "Привіт, хочу попросити запакувати."
+        },
+        {
+          "cs": "Rozvoz domů",
+          "uk": "доставка додому",
+          "say": "розвоз домю",
+          "exCs": "Ahoj, to je rozvoz domů.",
+          "exUk": "Привіт, це доставка додому."
+        },
+        {
+          "cs": "Objednat přes aplikaci",
+          "uk": "замовити через додаток",
+          "say": "обєднат пржес аплікаці",
+          "exCs": "Ahoj, chci objednat přes aplikaci.",
+          "exUk": "Привіт, хочу замовити через додаток."
+        },
+        {
+          "cs": "Tip na dobrou hospodu",
+          "uk": "порада про добру корчму",
+          "say": "тіп на добру господу",
+          "exCs": "Ahoj, to je tip na dobrou hospodu.",
+          "exUk": "Привіт, це порада про добру корчму."
+        },
+        {
+          "cs": "Pivo z čepu",
+          "uk": "пиво з крана",
+          "say": "піво з чепу",
+          "exCs": "Ahoj, to je pivo z čepu.",
+          "exUk": "Привіт, це пиво з крана."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «попросити запакувати»?",
+          "right": "Chci nechat si zabalit.",
+          "wrong": [
+            "To je rozvoz domů.",
+            "Chci objednat přes aplikaci."
+          ],
+          "why": "Nechat si zabalit — попросити запакувати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «корчму» без діакритики.",
+          "sentence": "Ahoj, to je tip na dobrou ___.",
+          "answers": [
+            "hospodu"
+          ],
+          "hint": "Сім літер, починається на h.",
+          "why": "Tip na dobrou hospodu — порада про добру корчму."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пиво з крана.",
+          "sentence": "Ahoj, to je [pivo z čepu|rozvoz domů].",
+          "why": "Pivo z čepu — пиво з крана."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пиво з крана.",
+          "right": "Ahoj, to je pivo z čepu.",
+          "wrong": [
+            "Ahoj, čepu z pivo je to je.",
+            "Je ahoj to je pivo z čepu."
+          ],
+          "why": "Pivo z čepu — пиво з крана."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це доставка додому». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je rozvoz domů.",
+          "why": "Rozvoz domů — доставка додому."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "попросити запакувати",
+              "Nechat si zabalit"
+            ],
+            [
+              "доставка додому",
+              "Rozvoz domů"
+            ],
+            [
+              "замовити через додаток",
+              "Objednat přes aplikaci"
+            ],
+            [
+              "порада про добру корчму",
+              "Tip na dobrou hospodu"
+            ],
+            [
+              "пиво з крана",
+              "Pivo z čepu"
+            ]
+          ],
+          "why": "Це про доставку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Rozvoz domů. Objednat přes aplikaci. Káva je tady.",
+          "statement": "Це про доставку.",
+          "answer": true,
+          "why": "Objednat přes aplikaci — замовити через додаток."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, kde to objednáme?"
+            ],
+            [
+              "Ty",
+              "Ahoj, chci objednat přes aplikaci."
+            ]
+          ],
+          "right": "Ти кажеш: «хочу замовити через додаток».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Objednat přes aplikaci — замовити через додаток."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про ресторан",
+      "goal": "Поговорити з другом про ресторан.",
+      "repeat": [
+        "Rezervace na večer",
+        "Účet dohromady",
+        "Platit zvlášť",
+        "Spropitné číšníkovi",
+        "Zaokrouhlit nahoru",
+        "Nechat si zabalit",
+        "Rozvoz domů",
+        "Objednat přes aplikaci"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Ahoj, co si dáte?",
+            "Ty: Účet dohromady. Platit zvlášť.",
+            "Kamarád: Spropitné číšníkovi? Zaokrouhlit nahoru?",
+            "Ty: Nechat si zabalit. Rozvoz domů.",
+            "Kamarád: Objednat přes aplikaci. Pivo z čepu."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У ресторані.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, co ti poradil?"
+            ],
+            [
+              "Ty",
+              "Ahoj, chci platit zvlášť."
+            ]
+          ],
+          "right": "Ти кажеш: «хочу платити окремо».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Platit zvlášť — платити окремо."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це чайові офіціанту». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je spropitné číšníkovi.",
+          "why": "Spropitné číšníkovi — чайові офіціанту."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Бронюєш столик",
+              "Účet dohromady"
+            ],
+            [
+              "Замовлення затрималося",
+              "Nechat si zabalit"
+            ],
+            [
+              "Платите окремо",
+              "Rozvoz domů"
+            ],
+            [
+              "Беремо їжу додому",
+              "Objednat přes aplikaci"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Замовити через додаток.",
+          "right": "Ahoj, chci objednat přes aplikaci.",
+          "wrong": [
+            "Ahoj, aplikaci přes objednat chci je.",
+            "Je ahoj chci objednat přes aplikaci."
+          ],
+          "why": "Objednat přes aplikaci — замовити через додаток."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Platit zvlášť. Objednat přes aplikaci. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Objednat přes aplikaci — замовити через додаток."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «попросити запакувати»?",
+          "right": "Nechat si zabalit",
+          "wrong": [
+            "Účet dohromady",
+            "Rezervace na večer"
+          ],
+          "why": "Nechat si zabalit — попросити запакувати."
+        }
+      ]
+    },
+    {
+      "title": "Напої",
+      "goal": "Вибрати напій.",
+      "repeat": [
+        "káva",
+        "Na zdraví",
+        "přípitek",
+        "dezert"
+      ],
+      "words": [
+        {
+          "cs": "Víno k večeři",
+          "uk": "вино до вечері",
+          "say": "віно к вечржі",
+          "exCs": "Ahoj, to je víno k večeři.",
+          "exUk": "Привіт, це вино до вечері."
+        },
+        {
+          "cs": "Nealkoholický nápoj",
+          "uk": "безалкогольний напій",
+          "say": "неалкогольіцкі напой",
+          "exCs": "Ahoj, to je nealkoholický nápoj.",
+          "exUk": "Привіт, це безалкогольний напій."
+        },
+        {
+          "cs": "Přípitek na zdraví",
+          "uk": "тост за здоров’я",
+          "say": "пржіпітек на здраві",
+          "exCs": "Ahoj, to je přípitek na zdraví.",
+          "exUk": "Привіт, це тост за здоров’я."
+        },
+        {
+          "cs": "Řidič nepije",
+          "uk": "водій не п’є",
+          "say": "ржідіч непіе",
+          "exCs": "Ahoj, řidič nepije.",
+          "exUk": "Привіт, водій не п’є."
+        },
+        {
+          "cs": "Dezert na závěr",
+          "uk": "десерт наприкінці",
+          "say": "дезерт на завер",
+          "exCs": "Ahoj, to je dezert na závěr.",
+          "exUk": "Привіт, це десерт наприкінці."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «вино до вечері»?",
+          "right": "To je víno k večeři.",
+          "wrong": [
+            "To je nealkoholický nápoj.",
+            "To je přípitek na zdraví."
+          ],
+          "why": "Víno k večeři — вино до вечері."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Десерт наприкінці.",
+          "sentence": "Ahoj, to je [dezert na závěr|nealkoholický nápoj].",
+          "why": "Dezert na závěr — десерт наприкінці."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Десерт наприкінці.",
+          "right": "Ahoj, to je dezert na závěr.",
+          "wrong": [
+            "Ahoj, závěr na dezert je to je.",
+            "Je ahoj to je dezert na závěr."
+          ],
+          "why": "Dezert na závěr — десерт наприкінці."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це безалкогольний напій». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je nealkoholický nápoj.",
+          "why": "Nealkoholický nápoj — безалкогольний напій."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вино до вечері",
+              "Víno k večeři"
+            ],
+            [
+              "безалкогольний напій",
+              "Nealkoholický nápoj"
+            ],
+            [
+              "тост за здоров’я",
+              "Přípitek na zdraví"
+            ],
+            [
+              "водій не п’є",
+              "Řidič nepije"
+            ],
+            [
+              "десерт наприкінці",
+              "Dezert na závěr"
+            ]
+          ],
+          "why": "Це про напій."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nealkoholický nápoj. Přípitek na zdraví. Káva je tady.",
+          "statement": "Це про напій.",
+          "answer": true,
+          "why": "Přípitek na zdraví — тост за здоров’я."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "За столом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Na zdraví!"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je přípitek na zdraví."
+            ]
+          ],
+          "right": "Ти кажеш: «це тост за здоров’я».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Přípitek na zdraví — тост за здоров’я."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «не п’є» без діакритики.",
+          "sentence": "Ahoj, řidič ___.",
+          "answers": [
+            "nepije"
+          ],
+          "hint": "Шість літер, починається на n.",
+          "why": "Řidič nepije — водій не п’є."
+        }
+      ]
+    },
+    {
+      "title": "Вечір у ресторані",
+      "goal": "Розповісти про вечір.",
+      "repeat": [
+        "káva",
+        "Kdy zavíráte",
+        "Dobrý večer",
+        "restaurace"
+      ],
+      "words": [
+        {
+          "cs": "Káva po jídle",
+          "uk": "кава після їжі",
+          "say": "кава по їдле",
+          "exCs": "Ahoj, to je káva po jídle.",
+          "exUk": "Привіт, це кава після їжі."
+        },
+        {
+          "cs": "Plná restaurace",
+          "uk": "повний ресторан",
+          "say": "плна ресторація",
+          "exCs": "Ahoj, to je plná restaurace.",
+          "exUk": "Привіт, це повний ресторан."
+        },
+        {
+          "cs": "Oslava v restauraci",
+          "uk": "святкування в ресторані",
+          "say": "ослява в рестаурац",
+          "exCs": "Ahoj, to je oslava v restauraci.",
+          "exUk": "Привіт, це святкування в ресторані."
+        },
+        {
+          "cs": "Zavírací doba",
+          "uk": "час закриття",
+          "say": "завіраці доба",
+          "exCs": "Ahoj, to je zavírací doba.",
+          "exUk": "Привіт, це час закриття."
+        },
+        {
+          "cs": "Stolování ve společnosti",
+          "uk": "застілля в компанії",
+          "say": "столован ве споленості",
+          "exCs": "Ahoj, to je stolování ve společnosti.",
+          "exUk": "Привіт, це застілля в компанії."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «кава після їжі»?",
+          "right": "To je káva po jídle.",
+          "wrong": [
+            "To je plná restaurace.",
+            "To je oslava v restauraci."
+          ],
+          "why": "Káva po jídle — кава після їжі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Застілля в компанії.",
+          "right": "Ahoj, to je stolování ve společnosti.",
+          "wrong": [
+            "Ahoj, společnosti ve stolování je to je.",
+            "Je ahoj to je stolování ve společnosti."
+          ],
+          "why": "Stolování ve společnosti — застілля в компанії."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це повний ресторан». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je plná restaurace.",
+          "why": "Plná restaurace — повний ресторан."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кава після їжі",
+              "Káva po jídle"
+            ],
+            [
+              "повний ресторан",
+              "Plná restaurace"
+            ],
+            [
+              "святкування в ресторані",
+              "Oslava v restauraci"
+            ],
+            [
+              "час закриття",
+              "Zavírací doba"
+            ],
+            [
+              "застілля в компанії",
+              "Stolování ve společnosti"
+            ]
+          ],
+          "why": "Це про вечір."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Plná restaurace. Oslava v restauraci. Káva je tady.",
+          "statement": "Це про вечір.",
+          "answer": true,
+          "why": "Oslava v restauraci — святкування в ресторані."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У ресторані.",
+          "dialogue": [
+            [
+              "Друг",
+              "Dobrý večer, kdy zavíráte?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je oslava v restauraci."
+            ]
+          ],
+          "right": "Ти кажеш: «це святкування в ресторані».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Oslava v restauraci — святкування в ресторані."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «закриття» без діакритики.",
+          "sentence": "Ahoj, to je zavírací ___.",
+          "answers": [
+            "doba"
+          ],
+          "hint": "Чотири літери, починається на d.",
+          "why": "Zavírací doba — час закриття."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Застілля в компанії.",
+          "sentence": "Ahoj, to je [stolování ve společnosti|plná restaurace].",
+          "why": "Stolování ve společnosti — застілля в компанії."
+        }
+      ]
+    },
+    {
+      "title": "З життя: лист про ресторан",
+      "goal": "Прочитати листування про ресторан.",
+      "repeat": [
+        "Rezervace na večer",
+        "Nabídka dne",
+        "Objednávka se zpozdila",
+        "Účet dohromady",
+        "Nechat si zabalit",
+        "Řidič nepije",
+        "Káva po jídle",
+        "Zavírací doba"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Лист про ресторан",
+          "fields": [
+            [
+              "Já",
+              "Rezervace na večer. Nabídka dne. Objednávka se zpozdila."
+            ],
+            [
+              "Kamarád",
+              "Účet dohromady? Nechat si zabalit?"
+            ],
+            [
+              "Já",
+              "Řidič nepije. Káva po jídle."
+            ],
+            [
+              "Kamarád",
+              "Zavírací doba."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "листування про ресторан",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Rezervace na večer: це листування про ресторан."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kamarád (повідомлення)",
+          "body": "Ahoj! Rezervace na večer. Nabídka dne. Objednávka se zpozdila.",
+          "question": "Що пише друг?",
+          "right": "що пише про столик",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Rezervace na večer — резервація на вечір."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Příště zase přijdeme»?",
+          "right": "наступного разу прийдемо знову",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Příště zase přijdeme — наступного разу прийдемо знову."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "резервація на вечір",
+              "Rezervace na večer"
+            ],
+            [
+              "пропозиція дня",
+              "Nabídka dne"
+            ],
+            [
+              "рахунок разом",
+              "Účet dohromady"
+            ],
+            [
+              "попросити запакувати",
+              "Nechat si zabalit"
+            ]
+          ],
+          "why": "Це слова про ресторан."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Кава після їжі.",
+          "right": "Ahoj, to je káva po jídle.",
+          "wrong": [
+            "Ahoj, jídle po káva je to je.",
+            "Je ahoj to je káva po jídle."
+          ],
+          "why": "Káva po jídle — кава після їжі."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Já (повідомлення)",
+          "body": "Ahoj! Účet dohromady, nechat si zabalit. Řidič nepije, káva po jídle, zavírací doba.",
+          "question": "Що пишеш ти?",
+          "right": "що пишеш про рахунок і напої",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Účet dohromady — рахунок разом."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Rezervace na večer. Nabídka dne. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Rezervace na večer — резервація на вечір."
+        }
+      ]
+    },
+    {
+      "title": "Гра: ресторан",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Plná restaurace",
+        "Oslava v restauraci",
+        "Zavírací doba",
+        "Stolování ve společnosti",
+        "Nealkoholický nápoj",
+        "Řidič nepije",
+        "Káva po jídle",
+        "Dezert na závěr"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "повний ресторан",
+              "Plná restaurace"
+            ],
+            [
+              "святкування в ресторані",
+              "Oslava v restauraci"
+            ],
+            [
+              "час закриття",
+              "Zavírací doba"
+            ],
+            [
+              "застілля в компанії",
+              "Stolování ve společnosti"
+            ],
+            [
+              "безалкогольний напій",
+              "Nealkoholický nápoj"
+            ]
+          ],
+          "why": "Це слова про вечір."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, plná restaurace. Oslava v restauraci.",
+            "Kamarád: Zavírací doba. Stolování ve společnosti.",
+            "Ty: Nealkoholický nápoj.",
+            "Kamarád: Řidič nepije. Dezert na závěr. Káva po jídle."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «святкування в ресторані»?",
+          "right": "Oslava v restauraci",
+          "wrong": [
+            "Plná restaurace",
+            "Nealkoholický nápoj"
+          ],
+          "why": "Oslava v restauraci — святкування в ресторані."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, plná restaurace. Zavírací doba.",
+          "statement": "Це про вечір.",
+          "answer": true,
+          "why": "Plná restaurace — повний ресторан."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Водій не п’є.",
+          "right": "Ahoj, řidič nepije.",
+          "wrong": [
+            "Ahoj, nepije řidič je.",
+            "Je ahoj řidič nepije."
+          ],
+          "why": "Řidič nepije — водій не п’є."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "To je {pivo} z čepu.",
+            "To je {zavírací} doba.",
+            "To je {plná} restaurace."
+          ],
+          "extra": [
+            "ano"
+          ],
+          "why": "Це фрази про ресторан."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це десерт наприкінці». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je dezert na závěr.",
+          "why": "Káva po jídle — кава після їжі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «рахунок» без діакритики.",
+          "sentence": "Ahoj, to je účet ___.",
+          "answers": [
+            "dohromady"
+          ],
+          "hint": "Дев’ять літер, починається на d.",
+          "why": "Plná restaurace — повний ресторан."
+        }
+      ]
+    }
+  ]
+}

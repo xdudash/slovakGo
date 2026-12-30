@@ -1,0 +1,1339 @@
+{
+ "id": "de-b1-u009",
+ "lessons": [
+  {
+   "title": "Любиш школу?",
+   "goal": "Сказати, що подобається в школі, а що ні.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Spaß"
+   ],
+   "words": [
+    {
+     "cs": "Ich mag die Schule",
+     "uk": "я люблю школу",
+     "say": "іх маґ ді шуле",
+     "exCs": "Hallo, ich mag die Schule.",
+     "exUk": "Привіт, я люблю школу."
+    },
+    {
+     "cs": "Ich mag die Schule nicht",
+     "uk": "я не люблю школу",
+     "say": "іх маґ ді шуле ніхт",
+     "exCs": "Guten Tag, leider mag ich die Schule nicht.",
+     "exUk": "Добрий день, на жаль, я не люблю школу."
+    },
+    {
+     "cs": "Das langweilt mich",
+     "uk": "мені це нудно",
+     "say": "дас ланґвайльт міх",
+     "exCs": "Entschuldigung, das langweilt mich.",
+     "exUk": "Вибачте, мені це нудно."
+    },
+    {
+     "cs": "Das macht mir Spaß",
+     "uk": "мені це подобається",
+     "say": "дас махт мір шпас",
+     "exCs": "Danke, das macht mir Spaß.",
+     "exUk": "Дякую, мені це подобається."
+    },
+    {
+     "cs": "Das interessiert mich",
+     "uk": "мене це цікавить",
+     "say": "дас інтересірт міх",
+     "exCs": "Hallo, das interessiert mich sehr.",
+     "exUk": "Привіт, мене це дуже цікавить."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі нудно. Що кажеш?",
+     "right": "Das langweilt mich.",
+     "wrong": [
+      "Das macht mir Spaß.",
+      "Das interessiert mich."
+     ],
+     "why": "Das langweilt mich — мені це нудно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я люблю школу",
+       "Ich mag die Schule"
+      ],
+      [
+       "я не люблю школу",
+       "Ich mag die Schule nicht"
+      ],
+      [
+       "мені це нудно",
+       "Das langweilt mich"
+      ],
+      [
+       "мені це подобається",
+       "Das macht mir Spaß"
+      ],
+      [
+       "мене це цікавить",
+       "Das interessiert mich"
+      ]
+     ],
+     "why": "Це про школу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das macht mir Spaß. Das interessiert mich. Der Kaffee ist hier.",
+     "statement": "Це про інтерес.",
+     "answer": true,
+     "why": "Das interessiert mich — мене це цікавить."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про школу.",
+     "dialogue": [
+      [
+       "Друг",
+       "Magst du die Schule?"
+      ],
+      [
+       "Du",
+       "Ja. Das macht mir Spaß."
+      ]
+     ],
+     "right": "Ти кажеш, що любиш школу й тобі подобається.",
+     "wrong": [
+      "Ти кажеш, що ненавидиш школу.",
+      "Ти кажеш, що школа закрита."
+     ],
+     "why": "Das macht mir Spaß — мені це подобається."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «школу» без діакритики.",
+     "sentence": "Hallo, ich mag die ___.",
+     "answers": [
+      "Schule"
+     ],
+     "hint": "Починається на S, шість літер.",
+     "why": "Ich mag die Schule — я люблю школу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Мені нудно.",
+     "sentence": "Guten Tag, [das langweilt mich|das macht mir Spaß].",
+     "why": "Das langweilt mich — мені це нудно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я не люблю школу.",
+     "right": "Entschuldigung, ich mag die Schule nicht.",
+     "wrong": [
+      "Entschuldigung, Schule mag ich nicht ist.",
+      "Ist Entschuldigung ich mag die Schule nicht."
+     ],
+     "why": "Ich mag die Schule nicht — я не люблю школу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я люблю школу». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich mag die Schule, danke.",
+     "why": "Ich mag die Schule — я люблю школу."
+    }
+   ]
+  },
+  {
+   "title": "Нудно чи легко",
+   "goal": "Оцінити, легко чи нудно вчитися.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "vergessen",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Es ist öde",
+     "uk": "це нудно",
+     "say": "ес іст оде",
+     "exCs": "Hallo, es ist öde.",
+     "exUk": "Привіт, це нудно."
+    },
+    {
+     "cs": "Es ist leicht",
+     "uk": "це легко",
+     "say": "ес іст лайхт",
+     "exCs": "Guten Tag, es ist leicht.",
+     "exUk": "Добрий день, це легко."
+    },
+    {
+     "cs": "Hausaufgaben machen",
+     "uk": "писати домашнє завдання",
+     "say": "гаусауфґабен махен",
+     "exCs": "Entschuldigung, ich muss Hausaufgaben machen.",
+     "exUk": "Вибачте, мушу писати домашнє завдання."
+    },
+    {
+     "cs": "Die Hausaufgaben vergessen",
+     "uk": "забути домашнє завдання",
+     "say": "ді гаусауфґабен ферґессен",
+     "exCs": "Danke, ich will die Hausaufgaben nicht vergessen.",
+     "exUk": "Дякую, не хочу забути домашнє завдання."
+    },
+    {
+     "cs": "Zu spät kommen",
+     "uk": "прийти пізно",
+     "say": "цу шпет комен",
+     "exCs": "Hallo, ich will nicht zu spät kommen.",
+     "exUk": "Привіт, не хочу запізнитися."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це легко. Що кажеш?",
+     "right": "Es ist leicht.",
+     "wrong": [
+      "Es ist öde.",
+      "Hausaufgaben machen."
+     ],
+     "why": "Es ist leicht — це легко."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hausaufgaben machen. Zu spät kommen. Der Kaffee ist hier.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Hausaufgaben machen — писати домашнє завдання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Мама",
+       "Hast du die Hausaufgaben fertig?"
+      ],
+      [
+       "Du",
+       "Nein. Ich muss Hausaufgaben machen."
+      ]
+     ],
+     "right": "Ти кажеш, що ще маєш писати завдання.",
+     "wrong": [
+      "Ти кажеш, що все давно зроблено.",
+      "Ти кажеш, що завдання не було."
+     ],
+     "why": "Hausaufgaben machen — писати домашнє завдання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «завдання» без діакритики.",
+     "sentence": "Entschuldigung, ich muss ___ machen.",
+     "answers": [
+      "Aufgabe"
+     ],
+     "hint": "Починається на A, сім літер.",
+     "why": "Hausaufgaben machen — писати домашнє завдання."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це нудно.",
+     "sentence": "Hallo, [es ist öde|es ist leicht].",
+     "why": "Es ist öde — це нудно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прийти пізно.",
+     "right": "Guten Tag, zu spät kommen.",
+     "wrong": [
+      "Guten Tag, spät kommen zu ist.",
+      "Ist guten Tag zu spät kommen."
+     ],
+     "why": "Zu spät kommen — прийти пізно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не хочу запізнитися». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will nicht zu spät kommen.",
+     "why": "Zu spät kommen — прийти пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це нудно",
+       "Es ist öde"
+      ],
+      [
+       "це легко",
+       "Es ist leicht"
+      ],
+      [
+       "писати домашнє завдання",
+       "Hausaufgaben machen"
+      ],
+      [
+       "забути домашнє завдання",
+       "Die Hausaufgaben vergessen"
+      ],
+      [
+       "прийти пізно",
+       "Zu spät kommen"
+      ]
+     ],
+     "why": "Це про уроки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: школа",
+   "goal": "Повторити слова про школу й уроки.",
+   "repeat": [
+    "Ich mag die Schule",
+    "Das langweilt mich",
+    "Das macht mir Spaß",
+    "Es ist leicht",
+    "Hausaufgaben machen",
+    "Die Hausaufgaben vergessen",
+    "Zu spät kommen",
+    "Das interessiert mich"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я люблю школу",
+       "Ich mag die Schule"
+      ],
+      [
+       "мені це нудно",
+       "Das langweilt mich"
+      ],
+      [
+       "це легко",
+       "Es ist leicht"
+      ],
+      [
+       "писати домашнє завдання",
+       "Hausaufgaben machen"
+      ],
+      [
+       "прийти пізно",
+       "Zu spät kommen"
+      ]
+     ],
+     "why": "Це слова про школу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Macht dir die Schule Spaß?",
+      "Freund: Ja. Das interessiert mich.",
+      "Du: Und die Hausaufgaben?",
+      "Freund: Es ist leicht. Ich muss Hausaufgaben machen."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «мене це цікавить»?",
+     "right": "Das interessiert mich",
+     "wrong": [
+      "Das langweilt mich",
+      "Es ist leicht"
+     ],
+     "why": "Das interessiert mich — мене це цікавить."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Hausaufgaben machen. Das macht mir Spaß.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Das macht mir Spaß — мені це подобається."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Entschuldigung, [die Hausaufgaben vergessen|zu spät kommen].",
+     "why": "Die Hausaufgaben vergessen — забути домашнє завдання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «легко» без діакритики.",
+     "sentence": "Guten Tag, das schmeckt ___.",
+     "answers": [
+      "leicht"
+     ],
+     "hint": "Починається на l, шість літер.",
+     "why": "Es ist leicht — це легко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мені це нудно.",
+     "right": "Guten Tag, das langweilt mich.",
+     "wrong": [
+      "Guten Tag, das mich langweilt ist.",
+      "Ist guten Tag das langweilt mich."
+     ],
+     "why": "Das langweilt mich — мені це нудно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені це подобається». Почни зі слова «Danke».",
+     "sentence": "Danke, das macht mir sehr viel Spaß.",
+     "why": "Das macht mir Spaß — мені це подобається."
+    }
+   ]
+  },
+  {
+   "title": "Тест і оцінки",
+   "goal": "Розповісти про тест і оцінки.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "Wiederholen"
+   ],
+   "words": [
+    {
+     "cs": "Eine Klassenarbeit schreiben",
+     "uk": "написати тест",
+     "say": "айне кляссенарбайт шрайбен",
+     "exCs": "Hallo, ich muss eine Klassenarbeit schreiben.",
+     "exUk": "Привіт, мушу написати тест."
+    },
+    {
+     "cs": "Eine Eins bekommen",
+     "uk": "отримати п’ятірку",
+     "say": "айне айнс бекомен",
+     "exCs": "Guten Tag, ich will eine Eins bekommen.",
+     "exUk": "Добрий день, хочу отримати п’ятірку."
+    },
+    {
+     "cs": "Eine Fünf bekommen",
+     "uk": "отримати одиницю",
+     "say": "айне фюнф бекомен",
+     "exCs": "Entschuldigung, ich will keine Fünf bekommen.",
+     "exUk": "Вибачте, не хочу отримати одиницю."
+    },
+    {
+     "cs": "Durchfallen",
+     "uk": "провалитися",
+     "say": "дурхфаллен",
+     "exCs": "Danke, ich will nicht durchfallen.",
+     "exUk": "Дякую, не хочу провалитися."
+    },
+    {
+     "cs": "Den Stoff wiederholen",
+     "uk": "повторювати матеріал",
+     "say": "ден штоф відерголен",
+     "exCs": "Hallo, ich muss den Stoff wiederholen.",
+     "exUk": "Привіт, мушу повторювати матеріал."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пишеш тест. Що кажеш?",
+     "right": "Ich muss eine Klassenarbeit schreiben.",
+     "wrong": [
+      "Durchfallen.",
+      "Eine Fünf bekommen."
+     ],
+     "why": "Eine Klassenarbeit schreiben — написати тест."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед тестом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Bist du bereit?"
+      ],
+      [
+       "Du",
+       "Nein. Ich muss den Stoff wiederholen."
+      ]
+     ],
+     "right": "Ти кажеш, що ще маєш повторити матеріал.",
+     "wrong": [
+      "Ти кажеш, що все знаєш.",
+      "Ти кажеш, що тесту не буде."
+     ],
+     "why": "Den Stoff wiederholen — повторювати матеріал."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тест» без діакритики.",
+     "sentence": "Hallo, ich muss eine ___ schreiben.",
+     "answers": [
+      "Klassenarbeit"
+     ],
+     "hint": "Починається на K, 13 літер.",
+     "why": "Eine Klassenarbeit schreiben — написати тест."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Провалитися.",
+     "sentence": "Danke, ich will nicht [durchfallen|eine Eins bekommen].",
+     "why": "Durchfallen — провалитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Отримати одиницю.",
+     "right": "Entschuldigung, eine Fünf bekommen.",
+     "wrong": [
+      "Entschuldigung, Fünf bekommen ist.",
+      "Ist Entschuldigung eine Fünf bekommen."
+     ],
+     "why": "Eine Fünf bekommen — отримати одиницю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу отримати п’ятірку». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will eine Eins bekommen.",
+     "why": "Eine Eins bekommen — отримати п’ятірку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "написати тест",
+       "Eine Klassenarbeit schreiben"
+      ],
+      [
+       "отримати п’ятірку",
+       "Eine Eins bekommen"
+      ],
+      [
+       "отримати одиницю",
+       "Eine Fünf bekommen"
+      ],
+      [
+       "провалитися",
+       "Durchfallen"
+      ],
+      [
+       "повторювати матеріал",
+       "Den Stoff wiederholen"
+      ]
+     ],
+     "why": "Це про оцінки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eine Eins bekommen. Eine Klassenarbeit schreiben. Der Kaffee ist hier.",
+     "statement": "Це про оцінки.",
+     "answer": true,
+     "why": "Eine Eins bekommen — отримати п’ятірку."
+    }
+   ]
+  },
+  {
+   "title": "Учимо й питають",
+   "goal": "Розповісти, як вчаться й відповідають.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Auswendig lernen",
+     "uk": "вчити напам’ять",
+     "say": "аусвендіх лернен",
+     "exCs": "Hallo, ich muss auswendig lernen.",
+     "exUk": "Привіт, мушу вчити напам’ять."
+    },
+    {
+     "cs": "Mündliche Prüfung",
+     "uk": "опитування",
+     "say": "мюндліхе прюфунґ",
+     "exCs": "Guten Tag, heute ist mündliche Prüfung.",
+     "exUk": "Добрий день, сьогодні опитування."
+    },
+    {
+     "cs": "Abschreiben",
+     "uk": "списувати",
+     "say": "абшрайбен",
+     "exCs": "Entschuldigung, ich will nicht abschreiben.",
+     "exUk": "Вибачте, не хочу списувати."
+    },
+    {
+     "cs": "Vorsagen",
+     "uk": "підказувати",
+     "say": "форзаґен",
+     "exCs": "Danke, ich will nicht vorsagen.",
+     "exUk": "Дякую, не хочу підказувати."
+    },
+    {
+     "cs": "Nachfragen",
+     "uk": "питати",
+     "say": "нахфраґен",
+     "exCs": "Hallo, ich will nachfragen.",
+     "exUk": "Привіт, хочу запитати."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сьогодні опитування. Що кажеш?",
+     "right": "Heute ist mündliche Prüfung.",
+     "wrong": [
+      "Abschreiben.",
+      "Vorsagen."
+     ],
+     "why": "Mündliche Prüfung — опитування."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «опитування» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, heute ist ___.",
+     "answers": [
+      "muendliche Pruefung"
+     ],
+     "hint": "Починається на m, 19 літер.",
+     "why": "Mündliche Prüfung — опитування."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підказувати.",
+     "sentence": "Danke, ich will nicht [vorsagen|abschreiben].",
+     "why": "Vorsagen — підказувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Вчити напам’ять.",
+     "right": "Entschuldigung, auswendig lernen.",
+     "wrong": [
+      "Entschuldigung, auswendig lernen ist.",
+      "Ist Entschuldigung auswendig lernen."
+     ],
+     "why": "Auswendig lernen — вчити напам’ять."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу запитати». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will den Lehrer fragen.",
+     "why": "Nachfragen — питати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вчити напам’ять",
+       "Auswendig lernen"
+      ],
+      [
+       "опитування",
+       "Mündliche Prüfung"
+      ],
+      [
+       "списувати",
+       "Abschreiben"
+      ],
+      [
+       "підказувати",
+       "Vorsagen"
+      ],
+      [
+       "питати",
+       "Nachfragen"
+      ]
+     ],
+     "why": "Це про урок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Abschreiben. Vorsagen. Der Kaffee ist hier.",
+     "statement": "Це про урок.",
+     "answer": true,
+     "why": "Vorsagen — підказувати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На уроці.",
+     "dialogue": [
+      [
+       "Учитель",
+       "Wer will die Antwort geben?"
+      ],
+      [
+       "Du",
+       "Heute ist mündliche Prüfung. Ich will nachfragen."
+      ]
+     ],
+     "right": "Ти кажеш, що сьогодні опитування й хочеш запитати.",
+     "wrong": [
+      "Ти кажеш, що урок скасовано.",
+      "Ти кажеш, що спиш."
+     ],
+     "why": "Nachfragen — питати."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про школу",
+   "goal": "Розповісти другові про школу.",
+   "repeat": [
+    "Ich mag die Schule",
+    "Das langweilt mich",
+    "Es ist leicht",
+    "Hausaufgaben machen",
+    "Eine Klassenarbeit schreiben",
+    "Eine Eins bekommen",
+    "Den Stoff wiederholen",
+    "Mündliche Prüfung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Magst du die Schule?",
+      "Du: Ja. Es ist leicht. Heute ist mündliche Prüfung.",
+      "Freund: Und die Klassenarbeit?",
+      "Du: Eine Klassenarbeit schreiben und eine Eins bekommen."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про уроки.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wie läuft es?"
+      ],
+      [
+       "Du",
+       "Das langweilt mich."
+      ]
+     ],
+     "right": "Ти кажеш, що тобі нудно.",
+     "wrong": [
+      "Ти кажеш, що тобі дуже цікаво.",
+      "Ти кажеш, що все чудово."
+     ],
+     "why": "Das langweilt mich — мені це нудно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені це нудно». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das langweilt mich heute.",
+     "why": "Das langweilt mich — мені це нудно."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Мені нудно",
+       "Das langweilt mich."
+      ],
+      [
+       "Це легко",
+       "Es ist leicht."
+      ],
+      [
+       "Написати тест",
+       "Eine Klassenarbeit schreiben."
+      ],
+      [
+       "Повторювати матеріал",
+       "Den Stoff wiederholen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Писати домашнє завдання.",
+     "right": "Guten Tag, Hausaufgaben machen.",
+     "wrong": [
+      "Guten Tag, Hausaufgaben machen ist.",
+      "Ist guten Tag Hausaufgaben machen."
+     ],
+     "why": "Hausaufgaben machen — писати домашнє завдання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich mag die Schule. Den Stoff wiederholen.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Den Stoff wiederholen — повторювати матеріал."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «опитування»?",
+     "right": "Mündliche Prüfung",
+     "wrong": [
+      "Hausaufgaben machen",
+      "Eine Klassenarbeit schreiben"
+     ],
+     "why": "Mündliche Prüfung — опитування."
+    }
+   ]
+  },
+  {
+   "title": "На уроці",
+   "goal": "Розповісти, як поводитися на уроці.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "Zuhören"
+   ],
+   "words": [
+    {
+     "cs": "Die Antwort geben",
+     "uk": "відповідати",
+     "say": "ді антворт ґебен",
+     "exCs": "Hallo, ich will die Antwort geben.",
+     "exUk": "Привіт, хочу відповідати."
+    },
+    {
+     "cs": "Sich melden",
+     "uk": "піднімати руку",
+     "say": "зіх мельден",
+     "exCs": "Guten Tag, ich muss mich melden.",
+     "exUk": "Добрий день, мушу піднімати руку."
+    },
+    {
+     "cs": "Aufpassen",
+     "uk": "уважно слухати",
+     "say": "ауфпассен",
+     "exCs": "Entschuldigung, ich muss aufpassen.",
+     "exUk": "Вибачте, мушу уважно слухати."
+    },
+    {
+     "cs": "Dem Lehrer zuhören",
+     "uk": "слухати вчителя",
+     "say": "дем лерер цугьорен",
+     "exCs": "Danke, ich höre dem Lehrer gern zu.",
+     "exUk": "Дякую, люблю слухати вчителя."
+    },
+    {
+     "cs": "Den Unterricht stören",
+     "uk": "заважати уроку",
+     "say": "ден унтеріхт штьорен",
+     "exCs": "Hallo, ich will den Unterricht nicht stören.",
+     "exUk": "Привіт, не хочу заважати уроку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що слухаєш уважно. Що кажеш?",
+     "right": "Ich muss aufpassen.",
+     "wrong": [
+      "Den Unterricht stören.",
+      "Sich melden."
+     ],
+     "why": "Aufpassen — уважно слухати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Заважати уроку.",
+     "sentence": "Hallo, ich will nicht [den Unterricht stören|mich melden].",
+     "why": "Den Unterricht stören — заважати уроку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Слухати вчителя.",
+     "right": "Danke, dem Lehrer zuhören.",
+     "wrong": [
+      "Danke, Lehrer zuhören dem ist.",
+      "Ist danke dem Lehrer zuhören."
+     ],
+     "why": "Dem Lehrer zuhören — слухати вчителя."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу відповідати». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will heute die Antwort geben.",
+     "why": "Die Antwort geben — відповідати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відповідати",
+       "Die Antwort geben"
+      ],
+      [
+       "піднімати руку",
+       "Sich melden"
+      ],
+      [
+       "уважно слухати",
+       "Aufpassen"
+      ],
+      [
+       "слухати вчителя",
+       "Dem Lehrer zuhören"
+      ],
+      [
+       "заважати уроку",
+       "Den Unterricht stören"
+      ]
+     ],
+     "why": "Це про урок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sich melden. Die Antwort geben. Der Kaffee ist hier.",
+     "statement": "Це про урок.",
+     "answer": true,
+     "why": "Sich melden — піднімати руку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На уроці.",
+     "dialogue": [
+      [
+       "Учитель",
+       "Wer gibt die Antwort?"
+      ],
+      [
+       "Du",
+       "Ich. Ich will mich melden."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш відповісти й піднімаєш руку.",
+     "wrong": [
+      "Ти кажеш, що не знаєш.",
+      "Ти кажеш, що хочеш піти."
+     ],
+     "why": "Sich melden — піднімати руку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «уважно» без діакритики.",
+     "sentence": "Entschuldigung, ich muss ___.",
+     "answers": [
+      "Vorsicht"
+     ],
+     "hint": "Починається на V, вісім літер.",
+     "why": "Aufpassen — уважно слухати."
+    }
+   ]
+  },
+  {
+   "title": "Люди й місця",
+   "goal": "Назвати людей і місця у школі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Klassenlehrer",
+     "uk": "класний керівник",
+     "say": "кляссенлерер",
+     "exCs": "Hallo, das ist unser Klassenlehrer.",
+     "exUk": "Привіт, це наш класний керівник."
+    },
+    {
+     "cs": "Schuldirektor",
+     "uk": "директор школи",
+     "say": "шульдіректорр",
+     "exCs": "Guten Tag, das ist der Schuldirektor.",
+     "exUk": "Добрий день, це директор школи."
+    },
+    {
+     "cs": "Klassenausflug",
+     "uk": "екскурсія класу",
+     "say": "кляссенаусфлуґ",
+     "exCs": "Entschuldigung, der Klassenausflug ist morgen.",
+     "exUk": "Вибачте, екскурсія класу завтра."
+    },
+    {
+     "cs": "Hinten sitzen",
+     "uk": "сидіти позаду",
+     "say": "гінтен зіцен",
+     "exCs": "Danke, ich sitze gern hinten.",
+     "exUk": "Дякую, люблю сидіти позаду."
+    },
+    {
+     "cs": "In der ersten Bank sitzen",
+     "uk": "сидіти за першою партою",
+     "say": "ін дер ерстен банк зіцен",
+     "exCs": "Hallo, ich muss in der ersten Bank sitzen.",
+     "exUk": "Привіт, мушу сидіти за першою партою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти називаєш директора. Що кажеш?",
+     "right": "Das ist der Schuldirektor.",
+     "wrong": [
+      "Klassenlehrer.",
+      "Klassenausflug."
+     ],
+     "why": "Schuldirektor — директор школи."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Директор школи.",
+     "right": "Guten Tag, Schuldirektor.",
+     "wrong": [
+      "Guten Tag, Schule Direktor ist.",
+      "Ist guten Tag Schuldirektor."
+     ],
+     "why": "Schuldirektor — директор школи."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це наш класний керівник». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist unser Klassenlehrer.",
+     "why": "Klassenlehrer — класний керівник."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "класний керівник",
+       "Klassenlehrer"
+      ],
+      [
+       "директор школи",
+       "Schuldirektor"
+      ],
+      [
+       "екскурсія класу",
+       "Klassenausflug"
+      ],
+      [
+       "сидіти позаду",
+       "Hinten sitzen"
+      ],
+      [
+       "сидіти за першою партою",
+       "In der ersten Bank sitzen"
+      ]
+     ],
+     "why": "Це про школу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Klassenlehrer. Schuldirektor. Der Kaffee ist hier.",
+     "statement": "Це про людей у школі.",
+     "answer": true,
+     "why": "Klassenlehrer — класний керівник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про клас.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wo sitzt du?"
+      ],
+      [
+       "Du",
+       "Ich sitze gern hinten."
+      ]
+     ],
+     "right": "Ти кажеш, що любиш сидіти позаду.",
+     "wrong": [
+      "Ти кажеш, що сидиш у першій парті.",
+      "Ти кажеш, що стоїш."
+     ],
+     "why": "Hinten sitzen — сидіти позаду."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «позаду» без діакритики.",
+     "sentence": "Danke, ich sitze gern ___.",
+     "answers": [
+      "hinten"
+     ],
+     "hint": "Починається на h, шість літер.",
+     "why": "Hinten sitzen — сидіти позаду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Екскурсія класу.",
+     "sentence": "Entschuldigung, [der Klassenausflug|der Klassenlehrer] ist morgen.",
+     "why": "Klassenausflug — екскурсія класу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: повідомлення від школи",
+   "goal": "Прочитати повідомлення від школи.",
+   "repeat": [
+    "Klassenausflug",
+    "Klassenlehrer",
+    "Eine Klassenarbeit schreiben",
+    "Den Stoff wiederholen",
+    "Hausaufgaben machen",
+    "Mündliche Prüfung",
+    "Zu spät kommen",
+    "Aufpassen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Schulnachricht",
+     "fields": [
+      [
+       "Was",
+       "Klassenausflug"
+      ],
+      [
+       "Wann",
+       "am Freitag"
+      ],
+      [
+       "Wer",
+       "Klassenlehrer"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "шкільне оголошення про екскурсію",
+     "wrong": [
+      "рецепт пирога з яблуками",
+      "реклама нового телефону"
+     ],
+     "why": "Klassenausflug, Klassenlehrer: шкільне оголошення про екскурсію."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Klassenlehrer (Nachricht)",
+     "body": "Guten Tag! Am Montag ist mündliche Prüfung und am Dienstag eine Klassenarbeit. Bitte den Stoff wiederholen und nicht zu spät kommen.",
+     "question": "Що пише вчитель?",
+     "right": "що буде опитування й тест, треба повторити матеріал",
+     "wrong": [
+      "що школа закрита на весь тиждень",
+      "що екскурсія класу буде вже завтра"
+     ],
+     "why": "Mündliche Prüfung und Klassenarbeit: буде опитування й тест."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Zu spät kommen»?",
+     "right": "прийти пізно",
+     "wrong": [
+      "прийти рано",
+      "не прийти зовсім"
+     ],
+     "why": "Zu spät kommen — прийти пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "написати тест",
+       "Eine Klassenarbeit schreiben"
+      ],
+      [
+       "опитування",
+       "Mündliche Prüfung"
+      ],
+      [
+       "уважно слухати",
+       "Aufpassen"
+      ],
+      [
+       "писати домашнє завдання",
+       "Hausaufgaben machen"
+      ]
+     ],
+     "why": "Це слова про школу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Класний керівник.",
+     "right": "Entschuldigung, Klassenlehrer.",
+     "wrong": [
+      "Entschuldigung, Lehrer Klassen ist.",
+      "Ist Entschuldigung Klassenlehrer."
+     ],
+     "why": "Klassenlehrer — класний керівник."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Guten Tag! Danke. Ich werde den Stoff wiederholen und Hausaufgaben machen. Heute will ich aufpassen.",
+     "question": "Що відповідаєш ти?",
+     "right": "що будеш повторювати й писати завдання",
+     "wrong": [
+      "що не прийдеш на жоден урок",
+      "що забув, де знаходиться школа"
+     ],
+     "why": "Ich werde den Stoff wiederholen: будеш повторювати матеріал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Klassenausflug. Klassenlehrer. Der Kaffee ist hier.",
+     "statement": "Це про відпустку на морі.",
+     "answer": false,
+     "why": "Klassenausflug — екскурсія класу."
+    }
+   ]
+  },
+  {
+   "title": "Гра: школа",
+   "goal": "Закріпити слова про школу в грі.",
+   "repeat": [
+    "Ich mag die Schule",
+    "Das macht mir Spaß",
+    "Es ist leicht",
+    "Abschreiben",
+    "Sich melden",
+    "Hinten sitzen",
+    "Klassenlehrer"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "я люблю школу",
+       "Ich mag die Schule"
+      ],
+      [
+       "мені це подобається",
+       "Das macht mir Spaß"
+      ],
+      [
+       "списувати",
+       "Abschreiben"
+      ],
+      [
+       "піднімати руку",
+       "Sich melden"
+      ],
+      [
+       "сидіти позаду",
+       "Hinten sitzen"
+      ]
+     ],
+     "why": "Це слова про школу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Wie läuft die Schule?",
+      "Du: Das macht mir Spaß. Es ist leicht.",
+      "Freund: Und die Klasse?",
+      "Du: Ich sitze gern hinten und melde mich."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «класний керівник»?",
+     "right": "Klassenlehrer",
+     "wrong": [
+      "Schuldirektor",
+      "Klassenausflug"
+     ],
+     "why": "Klassenlehrer — класний керівник."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, abschreiben. Vorsagen.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Abschreiben — списувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Піднімати руку.",
+     "right": "Guten Tag, sich melden.",
+     "wrong": [
+      "Guten Tag, melden sich ist.",
+      "Ist guten Tag sich melden."
+     ],
+     "why": "Sich melden — піднімати руку."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Es macht Spaß} mich.",
+      "{Bekommen} eine Eins.",
+      "{Melden} sich im Unterricht."
+     ],
+     "extra": [
+      "langweilt"
+     ],
+     "why": "Це фрази про школу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені це подобається». Почни зі слова «Danke».",
+     "sentence": "Danke, das macht mir Spaß.",
+     "why": "Das macht mir Spaß — мені це подобається."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «одиницю» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, ich will keine ___ bekommen.",
+     "answers": [
+      "Fuenf"
+     ],
+     "hint": "Починається на F, п’ять літер.",
+     "why": "Eine Fünf bekommen — отримати одиницю."
+    }
+   ]
+  }
+ ]
+}

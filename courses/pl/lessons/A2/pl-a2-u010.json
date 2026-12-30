@@ -1,0 +1,1339 @@
+{
+ "id": "pl-a2-u010",
+ "lessons": [
+  {
+   "title": "Курка, фарш, шинка, ковбаса",
+   "goal": "Купити м’ясо в м’ясній лавці.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "mięso mielone",
+    "sąsiad"
+   ],
+   "words": [
+    {
+     "cs": "Poproszę kotlet z kurczaka",
+     "uk": "дайте курячий шніцель",
+     "say": "попроше котлєт з курчака",
+     "exCs": "Dzień dobry, poproszę kotlet z kurczaka.",
+     "exUk": "Добрий день, дайте курячий шніцель."
+    },
+    {
+     "cs": "Poproszę mięso mielone",
+     "uk": "дайте фарш",
+     "say": "попроше мєнсо мєлоне",
+     "exCs": "Dzień dobry, poproszę mięso mielone.",
+     "exUk": "Добрий день, дайте фарш."
+    },
+    {
+     "cs": "Poproszę szynkę",
+     "uk": "дайте шинку",
+     "say": "попроше шинке",
+     "exCs": "Dzień dobry, poproszę szynkę.",
+     "exUk": "Добрий день, дайте шинку."
+    },
+    {
+     "cs": "Poproszę salami",
+     "uk": "дайте салямі",
+     "say": "попроше салямі",
+     "exCs": "Dzień dobry, poproszę salami.",
+     "exUk": "Добрий день, дайте салямі."
+    },
+    {
+     "cs": "Poproszę kiełbasę",
+     "uk": "дайте ковбасу",
+     "say": "попроше кєубасе",
+     "exCs": "Dzień dobry, poproszę kiełbasę.",
+     "exUk": "Добрий день, дайте ковбасу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У м’ясній лавці. Хочеш фарш. Що кажеш?",
+     "right": "Poproszę mięso mielone.",
+     "wrong": [
+      "Poproszę szynkę.",
+      "Poproszę salami."
+     ],
+     "why": "Poproszę mięso mielone — дайте фарш."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте курячий шніцель",
+       "Poproszę kotlet z kurczaka"
+      ],
+      [
+       "дайте фарш",
+       "Poproszę mięso mielone"
+      ],
+      [
+       "дайте шинку",
+       "Poproszę szynkę"
+      ],
+      [
+       "дайте салямі",
+       "Poproszę salami"
+      ],
+      [
+       "дайте ковбасу",
+       "Poproszę kiełbasę"
+      ]
+     ],
+     "why": "Це фрази з м’ясної лавки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poproszę szynkę. Poproszę kiełbasę. Kawa jest tutaj.",
+     "statement": "Це про м’ясо.",
+     "answer": true,
+     "why": "Poproszę kiełbasę — дайте ковбасу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У м’ясній лавці.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Dzień dobry. Co podać?"
+      ],
+      [
+       "Ty",
+       "Poproszę szynkę i salami."
+      ]
+     ],
+     "right": "Ти береш шинку й салямі.",
+     "wrong": [
+      "Ти береш лише хліб.",
+      "Ти береш рибу."
+     ],
+     "why": "Poproszę salami — дайте салямі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «шинка». Без діакритики.",
+     "sentence": "Dzień dobry, poproszę ___.",
+     "answers": [
+      "szynke"
+     ],
+     "hint": "Починається на s, шість літер.",
+     "why": "Szynkę — шинку. Без діакритики szynkę."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш ковбасу.",
+     "sentence": "Dzień dobry, [poproszę kiełbasę|poproszę szynkę].",
+     "why": "Poproszę kiełbasę — дайте ковбасу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш фарш.",
+     "right": "Dzień dobry, poproszę mięso mielone.",
+     "wrong": [
+      "Dzień dobry, mięso mielone poproszę jest.",
+      "Jest dzień dobry poproszę mięso mielone."
+     ],
+     "why": "Poproszę mięso mielone — дайте фарш."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дайте курячий шніцель». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, poproszę kotlet z kurczaka dziś.",
+     "why": "Poproszę kotlet z kurczaka — дайте курячий шніцель."
+    }
+   ]
+  },
+  {
+   "title": "Риба: лосось, форель, філе, сосиски",
+   "goal": "Купити рибу й сосиски.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "sąsiad",
+    "dobry"
+   ],
+   "words": [
+    {
+     "cs": "Poproszę świeżą rybę",
+     "uk": "дайте свіжу рибу",
+     "say": "попроше швєжон рибе",
+     "exCs": "Dzień dobry, poproszę świeżą rybę.",
+     "exUk": "Добрий день, дайте свіжу рибу."
+    },
+    {
+     "cs": "Poproszę filet",
+     "uk": "дайте філе",
+     "say": "попроше філєт",
+     "exCs": "Dzień dobry, poproszę filet.",
+     "exUk": "Добрий день, дайте філе."
+    },
+    {
+     "cs": "Poproszę łososia",
+     "uk": "дайте лосося",
+     "say": "попроше уосося",
+     "exCs": "Dzień dobry, poproszę łososia.",
+     "exUk": "Добрий день, дайте лосося."
+    },
+    {
+     "cs": "Poproszę pstrąga",
+     "uk": "дайте форель",
+     "say": "попроше пстронґа",
+     "exCs": "Dzień dobry, poproszę pstrąga.",
+     "exUk": "Добрий день, дайте форель."
+    },
+    {
+     "cs": "Poproszę parówki",
+     "uk": "дайте сосиски",
+     "say": "попроше паруфкі",
+     "exCs": "Dzień dobry, poproszę parówki.",
+     "exUk": "Добрий день, дайте сосиски."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш лосося. Що кажеш?",
+     "right": "Poproszę łososia.",
+     "wrong": [
+      "Poproszę pstrąga.",
+      "Poproszę filet."
+     ],
+     "why": "Poproszę łososia — дайте лосося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poproszę łososia. Poproszę parówki. Kawa jest tutaj.",
+     "statement": "Це про рибу.",
+     "answer": true,
+     "why": "Poproszę filet — дайте філе."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У рибному відділі.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Dzień dobry. Co podać?"
+      ],
+      [
+       "Ty",
+       "Poproszę świeżą rybę."
+      ]
+     ],
+     "right": "Ти просиш свіжу рибу.",
+     "wrong": [
+      "Ти просиш стару рибу.",
+      "Ти просиш лише хліб."
+     ],
+     "why": "Poproszę świeżą rybę — дайте свіжу рибу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сосиски». Без діакритики.",
+     "sentence": "Dzień dobry, poproszę ___.",
+     "answers": [
+      "parowki"
+     ],
+     "hint": "Починається на p, сім літер.",
+     "why": "Parówki — сосиски. Без діакритики parówki."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш форель.",
+     "sentence": "Dzień dobry, [poproszę pstrąga|poproszę łososia].",
+     "why": "Poproszę pstrąga — дайте форель."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш філе.",
+     "right": "Dzień dobry, poproszę filet.",
+     "wrong": [
+      "Dzień dobry, filet poproszę jest.",
+      "Jest dzień dobry poproszę filet."
+     ],
+     "why": "Poproszę filet — дайте філе."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дайте свіжу рибу». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, poproszę świeżą rybę dziś.",
+     "why": "Poproszę świeżą rybę — дайте свіжу рибу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте свіжу рибу",
+       "Poproszę świeżą rybę"
+      ],
+      [
+       "дайте філе",
+       "Poproszę filet"
+      ],
+      [
+       "дайте лосося",
+       "Poproszę łososia"
+      ],
+      [
+       "дайте форель",
+       "Poproszę pstrąga"
+      ],
+      [
+       "дайте сосиски",
+       "Poproszę parówki"
+      ]
+     ],
+     "why": "Це фрази про рибу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: м’ясо й риба",
+   "goal": "Повторити фрази про м’ясо й рибу.",
+   "repeat": [
+    "Poproszę mięso mielone",
+    "Poproszę szynkę",
+    "Poproszę salami",
+    "Poproszę kiełbasę",
+    "Poproszę łososia",
+    "Poproszę parówki",
+    "Poproszę filet"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте фарш",
+       "Poproszę mięso mielone"
+      ],
+      [
+       "дайте шинку",
+       "Poproszę szynkę"
+      ],
+      [
+       "дайте лосося",
+       "Poproszę łososia"
+      ],
+      [
+       "дайте сосиски",
+       "Poproszę parówki"
+      ],
+      [
+       "дайте ковбасу",
+       "Poproszę kiełbasę"
+      ]
+     ],
+     "why": "Це фрази про м’ясо й рибу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Sąsiad: Dzień dobry. Co podać?",
+      "Ty: Poproszę szynkę.",
+      "Sąsiad: A ryba?",
+      "Ty: Poproszę łososia. Dziękuję."
+     ],
+     "why": "Спершу шинка, потім лосось."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте салямі»?",
+     "right": "Poproszę salami",
+     "wrong": [
+      "Poproszę filet dziś",
+      "Poproszę parówki zaraz"
+     ],
+     "why": "Poproszę salami — дайте салямі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, poproszę kiełbasę. Poproszę szynkę.",
+     "statement": "Дайте ковбасу.",
+     "answer": true,
+     "why": "Poproszę kiełbasę — дайте ковбасу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Przepraszam, [poproszę łososia|poproszę szynkę].",
+     "why": "Poproszę łososia — дайте лосося."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ковбасу». Без діакритики.",
+     "sentence": "Przepraszam, poproszę ___.",
+     "answers": [
+      "kielbase"
+     ],
+     "hint": "Починається на k, вісім літер.",
+     "why": "Kiełbasę — ковбасу. Без діакритики kiełbasę."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш сосиски.",
+     "right": "Przepraszam, poproszę parówki.",
+     "wrong": [
+      "Przepraszam, parówki poproszę jest.",
+      "Jest przepraszam poproszę parówki."
+     ],
+     "why": "Poproszę parówki — дайте сосиски."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, дайте філе». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, poproszę filet proszę.",
+     "why": "Poproszę filet — дайте філе."
+    }
+   ]
+  },
+  {
+   "title": "Молоко, вершки, йогурт, сир",
+   "goal": "Купити молочні продукти.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "jogurt",
+    "sąsiad"
+   ],
+   "words": [
+    {
+     "cs": "Poproszę mleko",
+     "uk": "дайте молоко",
+     "say": "попроше млєко",
+     "exCs": "Dzień dobry, poproszę mleko.",
+     "exUk": "Добрий день, дайте молоко."
+    },
+    {
+     "cs": "Poproszę śmietanę",
+     "uk": "дайте вершки",
+     "say": "попроше шмєтане",
+     "exCs": "Dzień dobry, poproszę śmietanę.",
+     "exUk": "Добрий день, дайте вершки."
+    },
+    {
+     "cs": "Poproszę jogurt naturalny",
+     "uk": "дайте йогурт",
+     "say": "попроше йоґурт натуральни",
+     "exCs": "Dzień dobry, poproszę jogurt naturalny.",
+     "exUk": "Добрий день, дайте йогурт."
+    },
+    {
+     "cs": "Poproszę twaróg",
+     "uk": "дайте сир кисломолочний",
+     "say": "попроше твару",
+     "exCs": "Dzień dobry, poproszę twaróg.",
+     "exUk": "Добрий день, дайте кисломолочний сир."
+    },
+    {
+     "cs": "Poproszę masło",
+     "uk": "дайте масло",
+     "say": "попроше масво",
+     "exCs": "Dzień dobry, poproszę masło.",
+     "exUk": "Добрий день, дайте масло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш молока. Що кажеш?",
+     "right": "Poproszę mleko.",
+     "wrong": [
+      "Poproszę śmietanę.",
+      "Poproszę masło."
+     ],
+     "why": "Poproszę mleko — дайте молоко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Dzień dobry. Co podać?"
+      ],
+      [
+       "Ty",
+       "Poproszę mleko i masło."
+      ]
+     ],
+     "right": "Ти береш молоко й масло.",
+     "wrong": [
+      "Ти береш м’ясо.",
+      "Ти береш лише воду."
+     ],
+     "why": "Poproszę masło — дайте масло."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «молоко».",
+     "sentence": "Dzień dobry, poproszę ___.",
+     "answers": [
+      "mleko"
+     ],
+     "hint": "Починається на m, п’ять літер.",
+     "why": "Mleko — молоко. Без діакритики mleko."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш вершки.",
+     "sentence": "Dzień dobry, [poproszę śmietanę|poproszę mleko].",
+     "why": "Poproszę śmietanę — дайте вершки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш йогурт.",
+     "right": "Dzień dobry, poproszę jogurt naturalny.",
+     "wrong": [
+      "Dzień dobry, jogurt poproszę jest.",
+      "Jest dzień dobry poproszę jogurt naturalny."
+     ],
+     "why": "Poproszę jogurt naturalny — дайте йогурт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дайте масло». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, poproszę masło dziś.",
+     "why": "Poproszę masło — дайте масло."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте молоко",
+       "Poproszę mleko"
+      ],
+      [
+       "дайте вершки",
+       "Poproszę śmietanę"
+      ],
+      [
+       "дайте йогурт",
+       "Poproszę jogurt naturalny"
+      ],
+      [
+       "дайте кисломолочний сир",
+       "Poproszę twaróg"
+      ],
+      [
+       "дайте масло",
+       "Poproszę masło"
+      ]
+     ],
+     "why": "Це фрази про молочне."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poproszę mleko. Poproszę jogurt naturalny. Kawa jest tutaj.",
+     "statement": "Це про молочне.",
+     "answer": true,
+     "why": "Poproszę jogurt naturalny — дайте йогурт."
+    }
+   ]
+  },
+  {
+   "title": "Сир, кількість, грами",
+   "goal": "Замовити сир і м’ясо на вагу.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "pół kilo",
+    "dwadzieścia"
+   ],
+   "words": [
+    {
+     "cs": "Poproszę ser",
+     "uk": "дайте сир",
+     "say": "попроше сєр",
+     "exCs": "Dzień dobry, poproszę ser.",
+     "exUk": "Добрий день, дайте сир."
+    },
+    {
+     "cs": "Poproszę edam",
+     "uk": "дайте едам",
+     "say": "попроше єдам",
+     "exCs": "Dzień dobry, poproszę edam.",
+     "exUk": "Добрий день, дайте едам."
+    },
+    {
+     "cs": "Pół kilo mięsa",
+     "uk": "півкіла м’яса",
+     "say": "пуу кіло мєнса",
+     "exCs": "Proszę, pół kilo mięsa.",
+     "exUk": "Будь ласка, півкіла м’яса."
+    },
+    {
+     "cs": "Dwadzieścia deka szynki",
+     "uk": "двадцять декаграмів шинки",
+     "say": "двадчєща дєка шинкі",
+     "exCs": "Proszę, dwadzieścia deka szynki.",
+     "exUk": "Будь ласка, двадцять декаграмів шинки."
+    },
+    {
+     "cs": "Dziesięć deka sera",
+     "uk": "десять декаграмів сиру",
+     "say": "джєсєнчь дєка сєра",
+     "exCs": "Proszę, dziesięć deka sera.",
+     "exUk": "Будь ласка, десять декаграмів сиру."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш півкіла м’яса. Що кажеш?",
+     "right": "Pół kilo mięsa.",
+     "wrong": [
+      "Dziesięć deka sera.",
+      "Poproszę edam."
+     ],
+     "why": "Pół kilo mięsa — півкіла м’яса."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сир».",
+     "sentence": "Dzień dobry, poproszę ___.",
+     "answers": [
+      "ser"
+     ],
+     "hint": "Починається на s, три літери.",
+     "why": "Ser — сир. Без діакритики ser."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш півкіла м’яса.",
+     "sentence": "Proszę, [pół kilo mięsa|dziesięć deka sera].",
+     "why": "Pół kilo mięsa — півкіла м’яса."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш едам.",
+     "right": "Dzień dobry, poproszę edam.",
+     "wrong": [
+      "Dzień dobry, edam poproszę jest.",
+      "Jest dzień dobry poproszę edam."
+     ],
+     "why": "Poproszę edam — дайте едам."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Будь ласка, двадцять декаграмів шинки». Почни зі слова «Proszę».",
+     "sentence": "Proszę, dwadzieścia deka szynki dziś.",
+     "why": "Dwadzieścia deka szynki — двадцять декаграмів шинки."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте сир",
+       "Poproszę ser"
+      ],
+      [
+       "дайте едам",
+       "Poproszę edam"
+      ],
+      [
+       "півкіла м’яса",
+       "Pół kilo mięsa"
+      ],
+      [
+       "двадцять декаграмів шинки",
+       "Dwadzieścia deka szynki"
+      ],
+      [
+       "десять декаграмів сиру",
+       "Dziesięć deka sera"
+      ]
+     ],
+     "why": "Це фрази про вагу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pół kilo mięsa. Dwadzieścia deka szynki. Kawa jest tutaj.",
+     "statement": "Це про вагу.",
+     "answer": true,
+     "why": "Dwadzieścia deka szynki — двадцять декаграмів шинки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Dzień dobry. Ile to będzie?"
+      ],
+      [
+       "Ty",
+       "Dziesięć deka sera, proszę."
+      ]
+     ],
+     "right": "Ти береш десять декаграмів сиру.",
+     "wrong": [
+      "Ти береш кілограм сиру.",
+      "Ти береш лише хліб."
+     ],
+     "why": "Dziesięć deka sera — десять декаграмів сиру."
+    }
+   ]
+  },
+  {
+   "title": "Розмова біля прилавка",
+   "goal": "Закріпити розмову біля прилавка.",
+   "repeat": [
+    "Poproszę szynkę",
+    "Poproszę mleko",
+    "Pół kilo mięsa",
+    "Dziesięć deka sera",
+    "Poproszę łososia",
+    "kawa",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Sąsiad: Dzień dobry. Co podać?",
+      "Ty: Poproszę szynkę. Dwadzieścia deka.",
+      "Sąsiad: A ser?",
+      "Ty: Dziesięć deka sera. Dziękuję."
+     ],
+     "why": "Спершу шинка, потім сир."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Dzień dobry. Co podać?"
+      ],
+      [
+       "Ty",
+       "Poproszę mleko i pół kilo mięsa. Kawa jest tutaj."
+      ]
+     ],
+     "right": "Ти береш молоко й півкіла м’яса, кава поруч.",
+     "wrong": [
+      "Ти береш лише воду.",
+      "Ти нічого не береш."
+     ],
+     "why": "Pół kilo mięsa — півкіла м’яса."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, дайте молоко». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, poproszę mleko proszę.",
+     "why": "Poproszę mleko — дайте молоко."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Береш молоко",
+       "Poproszę mleko."
+      ],
+      [
+       "Береш півкіла м’яса",
+       "Pół kilo mięsa."
+      ],
+      [
+       "Береш сир",
+       "Dziesięć deka sera."
+      ],
+      [
+       "Береш шинку",
+       "Poproszę szynkę."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш лосося.",
+     "right": "Przepraszam, poproszę łososia.",
+     "wrong": [
+      "Przepraszam, łososia poproszę jest.",
+      "Jest przepraszam poproszę łososia."
+     ],
+     "why": "Poproszę łososia — дайте лосося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, poproszę szynkę. Kawa jest tutaj.",
+     "statement": "Дайте шинку.",
+     "answer": true,
+     "why": "Poproszę szynkę — дайте шинку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте молоко»?",
+     "right": "Poproszę mleko",
+     "wrong": [
+      "Pół kilo mięsa dziś",
+      "Dziesięć deka sera zaraz"
+     ],
+     "why": "Poproszę mleko — дайте молоко."
+    }
+   ]
+  },
+  {
+   "title": "Нарізати, тонко, свіже, з ферми",
+   "goal": "Попросити нарізати й спитати про свіжість.",
+   "repeat": [
+    "kawa",
+    "Dziękuję",
+    "Przepraszam",
+    "świeże"
+   ],
+   "words": [
+    {
+     "cs": "Proszę pokroić w plasterki",
+     "uk": "наріжте скибочками",
+     "say": "проше покрочичь в пластєркі",
+     "exCs": "Proszę, pokroić w plasterki.",
+     "exUk": "Будь ласка, наріжте скибочками."
+    },
+    {
+     "cs": "Nie za cienkie",
+     "uk": "не дуже тонкі",
+     "say": "нє за ченькє",
+     "exCs": "Dziękuję, nie za cienkie.",
+     "exUk": "Дякую, не дуже тонкі."
+    },
+    {
+     "cs": "Proszę pokroić",
+     "uk": "наріжте будь ласка",
+     "say": "проше покрочичь",
+     "exCs": "Dzień dobry, proszę pokroić.",
+     "exUk": "Добрий день, наріжте будь ласка."
+    },
+    {
+     "cs": "To świeże mięso",
+     "uk": "це свіже м’ясо",
+     "say": "то швєже мєнсо",
+     "exCs": "Przepraszam, to świeże mięso?",
+     "exUk": "Вибачте, це свіже м’ясо?"
+    },
+    {
+     "cs": "To z hodowli",
+     "uk": "це з ферми",
+     "say": "то з ходовлі",
+     "exCs": "Dziękuję, to z hodowli.",
+     "exUk": "Дякую, це з ферми."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш нарізати. Що кажеш?",
+     "right": "Proszę pokroić.",
+     "wrong": [
+      "Nie za cienkie.",
+      "To z hodowli."
+     ],
+     "why": "Proszę pokroić — наріжте будь ласка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Просиш нарізати скибочками.",
+     "sentence": "Proszę, [pokroić w plasterki|to z hodowli].",
+     "why": "Proszę pokroić w plasterki — наріжте скибочками."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи свіже.",
+     "right": "Przepraszam, to świeże mięso?",
+     "wrong": [
+      "Przepraszam, świeże mięso to jest?",
+      "Jest przepraszam to świeże mięso."
+     ],
+     "why": "To świeże mięso — це свіже м’ясо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, не дуже тонкі». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, nie za cienkie dziś.",
+     "why": "Nie za cienkie — не дуже тонкі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "наріжте скибочками",
+       "Proszę pokroić w plasterki"
+      ],
+      [
+       "не дуже тонкі",
+       "Nie za cienkie"
+      ],
+      [
+       "наріжте будь ласка",
+       "Proszę pokroić"
+      ],
+      [
+       "це свіже м’ясо",
+       "To świeże mięso"
+      ],
+      [
+       "це з ферми",
+       "To z hodowli"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Proszę pokroić. Nie za cienkie. Kawa jest tutaj.",
+     "statement": "Це про нарізання.",
+     "answer": true,
+     "why": "Nie za cienkie — не дуже тонкі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Ty",
+       "Przepraszam, to świeże mięso?"
+      ],
+      [
+       "Sąsiad",
+       "Tak. To z hodowli."
+      ]
+     ],
+     "right": "Тобі кажуть, що м’ясо з ферми.",
+     "wrong": [
+      "Тобі кажуть, що м’ясо вчорашнє.",
+      "Тобі кажуть, що м’яса немає."
+     ],
+     "why": "To z hodowli — це з ферми."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тонкі».",
+     "sentence": "Dziękuję, nie za ___.",
+     "answers": [
+      "cienkie"
+     ],
+     "hint": "Починається на c, сім літер.",
+     "why": "Cienkie — тонкі. Без діакритики cienkie."
+    }
+   ]
+  },
+  {
+   "title": "Строк придатності, копчене",
+   "goal": "Розпитати про свіжість і строк.",
+   "repeat": [
+    "kawa",
+    "Dziękuję",
+    "Przepraszam",
+    "sąsiad"
+   ],
+   "words": [
+    {
+     "cs": "Ile dni wytrzyma",
+     "uk": "скільки днів це зберігається",
+     "say": "їлє дні витшима",
+     "exCs": "Przepraszam, ile dni wytrzyma?",
+     "exUk": "Вибачте, скільки днів це зберігається?"
+    },
+    {
+     "cs": "Do kiedy to jest dobre",
+     "uk": "до якого часу це придатне",
+     "say": "до кєди то єст добре",
+     "exCs": "Przepraszam, do kiedy to jest dobre?",
+     "exUk": "Вибачте, до якого часу це придатне?"
+    },
+    {
+     "cs": "Ma datę ważności",
+     "uk": "має термін придатності",
+     "say": "ма дате важночі",
+     "exCs": "Dziękuję, ma datę ważności.",
+     "exUk": "Дякую, має термін придатності."
+    },
+    {
+     "cs": "To wędzone",
+     "uk": "це копчене",
+     "say": "то венджоне",
+     "exCs": "Przepraszam, to wędzone?",
+     "exUk": "Вибачте, це копчене?"
+    },
+    {
+     "cs": "To bez kości",
+     "uk": "це без кісток",
+     "say": "то без кощчі",
+     "exCs": "Dziękuję, to bez kości.",
+     "exUk": "Дякую, це без кісток."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш про строк. Що кажеш?",
+     "right": "Do kiedy to jest dobre?",
+     "wrong": [
+      "To wędzone?",
+      "To bez kości."
+     ],
+     "why": "Do kiedy to jest dobre — до якого часу це придатне."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, до якого часу придатне.",
+     "right": "Przepraszam, do kiedy to jest dobre?",
+     "wrong": [
+      "Przepraszam, do kiedy dobre to jest jest?",
+      "Jest przepraszam do kiedy to jest dobre."
+     ],
+     "why": "Do kiedy to jest dobre — до якого часу це придатне."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, має термін придатності». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, ma datę ważności dziś.",
+     "why": "Ma datę ważności — має термін придатності."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки днів це зберігається",
+       "Ile dni wytrzyma"
+      ],
+      [
+       "до якого часу це придатне",
+       "Do kiedy to jest dobre"
+      ],
+      [
+       "має термін придатності",
+       "Ma datę ważności"
+      ],
+      [
+       "це копчене",
+       "To wędzone"
+      ],
+      [
+       "це без кісток",
+       "To bez kości"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Do kiedy to jest dobre? To wędzone. Kawa jest tutaj.",
+     "statement": "Це про свіжість.",
+     "answer": true,
+     "why": "To wędzone — це копчене."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Ty",
+       "Przepraszam, ile dni wytrzyma?"
+      ],
+      [
+       "Sąsiad",
+       "Trzy dni w lodówce."
+      ]
+     ],
+     "right": "Тобі кажуть, що три дні.",
+     "wrong": [
+      "Тобі кажуть, що рік.",
+      "Тобі кажуть, що один день."
+     ],
+     "why": "Ile dni wytrzyma — скільки днів це зберігається."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «копчене». Без діакритики.",
+     "sentence": "Przepraszam, jest ___?",
+     "answers": [
+      "wedzone"
+     ],
+     "hint": "Починається на w, сім літер.",
+     "why": "Wędzone — копчене. Без діакритики wędzone."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що це без кісток.",
+     "sentence": "Dziękuję, [to bez kości|to wędzone].",
+     "why": "To bez kości — це без кісток."
+    }
+   ]
+  },
+  {
+   "title": "З життя: етикетка, чек, SMS",
+   "goal": "Прочитати етикетку й SMS про продукти.",
+   "repeat": [
+    "Poproszę szynkę",
+    "Poproszę mleko",
+    "Pół kilo mięsa",
+    "Dziękuję",
+    "Przepraszam",
+    "To z hodowli"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай етикетку.",
+     "title": "Mięso",
+     "fields": [
+      [
+       "Kotlet z kurczaka",
+       "bez kości"
+      ],
+      [
+       "Szynka",
+       "wędzona"
+      ],
+      [
+       "Mleko",
+       "świeże"
+      ]
+     ],
+     "question": "Що без кісток?",
+     "right": "курячий шніцель",
+     "wrong": [
+      "шинка в упаковці з холодильника",
+      "свіже молоко з домашньої ферми"
+     ],
+     "why": "Kotlet z kurczaka bez kości — курячий шніцель без кісток."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Kolega (SMS)",
+     "body": "Dzień dobry! Jestem w sklepie. Poproszę mleko, szynkę i ser. Dziękuję!",
+     "question": "Що в SMS?",
+     "right": "друг у магазині, бере молоко, шинку й сир",
+     "wrong": [
+      "друг удома, бере лише хліб і воду з крана",
+      "друг на ринку, бере яблука, груші й банани"
+     ],
+     "why": "Poproszę szynkę — дайте шинку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У повідомленні «Proszę pokroić». Що це?",
+     "right": "наріжте будь ласка",
+     "wrong": [
+      "запакуйте це красиво у святковий пакет",
+      "зважте це на кухонних терезах"
+     ],
+     "why": "Proszę pokroić — наріжте будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте молоко",
+       "Poproszę mleko"
+      ],
+      [
+       "півкіла м’яса",
+       "Pół kilo mięsa"
+      ],
+      [
+       "це з ферми",
+       "To z hodowli"
+      ],
+      [
+       "дайте лосося",
+       "Poproszę łososia"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про строк.",
+     "right": "Przepraszam, ile dni wytrzyma?",
+     "wrong": [
+      "Przepraszam, dni ile wytrzyma jest?",
+      "Jest przepraszam ile dni wytrzyma."
+     ],
+     "why": "Ile dni wytrzyma — скільки днів це зберігається."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай етикетку.",
+     "sender": "Opakowanie (etykieta)",
+     "body": "Ma datę ważności. To bez kości. Przechowuj w lodówce.",
+     "question": "Що це означає?",
+     "right": "має термін, без кісток, зберігати в холодильнику",
+     "wrong": [
+      "без терміну, з кістками, зберігати надворі на сонці",
+      "прострочене давно, без кісток, лише викинути"
+     ],
+     "why": "Ma datę ważności — має термін придатності."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, to wędzone. Kawa jest tutaj.",
+     "statement": "Це копчене.",
+     "answer": true,
+     "why": "To wędzone — це копчене."
+    }
+   ]
+  },
+  {
+   "title": "Гра: м’ясо й молочне",
+   "goal": "Закріпити фрази про м’ясо й молочне в грі.",
+   "repeat": [
+    "Poproszę szynkę",
+    "Poproszę mleko",
+    "Poproszę łososia",
+    "Pół kilo mięsa",
+    "Dziesięć deka sera",
+    "Do kiedy to jest dobre",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт біля прилавка. З’єднай.",
+     "pairs": [
+      [
+       "дайте шинку",
+       "Poproszę szynkę"
+      ],
+      [
+       "дайте молоко",
+       "Poproszę mleko"
+      ],
+      [
+       "дайте лосося",
+       "Poproszę łososia"
+      ],
+      [
+       "півкіла м’яса",
+       "Pół kilo mięsa"
+      ],
+      [
+       "десять декаграмів сиру",
+       "Dziesięć deka sera"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Sąsiad: Dzień dobry. Co podać?",
+      "Ty: Poproszę mleko. Pół kilo mięsa.",
+      "Sąsiad: Coś jeszcze?",
+      "Ty: Dziesięć deka sera. Dziękuję."
+     ],
+     "why": "Спершу молоко, потім сир."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте лосося»?",
+     "right": "Poproszę łososia",
+     "wrong": [
+      "Poproszę mleko dziś",
+      "Pół kilo mięsa zaraz"
+     ],
+     "why": "Poproszę łososia — дайте лосося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, poproszę mleko. Poproszę szynkę.",
+     "statement": "Дайте молоко.",
+     "answer": true,
+     "why": "Poproszę mleko — дайте молоко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про строк.",
+     "right": "Przepraszam, do kiedy to jest dobre?",
+     "wrong": [
+      "Przepraszam, do kiedy dobre to jest jest?",
+      "Jest przepraszam do kiedy to jest dobre."
+     ],
+     "why": "Do kiedy to jest dobre — до якого часу це придатне."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Poproszę} mleko.",
+      "{Pół} kilo mięsa.",
+      "{Dziesięć} deka sera."
+     ],
+     "extra": [
+      "szynkę"
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, дайте сир». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, poproszę ser proszę.",
+     "why": "Poproszę ser — дайте сир."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «масло». Без діакритики.",
+     "sentence": "Przepraszam, poproszę ___.",
+     "answers": [
+      "maslo"
+     ],
+     "hint": "Починається на m, п’ять літер.",
+     "why": "Masło — масло. Без діакритики masło."
+    }
+   ]
+  }
+ ]
+}

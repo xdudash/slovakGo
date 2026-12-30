@@ -4,6 +4,8 @@
 
 This file governs any agent that creates, edits, validates, reviews, imports or commits SlovakGo lesson content.
 
+It covers the Slovak course in `lessons/` only. The other courses have their own rules: start with `courses/README.md`.
+
 ## 1. Primary rule
 
 Do not optimize for speed. Optimize for a finished, high-quality lesson.

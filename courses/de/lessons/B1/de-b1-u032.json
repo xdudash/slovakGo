@@ -1,0 +1,1336 @@
+{
+ "id": "de-b1-u032",
+ "lessons": [
+  {
+   "title": "Сортуємо сміття",
+   "goal": "Розпізнати пакування й кошики.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Plastikverpackung",
+     "uk": "пластикова упаковка",
+     "say": "пластікферпакунг",
+     "exCs": "Hallo, das ist eine Plastikverpackung.",
+     "exUk": "Привіт, це пластикова упаковка."
+    },
+    {
+     "cs": "Tüte aus Papier",
+     "uk": "паперовий пакет",
+     "say": "тюте аус папір",
+     "exCs": "Guten Tag, ich möchte eine Tüte aus Papier.",
+     "exUk": "Добрий день, хочу паперовий пакет."
+    },
+    {
+     "cs": "Glasflasche",
+     "uk": "скляна пляшка",
+     "say": "ґласфлаше",
+     "exCs": "Entschuldigung, das ist eine Glasflasche.",
+     "exUk": "Вибачте, це скляна пляшка."
+    },
+    {
+     "cs": "Gelbe Tonne",
+     "uk": "жовтий кошик",
+     "say": "ґельбе тонне",
+     "exCs": "Danke, das ist die gelbe Tonne.",
+     "exUk": "Дякую, це жовтий кошик."
+    },
+    {
+     "cs": "Papiercontainer",
+     "uk": "контейнер для паперу",
+     "say": "папіркантейнер",
+     "exCs": "Hallo, der Papiercontainer ist hier.",
+     "exUk": "Привіт, контейнер для паперу тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це пластикова упаковка. Що кажеш?",
+     "right": "Das ist eine Plastikverpackung.",
+     "wrong": [
+      "Ich möchte eine Tüte aus Papier.",
+      "Das ist eine Glasflasche."
+     ],
+     "why": "Plastikverpackung — пластикова упаковка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пластикова упаковка",
+       "Plastikverpackung"
+      ],
+      [
+       "паперовий пакет",
+       "Tüte aus Papier"
+      ],
+      [
+       "скляна пляшка",
+       "Glasflasche"
+      ],
+      [
+       "жовтий кошик",
+       "Gelbe Tonne"
+      ],
+      [
+       "контейнер для паперу",
+       "Papiercontainer"
+      ]
+     ],
+     "why": "Це про сортування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tüte aus Papier. Glasflasche. Der Kaffee ist hier.",
+     "statement": "Це про сміття.",
+     "answer": true,
+     "why": "Tüte aus Papier — паперовий пакет."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля контейнерів.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was ist das hier?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine Glasflasche."
+      ]
+     ],
+     "right": "Ти кажеш, що це скляна пляшка.",
+     "wrong": [
+      "Ти кажеш, що пляшка вміє співати.",
+      "Ти кажеш, що пляшки не існує."
+     ],
+     "why": "Glasflasche — скляна пляшка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «кошик» без діакритики.",
+     "sentence": "Danke, das ist die gelbe ___.",
+     "answers": [
+      "Tonne"
+     ],
+     "hint": "Починається на T, п’ять літер.",
+     "why": "Gelbe Tonne — жовтий кошик."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Контейнер для паперу.",
+     "sentence": "Hallo, [der Papiercontainer|die Plastikverpackung] ist hier.",
+     "why": "Papiercontainer — контейнер для паперу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Паперовий пакет.",
+     "right": "Guten Tag, Tüte aus Papier.",
+     "wrong": [
+      "Guten Tag, Tüte Papier ist.",
+      "Ist Guten Tag Tüte aus Papier."
+     ],
+     "why": "Tüte aus Papier — паперовий пакет."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це пластикова упаковка». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine Plastikverpackung.",
+     "why": "Plastikverpackung — пластикова упаковка."
+    }
+   ]
+  },
+  {
+   "title": "Куди що викинути",
+   "goal": "Викинути сміття в правильний контейнер.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Blauer Container",
+     "uk": "синій контейнер",
+     "say": "блауер кантейнер",
+     "exCs": "Guten Tag, das ist ein blauer Container.",
+     "exUk": "Добрий день, це синій контейнер."
+    },
+    {
+     "cs": "Biomüll",
+     "uk": "біовідходи",
+     "say": "біомюль",
+     "exCs": "Entschuldigung, Biomüll gehört hierher.",
+     "exUk": "Вибачте, біовідходи сюди."
+    },
+    {
+     "cs": "Kompost im Garten",
+     "uk": "компост у саду",
+     "say": "компост ім ґартен",
+     "exCs": "Danke, ich habe Kompost im Garten.",
+     "exUk": "Дякую, у мене компост у саду."
+    },
+    {
+     "cs": "In den Mülleimer werfen",
+     "uk": "викинути в смітник",
+     "say": "ін ден мюльаймер вертфен",
+     "exCs": "Hallo, ich möchte das in den Mülleimer werfen.",
+     "exUk": "Привіт, хочу це викинути в смітник."
+    },
+    {
+     "cs": "Wiederverwenden",
+     "uk": "використати знову",
+     "say": "відервервенден",
+     "exCs": "Guten Tag, ich möchte das wiederverwenden.",
+     "exUk": "Добрий день, хочу це використати знову."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це синій контейнер. Що кажеш?",
+     "right": "Das ist ein blauer Container.",
+     "wrong": [
+      "Biomüll gehört hierher.",
+      "Ich möchte das wiederverwenden."
+     ],
+     "why": "Blauer Container — синій контейнер."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Biomüll. Kompost im Garten. Der Kaffee ist hier.",
+     "statement": "Це про сміття.",
+     "answer": true,
+     "why": "Biomüll — біовідходи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У саду.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Was machen Sie?"
+      ],
+      [
+       "Du",
+       "Danke, ich habe Kompost im Garten."
+      ]
+     ],
+     "right": "Ти кажеш, що в тебе компост у саду.",
+     "wrong": [
+      "Ти кажеш, що компост полетів на місяць.",
+      "Ти кажеш, що саду не було ніколи."
+     ],
+     "why": "Kompost im Garten — компост у саду."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «смітник» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, ich möchte das in den ___ werfen.",
+     "answers": [
+      "Muelleimer"
+     ],
+     "hint": "Починається на M, 10 літер.",
+     "why": "In den Mülleimer werfen — викинути в смітник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Використати знову.",
+     "sentence": "Guten Tag, ich möchte das [wiederverwenden|in den Mülleimer werfen].",
+     "why": "Wiederverwenden — використати знову."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Біовідходи.",
+     "right": "Entschuldigung, Biomüll.",
+     "wrong": [
+      "Entschuldigung, Müll Biomüll ist.",
+      "Ist Entschuldigung Biomüll."
+     ],
+     "why": "Biomüll — біовідходи."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, це синій контейнер». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, das ist ein blauer Container.",
+     "why": "Blauer Container — синій контейнер."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "синій контейнер",
+       "Blauer Container"
+      ],
+      [
+       "біовідходи",
+       "Biomüll"
+      ],
+      [
+       "компост у саду",
+       "Kompost im Garten"
+      ],
+      [
+       "викинути в смітник",
+       "In den Mülleimer werfen"
+      ],
+      [
+       "використати знову",
+       "Wiederverwenden"
+      ]
+     ],
+     "why": "Це про відходи."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: сміття",
+   "goal": "Повторити слова про сортування.",
+   "repeat": [
+    "Plastikverpackung",
+    "Tüte aus Papier",
+    "Glasflasche",
+    "Gelbe Tonne",
+    "Blauer Container",
+    "Biomüll",
+    "Kompost im Garten",
+    "Wiederverwenden"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пластикова упаковка",
+       "Plastikverpackung"
+      ],
+      [
+       "скляна пляшка",
+       "Glasflasche"
+      ],
+      [
+       "синій контейнер",
+       "Blauer Container"
+      ],
+      [
+       "біовідходи",
+       "Biomüll"
+      ],
+      [
+       "використати знову",
+       "Wiederverwenden"
+      ]
+     ],
+     "why": "Це слова про сортування."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, das ist eine Plastikverpackung.",
+      "Nachbar: Die gelbe Tonne ist links.",
+      "Du: Und die Glasflasche?",
+      "Nachbar: Blauer Container. Biomüll auf den Kompost im Garten."
+     ],
+     "why": "Спершу ти, потім сусід."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «жовтий кошик»?",
+     "right": "Gelbe Tonne",
+     "wrong": [
+      "Biomüll",
+      "Wiederverwenden"
+     ],
+     "why": "Gelbe Tonne — жовтий кошик."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Tüte aus Papier. Blauer Container.",
+     "statement": "Це про сміття.",
+     "answer": true,
+     "why": "Tüte aus Papier — паперовий пакет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, das ist [eine Glasflasche|Biomüll].",
+     "why": "Glasflasche — скляна пляшка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «компост» без діакритики.",
+     "sentence": "Danke, ich habe ___ im Garten.",
+     "answers": [
+      "Kompost"
+     ],
+     "hint": "Починається на K, сім літер.",
+     "why": "Kompost im Garten — компост у саду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Використати знову.",
+     "right": "Guten Tag, wiederverwenden.",
+     "wrong": [
+      "Guten Tag, verwenden wieder ist.",
+      "Ist Guten Tag wiederverwenden."
+     ],
+     "why": "Wiederverwenden — використати знову."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це жовтий кошик». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist die gelbe Tonne.",
+     "why": "Gelbe Tonne — жовтий кошик."
+    }
+   ]
+  },
+  {
+   "title": "Без зайвого пластику",
+   "goal": "Говорити про сумки й упаковку.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Plastiktüten vermeiden",
+     "uk": "не користуватися пакетами",
+     "say": "пластіктюттен фермайден",
+     "exCs": "Hallo, ich will Plastiktüten vermeiden.",
+     "exUk": "Привіт, спробую не користуватися пакетами."
+    },
+    {
+     "cs": "Stofftasche",
+     "uk": "тканинна сумка",
+     "say": "штоффташе",
+     "exCs": "Entschuldigung, das ist eine Stofftasche.",
+     "exUk": "Вибачте, це тканинна сумка."
+    },
+    {
+     "cs": "Plastikrecycling",
+     "uk": "переробка пластику",
+     "say": "пластікрісайклінґ",
+     "exCs": "Danke, Plastikrecycling ist wichtig.",
+     "exUk": "Дякую, переробка пластику важлива."
+    },
+    {
+     "cs": "Ohne Verpackung",
+     "uk": "без упаковки",
+     "say": "оне ферпакунг",
+     "exCs": "Hallo, ich möchte das ohne Verpackung.",
+     "exUk": "Привіт, хочу це без упаковки."
+    },
+    {
+     "cs": "Eigene Flasche haben",
+     "uk": "мати власну пляшку",
+     "say": "айґене флаше габен",
+     "exCs": "Guten Tag, ich möchte eine eigene Flasche haben.",
+     "exUk": "Добрий день, хочу мати власну пляшку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що спробуєш не користуватися пакетами. Що кажеш?",
+     "right": "Ich will Plastiktüten vermeiden.",
+     "wrong": [
+      "Das ist eine Stofftasche.",
+      "Ich möchte das ohne Verpackung."
+     ],
+     "why": "Plastiktüten vermeiden — не користуватися пакетами."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Möchten Sie eine Tüte?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine Stofftasche."
+      ]
+     ],
+     "right": "Ти кажеш, що це тканинна сумка.",
+     "wrong": [
+      "Ти кажеш, що сумка теж пакет із пластику.",
+      "Ти кажеш, що нічого не хочеш і не маєш."
+     ],
+     "why": "Stofftasche — тканинна сумка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «упаковки» без діакритики.",
+     "sentence": "Hallo, ich möchte das ohne ___.",
+     "answers": [
+      "Verpackung"
+     ],
+     "hint": "Починається на V, 10 літер.",
+     "why": "Ohne Verpackung — без упаковки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Мати власну пляшку.",
+     "sentence": "Guten Tag, ich möchte [eine eigene Flasche haben|Plastikrecycling].",
+     "why": "Eigene Flasche haben — мати власну пляшку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Переробка пластику.",
+     "right": "Danke, Plastikrecycling.",
+     "wrong": [
+      "Danke, Plastik Plastikrecycling ist.",
+      "Ist Danke Plastikrecycling."
+     ],
+     "why": "Plastikrecycling — переробка пластику."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу це без упаковки». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich möchte das ohne Verpackung.",
+     "why": "Ohne Verpackung — без упаковки."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "не користуватися пакетами",
+       "Plastiktüten vermeiden"
+      ],
+      [
+       "тканинна сумка",
+       "Stofftasche"
+      ],
+      [
+       "переробка пластику",
+       "Plastikrecycling"
+      ],
+      [
+       "без упаковки",
+       "Ohne Verpackung"
+      ],
+      [
+       "мати власну пляшку",
+       "Eigene Flasche haben"
+      ]
+     ],
+     "why": "Це про екологію."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Stofftasche. Ohne Verpackung. Der Kaffee ist hier.",
+     "statement": "Це про екологію.",
+     "answer": true,
+     "why": "Stofftasche — тканинна сумка."
+    }
+   ]
+  },
+  {
+   "title": "Економимо вдома",
+   "goal": "Економити енергію й воду.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Akkus laden",
+     "uk": "заряджати батарейки",
+     "say": "аккус ладен",
+     "exCs": "Hallo, ich muss Akkus laden.",
+     "exUk": "Привіт, мушу заряджати батарейки."
+    },
+    {
+     "cs": "Energiesparen",
+     "uk": "економія енергії",
+     "say": "енергіешпарен",
+     "exCs": "Guten Tag, Energiesparen ist wichtig.",
+     "exUk": "Добрий день, економія енергії важлива."
+    },
+    {
+     "cs": "Das Licht ausschalten",
+     "uk": "вимкнути світло",
+     "say": "дас ліхт аусшальтен",
+     "exCs": "Entschuldigung, ich muss das Licht ausschalten.",
+     "exUk": "Вибачте, мушу вимкнути світло."
+    },
+    {
+     "cs": "Wasser sparen",
+     "uk": "економити воду",
+     "say": "вассер шпарен",
+     "exCs": "Danke, ich will Wasser sparen.",
+     "exUk": "Дякую, хочу економити воду."
+    },
+    {
+     "cs": "Kürzere Dusche",
+     "uk": "коротший душ",
+     "say": "кюрцере душе",
+     "exCs": "Hallo, eine kürzere Dusche spart Wasser.",
+     "exUk": "Привіт, коротший душ економить воду."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мусиш заряджати батарейки. Що кажеш?",
+     "right": "Ich muss Akkus laden.",
+     "wrong": [
+      "Energiesparen ist wichtig.",
+      "Ich will Wasser sparen."
+     ],
+     "why": "Akkus laden — заряджати батарейки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «водою» без діакритики.",
+     "sentence": "Danke, ich will ___ sparen.",
+     "answers": [
+      "Wasser"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Wasser sparen — економити воду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Коротший душ.",
+     "sentence": "Hallo, ich lerne: [eine kürzere Dusche|Akkus laden] hilft.",
+     "why": "Kürzere Dusche — коротший душ."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Економія енергії.",
+     "right": "Guten Tag, Energiesparen.",
+     "wrong": [
+      "Guten Tag, Energie Energiesparen ist.",
+      "Ist Guten Tag Energiesparen."
+     ],
+     "why": "Energiesparen — економія енергії."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, хочу економити воду». Почни зі слова «Danke».",
+     "sentence": "Danke, ich will Wasser sparen.",
+     "why": "Wasser sparen — економити воду."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "заряджати батарейки",
+       "Akkus laden"
+      ],
+      [
+       "економія енергії",
+       "Energiesparen"
+      ],
+      [
+       "вимкнути світло",
+       "Das Licht ausschalten"
+      ],
+      [
+       "економити воду",
+       "Wasser sparen"
+      ],
+      [
+       "коротший душ",
+       "Kürzere Dusche"
+      ]
+     ],
+     "why": "Це про економію."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das Licht ausschalten. Energiesparen. Der Kaffee ist hier.",
+     "statement": "Це про економію.",
+     "answer": true,
+     "why": "Das Licht ausschalten — вимкнути світло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома ввечері.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was machst du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich muss das Licht ausschalten."
+      ]
+     ],
+     "right": "Ти кажеш, що мусиш вимкнути світло.",
+     "wrong": [
+      "Ти кажеш, що світло вже спить.",
+      "Ти кажеш, що лампи нема й не було."
+     ],
+     "why": "Das Licht ausschalten — вимкнути світло."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про екологію",
+   "goal": "Поговорити з сусідом про екологію.",
+   "repeat": [
+    "Plastikverpackung",
+    "Gelbe Tonne",
+    "Biomüll",
+    "Stofftasche",
+    "Ohne Verpackung",
+    "Das Licht ausschalten",
+    "Wasser sparen",
+    "Kürzere Dusche"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, Plastikverpackung. Gelbe Tonne.",
+      "Nachbar: Und Biomüll auf den Kompost?",
+      "Du: Ja. Ja. Ich habe eine Tasche und kaufe ohne Verpackung ein.",
+      "Nachbar: Super. Und Wasser sparen?"
+     ],
+     "why": "Спершу ти, потім сусід."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На сходах.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Was tun Sie für die Natur?"
+      ],
+      [
+       "Du",
+       "Guten Tag, das Licht ausschalten und eine kürzere Dusche."
+      ]
+     ],
+     "right": "Ти кажеш, що вимикаєш світло й приймаєш коротший душ.",
+     "wrong": [
+      "Ти кажеш, що природа переїхала.",
+      "Ти кажеш, що нічого не робиш і не будеш."
+     ],
+     "why": "Kürzere Dusche — коротший душ."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це пластикова упаковка». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist eine Plastikverpackung.",
+     "why": "Plastikverpackung — пластикова упаковка."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Біовідходи",
+       "Biomüll."
+      ],
+      [
+       "Вимкнути світло",
+       "Das Licht ausschalten."
+      ],
+      [
+       "Без упаковки",
+       "Ohne Verpackung."
+      ],
+      [
+       "Економити воду",
+       "Wasser sparen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тканинна сумка.",
+     "right": "Entschuldigung, Stofftasche.",
+     "wrong": [
+      "Entschuldigung, Tasche Stofftasche ist.",
+      "Ist Entschuldigung Stofftasche."
+     ],
+     "why": "Stofftasche — тканинна сумка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, Biomüll. Wasser sparen.",
+     "statement": "Це про екологію.",
+     "answer": true,
+     "why": "Wasser sparen — економити воду."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «без упаковки»?",
+     "right": "Ohne Verpackung",
+     "wrong": [
+      "Wasser sparen",
+      "Gelbe Tonne"
+     ],
+     "why": "Ohne Verpackung — без упаковки."
+    }
+   ]
+  },
+  {
+   "title": "Чисте повітря й природа",
+   "goal": "Говорити про повітря й прибирання лісу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Öffentliche Verkehrsmittel",
+     "uk": "громадський транспорт",
+     "say": "ьоффентліхе феркерсміттель",
+     "exCs": "Hallo, öffentliche Verkehrsmittel sind gut.",
+     "exUk": "Привіт, громадський транспорт хороший."
+    },
+    {
+     "cs": "Saubere Luft",
+     "uk": "чисте повітря",
+     "say": "заубере луфт",
+     "exCs": "Guten Tag, hier ist saubere Luft.",
+     "exUk": "Добрий день, тут чисте повітря."
+    },
+    {
+     "cs": "Luftverschmutzung",
+     "uk": "забруднення повітря",
+     "say": "луфтфершмуцунг",
+     "exCs": "Entschuldigung, Luftverschmutzung ist groß.",
+     "exUk": "Вибачте, забруднення повітря велике."
+    },
+    {
+     "cs": "Den Wald aufräumen",
+     "uk": "прибрати ліс",
+     "say": "ден вальд ауфроймен",
+     "exCs": "Danke, ich möchte den Wald aufräumen.",
+     "exUk": "Дякую, хочу прибрати ліс."
+    },
+    {
+     "cs": "Naturschutz",
+     "uk": "охорона природи",
+     "say": "натуршутц",
+     "exCs": "Hallo, Naturschutz ist wichtig.",
+     "exUk": "Привіт, охорона природи важлива."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що громадський транспорт хороший. Що кажеш?",
+     "right": "Öffentliche Verkehrsmittel sind gut.",
+     "wrong": [
+      "Hier ist saubere Luft.",
+      "Ich möchte den Wald aufräumen."
+     ],
+     "why": "Öffentliche Verkehrsmittel — громадський транспорт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Охорона природи.",
+     "sentence": "Hallo, [Naturschutz|öffentliche Verkehrsmittel] sind wichtig.",
+     "why": "Naturschutz — охорона природи."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чисте повітря.",
+     "right": "Guten Tag, saubere Luft.",
+     "wrong": [
+      "Guten Tag, Luft saubere ist.",
+      "Ist Guten Tag saubere Luft."
+     ],
+     "why": "Saubere Luft — чисте повітря."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, громадський транспорт хороший». Почни зі слова «Hallo».",
+     "sentence": "Hallo, öffentliche Verkehrsmittel sind gut.",
+     "why": "Öffentliche Verkehrsmittel — громадський транспорт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "громадський транспорт",
+       "Öffentliche Verkehrsmittel"
+      ],
+      [
+       "чисте повітря",
+       "Saubere Luft"
+      ],
+      [
+       "забруднення повітря",
+       "Luftverschmutzung"
+      ],
+      [
+       "прибрати ліс",
+       "Den Wald aufräumen"
+      ],
+      [
+       "охорона природи",
+       "Naturschutz"
+      ]
+     ],
+     "why": "Це про природу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Saubere Luft. Luftverschmutzung. Der Kaffee ist hier.",
+     "statement": "Це про повітря.",
+     "answer": true,
+     "why": "Saubere Luft — чисте повітря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У місті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wie ist die Luft?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, Luftverschmutzung ist groß."
+      ]
+     ],
+     "right": "Ти кажеш, що забруднення повітря велике.",
+     "wrong": [
+      "Ти кажеш, що повітря продається в банках.",
+      "Ти кажеш, що повітря не існує."
+     ],
+     "why": "Luftverschmutzung — забруднення повітря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ліс» без діакритики.",
+     "sentence": "Danke, ich möchte den ___ aufräumen.",
+     "answers": [
+      "Wald"
+     ],
+     "hint": "Починається на W, чотири літери.",
+     "why": "Den Wald aufräumen — прибрати ліс."
+    }
+   ]
+  },
+  {
+   "title": "Енергія й клімат",
+   "goal": "Говорити про прибирання, енергію й клімат.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Müllsammeln",
+     "uk": "збір сміття",
+     "say": "мюльзаммельн",
+     "exCs": "Hallo, heute ist Müllsammeln.",
+     "exUk": "Привіт, сьогодні збір сміття."
+    },
+    {
+     "cs": "Müll in der Natur",
+     "uk": "сміття в природі",
+     "say": "мюль ін дер натур",
+     "exCs": "Guten Tag, Müll in der Natur ist schlecht.",
+     "exUk": "Добрий день, сміття в природі погане."
+    },
+    {
+     "cs": "Windkraftanlage",
+     "uk": "вітрова електростанція",
+     "say": "віндкрафтанлаґе",
+     "exCs": "Entschuldigung, dort ist eine Windkraftanlage.",
+     "exUk": "Вибачте, там вітрова електростанція."
+    },
+    {
+     "cs": "Solarpanels",
+     "uk": "сонячні панелі",
+     "say": "золярпанельс",
+     "exCs": "Danke, das sind Solarpanels.",
+     "exUk": "Дякую, у мене сонячні панелі."
+    },
+    {
+     "cs": "Klimawandel",
+     "uk": "зміна клімату",
+     "say": "клімавандель",
+     "exCs": "Hallo, Klimawandel ist ernst.",
+     "exUk": "Привіт, зміна клімату серйозна."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сьогодні збір сміття. Що кажеш?",
+     "right": "Heute ist Müllsammeln.",
+     "wrong": [
+      "Dort ist eine Windkraftanlage.",
+      "Klimawandel ist ernst."
+     ],
+     "why": "Müllsammeln — збір сміття."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сміття в природі.",
+     "right": "Guten Tag, Müll in der Natur.",
+     "wrong": [
+      "Guten Tag, in der Natur Müll ist.",
+      "Ist Guten Tag Müll in der Natur."
+     ],
+     "why": "Müll in der Natur — сміття в природі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, сьогодні збір сміття». Почни зі слова «Hallo».",
+     "sentence": "Hallo, heute ist Müllsammeln.",
+     "why": "Müllsammeln — збір сміття."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "збір сміття",
+       "Müllsammeln"
+      ],
+      [
+       "сміття в природі",
+       "Müll in der Natur"
+      ],
+      [
+       "вітрова електростанція",
+       "Windkraftanlage"
+      ],
+      [
+       "сонячні панелі",
+       "Solarpanels"
+      ],
+      [
+       "зміна клімату",
+       "Klimawandel"
+      ]
+     ],
+     "why": "Це про клімат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Windkraftanlage. Solarpanels. Der Kaffee ist hier.",
+     "statement": "Це про енергію.",
+     "answer": true,
+     "why": "Windkraftanlage — вітрова електростанція."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На полі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was ist dort?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, dort ist eine Windkraftanlage."
+      ]
+     ],
+     "right": "Ти кажеш, що там вітрова електростанція.",
+     "wrong": [
+      "Ти кажеш, що там замок із печива.",
+      "Ти кажеш, що вітру нема нікому."
+     ],
+     "why": "Windkraftanlage — вітрова електростанція."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «панелі» без діакритики.",
+     "sentence": "Danke, ich habe Solar___.",
+     "answers": [
+      "panels"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Solarpanels — сонячні панелі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зміна клімату.",
+     "sentence": "Hallo, [Klimawandel|Müllsammeln] ist ein Thema.",
+     "why": "Klimawandel — зміна клімату."
+    }
+   ]
+  },
+  {
+   "title": "З життя: оголошення про прибирання",
+   "goal": "Прочитати оголошення про прибирання.",
+   "repeat": [
+    "Müllsammeln",
+    "Den Wald aufräumen",
+    "Müll in der Natur",
+    "Plastikverpackung",
+    "Gelbe Tonne",
+    "Eigene Flasche haben",
+    "Stofftasche",
+    "Naturschutz"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Waldputzaktion",
+     "fields": [
+      [
+       "Wann",
+       "am Samstag, Müllsammeln"
+      ],
+      [
+       "Was",
+       "den Wald aufräumen, Müll in der Natur"
+      ],
+      [
+       "Mitbringen",
+       "Stofftasche, eigene Flasche haben"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "оголошення про прибирання лісу",
+     "wrong": [
+      "меню шкільної їдальні",
+      "рахунок за воду"
+     ],
+     "why": "Müllsammeln, den Wald aufräumen: оголошення про прибирання."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Verein (Nachricht)",
+     "body": "Guten Tag! Am Samstag ist Müllsammeln im Wald. Bringen Sie eine Tasche und eine eigene Flasche mit. Plastikverpackung kommt in die gelbe Tonne. Naturschutz ist wichtig.",
+     "question": "Що пише спілка?",
+     "right": "що в суботу прибирають ліс і просять взяти сумку й пляшку",
+     "wrong": [
+      "що прибирання скасовано через сніг",
+      "що ліс заборонено відвідувати назавжди"
+     ],
+     "why": "Müllsammeln: збір сміття."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Müll in der Natur»?",
+     "right": "сміття в природі",
+     "wrong": [
+      "окрема картина на стіні",
+      "стара кулінарна книга"
+     ],
+     "why": "Müll in der Natur — сміття в природі."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "збір сміття",
+       "Müllsammeln"
+      ],
+      [
+       "прибрати ліс",
+       "Den Wald aufräumen"
+      ],
+      [
+       "пластикова упаковка",
+       "Plastikverpackung"
+      ],
+      [
+       "жовтий кошик",
+       "Gelbe Tonne"
+      ]
+     ],
+     "why": "Це слова про екологію."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Охорона природи.",
+     "right": "Guten Tag, Naturschutz.",
+     "wrong": [
+      "Guten Tag, Natur Naturschutz ist.",
+      "Ist Guten Tag Naturschutz."
+     ],
+     "why": "Naturschutz — охорона природи."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Danke! Ich komme. Ich möchte den Wald aufräumen und eine eigene Flasche mitbringen. Müll in der Natur ist schlecht.",
+     "question": "Що відповідаєш ти?",
+     "right": "що прийдеш прибирати ліс і візьмеш пляшку",
+     "wrong": [
+      "що ліс купиш і сам його закриєш",
+      "що прийдеш лише подивитися на сміття"
+     ],
+     "why": "Den Wald aufräumen: прибрати ліс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gelbe Tonne. Plastikverpackung. Der Kaffee ist hier.",
+     "statement": "Це про шкільний іспит.",
+     "answer": false,
+     "why": "Gelbe Tonne — жовтий кошик."
+    }
+   ]
+  },
+  {
+   "title": "Гра: екологія",
+   "goal": "Закріпити слова про екологію в грі.",
+   "repeat": [
+    "Papiercontainer",
+    "In den Mülleimer werfen",
+    "Plastikrecycling",
+    "Energiesparen",
+    "Kürzere Dusche",
+    "Saubere Luft",
+    "Solarpanels",
+    "Klimawandel"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "контейнер для паперу",
+       "Papiercontainer"
+      ],
+      [
+       "викинути в смітник",
+       "In den Mülleimer werfen"
+      ],
+      [
+       "переробка пластику",
+       "Plastikrecycling"
+      ],
+      [
+       "чисте повітря",
+       "Saubere Luft"
+      ],
+      [
+       "сонячні панелі",
+       "Solarpanels"
+      ]
+     ],
+     "why": "Це слова про екологію."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, der Papiercontainer ist dort.",
+      "Nachbar: Und Plastikrecycling?",
+      "Du: Gelb. Solarpanels sparen.",
+      "Nachbar: Und saubere Luft ist besser."
+     ],
+     "why": "Спершу ти, потім сусід."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зміна клімату»?",
+     "right": "Klimawandel",
+     "wrong": [
+      "Saubere Luft",
+      "Kürzere Dusche"
+     ],
+     "why": "Klimawandel — зміна клімату."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Energiesparen. Solarpanels.",
+     "statement": "Це про екологію.",
+     "answer": true,
+     "why": "Energiesparen — економія енергії."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сонячні панелі.",
+     "right": "Guten Tag, Solarpanels.",
+     "wrong": [
+      "Guten Tag, Panels Solarpanels sind.",
+      "Ist Guten Tag Solarpanels."
+     ],
+     "why": "Solarpanels — сонячні панелі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Sauber} Luft.",
+      "{Ist kürzer} Dusche.",
+      "{Wandel} Klima."
+     ],
+     "extra": [
+      "panels"
+     ],
+     "why": "Це фрази про екологію."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, чисте повітря тут». Почни зі слова «Danke».",
+     "sentence": "Danke, saubere Luft ist hier.",
+     "why": "Saubere Luft — чисте повітря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «панелі» без діакритики.",
+     "sentence": "Entschuldigung, wo sind Solar___.",
+     "answers": [
+      "panels"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Solarpanels — сонячні панелі."
+    }
+   ]
+  }
+ ]
+}

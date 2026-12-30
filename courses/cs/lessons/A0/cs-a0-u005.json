@@ -1,0 +1,1301 @@
+{
+  "id": "cs-a0-u005",
+  "lessons": [
+    {
+      "title": "У магазині: хліб, молоко, вода",
+      "goal": "Попросити хліб, молоко або воду й не загубитися біля прилавка.",
+      "repeat": [
+        "Dobrý den",
+        "Kolik to stojí"
+      ],
+      "words": [
+        {
+          "cs": "chleba",
+          "uk": "хліб",
+          "say": "хлеба",
+          "exCs": "Chleba je levné.",
+          "exUk": "Хліб дешевий."
+        },
+        {
+          "cs": "mléko",
+          "uk": "молоко",
+          "say": "млеко",
+          "exCs": "Mléko, prosím.",
+          "exUk": "Молоко, будь ласка."
+        },
+        {
+          "cs": "voda",
+          "uk": "вода",
+          "say": "вода",
+          "exCs": "Voda je zdarma.",
+          "exUk": "Вода безкоштовна."
+        },
+        {
+          "cs": "Dám si",
+          "uk": "візьму",
+          "say": "дам си",
+          "exCs": "Dám si vodu.",
+          "exUk": "Візьму воду."
+        },
+        {
+          "cs": "Chleba, prosím",
+          "uk": "хліб будь ласка",
+          "say": "хлеба, просім",
+          "exCs": "Dobrý den, chleba, prosím.",
+          "exUk": "Добрий день, хліб, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти в магазині й хочеш хліб. Що скажеш?",
+          "right": "Chleba, prosím.",
+          "wrong": [
+            "Voda, prosím.",
+            "Mléko, nula."
+          ],
+          "why": "Chleba — хліб, prosím — будь ласка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "хліб",
+              "chleba"
+            ],
+            [
+              "молоко",
+              "mléko"
+            ],
+            [
+              "вода",
+              "voda"
+            ],
+            [
+              "візьму",
+              "Dám si"
+            ]
+          ],
+          "why": "Chleba — хліб, mléko — молоко, voda — вода, dám si — візьму."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти зайшов у магазин і хочеш молоко.",
+          "right": "Dobrý den. Mléko, prosím.",
+          "wrong": [
+            "Dobrý den. Mléko, nemám.",
+            "Mléko, kolik dobrý den."
+          ],
+          "why": "Привітання, потім mléko, prosím."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає, що ти хочеш. Що відповіси?",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Dobrý den. Co si dáte?"
+            ]
+          ],
+          "right": "Dám si chleba.",
+          "wrong": [
+            "Chleba stojí dva.",
+            "Já nemám chleba."
+          ],
+          "why": "Dám si chleba — візьму хліб. Co si dáte питає, що ти візьмеш."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «молоко» без діакритики.",
+          "sentence": "Dobrý den, ___, prosím.",
+          "answers": [
+            "mleko"
+          ],
+          "hint": "П’ять літер, починається на m.",
+          "why": "Mléko — молоко. Без діакритики пишемо mleko."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Dám si vodu. Kolik to stojí?",
+          "statement": "Людина хоче купити воду.",
+          "answer": true,
+          "why": "Dám si vodu — візьму воду, kolik to stojí — скільки це коштує."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, хліб, будь ласка». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, chleba, prosím.",
+          "why": "Привітання, а потім chleba, prosím."
+        }
+      ]
+    },
+    {
+      "title": "Пакет, картка й чек",
+      "goal": "Сказати, що платиш карткою, що пакет не потрібен, і попросити чек.",
+      "repeat": [
+        "Chleba, prosím",
+        "Kolik to stojí"
+      ],
+      "words": [
+        {
+          "cs": "taška",
+          "uk": "пакет",
+          "say": "ташка",
+          "exCs": "Taška, prosím.",
+          "exUk": "Пакет, будь ласка."
+        },
+        {
+          "cs": "Bez tašky",
+          "uk": "без пакета",
+          "say": "без ташки",
+          "exCs": "Chleba, prosím. Bez tašky.",
+          "exUk": "Хліб, будь ласка. Без пакета."
+        },
+        {
+          "cs": "Kartou, prosím",
+          "uk": "карткою будь ласка",
+          "say": "картоу, просім",
+          "exCs": "Kolik to stojí? Kartou, prosím.",
+          "exUk": "Скільки це коштує? Карткою, будь ласка."
+        },
+        {
+          "cs": "hotově",
+          "uk": "готівкою",
+          "say": "готове",
+          "exCs": "Platím hotově.",
+          "exUk": "Плачу готівкою."
+        },
+        {
+          "cs": "účtenka",
+          "uk": "чек",
+          "say": "учтенка",
+          "exCs": "Účtenku, prosím.",
+          "exUk": "Чек, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш заплатити карткою. Що скажеш?",
+          "right": "Kartou, prosím.",
+          "wrong": [
+            "Hotově je kartou.",
+            "Taška, prosím."
+          ],
+          "why": "Kartou, prosím — карткою, будь ласка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай по змісту.",
+          "pairs": [
+            [
+              "пакет",
+              "taška"
+            ],
+            [
+              "без пакета",
+              "Bez tašky"
+            ],
+            [
+              "готівкою",
+              "hotově"
+            ],
+            [
+              "чек",
+              "účtenka"
+            ]
+          ],
+          "why": "Taška — пакет, bez tašky — без пакета, hotově — готівкою, účtenka — чек."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає про пакет. Тобі він не потрібен.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Chcete tašku?"
+            ]
+          ],
+          "right": "Ne. Bez tašky.",
+          "wrong": [
+            "Ano, bez tašky.",
+            "Kartou, taška."
+          ],
+          "why": "Bez tašky — без пакета. Chcete tašku питає, чи потрібен пакет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kolik to stojí? Chleba, prosím. Kartou. Bez tašky.",
+          "statement": "Людина платить карткою й пакета не бере.",
+          "answer": true,
+          "why": "Kartou — карткою, bez tašky — без пакета."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Продавець питає, як платиш. Ти даєш готівку.",
+          "sentence": "Platím [hotově|kartou].",
+          "why": "Hotově — готівкою. Платиш готівкою, тож hotově."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «пакет» без діакритики.",
+          "sentence": "Chleba, prosím. ___, prosím.",
+          "answers": [
+            "taska"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Taška — пакет. Без діакритики пишемо taska."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти заплатив і хочеш чек.",
+          "right": "Účtenku, prosím.",
+          "wrong": [
+            "Taška, prosím.",
+            "Hotově, prosím."
+          ],
+          "why": "Účtenka — чек, а prosím — будь ласка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Карткою, будь ласка, без пакета». Почни зі слова «Kartou».",
+          "sentence": "Kartou, prosím, bez tašky.",
+          "why": "Kartou, prosím — карткою, будь ласка, bez tašky — без пакета."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: магазин",
+      "goal": "Повторити слова з магазину й числа.",
+      "repeat": [
+        "Dobrý den",
+        "chleba",
+        "mléko",
+        "voda",
+        "Dám si",
+        "taška",
+        "Kartou, prosím",
+        "Kolik to stojí",
+        "Dvacet korun"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "хліб",
+              "chleba"
+            ],
+            [
+              "пакет",
+              "taška"
+            ],
+            [
+              "вода",
+              "voda"
+            ],
+            [
+              "чек",
+              "účtenka"
+            ],
+            [
+              "молоко",
+              "mléko"
+            ]
+          ],
+          "why": "Це слова, які ти вже знаєш із магазину."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Chleba, prosím.",
+            "Prodavač: Dvacet korun.",
+            "Ty: Kartou, prosím.",
+            "Prodavač: Chcete tašku?",
+            "Ty: Ne. Na shledanou."
+          ],
+          "why": "Привітання, прохання, ціна, оплата й пакет, прощання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Dám si mléko. Kolik to stojí? Dvacet korun.",
+          "statement": "Молоко коштує двадцять крон.",
+          "answer": true,
+          "why": "Dvacet korun — двадцять крон."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «без пакета»?",
+          "right": "Bez tašky",
+          "wrong": [
+            "Kartou, prosím",
+            "Dám si vodu"
+          ],
+          "why": "Bez tašky — без пакета."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Dám si [vodu|tašku], prosím. Mám žízeň.",
+          "why": "Voda — це те, що п’ють, коли хочеться пити."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «вода».",
+          "sentence": "Kolik stojí ___? Pět korun.",
+          "answers": [
+            "voda"
+          ],
+          "hint": "Чотири літери, починається на v.",
+          "why": "Voda — вода."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш хліб і платиш карткою.",
+          "right": "Chleba, prosím. Kartou.",
+          "wrong": [
+            "Chleba, prosím. Hotově kartou.",
+            "Kartou, prosím, chleba voda."
+          ],
+          "why": "Спершу товар, потім спосіб оплати."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Візьму молоко». Почни зі слова «Dám».",
+          "sentence": "Dám si mléko.",
+          "why": "Dám si — візьму, mléko — молоко."
+        }
+      ]
+    },
+    {
+      "title": "Дякую, прошу, вибачте",
+      "goal": "Подякувати, відповісти на подяку й вибачитися.",
+      "repeat": [
+        "Dobrý den",
+        "Na shledanou"
+      ],
+      "words": [
+        {
+          "cs": "Děkuju",
+          "uk": "дякую",
+          "say": "дєкую",
+          "exCs": "Děkuju, na shledanou.",
+          "exUk": "Дякую, до побачення."
+        },
+        {
+          "cs": "Prosím",
+          "uk": "прошу",
+          "say": "просім",
+          "exCs": "Prosím, tady je chleba.",
+          "exUk": "Прошу, ось хліб."
+        },
+        {
+          "cs": "Není zač",
+          "uk": "нема за що",
+          "say": "нени зач",
+          "exCs": "Děkuju. Není zač.",
+          "exUk": "Дякую. Нема за що."
+        },
+        {
+          "cs": "Promiňte",
+          "uk": "вибачте",
+          "say": "проминьте",
+          "exCs": "Promiňte, kolik to stojí?",
+          "exUk": "Вибачте, скільки це коштує?"
+        },
+        {
+          "cs": "Ještě něco",
+          "uk": "ще щось",
+          "say": "єщче нецо",
+          "exCs": "Ještě něco? Ne, děkuju.",
+          "exUk": "Ще щось? Ні, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Продавець дав тобі хліб. Що скажеш?",
+          "right": "Děkuju.",
+          "wrong": [
+            "Promiňte.",
+            "Není zač."
+          ],
+          "why": "Děkuju — дякую."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай по змісту.",
+          "pairs": [
+            [
+              "дякую",
+              "Děkuju"
+            ],
+            [
+              "прошу",
+              "Prosím"
+            ],
+            [
+              "нема за що",
+              "Není zač"
+            ],
+            [
+              "вибачте",
+              "Promiňte"
+            ],
+            [
+              "ще щось",
+              "Ještě něco"
+            ]
+          ],
+          "why": "Це п’ять коротких слів ввічливості."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти сказав «Děkuju». Продавець відповідає. Що це означає?",
+          "dialogue": [
+            [
+              "Ty",
+              "Děkuju."
+            ],
+            [
+              "Prodavač",
+              "Není zač."
+            ]
+          ],
+          "right": "Нема за що.",
+          "wrong": [
+            "Вибачте.",
+            "Скільки це коштує?"
+          ],
+          "why": "Není zač — нема за що, відповідь на подяку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти наступив комусь на ногу в черзі.",
+          "right": "Promiňte!",
+          "wrong": [
+            "Děkuju!",
+            "Není zač!"
+          ],
+          "why": "Promiňte — вибачте."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Prodavač: Prosím, chleba. Ty: Děkuju. Prodavač: Není zač.",
+          "statement": "Покупець подякував.",
+          "answer": true,
+          "why": "Děkuju — дякую, не zač — відповідь."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Продавець питає, чи ще щось.",
+          "sentence": "[Ještě něco|Dobrou noc]? Ne, děkuju.",
+          "why": "Ještě něco — ще щось. Це питання продавця."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «дякую» без діакритики.",
+          "sentence": "___. Na shledanou.",
+          "answers": [
+            "dekuju"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Děkuju — дякую. Без діакритики пишемо dekuju."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, скільки це коштує?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kolik to stojí?",
+          "why": "Promiňte — вибачте, а далі звичне питання про ціну."
+        }
+      ]
+    },
+    {
+      "title": "Це все. У вас є?",
+      "goal": "Спитати, чи є товар, і сказати, що це все.",
+      "repeat": [
+        "Děkuju",
+        "Dám si",
+        "chleba"
+      ],
+      "words": [
+        {
+          "cs": "To je všechno",
+          "uk": "це все",
+          "say": "то є вшехно",
+          "exCs": "To je všechno, děkuju.",
+          "exUk": "Це все, дякую."
+        },
+        {
+          "cs": "Máte",
+          "uk": "у вас є",
+          "say": "мате",
+          "exCs": "Máte mléko?",
+          "exUk": "У вас є молоко?"
+        },
+        {
+          "cs": "Nemáme",
+          "uk": "у нас немає",
+          "say": "немаме",
+          "exCs": "Mléko nemáme.",
+          "exUk": "Молока в нас немає."
+        },
+        {
+          "cs": "sýr",
+          "uk": "сир",
+          "say": "сир",
+          "exCs": "Dám si sýr.",
+          "exUk": "Візьму сир."
+        },
+        {
+          "cs": "máslo",
+          "uk": "масло",
+          "say": "масло",
+          "exCs": "Máte máslo?",
+          "exUk": "У вас є масло?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, чи є молоко. Що скажеш?",
+          "right": "Máte mléko?",
+          "wrong": [
+            "Nemáme mléko?",
+            "To je všechno?"
+          ],
+          "why": "Máte — у вас є."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай по змісту.",
+          "pairs": [
+            [
+              "це все",
+              "To je všechno"
+            ],
+            [
+              "у вас є",
+              "Máte"
+            ],
+            [
+              "у нас немає",
+              "Nemáme"
+            ],
+            [
+              "сир",
+              "sýr"
+            ],
+            [
+              "масло",
+              "máslo"
+            ]
+          ],
+          "why": "Це слова й фрази для розмови біля прилавка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про масло. Продавець каже «Nemáme». Що це означає?",
+          "dialogue": [
+            [
+              "Ty",
+              "Máte máslo?"
+            ],
+            [
+              "Prodavač",
+              "Nemáme."
+            ]
+          ],
+          "right": "Масла немає.",
+          "wrong": [
+            "Масло є.",
+            "Масло дорого."
+          ],
+          "why": "Nemáme — у нас немає."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти купив усе, що хотів.",
+          "right": "To je všechno, děkuju.",
+          "wrong": [
+            "Máte všechno, děkuju.",
+            "Nemáme, děkuju."
+          ],
+          "why": "To je všechno — це все."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Продавець каже, що молока немає.",
+          "sentence": "Mléko [nemáme|máte].",
+          "why": "Nemáme — у нас немає."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «сир» без діакритики.",
+          "sentence": "Dám si ___ a chleba.",
+          "answers": [
+            "syr"
+          ],
+          "hint": "Три літери, починається на s.",
+          "why": "Sýr — сир. Без діакритики пишемо syr."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Máte sýr? — Ano. Dám si sýr. To je všechno.",
+          "statement": "Людина купує сир.",
+          "answer": true,
+          "why": "Dám si sýr — візьму сир."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «У вас є масло й сир?». Почни зі слова «Máte».",
+          "sentence": "Máte máslo a sýr?",
+          "why": "Máte máslo a sýr — у вас є масло й сир."
+        }
+      ]
+    },
+    {
+      "title": "Розмова біля прилавка",
+      "goal": "Пройти всю розмову в магазині від привітання до прощання.",
+      "repeat": [
+        "Dobrý den",
+        "Dám si",
+        "Máte",
+        "Nemáme",
+        "To je všechno",
+        "Kartou, prosím",
+        "Děkuju",
+        "Na shledanou",
+        "chleba"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Máte mléko?",
+            "Prodavač: Ano. Co si dáte?",
+            "Ty: Dám si mléko a chleba.",
+            "Prodavač: To je všechno?",
+            "Ty: Ano, děkuju. Kartou, prosím."
+          ],
+          "why": "Розмова іде за порядком: привітання, питання, вибір, оплата."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає, чи це все.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Ještě něco?"
+            ]
+          ],
+          "right": "To je všechno, děkuju.",
+          "wrong": [
+            "Dám si kartou.",
+            "Je to levné."
+          ],
+          "why": "To je všechno — це все."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Хто сказав «Nemáme chleba»?",
+          "right": "Продавець",
+          "wrong": [
+            "Покупець",
+            "Обидва"
+          ],
+          "why": "Nemáme — у нас немає, так каже продавець про свій магазин."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Prodavač: Dobrý den. Ty: Máte sýr? Prodavač: Nemáme.",
+          "statement": "Сиру в магазині немає.",
+          "answer": true,
+          "why": "Nemáme — у нас немає."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Продавець дав тобі здачу й чек.",
+          "right": "Děkuju. Na shledanou.",
+          "wrong": [
+            "Nemáme. Na shledanou.",
+            "Máte. Děkuju."
+          ],
+          "why": "Після покупки дякуємо й прощаємося."
+        },
+        {
+          "type": "matching",
+          "instruction": "Хто що каже?",
+          "pairs": [
+            [
+              "Ти питаєш про товар",
+              "Máte máslo?"
+            ],
+            [
+              "Продавець: нема",
+              "Nemáme."
+            ],
+            [
+              "Ти кажеш, що це все",
+              "To je všechno."
+            ],
+            [
+              "Ти дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна репліка має свого автора."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Візьму сир, це все». Почни зі слова «Dám».",
+          "sentence": "Dám si sýr, to je všechno.",
+          "why": "Dám si sýr — візьму сир, to je všechno — це все."
+        }
+      ]
+    },
+    {
+      "title": "Сіль, цукор, яйця, пиво",
+      "goal": "Назвати ще п’ять товарів із полиці.",
+      "repeat": [
+        "Máte",
+        "Dám si",
+        "Kolik to stojí"
+      ],
+      "words": [
+        {
+          "cs": "sůl",
+          "uk": "сіль",
+          "say": "суль",
+          "exCs": "Máte sůl?",
+          "exUk": "У вас є сіль?"
+        },
+        {
+          "cs": "cukr",
+          "uk": "цукор",
+          "say": "цукр",
+          "exCs": "Cukr nemáme.",
+          "exUk": "Цукру в нас немає."
+        },
+        {
+          "cs": "vejce",
+          "uk": "яйця",
+          "say": "вейце",
+          "exCs": "Dám si vejce.",
+          "exUk": "Візьму яйця."
+        },
+        {
+          "cs": "pivo",
+          "uk": "пиво",
+          "say": "піво",
+          "exCs": "Pivo je drahé.",
+          "exUk": "Пиво дороге."
+        },
+        {
+          "cs": "Dám si džus",
+          "uk": "візьму сік",
+          "say": "дам си джус",
+          "exCs": "Dám si džus.",
+          "exUk": "Візьму сік."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Візьму яйця й сік». Почни зі слова «Dám».",
+          "sentence": "Dám si vejce a džus.",
+          "why": "Dám si vejce a džus — візьму яйця й сік."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи є яйця.",
+          "right": "Máte vejce?",
+          "wrong": [
+            "Máte pivo vejce?",
+            "Vejce nemáte?"
+          ],
+          "why": "Máte vejce — у вас є яйця."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «сіль» без діакритики.",
+          "sentence": "Máte ___?",
+          "answers": [
+            "sul"
+          ],
+          "hint": "Три літери, починається на s.",
+          "why": "Sůl — сіль. Без діакритики пишемо sul."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово до пирога.",
+          "sentence": "Dám si [vejce|pivo] a cukr.",
+          "why": "Яйця й цукор потрібні для пирога."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dám si cukr. Kolik to stojí? Dvacet korun.",
+          "statement": "Цукор коштує двадцять крон.",
+          "answer": true,
+          "why": "Dvacet korun — двадцять крон."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про сіль. Продавець не має.",
+          "dialogue": [
+            [
+              "Ty",
+              "Máte sůl?"
+            ],
+            [
+              "Prodavač",
+              "Sůl nemáme."
+            ]
+          ],
+          "right": "Солі немає.",
+          "wrong": [
+            "Сіль дорога.",
+            "Сіль безкоштовна."
+          ],
+          "why": "Sůl nemáme — солі в нас немає."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "сіль",
+              "sůl"
+            ],
+            [
+              "цукор",
+              "cukr"
+            ],
+            [
+              "яйця",
+              "vejce"
+            ],
+            [
+              "пиво",
+              "pivo"
+            ],
+            [
+              "візьму сік",
+              "Dám si džus"
+            ]
+          ],
+          "why": "Це товари з полиці."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що ти кажеш, якщо хочеш сік?",
+          "right": "Dám si džus.",
+          "wrong": [
+            "Dám si sůl.",
+            "Dám si vejce."
+          ],
+          "why": "Džus — сік."
+        }
+      ]
+    },
+    {
+      "title": "Скільки разом?",
+      "goal": "Спитати суму, показати картку й взяти решту.",
+      "repeat": [
+        "Kartou, prosím",
+        "Dvacet korun"
+      ],
+      "words": [
+        {
+          "cs": "Kolik je to dohromady",
+          "uk": "скільки це разом",
+          "say": "колік є то догромади",
+          "exCs": "Kolik je to dohromady? Čtyřicet.",
+          "exUk": "Скільки це разом? Сорок."
+        },
+        {
+          "cs": "zbytek",
+          "uk": "решта",
+          "say": "збитек",
+          "exCs": "Zbytek, prosím.",
+          "exUk": "Решту, будь ласка."
+        },
+        {
+          "cs": "karta",
+          "uk": "картка",
+          "say": "карта",
+          "exCs": "Mám kartu.",
+          "exUk": "У мене є картка."
+        },
+        {
+          "cs": "Mám kartu",
+          "uk": "у мене є картка",
+          "say": "мам карту",
+          "exCs": "Mám kartu, ne hotově.",
+          "exUk": "У мене є картка, не готівка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти купив кілька речей і хочеш знати суму.",
+          "right": "Kolik je to dohromady?",
+          "wrong": [
+            "Kolik je zbytek?",
+            "Máte kartu?"
+          ],
+          "why": "Kolik je to dohromady — скільки це разом."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «картка» без діакритики.",
+          "sentence": "Mám ___. Kartou, prosím.",
+          "answers": [
+            "kartu"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Mám kartu — у мене є картка. Тут kartu."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Каса показує двадцять крон. Ти питаєш суму.",
+          "right": "Kolik je to dohromady?",
+          "wrong": [
+            "Kolik je to levné?",
+            "Dohromady kolik drahé?"
+          ],
+          "why": "Kolik je to dohromady — скільки це разом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «У мене є картка, карткою, будь ласка». Почни зі слова «Mám».",
+          "sentence": "Mám kartu, kartou, prosím.",
+          "why": "Mám kartu — у мене є картка, kartou, prosím — карткою, будь ласка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі дали більшу купюру. Що кажеш?",
+          "sentence": "[Zbytek|Taška], prosím.",
+          "why": "Zbytek — решта."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ty: Kolik je to dohromady? Prodavač: Dvacet korun. Ty: Mám kartu.",
+          "statement": "Покупець платитиме карткою.",
+          "answer": true,
+          "why": "Mám kartu — у мене є картка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай по змісту.",
+          "pairs": [
+            [
+              "скільки це разом",
+              "Kolik je to dohromady"
+            ],
+            [
+              "решта",
+              "zbytek"
+            ],
+            [
+              "картка",
+              "karta"
+            ],
+            [
+              "у мене є картка",
+              "Mám kartu"
+            ]
+          ],
+          "why": "Це фрази для каси."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає, як платиш.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Hotově, nebo kartou?"
+            ]
+          ],
+          "right": "Mám kartu.",
+          "wrong": [
+            "Zbytek, prosím.",
+            "Dohromady dvacet."
+          ],
+          "why": "Mám kartu — у мене є картка."
+        }
+      ]
+    },
+    {
+      "title": "З життя: чек, SMS, чат",
+      "goal": "Прочитати чек, повідомлення від магазину й чат із сусідом.",
+      "repeat": [
+        "chleba",
+        "mléko",
+        "voda",
+        "Máte",
+        "taška",
+        "Dám si",
+        "Dvacet korun"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай чек.",
+          "title": "Účtenka",
+          "fields": [
+            [
+              "Chleba",
+              "20 Kč"
+            ],
+            [
+              "Mléko",
+              "20 Kč"
+            ],
+            [
+              "Voda",
+              "10 Kč"
+            ],
+            [
+              "Taška",
+              "5 Kč"
+            ]
+          ],
+          "question": "Що на чеку дешевше за все?",
+          "right": "taška",
+          "wrong": [
+            "chleba",
+            "mléko"
+          ],
+          "why": "Taška — пакет, п’ять крон, найдешевше на чеку."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від магазину.",
+          "sender": "Obchod (SMS)",
+          "body": "Dobrý den. Chleba máme. Mléko nemáme. Děkujeme.",
+          "question": "Чого в магазині немає?",
+          "right": "молока",
+          "wrong": [
+            "хліба",
+            "води"
+          ],
+          "why": "Mléko nemáme — молока в нас немає."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти відповідаєш сусідові, що тобі треба молоко.",
+          "right": "Dám si mléko, děkuju.",
+          "wrong": [
+            "Nemáme mléko, děkuju.",
+            "Mléko je účtenka."
+          ],
+          "why": "Dám si — візьму, děkuju — дякую."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із сусідом.",
+          "sender": "Soused (chat)",
+          "body": "Ahoj! Jdu do obchodu. Dám si chleba a vodu. Chceš něco?",
+          "question": "Що сусід купить?",
+          "right": "хліб і воду",
+          "wrong": [
+            "молоко й сир",
+            "воду й пиво"
+          ],
+          "why": "Dám si chleba a vodu — візьму хліб і воду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Účtenka: chleba 20 Kč, voda 10 Kč.",
+          "statement": "Хліб дорожчий за воду.",
+          "answer": true,
+          "why": "Двадцять крон більше за десять."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай ціну зі словами.",
+          "pairs": [
+            [
+              "5 Kč",
+              "pět korun"
+            ],
+            [
+              "10 Kč",
+              "deset korun"
+            ],
+            [
+              "20 Kč",
+              "dvacet korun"
+            ],
+            [
+              "0 Kč",
+              "zdarma"
+            ]
+          ],
+          "why": "Це ціни, які ти вже вмієш читати."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На дверях написано «Nemáme tašky». Що це означає?",
+          "right": "пакетів немає",
+          "wrong": [
+            "пакети безкоштовні",
+            "пакети дорогі"
+          ],
+          "why": "Nemáme tašky — пакетів у нас немає."
+        }
+      ]
+    },
+    {
+      "title": "Гра: що в кошику?",
+      "goal": "Закріпити все з магазину в грі.",
+      "repeat": [
+        "Dobrý den",
+        "chleba",
+        "mléko",
+        "voda",
+        "Dám si",
+        "Máte",
+        "Nemáme",
+        "Kartou, prosím",
+        "Děkuju",
+        "Kolik je to dohromady"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда висипав кошик. З’єднай.",
+          "pairs": [
+            [
+              "сир",
+              "sýr"
+            ],
+            [
+              "масло",
+              "máslo"
+            ],
+            [
+              "яйця",
+              "vejce"
+            ],
+            [
+              "сік",
+              "džus"
+            ],
+            [
+              "пиво",
+              "pivo"
+            ]
+          ],
+          "why": "Це товари, які ти вчив у цих уроках."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Máte sýr?",
+            "Prodavač: Máme. Co si dáte?",
+            "Ty: Dám si sýr a vodu.",
+            "Prodavač: Dvacet pět korun.",
+            "Ty: Kartou, prosím."
+          ],
+          "why": "Спершу привітання й питання, потім вибір, ціна й оплата."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш знати суму за все.",
+          "right": "Kolik je to dohromady?",
+          "wrong": [
+            "Kolik máte dohromady?",
+            "Dohromady kolik děkuju?"
+          ],
+          "why": "Kolik je to dohromady — скільки це разом."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Máte máslo? — Nemáme. Dám si sýr.",
+          "statement": "Людина купить сир.",
+          "answer": true,
+          "why": "Dám si sýr — візьму сир."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Продавець каже «Nemáme». Що це?",
+          "right": "немає в наявності",
+          "wrong": [
+            "це все",
+            "дякую"
+          ],
+          "why": "Nemáme — у нас немає."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Dám} si chleba.",
+            "Máte {mléko}?",
+            "To je {všechno}."
+          ],
+          "extra": [
+            "taška"
+          ],
+          "why": "Dám si — візьму, máte — у вас є, to je všechno — це все."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, візьму хліб і молоко». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, dám si chleba a mléko.",
+          "why": "Привітання й те, що береш: chleba a mléko."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «дякую» без діакритики.",
+          "sentence": "Kartou, prosím. ___.",
+          "answers": [
+            "dekuju"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Děkuju — дякую. Без діакритики dekuju."
+        }
+      ]
+    }
+  ]
+}

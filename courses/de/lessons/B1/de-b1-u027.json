@@ -1,0 +1,1334 @@
+{
+ "id": "de-b1-u027",
+ "lessons": [
+  {
+   "title": "Квитки на потяг",
+   "goal": "Купити квиток на потяг.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Zugticket",
+     "uk": "квиток на потяг",
+     "say": "цуґтікет",
+     "exCs": "Guten Tag, das ist ein Zugticket.",
+     "exUk": "Добрий день, це квиток на потяг."
+    },
+    {
+     "cs": "Ticket für Hin- und Rückfahrt",
+     "uk": "квиток туди й назад",
+     "say": "тікет фюр хін унт рюкфарт",
+     "exCs": "Hallo, das ist ein Ticket für Hin- und Rückfahrt.",
+     "exUk": "Привіт, це квиток туди й назад."
+    },
+    {
+     "cs": "Schalter im Bahnhof",
+     "uk": "каса вокзалу",
+     "say": "шальтер ім банхоф",
+     "exCs": "Entschuldigung, wo ist der Schalter im Bahnhof?",
+     "exUk": "Вибачте, де каса вокзалу?"
+    },
+    {
+     "cs": "Auskunft im Bahnhof",
+     "uk": "довідка на вокзалі",
+     "say": "ауськунфт ім банхоф",
+     "exCs": "Danke, die Auskunft im Bahnhof hilft.",
+     "exUk": "Дякую, довідка на вокзалі допоможе."
+    },
+    {
+     "cs": "Zentralbahnhof",
+     "uk": "головний вокзал",
+     "say": "центральбанхоф",
+     "exCs": "Hallo, ich fahre zum Zentralbahnhof.",
+     "exUk": "Привіт, їду на головний вокзал."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це квиток на потяг. Що кажеш?",
+     "right": "Das ist ein Zugticket.",
+     "wrong": [
+      "Das ist ein Ticket für Hin- und Rückfahrt.",
+      "Ich fahre zum Zentralbahnhof."
+     ],
+     "why": "Zugticket — квиток на потяг."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "квиток на потяг",
+       "Zugticket"
+      ],
+      [
+       "квиток туди й назад",
+       "Ticket für Hin- und Rückfahrt"
+      ],
+      [
+       "каса вокзалу",
+       "Schalter im Bahnhof"
+      ],
+      [
+       "довідка на вокзалі",
+       "Auskunft im Bahnhof"
+      ],
+      [
+       "головний вокзал",
+       "Zentralbahnhof"
+      ]
+     ],
+     "why": "Це про вокзал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ticket für Hin- und Rückfahrt. Schalter im Bahnhof. Der Kaffee ist hier.",
+     "statement": "Це про вокзал.",
+     "answer": true,
+     "why": "Ticket für Hin- und Rückfahrt — квиток туди й назад."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Прохожий",
+       "Kann ich helfen?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, wo ist der Schalter im Bahnhof?"
+      ]
+     ],
+     "right": "Ти питаєш, де каса вокзалу.",
+     "wrong": [
+      "Ти питаєш, де зупиняється море.",
+      "Ти кажеш, що вже купив усе."
+     ],
+     "why": "Schalter im Bahnhof — каса вокзалу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вокзалі» без діакритики.",
+     "sentence": "Danke, die Auskunft im ___ hilft.",
+     "answers": [
+      "Bahnhof"
+     ],
+     "hint": "Починається на B, сім літер.",
+     "why": "Auskunft im Bahnhof — довідка на вокзалі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Головний вокзал.",
+     "sentence": "Hallo, ich fahre zum [Zentralbahnhof|Zugticket].",
+     "why": "Zentralbahnhof — головний вокзал."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Квиток на потяг.",
+     "right": "Guten Tag, Zugticket.",
+     "wrong": [
+      "Guten Tag, für Zug Ticket ist.",
+      "Ist guten Tag Zugticket."
+     ],
+     "why": "Zugticket — квиток на потяг."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, їду на головний вокзал». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich fahre zum Zentralbahnhof.",
+     "why": "Zentralbahnhof — головний вокзал."
+    }
+   ]
+  },
+  {
+   "title": "Відправлення й прибуття",
+   "goal": "Спитати про потяг і платформу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Abfahrt des Zuges",
+     "uk": "відправлення потяга",
+     "say": "абфарт дес цуґес",
+     "exCs": "Guten Tag, wann ist die Abfahrt des Zuges?",
+     "exUk": "Добрий день, коли відправлення потяга?"
+    },
+    {
+     "cs": "Ankunft des Zuges",
+     "uk": "прибуття потяга",
+     "say": "анкунфт дес цуґес",
+     "exCs": "Entschuldigung, wann ist die Ankunft des Zuges?",
+     "exUk": "Вибачте, коли прибуття потяга?"
+    },
+    {
+     "cs": "Im Bahnhof den Zug wechseln",
+     "uk": "пересісти на станції",
+     "say": "ім банхоф ден цуґ векселн",
+     "exCs": "Hallo, ich muss im Bahnhof den Zug wechseln.",
+     "exUk": "Привіт, мушу пересісти на станції."
+    },
+    {
+     "cs": "Verspätung des Zuges",
+     "uk": "запізнення потяга",
+     "say": "фершпетунґ дес цуґес",
+     "exCs": "Danke, ich sehe die Verspätung des Zuges.",
+     "exUk": "Дякую, бачу запізнення потяга."
+    },
+    {
+     "cs": "Gleisnummer",
+     "uk": "платформа номер",
+     "say": "ґлайснуммер",
+     "exCs": "Hallo, Gleisnummer drei ist hier.",
+     "exUk": "Привіт, платформа номер три тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, коли відправлення потяга. Що кажеш?",
+     "right": "Wann ist die Abfahrt des Zuges?",
+     "wrong": [
+      "Wann ist die Ankunft des Zuges?",
+      "Ich muss im Bahnhof den Zug wechseln."
+     ],
+     "why": "Abfahrt des Zuges — відправлення потяга."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ankunft des Zuges. Verspätung des Zuges. Der Kaffee ist hier.",
+     "statement": "Це про потяг.",
+     "answer": true,
+     "why": "Ankunft des Zuges — прибуття потяга."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На платформі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was machen wir?"
+      ],
+      [
+       "Du",
+       "Hallo, ich muss im Bahnhof den Zug wechseln."
+      ]
+     ],
+     "right": "Ти кажеш, що мусиш пересісти на станції.",
+     "wrong": [
+      "Ти кажеш, що потяг уже літає.",
+      "Ти кажеш, що ти залишаєшся тут жити."
+     ],
+     "why": "Im Bahnhof den Zug wechseln — пересісти на станції."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «потяга» без діакритики.",
+     "sentence": "Danke, ich sehe die Verspätung des ___.",
+     "answers": [
+      "Zug"
+     ],
+     "hint": "Починається на Z, три літери.",
+     "why": "Verspätung des Zuges — запізнення потяга."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Платформа номер.",
+     "sentence": "Hallo, [Gleisnummer|Ankunft des Zuges] drei ist hier.",
+     "why": "Gleisnummer — платформа номер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відправлення потяга.",
+     "right": "Guten Tag, Abfahrt des Zuges.",
+     "wrong": [
+      "Guten Tag, Zuges Abfahrt ist.",
+      "Ist guten Tag Abfahrt des Zuges."
+     ],
+     "why": "Abfahrt des Zuges — відправлення потяга."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, коли прибуття потяга?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wann ist die Ankunft des Zuges?",
+     "why": "Ankunft des Zuges — прибуття потяга."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відправлення потяга",
+       "Abfahrt des Zuges"
+      ],
+      [
+       "прибуття потяга",
+       "Ankunft des Zuges"
+      ],
+      [
+       "пересісти на станції",
+       "Im Bahnhof den Zug wechseln"
+      ],
+      [
+       "запізнення потяга",
+       "Verspätung des Zuges"
+      ],
+      [
+       "платформа номер",
+       "Gleisnummer"
+      ]
+     ],
+     "why": "Це про потяг."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: вокзал",
+   "goal": "Повторити слова про вокзал.",
+   "repeat": [
+    "Zugticket",
+    "Ticket für Hin- und Rückfahrt",
+    "Schalter im Bahnhof",
+    "Zentralbahnhof",
+    "Abfahrt des Zuges",
+    "Ankunft des Zuges",
+    "Verspätung des Zuges",
+    "Gleisnummer"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "квиток на потяг",
+       "Zugticket"
+      ],
+      [
+       "каса вокзалу",
+       "Schalter im Bahnhof"
+      ],
+      [
+       "відправлення потяга",
+       "Abfahrt des Zuges"
+      ],
+      [
+       "прибуття потяга",
+       "Ankunft des Zuges"
+      ],
+      [
+       "платформа номер",
+       "Gleisnummer"
+      ]
+     ],
+     "why": "Це слова про вокзал."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, Ticket für Hin- und Rückfahrt für den Zug.",
+      "Schalter: Die Abfahrt des Zuges ist um acht.",
+      "Du: Und die Verspätung des Zuges?",
+      "Schalter: Keine. Gleisnummer zwei."
+     ],
+     "why": "Спершу ти, потім каса."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «головний вокзал»?",
+     "right": "Zentralbahnhof",
+     "wrong": [
+      "Abfahrt des Zuges",
+      "Verspätung des Zuges"
+     ],
+     "why": "Zentralbahnhof — головний вокзал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Schalter im Bahnhof. Ankunft des Zuges.",
+     "statement": "Це про вокзал.",
+     "answer": true,
+     "why": "Schalter im Bahnhof — каса вокзалу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Guten Tag, wann ist [die Abfahrt des Zuges|das Ticket für Hin- und Rückfahrt]?",
+     "why": "Abfahrt des Zuges — відправлення потяга."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «номер» без діакритики.",
+     "sentence": "Hallo, ___ drei.",
+     "answers": [
+      "Handynummer"
+     ],
+     "hint": "Починається на H, 11 літер.",
+     "why": "Gleisnummer — платформа номер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Квиток туди й назад.",
+     "right": "Entschuldigung, Ticket für Hin- und Rückfahrt.",
+     "wrong": [
+      "Entschuldigung, Ticket Rückfahrt ist.",
+      "Ist Entschuldigung Ticket für Hin- und Rückfahrt."
+     ],
+     "why": "Ticket für Hin- und Rückfahrt — квиток туди й назад."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це квиток на потяг». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist ein Zugticket.",
+     "why": "Zugticket — квиток на потяг."
+    }
+   ]
+  },
+  {
+   "title": "У вагоні",
+   "goal": "Влаштуватися у вагоні.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Speisewagen",
+     "uk": "вагон-ресторан",
+     "say": "шпайзеваґен",
+     "exCs": "Guten Tag, wo ist der Speisewagen?",
+     "exUk": "Добрий день, де вагон-ресторан?"
+    },
+    {
+     "cs": "Liegewagen",
+     "uk": "купейний вагон",
+     "say": "ліґеваґен",
+     "exCs": "Entschuldigung, das ist ein Liegewagen.",
+     "exUk": "Вибачте, це купейний вагон."
+    },
+    {
+     "cs": "Zum Bahnsteig gehen",
+     "uk": "іти на платформу",
+     "say": "цум банштайґ ґеєн",
+     "exCs": "Hallo, ich muss zum Bahnsteig gehen.",
+     "exUk": "Привіт, мушу йти на платформу."
+    },
+    {
+     "cs": "Nachtzug",
+     "uk": "нічний потяг",
+     "say": "нахтцуґ",
+     "exCs": "Danke, ich fahre mit dem Nachtzug.",
+     "exUk": "Дякую, їду нічним потягом."
+    },
+    {
+     "cs": "Reiseunterlagen",
+     "uk": "документи для поїздки",
+     "say": "райзеунтерлаґен",
+     "exCs": "Hallo, ich habe Reiseunterlagen.",
+     "exUk": "Привіт, у мене документи для поїздки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де вагон-ресторан. Що кажеш?",
+     "right": "Wo ist der Speisewagen?",
+     "wrong": [
+      "Das ist ein Liegewagen.",
+      "Ich habe Reiseunterlagen."
+     ],
+     "why": "Speisewagen — вагон-ресторан."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед відправленням.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wohin gehst du?"
+      ],
+      [
+       "Du",
+       "Hallo, ich muss zum Bahnsteig gehen."
+      ]
+     ],
+     "right": "Ти кажеш, що мусиш іти на платформу.",
+     "wrong": [
+      "Ти кажеш, що платформа пішла додому.",
+      "Ти кажеш, що не їдеш ніде."
+     ],
+     "why": "Zum Bahnsteig gehen — іти на платформу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «потяг» без діакритики.",
+     "sentence": "Danke, ich fahre mit dem Nacht___.",
+     "answers": [
+      "Zug"
+     ],
+     "hint": "Починається на Z, три літери.",
+     "why": "Nachtzug — нічний потяг."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Документи для поїздки.",
+     "sentence": "Hallo, ich habe [Reiseunterlagen|den Speisewagen].",
+     "why": "Reiseunterlagen — документи для поїздки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Купейний вагон.",
+     "right": "Guten Tag, Liegewagen.",
+     "wrong": [
+      "Guten Tag, Wagen Liege ist.",
+      "Ist guten Tag Liegewagen."
+     ],
+     "why": "Liegewagen — купейний вагон."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, де вагон-ресторан?». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, wo ist der Speisewagen?",
+     "why": "Speisewagen — вагон-ресторан."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вагон-ресторан",
+       "Speisewagen"
+      ],
+      [
+       "купейний вагон",
+       "Liegewagen"
+      ],
+      [
+       "іти на платформу",
+       "Zum Bahnsteig gehen"
+      ],
+      [
+       "нічний потяг",
+       "Nachtzug"
+      ],
+      [
+       "документи для поїздки",
+       "Reiseunterlagen"
+      ]
+     ],
+     "why": "Це про потяг."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Liegewagen. Speisewagen. Der Kaffee ist hier.",
+     "statement": "Це про потяг.",
+     "answer": true,
+     "why": "Liegewagen — купейний вагон."
+    }
+   ]
+  },
+  {
+   "title": "Аеропорт: реєстрація",
+   "goal": "Пройти реєстрацію в аеропорту.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Abfertigung am Flughafen",
+     "uk": "реєстрація в аеропорту",
+     "say": "абфертіґунґ ам флуґхафен",
+     "exCs": "Guten Tag, wo ist die Abfertigung am Flughafen?",
+     "exUk": "Добрий день, де реєстрація в аеропорту?"
+    },
+    {
+     "cs": "Koffer aufgeben",
+     "uk": "здати багаж",
+     "say": "коффер ауфґебен",
+     "exCs": "Entschuldigung, ich will einen Koffer aufgeben.",
+     "exUk": "Вибачте, хочу здати багаж."
+    },
+    {
+     "cs": "Passkontrolle",
+     "uk": "паспортний контроль",
+     "say": "пассконтроле",
+     "exCs": "Hallo, die Passkontrolle ist dort.",
+     "exUk": "Привіт, паспортний контроль там."
+    },
+    {
+     "cs": "Gate-Nummer",
+     "uk": "вихід номер",
+     "say": "ґейт-нуммер",
+     "exCs": "Danke, das ist die Gate-Nummer.",
+     "exUk": "Дякую, це вихід номер."
+    },
+    {
+     "cs": "Einsteigen ins Flugzeug",
+     "uk": "посадка в літак",
+     "say": "айнштайґен інс флуґцойґ",
+     "exCs": "Hallo, das Einsteigen ins Flugzeug beginnt.",
+     "exUk": "Привіт, посадка в літак починається."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де реєстрація в аеропорту. Що кажеш?",
+     "right": "Wo ist die Abfertigung am Flughafen?",
+     "wrong": [
+      "Ich will einen Koffer aufgeben.",
+      "Das Einsteigen ins Flugzeug beginnt."
+     ],
+     "why": "Abfertigung am Flughafen — реєстрація в аеропорту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «номер» без діакритики.",
+     "sentence": "Danke, das ist die Gate-___.",
+     "answers": [
+      "Handynummer"
+     ],
+     "hint": "Починається на H, 11 літер.",
+     "why": "Gate-Nummer — вихід номер."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Посадка в літак.",
+     "sentence": "Hallo, [das Einsteigen ins Flugzeug|Koffer aufgeben] beginnt.",
+     "why": "Einsteigen ins Flugzeug — посадка в літак."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Здати багаж.",
+     "right": "Guten Tag, Koffer aufgeben.",
+     "wrong": [
+      "Guten Tag, Koffer aufgeben ist.",
+      "Ist guten Tag Koffer aufgeben."
+     ],
+     "why": "Koffer aufgeben — здати багаж."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, де реєстрація в аеропорту?». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, wo ist die Abfertigung am Flughafen?",
+     "why": "Abfertigung am Flughafen — реєстрація в аеропорту."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "реєстрація в аеропорту",
+       "Abfertigung am Flughafen"
+      ],
+      [
+       "здати багаж",
+       "Koffer aufgeben"
+      ],
+      [
+       "паспортний контроль",
+       "Passkontrolle"
+      ],
+      [
+       "вихід номер",
+       "Gate-Nummer"
+      ],
+      [
+       "посадка в літак",
+       "Einsteigen ins Flugzeug"
+      ]
+     ],
+     "why": "Це про аеропорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Koffer aufgeben. Passkontrolle. Der Kaffee ist hier.",
+     "statement": "Це про аеропорт.",
+     "answer": true,
+     "why": "Koffer aufgeben — здати багаж."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аеропорту.",
+     "dialogue": [
+      [
+       "Працівник",
+       "Guten Tag."
+      ],
+      [
+       "Du",
+       "Hallo, die Passkontrolle ist dort."
+      ]
+     ],
+     "right": "Ти кажеш, що паспортний контроль там.",
+     "wrong": [
+      "Ти кажеш, що аеропорт на Місяці.",
+      "Ти кажеш, що контролю не було ніколи."
+     ],
+     "why": "Passkontrolle — паспортний контроль."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в аеропорту",
+   "goal": "Поговорити з працівником аеропорту.",
+   "repeat": [
+    "Abfertigung am Flughafen",
+    "Koffer aufgeben",
+    "Passkontrolle",
+    "Gate-Nummer",
+    "Ankunft des Zuges",
+    "Nachtzug",
+    "Reiseunterlagen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, wo ist die Abfertigung am Flughafen?",
+      "Mitarbeiter: Dort. Haben Sie Reiseunterlagen?",
+      "Du: Ja. Ich will einen Koffer aufgeben.",
+      "Mitarbeiter: Danach Passkontrolle und Gate-Nummer fünf."
+     ],
+     "why": "Спершу ти, потім працівник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На стійці.",
+     "dialogue": [
+      [
+       "Працівник",
+       "Was werden Sie als Nächstes tun?"
+      ],
+      [
+       "Du",
+       "Guten Tag, Passkontrolle und Gate-Nummer fünf."
+      ]
+     ],
+     "right": "Ти кажеш, що підеш на контроль і до виходу.",
+     "wrong": [
+      "Ти кажеш, що підеш купувати потяг.",
+      "Ти кажеш, що все закрито."
+     ],
+     "why": "Passkontrolle — паспортний контроль."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, прибуття потяга о восьмій». Почни зі слова «Danke».",
+     "sentence": "Danke, die Ankunft des Zuges ist um acht.",
+     "why": "Ankunft des Zuges — прибуття потяга."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Реєстрація",
+       "Abfertigung am Flughafen."
+      ],
+      [
+       "Здати багаж",
+       "Koffer aufgeben."
+      ],
+      [
+       "Паспортний контроль",
+       "Passkontrolle."
+      ],
+      [
+       "Вихід номер",
+       "Gate-Nummer."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Документи для поїздки.",
+     "right": "Entschuldigung, Reiseunterlagen.",
+     "wrong": [
+      "Entschuldigung, zur Reise Unterlagen sind.",
+      "Ist Entschuldigung Reiseunterlagen."
+     ],
+     "why": "Reiseunterlagen — документи для поїздки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, Koffer aufgeben. Gate-Nummer.",
+     "statement": "Це про аеропорт.",
+     "answer": true,
+     "why": "Koffer aufgeben — здати багаж."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «нічний потяг»?",
+     "right": "Nachtzug",
+     "wrong": [
+      "Gate-Nummer",
+      "Ankunft des Zuges"
+     ],
+     "why": "Nachtzug — нічний потяг."
+    }
+   ]
+  },
+  {
+   "title": "Рейси",
+   "goal": "Говорити про рейси й затримки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Verspäteter Flug",
+     "uk": "запізнілий рейс",
+     "say": "фершпететер флуґ",
+     "exCs": "Hallo, hier ist ein verspäteter Flug.",
+     "exUk": "Привіт, тут запізнілий рейс."
+    },
+    {
+     "cs": "Gestrichener Flug",
+     "uk": "скасований рейс",
+     "say": "ґештріхенер флуґ",
+     "exCs": "Guten Tag, ich habe einen gestrichenen Flug.",
+     "exUk": "Добрий день, у мене скасований рейс."
+    },
+    {
+     "cs": "Abflug des Flugzeugs",
+     "uk": "виліт літака",
+     "say": "абфлуґ дес флуґцойґс",
+     "exCs": "Entschuldigung, wann ist der Abflug des Flugzeugs?",
+     "exUk": "Вибачте, коли виліт літака?"
+    },
+    {
+     "cs": "Direktflug",
+     "uk": "прямий рейс",
+     "say": "дірекфлуґ",
+     "exCs": "Danke, ich will einen Direktflug.",
+     "exUk": "Дякую, хочу прямий рейс."
+    },
+    {
+     "cs": "Landung des Flugzeugs",
+     "uk": "приліт літака",
+     "say": "ландунґ дес флуґцойґс",
+     "exCs": "Hallo, die Landung des Flugzeugs ist um acht.",
+     "exUk": "Привіт, приліт літака о восьмій."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тут запізнілий рейс. Що кажеш?",
+     "right": "Hier ist ein verspäteter Flug.",
+     "wrong": [
+      "Ich habe einen gestrichenen Flug.",
+      "Ich will einen Direktflug."
+     ],
+     "why": "Verspäteter Flug — запізнілий рейс."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Приліт літака.",
+     "sentence": "Hallo, [die Landung des Flugzeugs|ein verspäteter Flug] ist um acht.",
+     "why": "Landung des Flugzeugs — приліт літака."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Скасований рейс.",
+     "right": "Guten Tag, gestrichener Flug.",
+     "wrong": [
+      "Guten Tag, Flug gestrichener ist.",
+      "Ist guten Tag gestrichener Flug."
+     ],
+     "why": "Gestrichener Flug — скасований рейс."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тут запізнілий рейс». Почни зі слова «Hallo».",
+     "sentence": "Hallo, hier ist ein verspäteter Flug.",
+     "why": "Verspäteter Flug — запізнілий рейс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "запізнілий рейс",
+       "Verspäteter Flug"
+      ],
+      [
+       "скасований рейс",
+       "Gestrichener Flug"
+      ],
+      [
+       "виліт літака",
+       "Abflug des Flugzeugs"
+      ],
+      [
+       "прямий рейс",
+       "Direktflug"
+      ],
+      [
+       "приліт літака",
+       "Landung des Flugzeugs"
+      ]
+     ],
+     "why": "Це про рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gestrichener Flug. Direktflug. Der Kaffee ist hier.",
+     "statement": "Це про рейс.",
+     "answer": true,
+     "why": "Gestrichener Flug — скасований рейс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На табло.",
+     "dialogue": [
+      [
+       "Працівник",
+       "Was ist passiert?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, wann ist der Abflug des Flugzeugs?"
+      ]
+     ],
+     "right": "Ти питаєш, коли виліт літака.",
+     "wrong": [
+      "Ти питаєш, де ціле небо.",
+      "Ти кажеш, що ти вже в літаку."
+     ],
+     "why": "Abflug des Flugzeugs — виліт літака."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «рейс» без діакритики.",
+     "sentence": "Danke, ich will einen ___.",
+     "answers": [
+      "alt"
+     ],
+     "hint": "Починається на a, три літери.",
+     "why": "Direktflug — прямий рейс."
+    }
+   ]
+  },
+  {
+   "title": "Після приземлення",
+   "goal": "Забрати багаж і доїхати.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Anschluss am Flughafen",
+     "uk": "пересадка в аеропорту",
+     "say": "аншлус ам флуґхафен",
+     "exCs": "Hallo, ich habe einen Anschluss am Flughafen.",
+     "exUk": "Привіт, у мене пересадка в аеропорту."
+    },
+    {
+     "cs": "Koffer auf dem Band",
+     "uk": "валіза на стрічці",
+     "say": "коффер ауф дем банд",
+     "exCs": "Guten Tag, ich sehe den Koffer auf dem Band.",
+     "exUk": "Добрий день, бачу валізу на стрічці."
+    },
+    {
+     "cs": "Gepäck abholen",
+     "uk": "забрати багаж",
+     "say": "ґепек абголен",
+     "exCs": "Entschuldigung, ich will das Gepäck abholen.",
+     "exUk": "Вибачте, хочу забрати багаж."
+    },
+    {
+     "cs": "Flughafentaxi",
+     "uk": "таксі з аеропорту",
+     "say": "флуґхафентаксі",
+     "exCs": "Danke, ich rufe ein Flughafentaxi.",
+     "exUk": "Дякую, викликаю таксі з аеропорту."
+    },
+    {
+     "cs": "Flughafenbus",
+     "uk": "автобус з аеропорту",
+     "say": "флуґхафенбус",
+     "exCs": "Hallo, der Flughafenbus fährt jede halbe Stunde.",
+     "exUk": "Привіт, автобус з аеропорту їде щопівгодини."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе пересадка в аеропорту. Що кажеш?",
+     "right": "Ich habe einen Anschluss am Flughafen.",
+     "wrong": [
+      "Ich sehe den Koffer auf dem Band.",
+      "Ich rufe ein Flughafentaxi."
+     ],
+     "why": "Anschluss am Flughafen — пересадка в аеропорту."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Валіза на стрічці.",
+     "right": "Guten Tag, Koffer auf dem Band.",
+     "wrong": [
+      "Guten Tag, auf Band Koffer ist.",
+      "Ist guten Tag Koffer auf dem Band."
+     ],
+     "why": "Koffer auf dem Band — валіза на стрічці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, у мене пересадка в аеропорту». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe einen Anschluss am Flughafen.",
+     "why": "Anschluss am Flughafen — пересадка в аеропорту."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пересадка в аеропорту",
+       "Anschluss am Flughafen"
+      ],
+      [
+       "валіза на стрічці",
+       "Koffer auf dem Band"
+      ],
+      [
+       "забрати багаж",
+       "Gepäck abholen"
+      ],
+      [
+       "таксі з аеропорту",
+       "Flughafentaxi"
+      ],
+      [
+       "автобус з аеропорту",
+       "Flughafenbus"
+      ]
+     ],
+     "why": "Це про приліт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Koffer auf dem Band. Flughafentaxi. Der Kaffee ist hier.",
+     "statement": "Це про аеропорт.",
+     "answer": true,
+     "why": "Koffer auf dem Band — валіза на стрічці."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля стрічки.",
+     "dialogue": [
+      [
+       "Працівник",
+       "Was suchen Sie?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich will das Gepäck abholen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш забрати багаж.",
+     "wrong": [
+      "Ти кажеш, що стрічка пішла гуляти.",
+      "Ти кажеш, що багаж уже з’їв."
+     ],
+     "why": "Gepäck abholen — забрати багаж."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «таксі» без діакритики.",
+     "sentence": "Danke, ich rufe ein Flughafen___.",
+     "answers": [
+      "Taxi"
+     ],
+     "hint": "Починається на T, чотири літери.",
+     "why": "Flughafentaxi — таксі з аеропорту."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Автобус з аеропорту.",
+     "sentence": "Hallo, [der Flughafenbus|ein Anschluss am Flughafen] fährt jede halbe Stunde.",
+     "why": "Flughafenbus — автобус з аеропорту."
+    }
+   ]
+  },
+  {
+   "title": "З життя: повідомлення про рейс",
+   "goal": "Прочитати повідомлення авіакомпанії.",
+   "repeat": [
+    "Verspäteter Flug",
+    "Gate-Nummer",
+    "Abflug des Flugzeugs",
+    "Einsteigen ins Flugzeug",
+    "Gepäck abholen",
+    "Flughafenbus",
+    "Reiseunterlagen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай повідомлення.",
+     "title": "Fluginformation",
+     "fields": [
+      [
+       "Alt",
+       "verspäteter Flug, Abflug des Flugzeugs um neun"
+      ],
+      [
+       "Wo",
+       "Gate-Nummer fünf, Einsteigen ins Flugzeug"
+      ],
+      [
+       "Nach der Landung",
+       "Gepäck abholen, Flughafenbus"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "інформація про рейс і вихід на посадку",
+     "wrong": [
+      "меню шкільної їдальні",
+      "рахунок за світло"
+     ],
+     "why": "Verspäteter Flug, Gate-Nummer: інформація про рейс."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Fluggesellschaft (Nachricht)",
+     "body": "Guten Tag! Ihr Flug ist eine Stunde verspätet. Der Abflug des Flugzeugs ist um neun. Gate-Nummer fünf, Einsteigen ins Flugzeug um halb neun. Bitte halten Sie die Reiseunterlagen bereit.",
+     "question": "Що пише авіакомпанія?",
+     "right": "що рейс запізнюється на годину",
+     "wrong": [
+      "що рейс скасовано назавжди й навіки",
+      "що літак уже приземлився вчора"
+     ],
+     "why": "Verspäteter Flug: запізнілий рейс."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Einsteigen ins Flugzeug»?",
+     "right": "посадка в літак",
+     "wrong": [
+      "окрема картина на стіні",
+      "стара кулінарна книга"
+     ],
+     "why": "Einsteigen ins Flugzeug — посадка в літак."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "запізнілий рейс",
+       "Verspäteter Flug"
+      ],
+      [
+       "вихід номер",
+       "Gate-Nummer"
+      ],
+      [
+       "забрати багаж",
+       "Gepäck abholen"
+      ],
+      [
+       "автобус з аеропорту",
+       "Flughafenbus"
+      ]
+     ],
+     "why": "Це слова про рейс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Приліт літака.",
+     "right": "Guten Tag, Landung des Flugzeugs.",
+     "wrong": [
+      "Guten Tag, Flugzeugs Landung ist.",
+      "Ist guten Tag Landung des Flugzeugs."
+     ],
+     "why": "Landung des Flugzeugs — приліт літака."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Danke! Ich warte am Gate-Nummer fünf. Nach der Landung will ich das Gepäck abholen und dann den Flughafenbus ins Zentrum.",
+     "question": "Що відповідаєш ти?",
+     "right": "що чекатимеш біля виходу й поїдеш автобусом",
+     "wrong": [
+      "що полетиш без літака й без квитка",
+      "що купиш аеропорт і закриєш його"
+     ],
+     "why": "Flughafenbus: автобус з аеропорту."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Abflug des Flugzeugs. Gate-Nummer. Der Kaffee ist hier.",
+     "statement": "Це про шкільний іспит.",
+     "answer": false,
+     "why": "Abflug des Flugzeugs — виліт літака."
+    }
+   ]
+  },
+  {
+   "title": "Гра: у дорозі",
+   "goal": "Закріпити слова про потяги й літаки.",
+   "repeat": [
+    "Auskunft im Bahnhof",
+    "Zentralbahnhof",
+    "Im Bahnhof den Zug wechseln",
+    "Speisewagen",
+    "Direktflug",
+    "Gestrichener Flug",
+    "Koffer auf dem Band",
+    "Flughafentaxi"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "довідка на вокзалі",
+       "Auskunft im Bahnhof"
+      ],
+      [
+       "пересісти на станції",
+       "Im Bahnhof den Zug wechseln"
+      ],
+      [
+       "вагон-ресторан",
+       "Speisewagen"
+      ],
+      [
+       "прямий рейс",
+       "Direktflug"
+      ],
+      [
+       "таксі з аеропорту",
+       "Flughafentaxi"
+      ]
+     ],
+     "why": "Це слова про подорож."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, Auskunft im Bahnhof?",
+      "Mitarbeiter: Dort. Haben Sie einen Direktflug?",
+      "Du: Nein, ich muss im Bahnhof den Zug wechseln.",
+      "Mitarbeiter: Dann der Speisewagen und das Flughafentaxi."
+     ],
+     "why": "Спершу ти, потім працівник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «скасований рейс»?",
+     "right": "Gestrichener Flug",
+     "wrong": [
+      "Direktflug",
+      "Koffer auf dem Band"
+     ],
+     "why": "Gestrichener Flug — скасований рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zentralbahnhof. Koffer auf dem Band.",
+     "statement": "Це про подорож.",
+     "answer": true,
+     "why": "Koffer auf dem Band — валіза на стрічці."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Таксі з аеропорту.",
+     "right": "Guten Tag, Flughafentaxi.",
+     "wrong": [
+      "Guten Tag, Taxi Flughafen ist.",
+      "Ist guten Tag Flughafentaxi."
+     ],
+     "why": "Flughafentaxi — таксі з аеропорту."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Durchgehend} alt.",
+      "{Ausgefallene} alt.",
+      "{Essen} Wagen."
+     ],
+     "extra": [
+      "Kofferraum"
+     ],
+     "why": "Це фрази про подорож."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, валіза на стрічці». Почни зі слова «Danke».",
+     "sentence": "Danke, der Koffer auf dem Band ist hier.",
+     "why": "Koffer auf dem Band — валіза на стрічці."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «таксі» без діакритики.",
+     "sentence": "Entschuldigung, wo ist die Abfertigung am ___.",
+     "answers": [
+      "Taxi"
+     ],
+     "hint": "Починається на T, чотири літери.",
+     "why": "Flughafentaxi — таксі з аеропорту."
+    }
+   ]
+  }
+ ]
+}

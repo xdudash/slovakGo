@@ -1,0 +1,1337 @@
+{
+ "id": "de-a2-u018",
+ "lessons": [
+  {
+   "title": "В аптеці: щось від болю, кашлю, нежитю",
+   "goal": "Спитати в аптеці, чи є потрібне.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Haben Sie etwas gegen Schmerzen",
+     "uk": "чи є щось від болю",
+     "say": "габен зі етвас ґеґен шмерцен",
+     "exCs": "Guten Tag, haben Sie etwas gegen Schmerzen.",
+     "exUk": "Добрий день, чи є щось від болю."
+    },
+    {
+     "cs": "Haben Sie etwas gegen Husten",
+     "uk": "чи є щось від кашлю",
+     "say": "габен зі етвас ґеґен густен",
+     "exCs": "Guten Tag, haben Sie etwas gegen Husten.",
+     "exUk": "Добрий день, чи є щось від кашлю."
+    },
+    {
+     "cs": "Haben Sie etwas gegen Schnupfen",
+     "uk": "чи є щось від нежитю",
+     "say": "габен зі етвас ґеґен шнупфен",
+     "exCs": "Entschuldigung, haben Sie etwas gegen Schnupfen.",
+     "exUk": "Вибачте, чи є щось від нежитю."
+    },
+    {
+     "cs": "Haben Sie Vitamine",
+     "uk": "чи є вітаміни",
+     "say": "габен зі вітаміне",
+     "exCs": "Entschuldigung, haben Sie Vitamine.",
+     "exUk": "Вибачте, чи є вітаміни."
+    },
+    {
+     "cs": "Haben Sie Lutschtabletten",
+     "uk": "чи є пастилки",
+     "say": "габен зі лутштаблетен",
+     "exCs": "Danke, haben Sie Lutschtabletten.",
+     "exUk": "Дякую, чи є пастилки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш в аптеці про кашель. Що кажеш?",
+     "right": "Haben Sie etwas gegen Husten.",
+     "wrong": [
+      "Haben Sie Vitamine.",
+      "Haben Sie Lutschtabletten."
+     ],
+     "why": "Haben Sie etwas gegen Husten — чи є щось від кашлю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чи є щось від болю",
+       "Haben Sie etwas gegen Schmerzen"
+      ],
+      [
+       "чи є щось від кашлю",
+       "Haben Sie etwas gegen Husten"
+      ],
+      [
+       "чи є щось від нежитю",
+       "Haben Sie etwas gegen Schnupfen"
+      ],
+      [
+       "чи є вітаміни",
+       "Haben Sie Vitamine"
+      ],
+      [
+       "чи є пастилки",
+       "Haben Sie Lutschtabletten"
+      ]
+     ],
+     "why": "Це фрази для аптеки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Haben Sie Vitamine? Haben Sie Lutschtabletten? Der Kaffee ist hier.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Haben Sie Lutschtabletten — чи є пастилки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag, haben Sie etwas gegen Schmerzen."
+      ],
+      [
+       "Apothekerin",
+       "Ja, hier ist es."
+      ]
+     ],
+     "right": "Ти питаєш щось від болю.",
+     "wrong": [
+      "Ти питаєш щось від кашлю.",
+      "Ти питаєш вітаміни."
+     ],
+     "why": "Haben Sie etwas gegen Schmerzen — чи є щось від болю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кашель».",
+     "sentence": "Guten Tag, haben Sie etwas gegen ___.",
+     "answers": [
+      "Husten"
+     ],
+     "hint": "Починається на H, шість літер.",
+     "why": "Husten — кашель. Без діакритики Husten."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш про нежить.",
+     "sentence": "Entschuldigung, [haben Sie etwas gegen Schnupfen|haben Sie Vitamine].",
+     "why": "Haben Sie etwas gegen Schnupfen — чи є щось від нежитю."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про пастилки.",
+     "right": "Danke, haben Sie Lutschtabletten.",
+     "wrong": [
+      "Danke, Lutschtabletten haben Sie ist.",
+      "Ist danke haben Sie Lutschtabletten."
+     ],
+     "why": "Haben Sie Lutschtabletten — чи є пастилки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, чи є щось від болю». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, haben Sie heute etwas gegen Schmerzen.",
+     "why": "Haben Sie etwas gegen Schmerzen — чи є щось від болю."
+    }
+   ]
+  },
+  {
+   "title": "Крем, краплі, пластир, дезінфекція",
+   "goal": "Спитати про засоби першої потреби.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Haben Sie Creme",
+     "uk": "чи є крем",
+     "say": "габен зі крем",
+     "exCs": "Guten Tag, haben Sie Creme.",
+     "exUk": "Добрий день, чи є крем."
+    },
+    {
+     "cs": "Haben Sie Nasentropfen",
+     "uk": "чи є краплі для носа",
+     "say": "габен зі назентропфен",
+     "exCs": "Guten Tag, haben Sie Nasentropfen.",
+     "exUk": "Добрий день, чи є краплі для носа."
+    },
+    {
+     "cs": "Haben Sie Augentropfen",
+     "uk": "чи є краплі для очей",
+     "say": "габен зі ауґентропфен",
+     "exCs": "Entschuldigung, haben Sie Augentropfen.",
+     "exUk": "Вибачте, чи є краплі для очей."
+    },
+    {
+     "cs": "Haben Sie Pflaster",
+     "uk": "чи є пластир",
+     "say": "габен зі пфластер",
+     "exCs": "Entschuldigung, haben Sie Pflaster.",
+     "exUk": "Вибачте, чи є пластир."
+    },
+    {
+     "cs": "Haben Sie Desinfektionsmittel",
+     "uk": "чи є дезінфекція",
+     "say": "габен зі дезінфекціонсміттель",
+     "exCs": "Danke, haben Sie Desinfektionsmittel.",
+     "exUk": "Дякую, чи є дезінфекція."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Шукаєш пластир. Що кажеш?",
+     "right": "Haben Sie Pflaster.",
+     "wrong": [
+      "Haben Sie Creme.",
+      "Haben Sie Desinfektionsmittel."
+     ],
+     "why": "Haben Sie Pflaster — чи є пластир."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Haben Sie Creme? Haben Sie Desinfektionsmittel? Der Kaffee ist hier.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Haben Sie Desinfektionsmittel — чи є дезінфекція."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, haben Sie Augentropfen."
+      ],
+      [
+       "Apothekerin",
+       "Ja, wir haben welche."
+      ]
+     ],
+     "right": "Ти питаєш краплі для очей.",
+     "wrong": [
+      "Ти питаєш краплі для носа.",
+      "Ти питаєш крем."
+     ],
+     "why": "Haben Sie Augentropfen — чи є краплі для очей."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «крем».",
+     "sentence": "Guten Tag, haben Sie ___.",
+     "answers": [
+      "Handcreme"
+     ],
+     "hint": "Починається на H, дев’ять літер.",
+     "why": "Handcreme — крем. Без діакритики Handcreme."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш краплі для носа.",
+     "sentence": "Entschuldigung, [haben Sie Nasentropfen|haben Sie Creme].",
+     "why": "Haben Sie Nasentropfen — чи є краплі для носа."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про дезінфекцію.",
+     "right": "Danke, haben Sie Desinfektionsmittel.",
+     "wrong": [
+      "Danke, Desinfektionsmittel haben Sie ist.",
+      "Ist danke haben Sie Desinfektionsmittel."
+     ],
+     "why": "Haben Sie Desinfektionsmittel — чи є дезінфекція."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, чи є пластир». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, haben Sie heute Pflaster.",
+     "why": "Haben Sie Pflaster — чи є пластир."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чи є крем",
+       "Haben Sie Creme"
+      ],
+      [
+       "чи є краплі для носа",
+       "Haben Sie Nasentropfen"
+      ],
+      [
+       "чи є краплі для очей",
+       "Haben Sie Augentropfen"
+      ],
+      [
+       "чи є пластир",
+       "Haben Sie Pflaster"
+      ],
+      [
+       "чи є дезінфекція",
+       "Haben Sie Desinfektionsmittel"
+      ]
+     ],
+     "why": "Це фрази для аптеки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: аптека",
+   "goal": "Повторити, що спитати в аптеці.",
+   "repeat": [
+    "Haben Sie etwas gegen Schmerzen",
+    "Haben Sie etwas gegen Husten",
+    "Haben Sie etwas gegen Schnupfen",
+    "Haben Sie Vitamine",
+    "Haben Sie Creme",
+    "Haben Sie Nasentropfen",
+    "Haben Sie Pflaster",
+    "Haben Sie Desinfektionsmittel"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чи є щось від кашлю",
+       "Haben Sie etwas gegen Husten"
+      ],
+      [
+       "чи є вітаміни",
+       "Haben Sie Vitamine"
+      ],
+      [
+       "чи є крем",
+       "Haben Sie Creme"
+      ],
+      [
+       "чи є краплі для носа",
+       "Haben Sie Nasentropfen"
+      ],
+      [
+       "чи є дезінфекція",
+       "Haben Sie Desinfektionsmittel"
+      ]
+     ],
+     "why": "Це фрази для аптеки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, haben Sie etwas gegen Schmerzen.",
+      "Apothekerin: Ja. Noch etwas?",
+      "Du: Haben Sie Creme? Und haben Sie Pflaster.",
+      "Apothekerin: Ja. Bitte."
+     ],
+     "why": "Спершу біль, потім крем."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «чи є щось від нежитю»?",
+     "right": "Haben Sie etwas gegen Schnupfen",
+     "wrong": [
+      "Haben Sie heute Vitamine",
+      "Haben Sie sofort Creme"
+     ],
+     "why": "Haben Sie etwas gegen Schnupfen — чи є щось від нежитю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, haben Sie Nasentropfen? Haben Sie Creme.",
+     "statement": "Питаєш краплі для носа.",
+     "answer": true,
+     "why": "Haben Sie Nasentropfen — чи є краплі для носа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Guten Tag, [haben Sie Pflaster|haben Sie Vitamine].",
+     "why": "Haben Sie Pflaster — чи є пластир."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вітаміни».",
+     "sentence": "Entschuldigung, haben Sie ___.",
+     "answers": [
+      "Vitamine"
+     ],
+     "hint": "Починається на V, вісім літер.",
+     "why": "Vitamine — вітаміни. Без діакритики Vitamine."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш щось від кашлю.",
+     "right": "Guten Tag, haben Sie etwas gegen Husten.",
+     "wrong": [
+      "Guten Tag, gegen Husten etwas haben Sie ist.",
+      "Ist guten Tag haben Sie etwas gegen Husten."
+     ],
+     "why": "Haben Sie etwas gegen Husten — чи є щось від кашлю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, чи є дезінфекція». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, haben Sie bitte heute Desinfektionsmittel.",
+     "why": "Haben Sie Desinfektionsmittel — чи є дезінфекція."
+    }
+   ]
+  },
+  {
+   "title": "Порошок, таблетка, сироп, мазь, термометр",
+   "goal": "Сказати, що саме потрібно.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich brauche ein Pulver",
+     "uk": "мені потрібен порошок",
+     "say": "іх браухе айн пульвер",
+     "exCs": "Guten Tag, ich brauche ein Pulver.",
+     "exUk": "Добрий день, мені потрібен порошок."
+    },
+    {
+     "cs": "Ich brauche eine Tablette",
+     "uk": "мені потрібна таблетка",
+     "say": "іх браухе айне таблетте",
+     "exCs": "Guten Tag, ich brauche eine Tablette.",
+     "exUk": "Добрий день, мені потрібна таблетка."
+    },
+    {
+     "cs": "Ich brauche Hustensaft",
+     "uk": "мені потрібен сироп",
+     "say": "іх браухе густензафт",
+     "exCs": "Entschuldigung, ich brauche Hustensaft.",
+     "exUk": "Вибачте, мені потрібен сироп."
+    },
+    {
+     "cs": "Ich brauche eine Salbe",
+     "uk": "мені потрібна мазь",
+     "say": "іх браухе айне зальбе",
+     "exCs": "Entschuldigung, ich brauche eine Salbe.",
+     "exUk": "Вибачте, мені потрібна мазь."
+    },
+    {
+     "cs": "Ich brauche ein Thermometer",
+     "uk": "мені потрібен термометр",
+     "say": "іх браухе айн термометер",
+     "exCs": "Danke, ich brauche ein Thermometer.",
+     "exUk": "Дякую, мені потрібен термометр."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі потрібна мазь. Що кажеш?",
+     "right": "Ich brauche eine Salbe.",
+     "wrong": [
+      "Ich brauche Hustensaft.",
+      "Ich brauche eine Tablette."
+     ],
+     "why": "Ich brauche eine Salbe — мені потрібна мазь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apothekerin",
+       "Guten Tag. Was brauchen Sie?"
+      ],
+      [
+       "Du",
+       "Ich brauche ein Thermometer. Danke."
+      ]
+     ],
+     "right": "Ти просиш термометр.",
+     "wrong": [
+      "Ти просиш сироп.",
+      "Ти просиш мазь."
+     ],
+     "why": "Ich brauche ein Thermometer — мені потрібен термометр."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «мазь».",
+     "sentence": "Entschuldigung, ich brauche ___.",
+     "answers": [
+      "Salbe"
+     ],
+     "hint": "Починається на S, п’ять літер.",
+     "why": "Salbe — мазь."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі потрібна таблетка.",
+     "sentence": "Guten Tag, [ich brauche eine Tablette|ich brauche Hustensaft].",
+     "why": "Ich brauche eine Tablette — мені потрібна таблетка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тобі потрібен порошок.",
+     "right": "Guten Tag, ich brauche ein Pulver.",
+     "wrong": [
+      "Guten Tag, Pulver brauche ich ist.",
+      "Ist guten Tag ich brauche ein Pulver."
+     ],
+     "why": "Ich brauche ein Pulver — мені потрібен порошок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені потрібен термометр». Почни зі слова «Danke».",
+     "sentence": "Danke, ich brauche heute ein Thermometer.",
+     "why": "Ich brauche ein Thermometer — мені потрібен термометр."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мені потрібен порошок",
+       "Ich brauche ein Pulver"
+      ],
+      [
+       "мені потрібна таблетка",
+       "Ich brauche eine Tablette"
+      ],
+      [
+       "мені потрібен сироп",
+       "Ich brauche Hustensaft"
+      ],
+      [
+       "мені потрібна мазь",
+       "Ich brauche eine Salbe"
+      ],
+      [
+       "мені потрібен термометр",
+       "Ich brauche ein Thermometer"
+      ]
+     ],
+     "why": "Це фрази про ліки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich brauche Hustensaft. Ich brauche eine Salbe. Der Kaffee ist hier.",
+     "statement": "Це про ліки.",
+     "answer": true,
+     "why": "Ich brauche Hustensaft — мені потрібен сироп."
+    }
+   ]
+  },
+  {
+   "title": "Кашляю, чхаю, закладений ніс, дере в горлі",
+   "goal": "Сказати про застуду.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Hals"
+   ],
+   "words": [
+    {
+     "cs": "Huste",
+     "uk": "я кашляю",
+     "say": "хуште",
+     "exCs": "Guten Tag, ich huste.",
+     "exUk": "Добрий день, я кашляю."
+    },
+    {
+     "cs": "Ich niese",
+     "uk": "я чхаю",
+     "say": "іх нізе",
+     "exCs": "Guten Tag, ich niese.",
+     "exUk": "Добрий день, я чхаю."
+    },
+    {
+     "cs": "Meine Nase ist verstopft",
+     "uk": "маю закладений ніс",
+     "say": "майне назе іст ферштопфт",
+     "exCs": "Entschuldigung, meine Nase ist verstopft.",
+     "exUk": "Вибачте, маю закладений ніс."
+    },
+    {
+     "cs": "Ich habe trockenen Husten",
+     "uk": "маю сухий кашель",
+     "say": "іх габе троккенен густен",
+     "exCs": "Entschuldigung, ich habe trockenen Husten.",
+     "exUk": "Вибачте, маю сухий кашель."
+    },
+    {
+     "cs": "Es kratzt im Hals",
+     "uk": "дере в горлі",
+     "say": "ес кратцт ім гальс",
+     "exCs": "Danke, es kratzt im Hals.",
+     "exUk": "Дякую, дере в горлі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти без кінця чхаєш. Що кажеш?",
+     "right": "Ich niese.",
+     "wrong": [
+      "Huste.",
+      "Meine Nase ist verstopft."
+     ],
+     "why": "Ich niese — я чхаю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «чхаю».",
+     "sentence": "Guten Tag, ___.",
+     "answers": [
+      "niese"
+     ],
+     "hint": "Починається на n, п’ять літер.",
+     "why": "Ich niese — я чхаю. Без діакритики niese."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти маєш закладений ніс.",
+     "sentence": "Entschuldigung, [meine Nase ist verstopft|ich huste].",
+     "why": "Meine Nase ist verstopft — маю закладений ніс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш сухий кашель.",
+     "right": "Entschuldigung, ich habe trockenen Husten.",
+     "wrong": [
+      "Entschuldigung, trockenen Husten habe ich ist.",
+      "Ist Entschuldigung ich habe trockenen Husten."
+     ],
+     "why": "Ich habe trockenen Husten — маю сухий кашель."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, я кашляю». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich huste heute Morgen.",
+     "why": "Huste — я кашляю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я кашляю",
+       "Huste"
+      ],
+      [
+       "я чхаю",
+       "Ich niese"
+      ],
+      [
+       "маю закладений ніс",
+       "Meine Nase ist verstopft"
+      ],
+      [
+       "маю сухий кашель",
+       "Ich habe trockenen Husten"
+      ],
+      [
+       "дере в горлі",
+       "Es kratzt im Hals"
+      ]
+     ],
+     "why": "Це фрази про застуду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich huste. Ich niese. Der Kaffee ist hier.",
+     "statement": "Це про застуду.",
+     "answer": true,
+     "why": "Huste — я кашляю."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apothekerin",
+       "Guten Tag. Was plagt Sie?"
+      ],
+      [
+       "Du",
+       "Ich huste. Es kratzt im Hals."
+      ]
+     ],
+     "right": "Ти кашляєш, і в горлі дере.",
+     "wrong": [
+      "Ти чхаєш.",
+      "Ти маєш закладений ніс."
+     ],
+     "why": "Es kratzt im Hals — дере в горлі."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в аптеці",
+   "goal": "Закріпити розмову в аптеці.",
+   "repeat": [
+    "Haben Sie etwas gegen Husten",
+    "Ich brauche Hustensaft",
+    "Ich brauche ein Thermometer",
+    "Huste",
+    "Ich niese",
+    "Ich habe trockenen Husten",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Apothekerin: Guten Tag. Was brauchen Sie?",
+      "Du: Ich huste. Ich habe trockenen Husten.",
+      "Apothekerin: Wir haben Hustensaft.",
+      "Du: Danke. Ich brauche noch ein Thermometer."
+     ],
+     "why": "Спершу кашель, потім сироп."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apothekerin",
+       "Guten Tag. Was plagt Sie?"
+      ],
+      [
+       "Du",
+       "Ich niese. Der Kaffee ist hier."
+      ]
+     ],
+     "right": "Ти кажеш, що чхаєш, кава поруч.",
+     "wrong": [
+      "Ти кажеш, що кашляєш.",
+      "Ти кажеш, що тобі потрібен сироп."
+     ],
+     "why": "Ich niese — я чхаю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені потрібен сироп». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich brauche bitte Hustensaft.",
+     "why": "Ich brauche Hustensaft — мені потрібен сироп."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Кашляєш",
+       "Huste."
+      ],
+      [
+       "Чхаєш",
+       "Ich niese."
+      ],
+      [
+       "Потрібен термометр",
+       "Ich brauche ein Thermometer."
+      ],
+      [
+       "Дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш щось від кашлю.",
+     "right": "Entschuldigung, haben Sie etwas gegen Husten.",
+     "wrong": [
+      "Entschuldigung, gegen Husten etwas haben Sie ist.",
+      "Ist Entschuldigung haben Sie etwas gegen Husten."
+     ],
+     "why": "Haben Sie etwas gegen Husten — чи є щось від кашлю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe trockenen Husten. Ich huste.",
+     "statement": "Я кашляю.",
+     "answer": true,
+     "why": "Huste — я кашляю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «мені потрібен сироп»?",
+     "right": "Ich brauche Hustensaft",
+     "wrong": [
+      "Ich huste heute",
+      "Haben Sie sofort Creme"
+     ],
+     "why": "Ich brauche Hustensaft — мені потрібен сироп."
+    }
+   ]
+  },
+  {
+   "title": "Синець, рана, пухир, висип, опік",
+   "goal": "Сказати про дрібні травми.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich habe einen blauen Fleck",
+     "uk": "маю синець",
+     "say": "іх габе айнен блауен флек",
+     "exCs": "Guten Tag, ich habe einen blauen Fleck.",
+     "exUk": "Добрий день, маю синець."
+    },
+    {
+     "cs": "Ich habe eine Schnittwunde",
+     "uk": "маю різану рану",
+     "say": "іх габе айне шніттвунде",
+     "exCs": "Guten Tag, ich habe eine Schnittwunde.",
+     "exUk": "Добрий день, маю різану рану."
+    },
+    {
+     "cs": "Ich habe eine Blase",
+     "uk": "маю пухир",
+     "say": "іх габе айне блазе",
+     "exCs": "Entschuldigung, ich habe eine Blase.",
+     "exUk": "Вибачте, маю пухир."
+    },
+    {
+     "cs": "Ich habe einen Ausschlag",
+     "uk": "маю висип",
+     "say": "іх габе айнен аусшлаґ",
+     "exCs": "Entschuldigung, ich habe einen Ausschlag.",
+     "exUk": "Вибачте, маю висип."
+    },
+    {
+     "cs": "Ich habe eine Verbrennung",
+     "uk": "маю опік",
+     "say": "іх габе айне ферброннунґ",
+     "exCs": "Danke, ich habe eine Verbrennung.",
+     "exUk": "Дякую, маю опік."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На шкірі висип. Що кажеш?",
+     "right": "Ich habe einen Ausschlag.",
+     "wrong": [
+      "Ich habe eine Blase.",
+      "Ich habe einen blauen Fleck."
+     ],
+     "why": "Ich habe einen Ausschlag — маю висип."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти маєш пухир.",
+     "sentence": "Entschuldigung, [ich habe eine Blase|ich habe einen Ausschlag].",
+     "why": "Ich habe eine Blase — маю пухир."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш синець.",
+     "right": "Entschuldigung, ich habe einen blauen Fleck.",
+     "wrong": [
+      "Entschuldigung, blauen Fleck habe ich ist.",
+      "Ist Entschuldigung ich habe einen blauen Fleck."
+     ],
+     "why": "Ich habe einen blauen Fleck — маю синець."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, маю опік». Почни зі слова «Danke».",
+     "sentence": "Danke, ich habe heute eine Verbrennung.",
+     "why": "Ich habe eine Verbrennung — маю опік."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "маю синець",
+       "Ich habe einen blauen Fleck"
+      ],
+      [
+       "маю різану рану",
+       "Ich habe eine Schnittwunde"
+      ],
+      [
+       "маю пухир",
+       "Ich habe eine Blase"
+      ],
+      [
+       "маю висип",
+       "Ich habe einen Ausschlag"
+      ],
+      [
+       "маю опік",
+       "Ich habe eine Verbrennung"
+      ]
+     ],
+     "why": "Це фрази про дрібні травми."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe einen blauen Fleck. Ich habe eine Blase. Der Kaffee ist hier.",
+     "statement": "Це про шкіру.",
+     "answer": true,
+     "why": "Ich habe eine Blase — маю пухир."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apothekerin",
+       "Guten Tag. Was haben Sie?"
+      ],
+      [
+       "Du",
+       "Ich habe eine Schnittwunde. Ich habe einen blauen Fleck."
+      ]
+     ],
+     "right": "Ти маєш рану й синець.",
+     "wrong": [
+      "Ти маєш лише опік.",
+      "Ти маєш висип."
+     ],
+     "why": "Ich habe eine Schnittwunde — маю різану рану."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «опік».",
+     "sentence": "Danke, ich habe ___.",
+     "answers": [
+      "Verbrennung"
+     ],
+     "hint": "Починається на V, 11 літер.",
+     "why": "Verbrennung — опік. Без діакритики Verbrennung."
+    }
+   ]
+  },
+  {
+   "title": "Рецепт, порада, приймати",
+   "goal": "Зрозуміти слова про рецепт і прийом.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Das gibt es nur auf Rezept",
+     "uk": "це за рецептом",
+     "say": "дас ґібт ес нур ауф рецепт",
+     "exCs": "Guten Tag, das gibt es nur auf Rezept.",
+     "exUk": "Добрий день, це за рецептом."
+    },
+    {
+     "cs": "Ohne Rezept",
+     "uk": "без рецепта",
+     "say": "оне рецепт",
+     "exCs": "Guten Tag, ohne Rezept.",
+     "exUk": "Добрий день, без рецепта."
+    },
+    {
+     "cs": "Ich habe ein Rezept",
+     "uk": "маю рецепт",
+     "say": "іх габе айн рецепт",
+     "exCs": "Entschuldigung, ich habe ein Rezept.",
+     "exUk": "Вибачте, маю рецепт."
+    },
+    {
+     "cs": "Was empfehlen Sie mir",
+     "uk": "що мені порадите",
+     "say": "вас емпфелен зі мір",
+     "exCs": "Entschuldigung, was empfehlen Sie mir.",
+     "exUk": "Вибачте, що мені порадите."
+    },
+    {
+     "cs": "Soll ich das einnehmen",
+     "uk": "маю це приймати",
+     "say": "золь іх дас айннемен",
+     "exCs": "Danke, soll ich das einnehmen.",
+     "exUk": "Дякую, маю це приймати."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Лікар дав рецепт. Що кажеш?",
+     "right": "Ich habe ein Rezept.",
+     "wrong": [
+      "Ohne Rezept.",
+      "Das gibt es nur auf Rezept."
+     ],
+     "why": "Ich habe ein Rezept — маю рецепт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш пораду.",
+     "right": "Entschuldigung, was empfehlen Sie mir.",
+     "wrong": [
+      "Entschuldigung, mir empfehlen Sie was ist.",
+      "Ist Entschuldigung was empfehlen Sie mir."
+     ],
+     "why": "Was empfehlen Sie mir — що мені порадите."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, маю це приймати». Почни зі слова «Danke».",
+     "sentence": "Danke, soll ich das heute einnehmen.",
+     "why": "Soll ich das einnehmen — маю це приймати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це за рецептом",
+       "Das gibt es nur auf Rezept"
+      ],
+      [
+       "без рецепта",
+       "Ohne Rezept"
+      ],
+      [
+       "маю рецепт",
+       "Ich habe ein Rezept"
+      ],
+      [
+       "що мені порадите",
+       "Was empfehlen Sie mir"
+      ],
+      [
+       "маю це приймати",
+       "Soll ich das einnehmen"
+      ]
+     ],
+     "why": "Це фрази про рецепти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das gibt es nur auf Rezept. Ich habe ein Rezept. Der Kaffee ist hier.",
+     "statement": "Це про рецепт.",
+     "answer": true,
+     "why": "Ich habe ein Rezept — маю рецепт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apothekerin",
+       "Guten Tag. Das gibt es nur auf Rezept."
+      ],
+      [
+       "Du",
+       "Ich habe ein Rezept. Danke."
+      ]
+     ],
+     "right": "Ти маєш рецепт.",
+     "wrong": [
+      "Ти не маєш рецепта.",
+      "Ти питаєш пораду."
+     ],
+     "why": "Ich habe ein Rezept — маю рецепт."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рецепт».",
+     "sentence": "Entschuldigung, ich habe ___.",
+     "answers": [
+      "Rezept"
+     ],
+     "hint": "Починається на R, шість літер.",
+     "why": "Rezept — рецепт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ліки без рецепта.",
+     "sentence": "Guten Tag, [ohne Rezept|das gibt es nur auf Rezept].",
+     "why": "Ohne Rezept — без рецепта."
+    }
+   ]
+  },
+  {
+   "title": "З життя: список, SMS, інструкція",
+   "goal": "Прочитати список, SMS і табличку в аптеці.",
+   "repeat": [
+    "Haben Sie Creme",
+    "Ich brauche Hustensaft",
+    "Ich habe ein Rezept",
+    "Ich habe eine Schnittwunde",
+    "Huste",
+    "Danke",
+    "Entschuldigung",
+    "Vitamine"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай список.",
+     "title": "Liste aus der Apotheke",
+     "fields": [
+      [
+       "Handcreme",
+       "Haben Sie Creme"
+      ],
+      [
+       "Sirup",
+       "Ich brauche Hustensaft"
+      ],
+      [
+       "Thermometer",
+       "Ich brauche ein Thermometer"
+      ]
+     ],
+     "question": "Що треба купити?",
+     "right": "крем, сироп і термометр",
+     "wrong": [
+      "пластир, дезінфекцію та краплі для очей",
+      "лише вітаміни й пастилки від болю в горлі"
+     ],
+     "why": "У списку: крем, сироп і термометр."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Mutti (SMS)",
+     "body": "Hallo! Ich huste und habe trockenen Husten. Ich brauche Hustensaft. Danke.",
+     "question": "Що в SMS?",
+     "right": "мамі треба сироп, бо вона кашляє",
+     "wrong": [
+      "мама купила термометр і дезінфекцію для дому",
+      "мамі потрібна мазь, бо в неї синець на нозі"
+     ],
+     "why": "Ich brauche Hustensaft — мені потрібен сироп."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У SMS «Ich brauche Hustensaft». Що це?",
+     "right": "мені потрібен сироп",
+     "wrong": [
+      "я шукаю свій ключ від дверей",
+      "мені потрібна нова куртка до зими"
+     ],
+     "why": "Ich brauche Hustensaft — мені потрібен сироп."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "маю синець",
+       "Ich habe einen blauen Fleck"
+      ],
+      [
+       "це за рецептом",
+       "Das gibt es nur auf Rezept"
+      ],
+      [
+       "я кашляю",
+       "Huste"
+      ],
+      [
+       "що мені порадите",
+       "Was empfehlen Sie mir"
+      ]
+     ],
+     "why": "Це фрази для аптеки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш різану рану.",
+     "right": "Entschuldigung, ich habe eine Schnittwunde.",
+     "wrong": [
+      "Entschuldigung, Schnittwunde habe ich ist.",
+      "Ist Entschuldigung ich habe eine Schnittwunde."
+     ],
+     "why": "Ich habe eine Schnittwunde — маю різану рану."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай табличку.",
+     "sender": "Apotheke (Schild)",
+     "body": "Ohne Rezept: Creme, Tropfen, Vitamine. Auf Rezept: am Schalter.",
+     "question": "Що це?",
+     "right": "ліки без рецепта окремо, за рецептом — біля віконця",
+     "wrong": [
+      "усі ліки продають лише за рецептом і за картою",
+      "аптека зачинена, а ліки можна купити в магазині"
+     ],
+     "why": "Ohne Rezept — без рецепта."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe ein Rezept. Der Kaffee ist hier.",
+     "statement": "Маю рецепт.",
+     "answer": true,
+     "why": "Ich habe ein Rezept — маю рецепт."
+    }
+   ]
+  },
+  {
+   "title": "Гра: аптека",
+   "goal": "Закріпити фрази аптеки в грі.",
+   "repeat": [
+    "Haben Sie etwas gegen Schmerzen",
+    "Haben Sie Creme",
+    "Ich brauche eine Tablette",
+    "Ich brauche eine Salbe",
+    "Ich habe eine Blase",
+    "Ich habe einen Ausschlag",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт у аптеці. З’єднай.",
+     "pairs": [
+      [
+       "чи є щось від болю",
+       "Haben Sie etwas gegen Schmerzen"
+      ],
+      [
+       "чи є крем",
+       "Haben Sie Creme"
+      ],
+      [
+       "мені потрібна таблетка",
+       "Ich brauche eine Tablette"
+      ],
+      [
+       "мені потрібна мазь",
+       "Ich brauche eine Salbe"
+      ],
+      [
+       "маю пухир",
+       "Ich habe eine Blase"
+      ]
+     ],
+     "why": "Це фрази для аптеки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Ich habe einen Ausschlag.",
+      "Du: Entschuldigung, haben Sie Creme.",
+      "Apothekerin: Ja.",
+      "Du: Danke. Ich brauche eine Salbe."
+     ],
+     "why": "Спершу крем, потім мазь."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «маю висип»?",
+     "right": "Ich habe einen Ausschlag",
+     "wrong": [
+      "Ich brauche heute eine Tablette",
+      "Haben Sie sofort Creme"
+     ],
+     "why": "Ich habe einen Ausschlag — маю висип."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich brauche eine Salbe. Ich habe eine Blase.",
+     "statement": "Мені потрібна мазь.",
+     "answer": true,
+     "why": "Ich brauche eine Salbe — мені потрібна мазь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тобі потрібна таблетка.",
+     "right": "Guten Tag, ich brauche eine Tablette.",
+     "wrong": [
+      "Guten Tag, Tablette brauche ich ist.",
+      "Ist guten Tag ich brauche eine Tablette."
+     ],
+     "why": "Ich brauche eine Tablette — мені потрібна таблетка."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Haben Sie} Handcreme.",
+      "{Ich brauche} Salbe.",
+      "{Mir} Blase."
+     ],
+     "extra": [
+      "huste"
+     ],
+     "why": "Це фрази для аптеки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, чи є щось від болю». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, haben Sie bitte etwas gegen Schmerzen.",
+     "why": "Haben Sie etwas gegen Schmerzen — чи є щось від болю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «таблетка».",
+     "sentence": "Guten Tag, ich brauche ___.",
+     "answers": [
+      "eine Tablette"
+     ],
+     "hint": "Починається на e, 13 літер.",
+     "why": "Eine Tablette — таблетка."
+    }
+   ]
+  }
+ ]
+}

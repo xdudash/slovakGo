@@ -1,0 +1,1339 @@
+{
+ "id": "pl-b1-u009",
+ "lessons": [
+  {
+   "title": "Любиш школу?",
+   "goal": "Сказати, що подобається в школі, а що ні.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Przepraszam",
+    "dzięki"
+   ],
+   "words": [
+    {
+     "cs": "Lubię szkołę",
+     "uk": "я люблю школу",
+     "say": "лубє школе",
+     "exCs": "Cześć, ja lubię szkołę.",
+     "exUk": "Привіт, я люблю школу."
+    },
+    {
+     "cs": "Nie lubię szkoły",
+     "uk": "я не люблю школу",
+     "say": "нє лубє школи",
+     "exCs": "Dzień dobry, niestety nie lubię szkoły.",
+     "exUk": "Добрий день, на жаль, я не люблю школу."
+    },
+    {
+     "cs": "Nudzi mnie to",
+     "uk": "мені це нудно",
+     "say": "нудзі мне то",
+     "exCs": "Przepraszam, nudzi mnie to.",
+     "exUk": "Вибачте, мені це нудно."
+    },
+    {
+     "cs": "Sprawia mi to radość",
+     "uk": "мені це подобається",
+     "say": "справя мі то радошьчь",
+     "exCs": "Dziękuję, sprawia mi to radość.",
+     "exUk": "Дякую, мені це подобається."
+    },
+    {
+     "cs": "Interesuje mnie to",
+     "uk": "мене це цікавить",
+     "say": "інтересує мнє то",
+     "exCs": "Cześć, bardzo mnie to interesuje.",
+     "exUk": "Привіт, мене це дуже цікавить."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі нудно. Що кажеш?",
+     "right": "Nudzi mnie to.",
+     "wrong": [
+      "Sprawia mi to radość.",
+      "Interesuje mnie to."
+     ],
+     "why": "Nudzi mnie to — мені це нудно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я люблю школу",
+       "Lubię szkołę"
+      ],
+      [
+       "я не люблю школу",
+       "Nie lubię szkoły"
+      ],
+      [
+       "мені це нудно",
+       "Nudzi mnie to"
+      ],
+      [
+       "мені це подобається",
+       "Sprawia mi to radość"
+      ],
+      [
+       "мене це цікавить",
+       "Interesuje mnie to"
+      ]
+     ],
+     "why": "Це про школу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sprawia mi to radość. Interesuje mnie to. Kawa jest tutaj.",
+     "statement": "Це про інтерес.",
+     "answer": true,
+     "why": "Interesuje mnie to — мене це цікавить."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про школу.",
+     "dialogue": [
+      [
+       "Друг",
+       "Lubisz szkołę?"
+      ],
+      [
+       "Ty",
+       "Tak. Sprawia mi to radość."
+      ]
+     ],
+     "right": "Ти кажеш, що любиш школу й тобі подобається.",
+     "wrong": [
+      "Ти кажеш, що ненавидиш школу.",
+      "Ти кажеш, що школа закрита."
+     ],
+     "why": "Sprawia mi to radość — мені це подобається."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «школу» без діакритики.",
+     "sentence": "Cześć, ja lubię ___.",
+     "answers": [
+      "szkole"
+     ],
+     "hint": "Починається на s, шість літер.",
+     "why": "Lubię szkołę — я люблю школу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Мені нудно.",
+     "sentence": "Dzień dobry, [nudzi mnie to|sprawia mi to radość].",
+     "why": "Nudzi mnie to — мені це нудно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я не люблю школу.",
+     "right": "Przepraszam, nie lubię szkoły.",
+     "wrong": [
+      "Przepraszam, szkoły lubię nie jest.",
+      "Jest przepraszam nie lubię szkoły."
+     ],
+     "why": "Nie lubię szkoły — я не люблю школу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я люблю школу». Почни зі слова «Cześć».",
+     "sentence": "Cześć, ja lubię szkołę, dzięki.",
+     "why": "Lubię szkołę — я люблю школу."
+    }
+   ]
+  },
+  {
+   "title": "Нудно чи легко",
+   "goal": "Оцінити, легко чи нудно вчитися.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "zapomnieć",
+    "Przepraszam"
+   ],
+   "words": [
+    {
+     "cs": "To jest nudne",
+     "uk": "це нудно",
+     "say": "то єст нудне",
+     "exCs": "Cześć, to jest nudne.",
+     "exUk": "Привіт, це нудно."
+    },
+    {
+     "cs": "To proste",
+     "uk": "це легко",
+     "say": "то єст просте",
+     "exCs": "Dzień dobry, to proste.",
+     "exUk": "Добрий день, це легко."
+    },
+    {
+     "cs": "Pisać zadanie domowe",
+     "uk": "писати домашнє завдання",
+     "say": "пісачь задане домове",
+     "exCs": "Przepraszam, muszę pisać zadanie domowe.",
+     "exUk": "Вибачте, мушу писати домашнє завдання."
+    },
+    {
+     "cs": "Zapomnieć zadanie",
+     "uk": "забути домашнє завдання",
+     "say": "запомнєчь задане",
+     "exCs": "Dziękuję, nie chcę zapomnieć zadania.",
+     "exUk": "Дякую, не хочу забути домашнє завдання."
+    },
+    {
+     "cs": "Spóźnić się",
+     "uk": "прийти пізно",
+     "say": "спужьнічь шє",
+     "exCs": "Cześć, nie chcę się spóźnić.",
+     "exUk": "Привіт, не хочу запізнитися."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це легко. Що кажеш?",
+     "right": "To proste.",
+     "wrong": [
+      "To jest nudne.",
+      "Pisać zadanie domowe."
+     ],
+     "why": "To proste — це легко."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pisać zadanie domowe. Spóźnić się. Kawa jest tutaj.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Pisać zadanie domowe — писати домашнє завдання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Мама",
+       "Masz gotowe zadanie?"
+      ],
+      [
+       "Ty",
+       "Nie. Muszę pisać zadanie domowe."
+      ]
+     ],
+     "right": "Ти кажеш, що ще маєш писати завдання.",
+     "wrong": [
+      "Ти кажеш, що все давно зроблено.",
+      "Ти кажеш, що завдання не було."
+     ],
+     "why": "Pisać zadanie domowe — писати домашнє завдання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «завдання» без діакритики.",
+     "sentence": "Przepraszam, muszę pisać ___.",
+     "answers": [
+      "zadanie"
+     ],
+     "hint": "Починається на z, сім літер.",
+     "why": "Pisać zadanie domowe — писати домашнє завдання."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це нудно.",
+     "sentence": "Cześć, [to jest nudne|to proste].",
+     "why": "To jest nudne — це нудно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прийти пізно.",
+     "right": "Dzień dobry, spóźnić się.",
+     "wrong": [
+      "Dzień dobry, późno przyjść jest.",
+      "Jest dzień dobry spóźnić się."
+     ],
+     "why": "Spóźnić się — прийти пізно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не хочу запізнитися». Почни зі слова «Cześć».",
+     "sentence": "Cześć, nie chcę się spóźnić.",
+     "why": "Spóźnić się — прийти пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це нудно",
+       "To jest nudne"
+      ],
+      [
+       "це легко",
+       "To proste"
+      ],
+      [
+       "писати домашнє завдання",
+       "Pisać zadanie domowe"
+      ],
+      [
+       "забути домашнє завдання",
+       "Zapomnieć zadanie"
+      ],
+      [
+       "прийти пізно",
+       "Spóźnić się"
+      ]
+     ],
+     "why": "Це про уроки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: школа",
+   "goal": "Повторити слова про школу й уроки.",
+   "repeat": [
+    "Lubię szkołę",
+    "Nudzi mnie to",
+    "Sprawia mi to radość",
+    "To proste",
+    "Pisać zadanie domowe",
+    "Zapomnieć zadanie",
+    "Spóźnić się",
+    "Interesuje mnie to"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я люблю школу",
+       "Lubię szkołę"
+      ],
+      [
+       "мені це нудно",
+       "Nudzi mnie to"
+      ],
+      [
+       "це легко",
+       "To proste"
+      ],
+      [
+       "писати домашнє завдання",
+       "Pisać zadanie domowe"
+      ],
+      [
+       "прийти пізно",
+       "Spóźnić się"
+      ]
+     ],
+     "why": "Це слова про школу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Lubisz szkołę?",
+      "Kolega: Tak. Interesuje mnie to.",
+      "Ty: A zadanie domowe?",
+      "Kolega: To proste. Muszę pisać zadanie domowe."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «мене це цікавить»?",
+     "right": "Interesuje mnie to",
+     "wrong": [
+      "Nudzi mnie to",
+      "To proste"
+     ],
+     "why": "Interesuje mnie to — мене це цікавить."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, pisać zadanie domowe. Sprawia mi to radość.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Sprawia mi to radość — мені це подобається."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Przepraszam, [zapomnieć zadanie|spóźnić się].",
+     "why": "Zapomnieć zadanie — забути домашнє завдання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «легко» без діакритики.",
+     "sentence": "Dzień dobry, już po ___.",
+     "answers": [
+      "proste"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "To proste — це легко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мені це нудно.",
+     "right": "Dzień dobry, nudzi mnie to.",
+     "wrong": [
+      "Dzień dobry, to mnie nudzi jest.",
+      "Jest dzień dobry nudzi mnie to."
+     ],
+     "why": "Nudzi mnie to — мені це нудно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені це подобається». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, bardzo mnie to cieszy.",
+     "why": "Sprawia mi to radość — мені це подобається."
+    }
+   ]
+  },
+  {
+   "title": "Тест і оцінки",
+   "goal": "Розповісти про тест і оцінки.",
+   "repeat": [
+    "kawa",
+    "Dziękuję",
+    "Przepraszam",
+    "Nie chcę"
+   ],
+   "words": [
+    {
+     "cs": "Napisać sprawdzian",
+     "uk": "написати тест",
+     "say": "напісачь спраждзьян",
+     "exCs": "Cześć, muszę napisać sprawdzian.",
+     "exUk": "Привіт, мушу написати тест."
+    },
+    {
+     "cs": "Dostać piątkę",
+     "uk": "отримати п’ятірку",
+     "say": "достачь пьонтке",
+     "exCs": "Dzień dobry, chcę dostać piątkę.",
+     "exUk": "Добрий день, хочу отримати п’ятірку."
+    },
+    {
+     "cs": "Dostać dwóję",
+     "uk": "отримати одиницю",
+     "say": "достачь двуе",
+     "exCs": "Przepraszam, nie chcę dostać dwói.",
+     "exUk": "Вибачте, не хочу отримати одиницю."
+    },
+    {
+     "cs": "Oblać",
+     "uk": "провалитися",
+     "say": "облачь",
+     "exCs": "Dziękuję, nie chcę oblać.",
+     "exUk": "Дякую, не хочу провалитися."
+    },
+    {
+     "cs": "Powtarzać materiał",
+     "uk": "повторювати матеріал",
+     "say": "повтажачь матеряв",
+     "exCs": "Cześć, muszę powtarzać materiał.",
+     "exUk": "Привіт, мушу повторювати матеріал."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пишеш тест. Що кажеш?",
+     "right": "Muszę napisać sprawdzian.",
+     "wrong": [
+      "Oblać.",
+      "Dostać dwóję."
+     ],
+     "why": "Napisać sprawdzian — написати тест."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед тестом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Jesteś gotowy?"
+      ],
+      [
+       "Ty",
+       "Nie. Muszę powtarzać materiał."
+      ]
+     ],
+     "right": "Ти кажеш, що ще маєш повторити матеріал.",
+     "wrong": [
+      "Ти кажеш, що все знаєш.",
+      "Ти кажеш, що тесту не буде."
+     ],
+     "why": "Powtarzać materiał — повторювати матеріал."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тест» без діакритики.",
+     "sentence": "Cześć, muszę napisać ___.",
+     "answers": [
+      "sprawdzian"
+     ],
+     "hint": "Починається на s, 10 літер.",
+     "why": "Napisać sprawdzian — написати тест."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Провалитися.",
+     "sentence": "Dziękuję, nie chcę [oblać|dostać piątki].",
+     "why": "Oblać — провалитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Отримати одиницю.",
+     "right": "Przepraszam, dostać dwóję.",
+     "wrong": [
+      "Przepraszam, dwóję dostać jest.",
+      "Jest przepraszam dostać dwóję."
+     ],
+     "why": "Dostać dwóję — отримати одиницю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу отримати п’ятірку». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę dostać piątkę.",
+     "why": "Dostać piątkę — отримати п’ятірку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "написати тест",
+       "Napisać sprawdzian"
+      ],
+      [
+       "отримати п’ятірку",
+       "Dostać piątkę"
+      ],
+      [
+       "отримати одиницю",
+       "Dostać dwóję"
+      ],
+      [
+       "провалитися",
+       "Oblać"
+      ],
+      [
+       "повторювати матеріал",
+       "Powtarzać materiał"
+      ]
+     ],
+     "why": "Це про оцінки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dostać piątkę. Napisać sprawdzian. Kawa jest tutaj.",
+     "statement": "Це про оцінки.",
+     "answer": true,
+     "why": "Dostać piątkę — отримати п’ятірку."
+    }
+   ]
+  },
+  {
+   "title": "Учимо й питають",
+   "goal": "Розповісти, як вчаться й відповідають.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Uczyć się na pamięć",
+     "uk": "вчити напам’ять",
+     "say": "учич шє на памєнчь",
+     "exCs": "Cześć, muszę uczyć się na pamięć.",
+     "exUk": "Привіт, мушу вчити напам’ять."
+    },
+    {
+     "cs": "Odpytywanie",
+     "uk": "опитування",
+     "say": "отпитиваньє",
+     "exCs": "Dzień dobry, dziś jest odpytywanie.",
+     "exUk": "Добрий день, сьогодні опитування."
+    },
+    {
+     "cs": "Ściągać",
+     "uk": "списувати",
+     "say": "шьчонґачь",
+     "exCs": "Przepraszam, nie chcę ściągać.",
+     "exUk": "Вибачте, не хочу списувати."
+    },
+    {
+     "cs": "Podpowiadać",
+     "uk": "підказувати",
+     "say": "подповядачь",
+     "exCs": "Dziękuję, nie chcę podpowiadać.",
+     "exUk": "Дякую, не хочу підказувати."
+    },
+    {
+     "cs": "Pytać",
+     "uk": "питати",
+     "say": "питачь",
+     "exCs": "Cześć, chcę pytać.",
+     "exUk": "Привіт, хочу запитати."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сьогодні опитування. Що кажеш?",
+     "right": "Dziś jest odpytywanie.",
+     "wrong": [
+      "Ściągać.",
+      "Podpowiadać."
+     ],
+     "why": "Odpytywanie — опитування."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «опитування» без діакритики.",
+     "sentence": "Dzień dobry, dziś jest ___.",
+     "answers": [
+      "odpytywanie"
+     ],
+     "hint": "Починається на o, 11 літер.",
+     "why": "Odpytywanie — опитування."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підказувати.",
+     "sentence": "Dziękuję, nie chcę [podpowiadać|ściągać].",
+     "why": "Podpowiadać — підказувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Вчити напам’ять.",
+     "right": "Przepraszam, uczyć się na pamięć.",
+     "wrong": [
+      "Przepraszam, na pamięć się uczyć jest.",
+      "Jest przepraszam uczyć się na pamięć."
+     ],
+     "why": "Uczyć się na pamięć — вчити напам’ять."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу запитати». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę pytać nauczyciela.",
+     "why": "Pytać — питати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вчити напам’ять",
+       "Uczyć się na pamięć"
+      ],
+      [
+       "опитування",
+       "Odpytywanie"
+      ],
+      [
+       "списувати",
+       "Ściągać"
+      ],
+      [
+       "підказувати",
+       "Podpowiadać"
+      ],
+      [
+       "питати",
+       "Pytać"
+      ]
+     ],
+     "why": "Це про урок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ściągać. Podpowiadać. Kawa jest tutaj.",
+     "statement": "Це про урок.",
+     "answer": true,
+     "why": "Podpowiadać — підказувати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На уроці.",
+     "dialogue": [
+      [
+       "Учитель",
+       "Kto chce odpowiadać?"
+      ],
+      [
+       "Ty",
+       "Dziś jest odpytywanie. Chcę pytać."
+      ]
+     ],
+     "right": "Ти кажеш, що сьогодні опитування й хочеш запитати.",
+     "wrong": [
+      "Ти кажеш, що урок скасовано.",
+      "Ти кажеш, що спиш."
+     ],
+     "why": "Pytać — питати."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про школу",
+   "goal": "Розповісти другові про школу.",
+   "repeat": [
+    "Lubię szkołę",
+    "Nudzi mnie to",
+    "To proste",
+    "Pisać zadanie domowe",
+    "Napisać sprawdzian",
+    "Dostać piątkę",
+    "Powtarzać materiał",
+    "Odpytywanie"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Lubisz szkołę?",
+      "Ty: Tak. To proste. Dziś jest odpytywanie.",
+      "Kolega: A sprawdzian?",
+      "Ty: Napisać sprawdzian i dostać piątkę."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про уроки.",
+     "dialogue": [
+      [
+       "Друг",
+       "Jak idzie?"
+      ],
+      [
+       "Ty",
+       "Nudzi mnie to."
+      ]
+     ],
+     "right": "Ти кажеш, що тобі нудно.",
+     "wrong": [
+      "Ти кажеш, що тобі дуже цікаво.",
+      "Ти кажеш, що все чудово."
+     ],
+     "why": "Nudzi mnie to — мені це нудно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені це нудно». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, dziś mnie to nudzi.",
+     "why": "Nudzi mnie to — мені це нудно."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Мені нудно",
+       "Nudzi mnie to."
+      ],
+      [
+       "Це легко",
+       "To proste."
+      ],
+      [
+       "Написати тест",
+       "Napisać sprawdzian."
+      ],
+      [
+       "Повторювати матеріал",
+       "Powtarzać materiał."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Писати домашнє завдання.",
+     "right": "Dzień dobry, pisać zadanie domowe.",
+     "wrong": [
+      "Dzień dobry, zadanie pisać jest.",
+      "Jest dzień dobry pisać zadanie domowe."
+     ],
+     "why": "Pisać zadanie domowe — писати домашнє завдання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, lubię szkołę. Powtarzać materiał.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Powtarzać materiał — повторювати матеріал."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «опитування»?",
+     "right": "Odpytywanie",
+     "wrong": [
+      "Pisać zadanie domowe",
+      "Napisać sprawdzian"
+     ],
+     "why": "Odpytywanie — опитування."
+    }
+   ]
+  },
+  {
+   "title": "На уроці",
+   "goal": "Розповісти, як поводитися на уроці.",
+   "repeat": [
+    "kawa",
+    "Dziękuję",
+    "Przepraszam",
+    "Nie chcę"
+   ],
+   "words": [
+    {
+     "cs": "Odpowiadać",
+     "uk": "відповідати",
+     "say": "отповядачь",
+     "exCs": "Cześć, chcę odpowiadać.",
+     "exUk": "Привіт, хочу відповідати."
+    },
+    {
+     "cs": "Zgłaszać się",
+     "uk": "піднімати руку",
+     "say": "згваш'чачь шє",
+     "exCs": "Dzień dobry, muszę się zgłaszać.",
+     "exUk": "Добрий день, мушу піднімати руку."
+    },
+    {
+     "cs": "Uważać na lekcji",
+     "uk": "уважно слухати",
+     "say": "увачьчь на лекцьі",
+     "exCs": "Przepraszam, muszę uważać na lekcji.",
+     "exUk": "Вибачте, мушу уважно слухати."
+    },
+    {
+     "cs": "Słuchać nauczyciela",
+     "uk": "слухати вчителя",
+     "say": "слухачь научичєля",
+     "exCs": "Dziękuję, lubię słuchać nauczyciela.",
+     "exUk": "Дякую, люблю слухати вчителя."
+    },
+    {
+     "cs": "Przeszkadzać na lekcji",
+     "uk": "заважати уроку",
+     "say": "пшешкаджачь на лекцьі",
+     "exCs": "Cześć, nie chcę przeszkadzać na lekcji.",
+     "exUk": "Привіт, не хочу заважати уроку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що слухаєш уважно. Що кажеш?",
+     "right": "Muszę uważać na lekcji.",
+     "wrong": [
+      "Przeszkadzać na lekcji.",
+      "Zgłaszać się."
+     ],
+     "why": "Uważać na lekcji — уважно слухати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Заважати уроку.",
+     "sentence": "Cześć, nie chcę [przeszkadzać na lekcji|się zgłaszać].",
+     "why": "Przeszkadzać na lekcji — заважати уроку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Слухати вчителя.",
+     "right": "Dziękuję, słuchać nauczyciela.",
+     "wrong": [
+      "Dziękuję, nauczyciela słuchać jest.",
+      "Jest dziękuję słuchać nauczyciela."
+     ],
+     "why": "Słuchać nauczyciela — слухати вчителя."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу відповідати». Почни зі слова «Cześć».",
+     "sentence": "Cześć, dziś chcę odpowiadać.",
+     "why": "Odpowiadać — відповідати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відповідати",
+       "Odpowiadać"
+      ],
+      [
+       "піднімати руку",
+       "Zgłaszać się"
+      ],
+      [
+       "уважно слухати",
+       "Uważać na lekcji"
+      ],
+      [
+       "слухати вчителя",
+       "Słuchać nauczyciela"
+      ],
+      [
+       "заважати уроку",
+       "Przeszkadzać na lekcji"
+      ]
+     ],
+     "why": "Це про урок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zgłaszać się. Odpowiadać. Kawa jest tutaj.",
+     "statement": "Це про урок.",
+     "answer": true,
+     "why": "Zgłaszać się — піднімати руку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На уроці.",
+     "dialogue": [
+      [
+       "Учитель",
+       "Kto odpowie?"
+      ],
+      [
+       "Ty",
+       "Ja. Chcę się zgłosić."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш відповісти й піднімаєш руку.",
+     "wrong": [
+      "Ти кажеш, що не знаєш.",
+      "Ти кажеш, що хочеш піти."
+     ],
+     "why": "Zgłaszać się — піднімати руку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «уважно» без діакритики.",
+     "sentence": "Przepraszam, muszę uważać na ___.",
+     "answers": [
+      "uwaga"
+     ],
+     "hint": "Починається на u, п’ять літер.",
+     "why": "Uważać na lekcji — уважно слухати."
+    }
+   ]
+  },
+  {
+   "title": "Люди й місця",
+   "goal": "Назвати людей і місця у школі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Wychowawca",
+     "uk": "класний керівник",
+     "say": "виховавца",
+     "exCs": "Cześć, to jest nasz wychowawca.",
+     "exUk": "Привіт, це наш класний керівник."
+    },
+    {
+     "cs": "Dyrektor szkoły",
+     "uk": "директор школи",
+     "say": "директор школи",
+     "exCs": "Dzień dobry, to jest dyrektor szkoły.",
+     "exUk": "Добрий день, це директор школи."
+    },
+    {
+     "cs": "Wycieczka klasy",
+     "uk": "екскурсія класу",
+     "say": "вичєчка класи",
+     "exCs": "Przepraszam, wycieczka klasy jest jutro.",
+     "exUk": "Вибачте, екскурсія класу завтра."
+    },
+    {
+     "cs": "Siedzieć z tyłu",
+     "uk": "сидіти позаду",
+     "say": "шеджєчь с тиву",
+     "exCs": "Dziękuję, lubię siedzieć z tyłu.",
+     "exUk": "Дякую, люблю сидіти позаду."
+    },
+    {
+     "cs": "Siedzieć w pierwszej ławce",
+     "uk": "сидіти за першою партою",
+     "say": "шеджєчь в пєрвшей вафце",
+     "exCs": "Cześć, muszę siedzieć w pierwszej ławce.",
+     "exUk": "Привіт, мушу сидіти за першою партою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти називаєш директора. Що кажеш?",
+     "right": "To jest dyrektor szkoły.",
+     "wrong": [
+      "Wychowawca.",
+      "Wycieczka klasy."
+     ],
+     "why": "Dyrektor szkoły — директор школи."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Директор школи.",
+     "right": "Dzień dobry, dyrektor szkoły.",
+     "wrong": [
+      "Dzień dobry, szkoły dyrektor jest.",
+      "Jest dzień dobry dyrektor szkoły."
+     ],
+     "why": "Dyrektor szkoły — директор школи."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це наш класний керівник». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest nasz wychowawca.",
+     "why": "Wychowawca — класний керівник."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "класний керівник",
+       "Wychowawca"
+      ],
+      [
+       "директор школи",
+       "Dyrektor szkoły"
+      ],
+      [
+       "екскурсія класу",
+       "Wycieczka klasy"
+      ],
+      [
+       "сидіти позаду",
+       "Siedzieć z tyłu"
+      ],
+      [
+       "сидіти за першою партою",
+       "Siedzieć w pierwszej ławce"
+      ]
+     ],
+     "why": "Це про школу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wychowawca. Dyrektor szkoły. Kawa jest tutaj.",
+     "statement": "Це про людей у школі.",
+     "answer": true,
+     "why": "Wychowawca — класний керівник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про клас.",
+     "dialogue": [
+      [
+       "Друг",
+       "Gdzie siedzisz?"
+      ],
+      [
+       "Ty",
+       "Lubię siedzieć z tyłu."
+      ]
+     ],
+     "right": "Ти кажеш, що любиш сидіти позаду.",
+     "wrong": [
+      "Ти кажеш, що сидиш у першій парті.",
+      "Ти кажеш, що стоїш."
+     ],
+     "why": "Siedzieć z tyłu — сидіти позаду."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «позаду» без діакритики.",
+     "sentence": "Dziękuję, lubię siedzieć ___.",
+     "answers": [
+      "z tylu"
+     ],
+     "hint": "Починається на z, шість літер.",
+     "why": "Siedzieć z tyłu — сидіти позаду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Екскурсія класу.",
+     "sentence": "Przepraszam, [wycieczka klasy|wychowawca] jest jutro.",
+     "why": "Wycieczka klasy — екскурсія класу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: повідомлення від школи",
+   "goal": "Прочитати повідомлення від школи.",
+   "repeat": [
+    "Wycieczka klasy",
+    "Wychowawca",
+    "Napisać sprawdzian",
+    "Powtarzać materiał",
+    "Pisać zadanie domowe",
+    "Odpytywanie",
+    "Spóźnić się",
+    "Uważać na lekcji"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Wiadomość ze szkoły",
+     "fields": [
+      [
+       "Co",
+       "wycieczka klasy"
+      ],
+      [
+       "Kiedy",
+       "w piątek"
+      ],
+      [
+       "Kto",
+       "wychowawca"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "шкільне оголошення про екскурсію",
+     "wrong": [
+      "рецепт пирога з яблуками",
+      "реклама нового телефону"
+     ],
+     "why": "Wycieczka klasy, wychowawca: шкільне оголошення про екскурсію."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Wychowawca (wiadomość)",
+     "body": "Dzień dobry! W poniedziałek będzie odpytywanie, a we wtorek sprawdzian. Proszę powtarzać materiał i nie spóźniać się.",
+     "question": "Що пише вчитель?",
+     "right": "що буде опитування й тест, треба повторити матеріал",
+     "wrong": [
+      "що школа закрита на весь тиждень",
+      "що екскурсія класу буде вже завтра"
+     ],
+     "why": "Odpytywanie i sprawdzian: буде опитування й тест."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Spóźnić się»?",
+     "right": "прийти пізно",
+     "wrong": [
+      "прийти рано",
+      "не прийти зовсім"
+     ],
+     "why": "Spóźnić się — прийти пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "написати тест",
+       "Napisać sprawdzian"
+      ],
+      [
+       "опитування",
+       "Odpytywanie"
+      ],
+      [
+       "уважно слухати",
+       "Uważać na lekcji"
+      ],
+      [
+       "писати домашнє завдання",
+       "Pisać zadanie domowe"
+      ]
+     ],
+     "why": "Це слова про школу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Класний керівник.",
+     "right": "Przepraszam, wychowawca.",
+     "wrong": [
+      "Przepraszam, nauczyciel wychowawca jest.",
+      "Jest przepraszam wychowawca."
+     ],
+     "why": "Wychowawca — класний керівник."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (wiadomość)",
+     "body": "Dzień dobry! Dziękuję. Będę powtarzać materiał i pisać zadanie domowe. Dziś chcę uważać na lekcji.",
+     "question": "Що відповідаєш ти?",
+     "right": "що будеш повторювати й писати завдання",
+     "wrong": [
+      "що не прийдеш на жоден урок",
+      "що забув, де знаходиться школа"
+     ],
+     "why": "Będę powtarzać materiał: будеш повторювати матеріал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wycieczka klasy. Wychowawca. Kawa jest tutaj.",
+     "statement": "Це про відпустку на морі.",
+     "answer": false,
+     "why": "Wycieczka klasy — екскурсія класу."
+    }
+   ]
+  },
+  {
+   "title": "Гра: школа",
+   "goal": "Закріпити слова про школу в грі.",
+   "repeat": [
+    "Lubię szkołę",
+    "Sprawia mi to radość",
+    "To proste",
+    "Ściągać",
+    "Zgłaszać się",
+    "Siedzieć z tyłu",
+    "Wychowawca"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "я люблю школу",
+       "Lubię szkołę"
+      ],
+      [
+       "мені це подобається",
+       "Sprawia mi to radość"
+      ],
+      [
+       "списувати",
+       "Ściągać"
+      ],
+      [
+       "піднімати руку",
+       "Zgłaszać się"
+      ],
+      [
+       "сидіти позаду",
+       "Siedzieć z tyłu"
+      ]
+     ],
+     "why": "Це слова про школу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Jak ci idzie w szkole?",
+      "Ty: Sprawia mi to radość. To proste.",
+      "Kolega: A klasa?",
+      "Ty: Lubię siedzieć z tyłu i się zgłaszać."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «класний керівник»?",
+     "right": "Wychowawca",
+     "wrong": [
+      "Dyrektor szkoły",
+      "Wycieczka klasy"
+     ],
+     "why": "Wychowawca — класний керівник."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, ściągać. Podpowiadać.",
+     "statement": "Це про школу.",
+     "answer": true,
+     "why": "Ściągać — списувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Піднімати руку.",
+     "right": "Dzień dobry, zgłaszać się.",
+     "wrong": [
+      "Dzień dobry, się zgłaszać jest.",
+      "Jest dzień dobry zgłaszać się."
+     ],
+     "why": "Zgłaszać się — піднімати руку."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Lubię} mi się to.",
+      "{Dostać} piątkę.",
+      "{Zgłaszać} się na lekcji."
+     ],
+     "extra": [
+      "nudzi"
+     ],
+     "why": "Це фрази про школу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені це подобається». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, sprawia mi to radość.",
+     "why": "Sprawia mi to radość — мені це подобається."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «одиницю» без діакритики.",
+     "sentence": "Cześć, nie chcę dostać ___.",
+     "answers": [
+      "dwoje"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Dostać dwóję — отримати одиницю."
+    }
+   ]
+  }
+ ]
+}

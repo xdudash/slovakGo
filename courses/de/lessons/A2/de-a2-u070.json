@@ -1,0 +1,1340 @@
+{
+ "id": "de-a2-u070",
+ "lessons": [
+  {
+   "title": "Що зламалося",
+   "goal": "Сказати, що вдома зламалося.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was ist passiert",
+    "Wasserhahn"
+   ],
+   "words": [
+    {
+     "cs": "Es ist kaputt",
+     "uk": "воно зламане",
+     "say": "ес іст каппут",
+     "exCs": "Guten Tag, es ist kaputt.",
+     "exUk": "Добрий день, воно зламане."
+    },
+    {
+     "cs": "Es läuft Wasser",
+     "uk": "тече вода",
+     "say": "ез лойфт ваззер",
+     "exCs": "Hallo, es läuft Wasser.",
+     "exUk": "Привіт, тече вода."
+    },
+    {
+     "cs": "Der Wasserhahn tropft",
+     "uk": "капає кран",
+     "say": "дер вассергаун тропфт",
+     "exCs": "Entschuldigung, der Wasserhahn tropft.",
+     "exUk": "Вибачте, капає кран."
+    },
+    {
+     "cs": "Das Spülbecken ist verstopft",
+     "uk": "засмічена раковина",
+     "say": "дас шпюльбекен іст ферштопфт",
+     "exCs": "Danke, das Spülbecken ist verstopft.",
+     "exUk": "Дякую, засмічена раковина."
+    },
+    {
+     "cs": "Der Strom ist ausgefallen",
+     "uk": "зникло світло",
+     "say": "дер штром іст аусґефаллен",
+     "exCs": "Hallo, der Strom ist ausgefallen.",
+     "exUk": "Привіт, зникло світло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На кухні тече вода. Що кажеш?",
+     "right": "Es läuft Wasser.",
+     "wrong": [
+      "Der Strom ist ausgefallen.",
+      "Es ist kaputt."
+     ],
+     "why": "Es läuft Wasser — тече вода."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Es ist kaputt"
+      ],
+      [
+       "тече вода",
+       "Es läuft Wasser"
+      ],
+      [
+       "капає кран",
+       "Der Wasserhahn tropft"
+      ],
+      [
+       "засмічена раковина",
+       "Das Spülbecken ist verstopft"
+      ],
+      [
+       "зникло світло",
+       "Der Strom ist ausgefallen"
+      ]
+     ],
+     "why": "Це про поломки вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Es läuft Wasser. Der Strom ist ausgefallen. Der Kaffee ist hier.",
+     "statement": "Це про поломку.",
+     "answer": true,
+     "why": "Der Strom ist ausgefallen — зникло світло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Was ist passiert?"
+      ],
+      [
+       "Ти",
+       "Der Wasserhahn tropft und das Spülbecken ist verstopft."
+      ]
+     ],
+     "right": "Ти кажеш, що капає кран і засмічена раковина.",
+     "wrong": [
+      "Ти кажеш, що все працює.",
+      "Ти просиш каву."
+     ],
+     "why": "Das Spülbecken ist verstopft — засмічена раковина."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вода» без діакритики.",
+     "sentence": "Hallo, es läuft ___.",
+     "answers": [
+      "Wasser"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Wasser — вода."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Капає кран.",
+     "sentence": "Guten Tag, [der Wasserhahn tropft|der Strom ist ausgefallen].",
+     "why": "Der Wasserhahn tropft — капає кран."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зникло світло.",
+     "right": "Entschuldigung, der Strom ist ausgefallen.",
+     "wrong": [
+      "Entschuldigung, Strom ausgefallen ist.",
+      "Ist Entschuldigung der Strom ausgefallen."
+     ],
+     "why": "Der Strom ist ausgefallen — зникло світло."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тече вода». Почни зі слова «Hallo».",
+     "sentence": "Hallo, in der Küche läuft Wasser.",
+     "why": "Es läuft Wasser — тече вода."
+    }
+   ]
+  },
+  {
+   "title": "Хто допоможе",
+   "goal": "Назвати майстрів.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Der Strom ist ausgefallen",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Den Handwerker rufen",
+     "uk": "викликати майстра",
+     "say": "ден гандверкер руфен",
+     "exCs": "Guten Tag, den Handwerker rufen.",
+     "exUk": "Добрий день, викликати майстра."
+    },
+    {
+     "cs": "Klempner",
+     "uk": "сантехнік",
+     "say": "клемпнер",
+     "exCs": "Hallo, Klempner.",
+     "exUk": "Привіт, сантехнік."
+    },
+    {
+     "cs": "Elektriker",
+     "uk": "електрик",
+     "say": "елєктрікер",
+     "exCs": "Entschuldigung, Elektriker.",
+     "exUk": "Вибачте, електрик."
+    },
+    {
+     "cs": "Schreiner",
+     "uk": "столяр",
+     "say": "шрайнер",
+     "exCs": "Danke, Schreiner.",
+     "exUk": "Дякую, столяр."
+    },
+    {
+     "cs": "Schlosser",
+     "uk": "слюсар",
+     "say": "шлоссер",
+     "exCs": "Hallo, Schlosser.",
+     "exUk": "Привіт, слюсар."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тече труба. Кого кликати?",
+     "right": "Klempner.",
+     "wrong": [
+      "Schreiner.",
+      "Elektriker."
+     ],
+     "why": "Klempner — сантехнік."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Klempner. Schreiner. Der Kaffee ist hier.",
+     "statement": "Це про майстрів.",
+     "answer": true,
+     "why": "Schreiner — столяр."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Wen rufen wir an?"
+      ],
+      [
+       "Ти",
+       "Elektriker, der Strom ist ausgefallen."
+      ]
+     ],
+     "right": "Ти пропонуєш викликати електрика.",
+     "wrong": [
+      "Ти пропонуєш викликати столяра.",
+      "Ти нікого не кличеш."
+     ],
+     "why": "Elektriker — електрик."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «майстра» без діакритики.",
+     "sentence": "Guten Tag, den ___ rufen.",
+     "answers": [
+      "Handwerker"
+     ],
+     "hint": "Починається на H, 10 літер.",
+     "why": "Handwerker — майстра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Слюсар.",
+     "sentence": "Hallo, [Schlosser|Klempner].",
+     "why": "Schlosser — слюсар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Викликати майстра.",
+     "right": "Entschuldigung, den Handwerker rufen.",
+     "wrong": [
+      "Entschuldigung, Handwerker rufen ist.",
+      "Ist Entschuldigung den Handwerker rufen."
+     ],
+     "why": "Den Handwerker rufen — викликати майстра."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, сантехнік». Почни зі слова «Hallo».",
+     "sentence": "Hallo, der Klempner kommt schon zu uns.",
+     "why": "Klempner — сантехнік."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "викликати майстра",
+       "Den Handwerker rufen"
+      ],
+      [
+       "сантехнік",
+       "Klempner"
+      ],
+      [
+       "електрик",
+       "Elektriker"
+      ],
+      [
+       "столяр",
+       "Schreiner"
+      ],
+      [
+       "слюсар",
+       "Schlosser"
+      ]
+     ],
+     "why": "Це майстри."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: поломки",
+   "goal": "Повторити поломки й майстрів.",
+   "repeat": [
+    "Es ist kaputt",
+    "Es läuft Wasser",
+    "Der Wasserhahn tropft",
+    "Das Spülbecken ist verstopft",
+    "Der Strom ist ausgefallen",
+    "Den Handwerker rufen",
+    "Klempner",
+    "Elektriker"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Es ist kaputt"
+      ],
+      [
+       "капає кран",
+       "Der Wasserhahn tropft"
+      ],
+      [
+       "викликати майстра",
+       "Den Handwerker rufen"
+      ],
+      [
+       "сантехнік",
+       "Klempner"
+      ],
+      [
+       "електрик",
+       "Elektriker"
+      ]
+     ],
+     "why": "Це слова про ремонт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Es läuft Wasser.",
+      "Handwerker: Der Wasserhahn tropft?",
+      "Du: Nein, es ist kaputt.",
+      "Handwerker: Ich komme sofort."
+     ],
+     "why": "Спершу проблема, потім уточнення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зникло світло»?",
+     "right": "Der Strom ist ausgefallen",
+     "wrong": [
+      "Es läuft heute Wasser",
+      "Das Spülbecken ist sofort verstopft"
+     ],
+     "why": "Der Strom ist ausgefallen — зникло світло."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, das Spülbecken ist verstopft. Den Handwerker rufen.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Das Spülbecken ist verstopft — засмічена раковина."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [Klempner|Elektriker].",
+     "why": "Klempner — сантехнік."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кран» без діакритики.",
+     "sentence": "Guten Tag, der ___ tropft.",
+     "answers": [
+      "Wasserhahn"
+     ],
+     "hint": "Починається на W, 10 літер.",
+     "why": "Wasserhahn — кран."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тече вода.",
+     "right": "Hallo, es läuft Wasser.",
+     "wrong": [
+      "Hallo, Wasser läuft ist.",
+      "Ist hallo es läuft Wasser."
+     ],
+     "why": "Es läuft Wasser — тече вода."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, електрик». Почни зі слова «Danke».",
+     "sentence": "Danke, der Elektriker ist schon hier.",
+     "why": "Elektriker — електрик."
+    }
+   ]
+  },
+  {
+   "title": "Техніка й дім",
+   "goal": "Сказати про несправну техніку.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Die Waschmaschine ist kaputtgegangen",
+     "uk": "пральна машина зламалася",
+     "say": "ді вашмашіне іст каппуттґеґанген",
+     "exCs": "Guten Tag, die Waschmaschine ist kaputtgegangen.",
+     "exUk": "Добрий день, пральна машина зламалася."
+    },
+    {
+     "cs": "Kaputter Kühlschrank",
+     "uk": "зламаний холодильник",
+     "say": "каппуттер кюльшранк",
+     "exCs": "Hallo, kaputter Kühlschrank.",
+     "exUk": "Привіт, зламаний холодильник."
+    },
+    {
+     "cs": "Die Heizung geht nicht",
+     "uk": "не працює опалення",
+     "say": "ді гайцунґ ґеєт ніхт",
+     "exCs": "Entschuldigung, die Heizung geht nicht.",
+     "exUk": "Вибачте, не працює опалення."
+    },
+    {
+     "cs": "Das Dach ist undicht",
+     "uk": "тече дах",
+     "say": "дас дах іст ундіхт",
+     "exCs": "Danke, das Dach ist undicht.",
+     "exUk": "Дякую, тече дах."
+    },
+    {
+     "cs": "Geplatztes Rohr",
+     "uk": "тріснула труба",
+     "say": "ґеплацтес рор",
+     "exCs": "Hallo, geplatztes Rohr.",
+     "exUk": "Привіт, тріснула труба."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Не гріє опалення. Що кажеш?",
+     "right": "Die Heizung geht nicht.",
+     "wrong": [
+      "Das Dach ist undicht.",
+      "Geplatztes Rohr."
+     ],
+     "why": "Die Heizung geht nicht — не працює опалення."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Господар",
+       "Was ist los?"
+      ],
+      [
+       "Ти",
+       "Die Waschmaschine ist kaputtgegangen und die Heizung geht nicht."
+      ]
+     ],
+     "right": "Ти кажеш, що зламалася пральна машина й не гріє опалення.",
+     "wrong": [
+      "Ти кажеш, що все гаразд.",
+      "Ти просиш каву."
+     ],
+     "why": "Die Waschmaschine ist kaputtgegangen — пральна машина зламалася."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «дах» без діакритики.",
+     "sentence": "Danke, das ___ ist undicht.",
+     "answers": [
+      "Dach"
+     ],
+     "hint": "Починається на D, чотири літери.",
+     "why": "Dach — дах."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тріснула труба.",
+     "sentence": "Guten Tag, [geplatztes Rohr|kaputter Kühlschrank].",
+     "why": "Geplatztes Rohr — тріснула труба."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зламаний холодильник.",
+     "right": "Entschuldigung, kaputter Kühlschrank.",
+     "wrong": [
+      "Entschuldigung, Kühlschrank kaputt ist.",
+      "Ist Entschuldigung kaputter Kühlschrank."
+     ],
+     "why": "Kaputter Kühlschrank — зламаний холодильник."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тече дах». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das Dach über der Küche ist undicht.",
+     "why": "Das Dach ist undicht — тече дах."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пральна машина зламалася",
+       "Die Waschmaschine ist kaputtgegangen"
+      ],
+      [
+       "зламаний холодильник",
+       "Kaputter Kühlschrank"
+      ],
+      [
+       "не працює опалення",
+       "Die Heizung geht nicht"
+      ],
+      [
+       "тече дах",
+       "Das Dach ist undicht"
+      ],
+      [
+       "тріснула труба",
+       "Geplatztes Rohr"
+      ]
+     ],
+     "why": "Це про дім і техніку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kaputter Kühlschrank. Das Dach ist undicht. Der Kaffee ist hier.",
+     "statement": "Це про дім.",
+     "answer": true,
+     "why": "Das Dach ist undicht — тече дах."
+    }
+   ]
+  },
+  {
+   "title": "Дрібний ремонт",
+   "goal": "Домовитися про дрібний ремонт.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was brauchen Sie",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Die Glühbirne wechseln",
+     "uk": "замінити лампочку",
+     "say": "ді ґлюбірне векселн",
+     "exCs": "Guten Tag, die Glühbirne wechseln.",
+     "exUk": "Добрий день, замінити лампочку."
+    },
+    {
+     "cs": "Das Schloss austauschen",
+     "uk": "замінити замок",
+     "say": "дас шлосс аустаушен",
+     "exCs": "Hallo, das Schloss austauschen.",
+     "exUk": "Привіт, замінити замок."
+    },
+    {
+     "cs": "Die Steckdose reparieren",
+     "uk": "полагодити розетку",
+     "say": "ді штекдозе репарірен",
+     "exCs": "Entschuldigung, die Steckdose reparieren.",
+     "exUk": "Вибачте, полагодити розетку."
+    },
+    {
+     "cs": "Neue Batterie",
+     "uk": "нова батарейка",
+     "say": "нойе батері",
+     "exCs": "Danke, neue Batterie.",
+     "exUk": "Дякую, нова батарейка."
+    },
+    {
+     "cs": "Sicherungen",
+     "uk": "запобіжники",
+     "say": "зіхерунґен",
+     "exCs": "Hallo, Sicherungen.",
+     "exUk": "Привіт, запобіжники."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Перегоріла лампочка. Що кажеш?",
+     "right": "Die Glühbirne wechseln.",
+     "wrong": [
+      "Das Schloss austauschen.",
+      "Sicherungen."
+     ],
+     "why": "Die Glühbirne wechseln — замінити лампочку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «замок» без діакритики.",
+     "sentence": "Hallo, die Glühbirne ___.",
+     "answers": [
+      "Schloss"
+     ],
+     "hint": "Починається на S, сім літер.",
+     "why": "Schloss — замок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нова батарейка.",
+     "sentence": "Guten Tag, [neue Batterie|Sicherungen].",
+     "why": "Neue Batterie — нова батарейка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замінити замок.",
+     "right": "Entschuldigung, das Schloss austauschen.",
+     "wrong": [
+      "Entschuldigung, Schloss austauschen ist.",
+      "Ist Entschuldigung das Schloss austauschen."
+     ],
+     "why": "Das Schloss austauschen — замінити замок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, запобіжники». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Sicherungen sind im Flur.",
+     "why": "Sicherungen — запобіжники."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замінити лампочку",
+       "Die Glühbirne wechseln"
+      ],
+      [
+       "замінити замок",
+       "Das Schloss austauschen"
+      ],
+      [
+       "полагодити розетку",
+       "Die Steckdose reparieren"
+      ],
+      [
+       "нова батарейка",
+       "Neue Batterie"
+      ],
+      [
+       "запобіжники",
+       "Sicherungen"
+      ]
+     ],
+     "why": "Це дрібний ремонт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sicherungen. Neue Batterie. Der Kaffee ist hier.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Sicherungen — запобіжники."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Was brauchen Sie?"
+      ],
+      [
+       "Ти",
+       "Die Steckdose reparieren und die Glühbirne wechseln."
+      ]
+     ],
+     "right": "Ти просиш полагодити розетку й замінити лампочку.",
+     "wrong": [
+      "Ти просиш замінити замок.",
+      "Ти просиш каву."
+     ],
+     "why": "Die Steckdose reparieren — полагодити розетку."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з майстром",
+   "goal": "Пояснити майстру проблему.",
+   "repeat": [
+    "Es ist kaputt",
+    "Es läuft Wasser",
+    "Der Strom ist ausgefallen",
+    "Den Handwerker rufen",
+    "Klempner",
+    "Die Waschmaschine ist kaputtgegangen",
+    "Die Heizung geht nicht",
+    "Die Glühbirne wechseln"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Handwerker: Guten Tag, was ist passiert?",
+      "Du: Es läuft Wasser und die Heizung geht nicht.",
+      "Handwerker: Den Klempner rufen?",
+      "Du: Ja, danke."
+     ],
+     "why": "Спершу питання, потім проблема."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Was funktioniert nicht?"
+      ],
+      [
+       "Ти",
+       "Die Waschmaschine ist kaputtgegangen und der Strom ist ausgefallen."
+      ]
+     ],
+     "right": "Ти кажеш, що зламалася пральна машина й зникло світло.",
+     "wrong": [
+      "Ти кажеш, що тече дах.",
+      "Ти просиш каву."
+     ],
+     "why": "Der Strom ist ausgefallen — зникло світло."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, воно зламане». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, es ist schon lange kaputt.",
+     "why": "Es ist kaputt — воно зламане."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Вода",
+       "Es läuft Wasser."
+      ],
+      [
+       "Світло",
+       "Der Strom ist ausgefallen."
+      ],
+      [
+       "Майстер",
+       "Den Handwerker rufen."
+      ],
+      [
+       "Опалення",
+       "Die Heizung geht nicht."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замінити лампочку.",
+     "right": "Guten Tag, die Glühbirne wechseln.",
+     "wrong": [
+      "Guten Tag, Glühbirne wechseln ist.",
+      "Ist guten Tag die Glühbirne wechseln."
+     ],
+     "why": "Die Glühbirne wechseln — замінити лампочку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, es ist kaputt. Es läuft Wasser.",
+     "statement": "Це про поломку.",
+     "answer": true,
+     "why": "Es ist kaputt — воно зламане."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «сантехнік»?",
+     "right": "Klempner",
+     "wrong": [
+      "Es läuft heute Wasser",
+      "Die Heizung geht sofort nicht"
+     ],
+     "why": "Klempner — сантехнік."
+    }
+   ]
+  },
+  {
+   "title": "Фарбування й підлога",
+   "goal": "Розповісти про ремонт кімнати.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Das Zimmer streichen",
+     "uk": "пофарбувати кімнату",
+     "say": "дас ціммер штрайхен",
+     "exCs": "Guten Tag, das Zimmer streichen.",
+     "exUk": "Добрий день, пофарбувати кімнату."
+    },
+    {
+     "cs": "Die Küche streichen",
+     "uk": "пофарбувати кухню",
+     "say": "ді кюхе штрайхен",
+     "exCs": "Hallo, die Küche streichen.",
+     "exUk": "Привіт, пофарбувати кухню."
+    },
+    {
+     "cs": "Anstreichen",
+     "uk": "пофарбувати",
+     "say": "анштрайхен",
+     "exCs": "Entschuldigung, anstreichen.",
+     "exUk": "Вибачте, пофарбувати."
+    },
+    {
+     "cs": "Wandfliesen",
+     "uk": "плитка",
+     "say": "вандфлізен",
+     "exCs": "Danke, Wandfliesen.",
+     "exUk": "Дякую, плитка."
+    },
+    {
+     "cs": "Das Fenster lässt sich nicht schließen",
+     "uk": "вікно не зачиняється",
+     "say": "дас фенстер лесст зіх ніхт шліссен",
+     "exCs": "Hallo, das Fenster lässt sich nicht schließen.",
+     "exUk": "Привіт, вікно не зачиняється."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш пофарбувати кімнату. Що кажеш?",
+     "right": "Das Zimmer streichen.",
+     "wrong": [
+      "Die Küche streichen.",
+      "Wandfliesen."
+     ],
+     "why": "Das Zimmer streichen — пофарбувати кімнату."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вікно не зачиняється.",
+     "sentence": "Guten Tag, [das Fenster lässt sich nicht schließen|anstreichen].",
+     "why": "Das Fenster lässt sich nicht schließen — вікно не зачиняється."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пофарбувати.",
+     "right": "Entschuldigung, anstreichen.",
+     "wrong": [
+      "Entschuldigung, anstreichen ist ist.",
+      "Ist Entschuldigung anstreichen."
+     ],
+     "why": "Anstreichen — пофарбувати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, пофарбувати кухню». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Küche und das Zimmer streichen.",
+     "why": "Die Küche streichen — пофарбувати кухню."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пофарбувати кімнату",
+       "Das Zimmer streichen"
+      ],
+      [
+       "пофарбувати кухню",
+       "Die Küche streichen"
+      ],
+      [
+       "пофарбувати",
+       "Anstreichen"
+      ],
+      [
+       "плитка",
+       "Wandfliesen"
+      ],
+      [
+       "вікно не зачиняється",
+       "Das Fenster lässt sich nicht schließen"
+      ]
+     ],
+     "why": "Це про ремонт кімнати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wandfliesen. Anstreichen. Der Kaffee ist hier.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Wandfliesen — плитка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Was machen wir?"
+      ],
+      [
+       "Ти",
+       "Die Küche streichen und Wandfliesen."
+      ]
+     ],
+     "right": "Ти просиш пофарбувати кухню й покласти плитку.",
+     "wrong": [
+      "Ти просиш замінити замок.",
+      "Ти просиш каву."
+     ],
+     "why": "Die Küche streichen — пофарбувати кухню."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «плитка» без діакритики.",
+     "sentence": "Danke, ___.",
+     "answers": [
+      "Wandfliesen"
+     ],
+     "hint": "Починається на W, 11 літер.",
+     "why": "Wandfliesen — плитка."
+    }
+   ]
+  },
+  {
+   "title": "Домовитися про ремонт",
+   "goal": "Домовитися про час і ціну.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "ich komme"
+   ],
+   "words": [
+    {
+     "cs": "Wann reparieren Sie es",
+     "uk": "коли ви це полагодите",
+     "say": "ван репарірен зі ес",
+     "exCs": "Guten Tag, wann reparieren Sie es?",
+     "exUk": "Добрий день, коли ви це полагодите?"
+    },
+    {
+     "cs": "Ich komme morgen",
+     "uk": "я прийду завтра",
+     "say": "іх коме морґен",
+     "exCs": "Hallo, ich komme morgen.",
+     "exUk": "Привіт, я прийду завтра."
+    },
+    {
+     "cs": "Können Sie kommen",
+     "uk": "ви можете прийти",
+     "say": "коннен зі комен",
+     "exCs": "Entschuldigung, können Sie kommen?",
+     "exUk": "Вибачте, ви можете прийти?"
+    },
+    {
+     "cs": "Schicken Sie mir den Preis",
+     "uk": "надішліть мені ціну",
+     "say": "шікен зі мір ден прайс",
+     "exCs": "Danke, schicken Sie mir den Preis.",
+     "exUk": "Дякую, надішліть мені ціну."
+    },
+    {
+     "cs": "Danke für die Reparatur",
+     "uk": "дякую за ремонт",
+     "say": "данке фюр ді репаратур",
+     "exCs": "Hallo, danke für die Reparatur.",
+     "exUk": "Привіт, дякую за ремонт."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про час ремонту. Що кажеш?",
+     "right": "Wann reparieren Sie es?",
+     "wrong": [
+      "Ich komme morgen.",
+      "Danke für die Reparatur."
+     ],
+     "why": "Wann reparieren Sie es — коли ви це полагодите."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ви можете прийти?",
+     "right": "Entschuldigung, können Sie kommen?",
+     "wrong": [
+      "Entschuldigung, kommen können Sie ist?",
+      "Ist Entschuldigung können Sie kommen?"
+     ],
+     "why": "Können Sie kommen — ви можете прийти."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, дякую за ремонт». Почни зі слова «Hallo».",
+     "sentence": "Hallo, danke für die Reparatur und den Preis.",
+     "why": "Danke für die Reparatur — дякую за ремонт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "коли ви це полагодите",
+       "Wann reparieren Sie es"
+      ],
+      [
+       "я прийду завтра",
+       "Ich komme morgen"
+      ],
+      [
+       "ви можете прийти",
+       "Können Sie kommen"
+      ],
+      [
+       "надішліть мені ціну",
+       "Schicken Sie mir den Preis"
+      ],
+      [
+       "дякую за ремонт",
+       "Danke für die Reparatur"
+      ]
+     ],
+     "why": "Це домовленості з майстром."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich komme morgen. Schicken Sie mir den Preis. Der Kaffee ist hier.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Ich komme morgen — я прийду завтра."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Wann möchten Sie?"
+      ],
+      [
+       "Ти",
+       "Können Sie morgen kommen? Schicken Sie mir den Preis."
+      ]
+     ],
+     "right": "Ти просиш прийти завтра й надіслати ціну.",
+     "wrong": [
+      "Ти просиш прийти минулого року.",
+      "Ти просиш лише каву."
+     ],
+     "why": "Schicken Sie mir den Preis — надішліть мені ціну."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «завтра» без діакритики.",
+     "sentence": "Hallo, ich komme ___.",
+     "answers": [
+      "morgen"
+     ],
+     "hint": "Починається на m, шість літер.",
+     "why": "Morgen — завтра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дякую за ремонт.",
+     "sentence": "Guten Tag, [danke für die Reparatur|können Sie kommen].",
+     "why": "Danke für die Reparatur — дякую за ремонт."
+    }
+   ]
+  },
+  {
+   "title": "З життя: повідомлення майстру",
+   "goal": "Прочитати повідомлення про ремонт.",
+   "repeat": [
+    "Es ist kaputt",
+    "Es läuft Wasser",
+    "Die Heizung geht nicht",
+    "Den Handwerker rufen",
+    "Die Glühbirne wechseln",
+    "Wann reparieren Sie es",
+    "Schicken Sie mir den Preis",
+    "Danke für die Reparatur"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запис про ремонт.",
+     "title": "Wohnungsreparatur",
+     "fields": [
+      [
+       "Problem",
+       "es läuft Wasser"
+      ],
+      [
+       "Handwerker",
+       "Klempner"
+      ],
+      [
+       "Wann",
+       "Ich komme morgen"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "запис про виклик сантехніка",
+     "wrong": [
+      "рецепт тістечка з маком на п’ятнадцять осіб",
+      "розклад автобусів на вихідні по місту"
+     ],
+     "why": "Es läuft Wasser, Klempner, ich komme morgen: запис про виклик сантехніка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Klempner (SMS)",
+     "body": "Guten Tag! Ich komme morgen. Der Wasserhahn tropft und das Spülbecken ist verstopft? Den Preis schicken will ich nicht, ich sage ihn vor Ort. Danke.",
+     "question": "Що в SMS?",
+     "right": "майстер повідомляє, що прийде завтра",
+     "wrong": [
+      "майстер скасовує візит і їде у відпустку",
+      "майстер просить гроші на новий телефон"
+     ],
+     "why": "Ich komme morgen — я прийду завтра."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Schicken Sie mir den Preis»?",
+     "right": "надішліть мені ціну",
+     "wrong": [
+      "я прийду завтра",
+      "тече дах"
+     ],
+     "why": "Schicken Sie mir den Preis — надішліть мені ціну."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Es ist kaputt"
+      ],
+      [
+       "не працює опалення",
+       "Die Heizung geht nicht"
+      ],
+      [
+       "замінити лампочку",
+       "Die Glühbirne wechseln"
+      ],
+      [
+       "дякую за ремонт",
+       "Danke für die Reparatur"
+      ]
+     ],
+     "why": "Це слова про ремонт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Надішліть мені ціну.",
+     "right": "Guten Tag, schicken Sie mir den Preis.",
+     "wrong": [
+      "Guten Tag, Preis schicken Sie mir ist.",
+      "Ist guten Tag schicken Sie mir den Preis."
+     ],
+     "why": "Schicken Sie mir den Preis — надішліть мені ціну."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Guten Tag! Danke. Können Sie morgen um neun kommen? Es läuft Wasser und die Heizung geht nicht. Danke für die Reparatur.",
+     "question": "Що в SMS?",
+     "right": "ти домовляєшся про візит майстра",
+     "wrong": [
+      "ти скасовуєш візит і просиш рахунок",
+      "ти питаєш дорогу до вокзалу в місті"
+     ],
+     "why": "Können Sie kommen — ви можете прийти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wann reparieren Sie es. Den Handwerker rufen. Der Kaffee ist hier.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Den Handwerker rufen — викликати майстра."
+    }
+   ]
+  },
+  {
+   "title": "Гра: майстер на виклик",
+   "goal": "Закріпити слова про ремонт у грі.",
+   "repeat": [
+    "Es ist kaputt",
+    "Es läuft Wasser",
+    "Die Heizung geht nicht",
+    "Den Handwerker rufen",
+    "Klempner",
+    "Die Glühbirne wechseln",
+    "Wann reparieren Sie es",
+    "Danke für die Reparatur"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт зламав кран. З’єднай.",
+     "pairs": [
+      [
+       "воно зламане",
+       "Es ist kaputt"
+      ],
+      [
+       "тече вода",
+       "Es läuft Wasser"
+      ],
+      [
+       "не працює опалення",
+       "Die Heizung geht nicht"
+      ],
+      [
+       "викликати майстра",
+       "Den Handwerker rufen"
+      ],
+      [
+       "сантехнік",
+       "Klempner"
+      ]
+     ],
+     "why": "Це фрази про ремонт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Es läuft Wasser.",
+      "Du: Den Handwerker rufen.",
+      "Klempner: Wann reparieren Sie es? Sofort.",
+      "Du: Danke für die Reparatur."
+     ],
+     "why": "Спершу проблема, потім майстер."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «замінити лампочку»?",
+     "right": "Die Glühbirne wechseln",
+     "wrong": [
+      "Wann reparieren Sie es heute",
+      "Es läuft sofort Wasser"
+     ],
+     "why": "Die Glühbirne wechseln — замінити лампочку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ist es kaputt? Klempner.",
+     "statement": "Це про ремонт.",
+     "answer": true,
+     "why": "Klempner — сантехнік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Дякую за ремонт.",
+     "right": "Guten Tag, danke für die Reparatur.",
+     "wrong": [
+      "Guten Tag, Reparatur für danke ist.",
+      "Ist guten Tag danke für die Reparatur."
+     ],
+     "why": "Danke für die Reparatur — дякую за ремонт."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Fließt} Wasser.",
+      "{Anrufen} Handwerker.",
+      "{Es geht nicht} Heizung."
+     ],
+     "extra": [
+      "Klempner"
+     ],
+     "why": "Це фрази про ремонт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, коли ви це полагодите». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wann reparieren Sie es, bitte?",
+     "why": "Wann reparieren Sie es — коли ви це полагодите."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ремонт» без діакритики.",
+     "sentence": "Guten Tag, danke für die ___.",
+     "answers": [
+      "Reparatur"
+     ],
+     "hint": "Починається на R, дев’ять літер.",
+     "why": "Reparatur — ремонт."
+    }
+   ]
+  }
+ ]
+}

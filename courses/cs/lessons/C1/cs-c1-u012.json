@@ -1,0 +1,1347 @@
+{
+  "id": "cs-c1-u012",
+  "lessons": [
+    {
+      "title": "Застуда й тиск",
+      "goal": "Розповісти, що болить.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Mám kašel",
+        "teplota"
+      ],
+      "words": [
+        {
+          "cs": "Mám kašel a rýmu",
+          "uk": "у мене кашель і нежить",
+          "say": "мам кашел а рімо",
+          "exCs": "Ahoj, mám kašel a rýmu.",
+          "exUk": "Привіт, у мене кашель і нежить."
+        },
+        {
+          "cs": "Dýchací potíže",
+          "uk": "проблеми з диханням",
+          "say": "дихаці потіже",
+          "exCs": "Ahoj, to je dýchací potíže.",
+          "exUk": "Привіт, це проблеми з диханням."
+        },
+        {
+          "cs": "Vysoký tlak",
+          "uk": "високий тиск",
+          "say": "високі тлак",
+          "exCs": "Ahoj, to je vysoký tlak.",
+          "exUk": "Привіт, це високий тиск."
+        },
+        {
+          "cs": "Zvýšená teplota",
+          "uk": "підвищена температура",
+          "say": "звішена теплота",
+          "exCs": "Ahoj, to je zvýšená teplota.",
+          "exUk": "Привіт, це підвищена температура."
+        },
+        {
+          "cs": "Vyšetření krve",
+          "uk": "аналіз крові",
+          "say": "вишетржені крве",
+          "exCs": "Ahoj, to je vyšetření krve.",
+          "exUk": "Привіт, це аналіз крові."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «у мене кашель і нежить»?",
+          "right": "Mám kašel a rýmu.",
+          "wrong": [
+            "To je dýchací potíže.",
+            "To je vysoký tlak."
+          ],
+          "why": "Mám kašel a rýmu — у мене кашель і нежить."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "у мене кашель і нежить",
+              "Mám kašel a rýmu"
+            ],
+            [
+              "проблеми з диханням",
+              "Dýchací potíže"
+            ],
+            [
+              "високий тиск",
+              "Vysoký tlak"
+            ],
+            [
+              "підвищена температура",
+              "Zvýšená teplota"
+            ],
+            [
+              "аналіз крові",
+              "Vyšetření krve"
+            ]
+          ],
+          "why": "Це про симптоми."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dýchací potíže. Vysoký tlak. Káva je tady.",
+          "statement": "Це про симптоми.",
+          "answer": true,
+          "why": "Vysoký tlak — високий тиск."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У лікаря.",
+          "dialogue": [
+            [
+              "Друг",
+              "Dobrý den, nejsem v pořádku."
+            ],
+            [
+              "Ty",
+              "Ahoj, to je vysoký tlak."
+            ]
+          ],
+          "right": "Ти кажеш: «це високий тиск».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Vysoký tlak — високий тиск."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «температура» без діакритики.",
+          "sentence": "Ahoj, to je zvýšená ___.",
+          "answers": [
+            "teplota"
+          ],
+          "hint": "Сім літер, починається на t.",
+          "why": "Zvýšená teplota — підвищена температура."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Аналіз крові.",
+          "sentence": "Ahoj, to je [vyšetření krve|dýchací potíže].",
+          "why": "Vyšetření krve — аналіз крові."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Аналіз крові.",
+          "right": "Ahoj, to je vyšetření krve.",
+          "wrong": [
+            "Ahoj, krve vyšetření je to je.",
+            "Je ahoj to je vyšetření krve."
+          ],
+          "why": "Vyšetření krve — аналіз крові."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це проблеми з диханням». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je dýchací potíže.",
+          "why": "Dýchací potíže — проблеми з диханням."
+        }
+      ]
+    },
+    {
+      "title": "Консультація",
+      "goal": "Поговорити з лікарем.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Mám otázku",
+        "čekárna"
+      ],
+      "words": [
+        {
+          "cs": "Poradit se s lékařem",
+          "uk": "порадитися з лікарем",
+          "say": "порадіт се с лекаржем",
+          "exCs": "Ahoj, chci poradit se s lékařem.",
+          "exUk": "Привіт, хочу порадитися з лікарем."
+        },
+        {
+          "cs": "Druhý názor",
+          "uk": "друга думка",
+          "say": "другі назор",
+          "exCs": "Ahoj, to je druhý názor.",
+          "exUk": "Привіт, це друга думка."
+        },
+        {
+          "cs": "Čekárna u ordinace",
+          "uk": "приймальня біля кабінету",
+          "say": "чекарна у ординаце",
+          "exCs": "Ahoj, to je čekárna u ordinace.",
+          "exUk": "Привіт, це приймальня біля кабінету."
+        },
+        {
+          "cs": "Výsledky testů",
+          "uk": "результати тестів",
+          "say": "віследкі тесту",
+          "exCs": "Ahoj, to je výsledky testů.",
+          "exUk": "Привіт, це результати тестів."
+        },
+        {
+          "cs": "Předepsat léky",
+          "uk": "виписати ліки",
+          "say": "пржедепсат леки",
+          "exCs": "Ahoj, chci předepsat léky.",
+          "exUk": "Привіт, хочу виписати ліки."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «порадитися з лікарем»?",
+          "right": "Chci poradit se s lékařem.",
+          "wrong": [
+            "To je druhý názor.",
+            "To je čekárna u ordinace."
+          ],
+          "why": "Poradit se s lékařem — порадитися з лікарем."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Druhý názor. Čekárna u ordinace. Káva je tady.",
+          "statement": "Це про лікаря.",
+          "answer": true,
+          "why": "Čekárna u ordinace — приймальня біля кабінету."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В поліклініці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Dobrý den, mám otázku."
+            ],
+            [
+              "Ty",
+              "Ahoj, to je čekárna u ordinace."
+            ]
+          ],
+          "right": "Ти кажеш: «це приймальня біля кабінету».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Čekárna u ordinace — приймальня біля кабінету."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «тестів» без діакритики.",
+          "sentence": "Ahoj, to je výsledky ___.",
+          "answers": [
+            "testu"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Výsledky testů — результати тестів."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Виписати ліки.",
+          "sentence": "Ahoj, chci [předepsat léky|druhý názor].",
+          "why": "Předepsat léky — виписати ліки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Виписати ліки.",
+          "right": "Ahoj, chci předepsat léky.",
+          "wrong": [
+            "Ahoj, léky předepsat chci je.",
+            "Je ahoj chci předepsat léky."
+          ],
+          "why": "Předepsat léky — виписати ліки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це друга думка». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je druhý názor.",
+          "why": "Druhý názor — друга думка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "порадитися з лікарем",
+              "Poradit se s lékařem"
+            ],
+            [
+              "друга думка",
+              "Druhý názor"
+            ],
+            [
+              "приймальня біля кабінету",
+              "Čekárna u ordinace"
+            ],
+            [
+              "результати тестів",
+              "Výsledky testů"
+            ],
+            [
+              "виписати ліки",
+              "Předepsat léky"
+            ]
+          ],
+          "why": "Це про лікаря."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: симптоми й лікар",
+      "goal": "Повторити слова про здоров’я.",
+      "repeat": [
+        "Mám kašel a rýmu",
+        "Dýchací potíže",
+        "Vysoký tlak",
+        "Zvýšená teplota",
+        "Poradit se s lékařem",
+        "Druhý názor",
+        "Čekárna u ordinace",
+        "Předepsat léky"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "у мене кашель і нежить",
+              "Mám kašel a rýmu"
+            ],
+            [
+              "проблеми з диханням",
+              "Dýchací potíže"
+            ],
+            [
+              "високий тиск",
+              "Vysoký tlak"
+            ],
+            [
+              "порадитися з лікарем",
+              "Poradit se s lékařem"
+            ],
+            [
+              "друга думка",
+              "Druhý názor"
+            ]
+          ],
+          "why": "Це про здоров’я."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, mám kašel a rýmu. Dýchací potíže.",
+            "Kamarád: Vysoký tlak. Zvýšená teplota.",
+            "Ty: Poradit se s lékařem. Druhý názor.",
+            "Kamarád: Čekárna u ordinace. Předepsat léky."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «приймальня біля кабінету»?",
+          "right": "Čekárna u ordinace",
+          "wrong": [
+            "Dýchací potíže",
+            "Předepsat léky"
+          ],
+          "why": "Čekárna u ordinace — приймальня біля кабінету."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mám kašel a rýmu. Dýchací potíže. Káva je tady.",
+          "statement": "Це про здоров’я.",
+          "answer": true,
+          "why": "Dýchací potíže — проблеми з диханням."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "У мене кашель і нежить.",
+          "sentence": "Ahoj, [mám kašel a rýmu|poradit se s lékařem].",
+          "why": "Mám kašel a rýmu — у мене кашель і нежить."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «кров» без діакритики.",
+          "sentence": "Ahoj, to je vyšetření ___.",
+          "answers": [
+            "krve"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Mám kašel a rýmu — у мене кашель і нежить."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "У мене кашель і нежить.",
+          "right": "Ahoj, mám kašel a rýmu.",
+          "wrong": [
+            "Ahoj, rýmu a kašel mám je.",
+            "Je ahoj mám kašel a rýmu."
+          ],
+          "why": "Mám kašel a rýmu — у мене кашель і нежить."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це приймальня біля кабінету». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je čekárna u ordinace.",
+          "why": "Čekárna u ordinace — приймальня біля кабінету."
+        }
+      ]
+    },
+    {
+      "title": "Ліки й зуби",
+      "goal": "Розповісти про ліки.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "kontrola",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "Brát tablety ráno",
+          "uk": "пити таблетки вранці",
+          "say": "брат таблети рано",
+          "exCs": "Ahoj, chci brát tablety ráno.",
+          "exUk": "Привіт, хочу пити таблетки вранці."
+        },
+        {
+          "cs": "Lék na předpis",
+          "uk": "ліки за рецептом",
+          "say": "лек на пржедпис",
+          "exCs": "Ahoj, to je lék na předpis.",
+          "exUk": "Привіт, це ліки за рецептом."
+        },
+        {
+          "cs": "Preventivní prohlídka",
+          "uk": "профілактичний огляд",
+          "say": "превентівні проглідка",
+          "exCs": "Ahoj, to je preventivní prohlídka.",
+          "exUk": "Привіт, це профілактичний огляд."
+        },
+        {
+          "cs": "Trhání zubu",
+          "uk": "видалення зуба",
+          "say": "тргані зубу",
+          "exCs": "Ahoj, to je trhání zubu.",
+          "exUk": "Привіт, це видалення зуба."
+        },
+        {
+          "cs": "Zubní kontrola",
+          "uk": "контроль зубів",
+          "say": "зубні контрола",
+          "exCs": "Ahoj, to je zubní kontrola.",
+          "exUk": "Привіт, це контроль зубів."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «пити таблетки вранці»?",
+          "right": "Chci brát tablety ráno.",
+          "wrong": [
+            "To je lék na předpis.",
+            "To je preventivní prohlídka."
+          ],
+          "why": "Brát tablety ráno — пити таблетки вранці."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Dobrý den, potřebuji lék."
+            ],
+            [
+              "Ty",
+              "Ahoj, to je preventivní prohlídka."
+            ]
+          ],
+          "right": "Ти кажеш: «це профілактичний огляд».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Preventivní prohlídka — профілактичний огляд."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «зуба» без діакритики.",
+          "sentence": "Ahoj, to je trhání ___.",
+          "answers": [
+            "zubu"
+          ],
+          "hint": "Чотири літери, починається на z.",
+          "why": "Trhání zubu — видалення зуба."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Контроль зубів.",
+          "sentence": "Ahoj, to je [zubní kontrola|lék na předpis].",
+          "why": "Zubní kontrola — контроль зубів."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Контроль зубів.",
+          "right": "Ahoj, to je zubní kontrola.",
+          "wrong": [
+            "Ahoj, kontrola zubní je to je.",
+            "Je ahoj to je zubní kontrola."
+          ],
+          "why": "Zubní kontrola — контроль зубів."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це ліки за рецептом». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je lék na předpis.",
+          "why": "Lék na předpis — ліки за рецептом."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пити таблетки вранці",
+              "Brát tablety ráno"
+            ],
+            [
+              "ліки за рецептом",
+              "Lék na předpis"
+            ],
+            [
+              "профілактичний огляд",
+              "Preventivní prohlídka"
+            ],
+            [
+              "видалення зуба",
+              "Trhání zubu"
+            ],
+            [
+              "контроль зубів",
+              "Zubní kontrola"
+            ]
+          ],
+          "why": "Це про ліки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lék na předpis. Preventivní prohlídka. Káva je tady.",
+          "statement": "Це про ліки.",
+          "answer": true,
+          "why": "Preventivní prohlídka — профілактичний огляд."
+        }
+      ]
+    },
+    {
+      "title": "Травма",
+      "goal": "Розповісти про травму.",
+      "repeat": [
+        "káva",
+        "Co se stalo",
+        "ledový",
+        "chci"
+      ],
+      "words": [
+        {
+          "cs": "Zlomená noha",
+          "uk": "зламана нога",
+          "say": "зломена нога",
+          "exCs": "Ahoj, to je zlomená noha.",
+          "exUk": "Привіт, це зламана нога."
+        },
+        {
+          "cs": "Rehabilitace po úrazu",
+          "uk": "реабілітація після травми",
+          "say": "реабілітаце по урази",
+          "exCs": "Ahoj, to je rehabilitace po úrazu.",
+          "exUk": "Привіт, це реабілітація після травми."
+        },
+        {
+          "cs": "Ošetřit ránu",
+          "uk": "обробити рану",
+          "say": "ошетржіт рану",
+          "exCs": "Ahoj, chci ošetřit ránu.",
+          "exUk": "Привіт, хочу обробити рану."
+        },
+        {
+          "cs": "Hojení rány",
+          "uk": "загоєння рани",
+          "say": "гоєні рані",
+          "exCs": "Ahoj, to je hojení rány.",
+          "exUk": "Привіт, це загоєння рани."
+        },
+        {
+          "cs": "Ledový obklad",
+          "uk": "холодний компрес",
+          "say": "ледові обклад",
+          "exCs": "Ahoj, to je ledový obklad.",
+          "exUk": "Привіт, це холодний компрес."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «зламана нога»?",
+          "right": "To je zlomená noha.",
+          "wrong": [
+            "To je rehabilitace po úrazu.",
+            "Chci ošetřit ránu."
+          ],
+          "why": "Zlomená noha — зламана нога."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «рани» без діакритики.",
+          "sentence": "Ahoj, to je hojení ___.",
+          "answers": [
+            "rany"
+          ],
+          "hint": "Чотири літери, починається на r.",
+          "why": "Hojení rány — загоєння рани."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Холодний компрес.",
+          "sentence": "Ahoj, to je [ledový obklad|rehabilitace po úrazu].",
+          "why": "Ledový obklad — холодний компрес."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Холодний компрес.",
+          "right": "Ahoj, to je ledový obklad.",
+          "wrong": [
+            "Ahoj, obklad ledový je to je.",
+            "Je ahoj to je ledový obklad."
+          ],
+          "why": "Ledový obklad — холодний компрес."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це реабілітація після травми». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je rehabilitace po úrazu.",
+          "why": "Rehabilitace po úrazu — реабілітація після травми."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "зламана нога",
+              "Zlomená noha"
+            ],
+            [
+              "реабілітація після травми",
+              "Rehabilitace po úrazu"
+            ],
+            [
+              "обробити рану",
+              "Ošetřit ránu"
+            ],
+            [
+              "загоєння рани",
+              "Hojení rány"
+            ],
+            [
+              "холодний компрес",
+              "Ledový obklad"
+            ]
+          ],
+          "why": "Це про травму."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Rehabilitace po úrazu. Ošetřit ránu. Káva je tady.",
+          "statement": "Це про травму.",
+          "answer": true,
+          "why": "Ošetřit ránu — обробити рану."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, co se stalo?"
+            ],
+            [
+              "Ty",
+              "Ahoj, chci ošetřit ránu."
+            ]
+          ],
+          "right": "Ти кажеш: «хочу обробити рану».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Ošetřit ránu — обробити рану."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про здоров’я",
+      "goal": "Поговорити з другом про здоров’я.",
+      "repeat": [
+        "Mám kašel a rýmu",
+        "Brát tablety ráno",
+        "Lék na předpis",
+        "Preventivní prohlídka",
+        "Trhání zubu",
+        "Zlomená noha",
+        "Rehabilitace po úrazu",
+        "Ošetřit ránu"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Ahoj, co tě bolí?",
+            "Ty: Brát tablety ráno. Lék na předpis.",
+            "Kamarád: Preventivní prohlídka? Trhání zubu?",
+            "Ty: Zlomená noha. Rehabilitace po úrazu.",
+            "Kamarád: Ošetřit ránu. Ledový obklad."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У лікаря.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, co ti poradil?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je lék na předpis."
+            ]
+          ],
+          "right": "Ти кажеш: «це ліки за рецептом».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Lék na předpis — ліки за рецептом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це профілактичний огляд». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je preventivní prohlídka.",
+          "why": "Preventivní prohlídka — профілактичний огляд."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "У тебе висока температура",
+              "Brát tablety ráno"
+            ],
+            [
+              "Потрібні ліки",
+              "Zlomená noha"
+            ],
+            [
+              "Зламана нога",
+              "Rehabilitace po úrazu"
+            ],
+            [
+              "Ти дуже втомлений",
+              "Ošetřit ránu"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Обробити рану.",
+          "right": "Ahoj, chci ošetřit ránu.",
+          "wrong": [
+            "Ahoj, ránu ošetřit chci je.",
+            "Je ahoj chci ošetřit ránu."
+          ],
+          "why": "Ošetřit ránu — обробити рану."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lék na předpis. Ošetřit ránu. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Ošetřit ránu — обробити рану."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «зламана нога»?",
+          "right": "Zlomená noha",
+          "wrong": [
+            "Brát tablety ráno",
+            "Mám kašel a rýmu"
+          ],
+          "why": "Zlomená noha — зламана нога."
+        }
+      ]
+    },
+    {
+      "title": "Бути здоровим",
+      "goal": "Розповісти про здоров’я.",
+      "repeat": [
+        "káva",
+        "To je lehké",
+        "každý den",
+        "tady"
+      ],
+      "words": [
+        {
+          "cs": "Očkování proti chřipce",
+          "uk": "щеплення від грипу",
+          "say": "очкована проті хржіпце",
+          "exCs": "Ahoj, to je očkování proti chřipce.",
+          "exUk": "Привіт, це щеплення від грипу."
+        },
+        {
+          "cs": "Pohyb každý den",
+          "uk": "рух щодня",
+          "say": "похиб кажді ден",
+          "exCs": "Ahoj, to je pohyb každý den.",
+          "exUk": "Привіт, це рух щодня."
+        },
+        {
+          "cs": "Lehké cvičení",
+          "uk": "легка вправа",
+          "say": "легке цвічені",
+          "exCs": "Ahoj, to je lehké cvičení.",
+          "exUk": "Привіт, це легка вправа."
+        },
+        {
+          "cs": "Kvalitní spánek",
+          "uk": "якісний сон",
+          "say": "квалітні спанек",
+          "exCs": "Ahoj, to je kvalitní spánek.",
+          "exUk": "Привіт, це якісний сон."
+        },
+        {
+          "cs": "Duševní pohoda",
+          "uk": "душевний спокій",
+          "say": "душевні погода",
+          "exCs": "Ahoj, to je duševní pohoda.",
+          "exUk": "Привіт, це душевний спокій."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «щеплення від грипу»?",
+          "right": "To je očkování proti chřipce.",
+          "wrong": [
+            "To je pohyb každý den.",
+            "To je lehké cvičení."
+          ],
+          "why": "Očkování proti chřipce — щеплення від грипу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Душевний спокій.",
+          "sentence": "Ahoj, to je [duševní pohoda|pohyb každý den].",
+          "why": "Duševní pohoda — душевний спокій."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Душевний спокій.",
+          "right": "Ahoj, to je duševní pohoda.",
+          "wrong": [
+            "Ahoj, pohoda duševní je to je.",
+            "Je ahoj to je duševní pohoda."
+          ],
+          "why": "Duševní pohoda — душевний спокій."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це рух щодня». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je pohyb každý den.",
+          "why": "Pohyb každý den — рух щодня."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "щеплення від грипу",
+              "Očkování proti chřipce"
+            ],
+            [
+              "рух щодня",
+              "Pohyb každý den"
+            ],
+            [
+              "легка вправа",
+              "Lehké cvičení"
+            ],
+            [
+              "якісний сон",
+              "Kvalitní spánek"
+            ],
+            [
+              "душевний спокій",
+              "Duševní pohoda"
+            ]
+          ],
+          "why": "Це про здоров’я."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pohyb každý den. Lehké cvičení. Káva je tady.",
+          "statement": "Це про здоров’я.",
+          "answer": true,
+          "why": "Lehké cvičení — легка вправа."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, jak se držíš?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je lehké cvičení."
+            ]
+          ],
+          "right": "Ти кажеш: «це легка вправа».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Lehké cvičení — легка вправа."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «сон» без діакритики.",
+          "sentence": "Ahoj, to je kvalitní ___.",
+          "answers": [
+            "spanek"
+          ],
+          "hint": "Шість літер, починається на s.",
+          "why": "Kvalitní spánek — якісний сон."
+        }
+      ]
+    },
+    {
+      "title": "Втома й лікарня",
+      "goal": "Розповісти про втому й лікарню.",
+      "repeat": [
+        "káva",
+        "návštěva",
+        "zdraví",
+        "bolest"
+      ],
+      "words": [
+        {
+          "cs": "Stres a únava",
+          "uk": "стрес і втома",
+          "say": "стрес а унава",
+          "exCs": "Ahoj, to je stres a únava.",
+          "exUk": "Привіт, це стрес і втома."
+        },
+        {
+          "cs": "Bolest hlavy z počítače",
+          "uk": "біль голови від комп’ютера",
+          "say": "болест глави з почітаче",
+          "exCs": "Ahoj, to je bolest hlavy z počítače.",
+          "exUk": "Привіт, це біль голови від комп’ютера."
+        },
+        {
+          "cs": "Návštěva v nemocnici",
+          "uk": "візит у лікарню",
+          "say": "навштева в немоцніці",
+          "exCs": "Ahoj, to je návštěva v nemocnici.",
+          "exUk": "Привіт, це візит у лікарню."
+        },
+        {
+          "cs": "Péče o nemocného",
+          "uk": "догляд за хворим",
+          "say": "пече о немоцнехо",
+          "exCs": "Ahoj, to je péče o nemocného.",
+          "exUk": "Привіт, це догляд за хворим."
+        },
+        {
+          "cs": "Zdraví je důležité",
+          "uk": "здоров’я важливе",
+          "say": "здраві є дулежіте",
+          "exCs": "Ahoj, zdraví je důležité.",
+          "exUk": "Привіт, здоров’я важливе."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Як сказати: «стрес і втома»?",
+          "right": "To je stres a únava.",
+          "wrong": [
+            "To je bolest hlavy z počítače.",
+            "To je návštěva v nemocnici."
+          ],
+          "why": "Stres a únava — стрес і втома."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Здоров’я важливе.",
+          "right": "Ahoj, zdraví je důležité.",
+          "wrong": [
+            "Ahoj, důležité je zdraví je.",
+            "Je ahoj zdraví je důležité."
+          ],
+          "why": "Zdraví je důležité — здоров’я важливе."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це біль голови від комп’ютера». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je bolest hlavy z počítače.",
+          "why": "Bolest hlavy z počítače — біль голови від комп’ютера."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "стрес і втома",
+              "Stres a únava"
+            ],
+            [
+              "біль голови від комп’ютера",
+              "Bolest hlavy z počítače"
+            ],
+            [
+              "візит у лікарню",
+              "Návštěva v nemocnici"
+            ],
+            [
+              "догляд за хворим",
+              "Péče o nemocného"
+            ],
+            [
+              "здоров’я важливе",
+              "Zdraví je důležité"
+            ]
+          ],
+          "why": "Це про втому."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Bolest hlavy z počítače. Návštěva v nemocnici. Káva je tady.",
+          "statement": "Це про втому.",
+          "answer": true,
+          "why": "Návštěva v nemocnici — візит у лікарню."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В лікарні.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, jak je ti?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je návštěva v nemocnici."
+            ]
+          ],
+          "right": "Ти кажеш: «це візит у лікарню».",
+          "wrong": [
+            "Ти кажеш, що це велика жовта риба.",
+            "Ти кажеш, що співрозмовника нема."
+          ],
+          "why": "Návštěva v nemocnici — візит у лікарню."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «хворого» без діакритики.",
+          "sentence": "Ahoj, to je péče o ___.",
+          "answers": [
+            "nemocneho"
+          ],
+          "hint": "Дев’ять літер, починається на n.",
+          "why": "Péče o nemocného — догляд за хворим."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Здоров’я важливе.",
+          "sentence": "Ahoj, [zdraví je důležité|bolest hlavy z počítače].",
+          "why": "Zdraví je důležité — здоров’я важливе."
+        }
+      ]
+    },
+    {
+      "title": "З життя: лист про здоров’я",
+      "goal": "Прочитати листування про здоров’я.",
+      "repeat": [
+        "Mám kašel a rýmu",
+        "Dýchací potíže",
+        "Poradit se s lékařem",
+        "Brát tablety ráno",
+        "Zlomená noha",
+        "Kvalitní spánek",
+        "Stres a únava",
+        "Péče o nemocného"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Лист про здоров’я",
+          "fields": [
+            [
+              "Já",
+              "Mám kašel a rýmu. Dýchací potíže. Poradit se s lékařem."
+            ],
+            [
+              "Kamarád",
+              "Brát tablety ráno? Zlomená noha?"
+            ],
+            [
+              "Já",
+              "Kvalitní spánek. Stres a únava."
+            ],
+            [
+              "Kamarád",
+              "Péče o nemocného."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "листування про здоров’я",
+          "wrong": [
+            "розклад поїздів до великого міста на ранок",
+            "довгий список покупок на весь тиждень у магазині"
+          ],
+          "why": "Mám kašel a rýmu: це листування про здоров’я."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kamarád (повідомлення)",
+          "body": "Ahoj! Mám kašel a rýmu. Dýchací potíže. Poradit se s lékařem.",
+          "question": "Що пише друг?",
+          "right": "що пише про лікаря",
+          "wrong": [
+            "що купив нову машину у сусіда з нашого будинку",
+            "що їде на море з усією родиною вже завтра вранці"
+          ],
+          "why": "Mám kašel a rýmu — у мене кашель і нежить."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Předepsat léky»?",
+          "right": "виписати ліки",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Předepsat léky — виписати ліки."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "у мене кашель і нежить",
+              "Mám kašel a rýmu"
+            ],
+            [
+              "проблеми з диханням",
+              "Dýchací potíže"
+            ],
+            [
+              "пити таблетки вранці",
+              "Brát tablety ráno"
+            ],
+            [
+              "зламана нога",
+              "Zlomená noha"
+            ]
+          ],
+          "why": "Це слова про здоров’я."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Стрес і втома.",
+          "right": "Ahoj, to je stres a únava.",
+          "wrong": [
+            "Ahoj, únava a stres je to je.",
+            "Je ahoj to je stres a únava."
+          ],
+          "why": "Stres a únava — стрес і втома."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Já (повідомлення)",
+          "body": "Ahoj! Brát tablety ráno, zlomená noha. Kvalitní spánek, stres a únava, péče o nemocného.",
+          "question": "Що пишеш ти?",
+          "right": "що пишеш про сон і стрес",
+          "wrong": [
+            "що вже загубив усі ключі від дому в місті",
+            "що не прийдеш на жодну зустріч цього тижня"
+          ],
+          "why": "Brát tablety ráno — пити таблетки вранці."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mám kašel a rýmu. Dýchací potíže. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Mám kašel a rýmu — у мене кашель і нежить."
+        }
+      ]
+    },
+    {
+      "title": "Гра: здоров’я",
+      "goal": "Закріпити все у грі.",
+      "repeat": [
+        "Bolest hlavy z počítače",
+        "Návštěva v nemocnici",
+        "Péče o nemocného",
+        "Zdraví je důležité",
+        "Pohyb každý den",
+        "Kvalitní spánek",
+        "Stres a únava",
+        "Duševní pohoda"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "біль голови від комп’ютера",
+              "Bolest hlavy z počítače"
+            ],
+            [
+              "візит у лікарню",
+              "Návštěva v nemocnici"
+            ],
+            [
+              "догляд за хворим",
+              "Péče o nemocného"
+            ],
+            [
+              "здоров’я важливе",
+              "Zdraví je důležité"
+            ],
+            [
+              "рух щодня",
+              "Pohyb každý den"
+            ]
+          ],
+          "why": "Це слова про турботу."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, bolest hlavy z počítače. Návštěva v nemocnici.",
+            "Kamarád: Péče o nemocného. Zdraví je důležité.",
+            "Ty: Pohyb každý den.",
+            "Kamarád: Kvalitní spánek. Duševní pohoda. Stres a únava."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «візит у лікарню»?",
+          "right": "Návštěva v nemocnici",
+          "wrong": [
+            "Bolest hlavy z počítače",
+            "Pohyb každý den"
+          ],
+          "why": "Návštěva v nemocnici — візит у лікарню."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, bolest hlavy z počítače. Péče o nemocného.",
+          "statement": "Це про турботу.",
+          "answer": true,
+          "why": "Bolest hlavy z počítače — біль голови від комп’ютера."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Якісний сон.",
+          "right": "Ahoj, to je kvalitní spánek.",
+          "wrong": [
+            "Ahoj, spánek kvalitní je to je.",
+            "Je ahoj to je kvalitní spánek."
+          ],
+          "why": "Kvalitní spánek — якісний сон."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "To je {zlomená} noha.",
+            "To je {ledový} obklad.",
+            "To je {lehké} cvičení."
+          ],
+          "extra": [
+            "ano"
+          ],
+          "why": "Це фрази про здоров’я."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це профілактичний огляд». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je preventivní prohlídka.",
+          "why": "Stres a únava — стрес і втома."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «здоров’я» без діакритики.",
+          "sentence": "Ahoj, to je duševní ___.",
+          "answers": [
+            "pohoda"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Bolest hlavy z počítače — біль голови від комп’ютера."
+        }
+      ]
+    }
+  ]
+}

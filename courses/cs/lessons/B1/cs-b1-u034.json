@@ -1,0 +1,1337 @@
+{
+  "id": "cs-b1-u034",
+  "lessons": [
+    {
+      "title": "У бібліотеці",
+      "goal": "Взяти й повернути книжку.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Dobrá kniha",
+          "uk": "гарна книжка",
+          "say": "добра книга",
+          "exCs": "Ahoj, to je dobrá kniha.",
+          "exUk": "Привіт, це гарна книжка."
+        },
+        {
+          "cs": "Číst před spaním",
+          "uk": "читати перед сном",
+          "say": "чіст пржед спанім",
+          "exCs": "Dobrý den, můj plán je číst před spaním.",
+          "exUk": "Добрий день, мій план читати перед сном."
+        },
+        {
+          "cs": "Půjčit knihu",
+          "uk": "позичити книжку",
+          "say": "пуйчіт книгу",
+          "exCs": "Promiňte, chci půjčit knihu.",
+          "exUk": "Вибачте, хочу позичити книжку."
+        },
+        {
+          "cs": "Městská knihovna",
+          "uk": "міська бібліотека",
+          "say": "мнестска книговна",
+          "exCs": "Děkuju, to je městská knihovna.",
+          "exUk": "Дякую, це міська бібліотека."
+        },
+        {
+          "cs": "Vrátit včas",
+          "uk": "повернути вчасно",
+          "say": "вратіт вчас",
+          "exCs": "Ahoj, je důležité vrátit včas.",
+          "exUk": "Привіт, важливо повернути вчасно."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це гарна книжка. Що кажеш?",
+          "right": "To je dobrá kniha.",
+          "wrong": [
+            "Chci půjčit knihu.",
+            "To je městská knihovna."
+          ],
+          "why": "Dobrá kniha — гарна книжка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "гарна книжка",
+              "Dobrá kniha"
+            ],
+            [
+              "читати перед сном",
+              "Číst před spaním"
+            ],
+            [
+              "позичити книжку",
+              "Půjčit knihu"
+            ],
+            [
+              "міська бібліотека",
+              "Městská knihovna"
+            ],
+            [
+              "повернути вчасно",
+              "Vrátit včas"
+            ]
+          ],
+          "why": "Це про бібліотеку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Číst před spaním. Dobrá kniha. Káva je tady.",
+          "statement": "Це про читання.",
+          "answer": true,
+          "why": "Číst před spaním — читати перед сном."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На видачі.",
+          "dialogue": [
+            [
+              "Бібліотекар",
+              "Co si přejete?"
+            ],
+            [
+              "Ty",
+              "Promiňte, chci půjčit knihu."
+            ]
+          ],
+          "right": "Ти кажеш, що хочеш позичити книжку.",
+          "wrong": [
+            "Ти кажеш, що книжка вміє бігати.",
+            "Ти кажеш, що бібліотеки не існує."
+          ],
+          "why": "Půjčit knihu — позичити книжку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «бібліотека» без діакритики.",
+          "sentence": "Děkuju, to je městská ___.",
+          "answers": [
+            "knihovna"
+          ],
+          "hint": "Вісім літер, починається на k.",
+          "why": "Městská knihovna — міська бібліотека."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Повернути вчасно.",
+          "sentence": "Ahoj, je důležité [vrátit včas|číst před spaním].",
+          "why": "Vrátit včas — повернути вчасно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Гарна книжка.",
+          "right": "Dobrý den, dobrá kniha.",
+          "wrong": [
+            "Dobrý den, kniha dobrá je.",
+            "Je dobrý den dobrá kniha."
+          ],
+          "why": "Dobrá kniha — гарна книжка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, хочу позичити книжку». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, chci půjčit knihu.",
+          "why": "Půjčit knihu — позичити книжку."
+        }
+      ]
+    },
+    {
+      "title": "Автори й жанри",
+      "goal": "Назвати автора й жанр.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Oblíbený autor",
+          "uk": "улюблений автор",
+          "say": "облібені аутор",
+          "exCs": "Ahoj, to je můj oblíbený autor.",
+          "exUk": "Привіт, це мій улюблений автор."
+        },
+        {
+          "cs": "Dětská kniha",
+          "uk": "дитяча книжка",
+          "say": "дєтска книга",
+          "exCs": "Dobrý den, to je dětská kniha.",
+          "exUk": "Добрий день, це дитяча книжка."
+        },
+        {
+          "cs": "Detektivní román",
+          "uk": "детективний роман",
+          "say": "детективні роман",
+          "exCs": "Promiňte, chci detektivní román.",
+          "exUk": "Вибачте, хочу детективний роман."
+        },
+        {
+          "cs": "Napsat příběh",
+          "uk": "написати оповідь",
+          "say": "напсат пржібех",
+          "exCs": "Děkuju, chci napsat příběh.",
+          "exUk": "Дякую, хочу написати оповідь."
+        },
+        {
+          "cs": "Tenká knížka",
+          "uk": "тонка книжечка",
+          "say": "тенка кніжка",
+          "exCs": "Ahoj, to je tenká knížka.",
+          "exUk": "Привіт, це тонка книжечка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це улюблений автор. Що кажеш?",
+          "right": "To je můj oblíbený autor.",
+          "wrong": [
+            "To je dětská kniha.",
+            "Chci napsat příběh."
+          ],
+          "why": "Oblíbený autor — улюблений автор."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dětská kniha. Tenká knížka. Káva je tady.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Dětská kniha — дитяча книжка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У книгарні.",
+          "dialogue": [
+            [
+              "Продавець",
+              "Co hledáte?"
+            ],
+            [
+              "Ty",
+              "Promiňte, chci detektivní román."
+            ]
+          ],
+          "right": "Ти кажеш, що хочеш детективний роман.",
+          "wrong": [
+            "Ти кажеш, що роман уже втік.",
+            "Ти кажеш, що книжок не буває."
+          ],
+          "why": "Detektivní román — детективний роман."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «оповідь» без діакритики.",
+          "sentence": "Děkuju, chci napsat ___.",
+          "answers": [
+            "pribeh"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Napsat příběh — написати оповідь."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тонка книжечка.",
+          "sentence": "Ahoj, to je [tenká knížka|dětská kniha].",
+          "why": "Tenká knížka — тонка книжечка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дитяча книжка.",
+          "right": "Dobrý den, dětská kniha.",
+          "wrong": [
+            "Dobrý den, kniha dětská je.",
+            "Je dobrý den dětská kniha."
+          ],
+          "why": "Dětská kniha — дитяча книжка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це мій улюблений автор». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je můj oblíbený autor.",
+          "why": "Oblíbený autor — улюблений автор."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "улюблений автор",
+              "Oblíbený autor"
+            ],
+            [
+              "дитяча книжка",
+              "Dětská kniha"
+            ],
+            [
+              "детективний роман",
+              "Detektivní román"
+            ],
+            [
+              "написати оповідь",
+              "Napsat příběh"
+            ],
+            [
+              "тонка книжечка",
+              "Tenká knížka"
+            ]
+          ],
+          "why": "Це про книжки."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: книжки",
+      "goal": "Повторити слова про читання.",
+      "repeat": [
+        "Dobrá kniha",
+        "Číst před spaním",
+        "Půjčit knihu",
+        "Městská knihovna",
+        "Oblíbený autor",
+        "Dětská kniha",
+        "Detektivní román",
+        "Napsat příběh"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "гарна книжка",
+              "Dobrá kniha"
+            ],
+            [
+              "позичити книжку",
+              "Půjčit knihu"
+            ],
+            [
+              "улюблений автор",
+              "Oblíbený autor"
+            ],
+            [
+              "дитяча книжка",
+              "Dětská kniha"
+            ],
+            [
+              "написати оповідь",
+              "Napsat příběh"
+            ]
+          ],
+          "why": "Це слова про книжки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, chci půjčit knihu.",
+            "Knihovnice: Dětská kniha nebo detektivní román?",
+            "Ty: Detektivní román. Oblíbený autor.",
+            "Knihovnice: To je dobrá kniha."
+          ],
+          "why": "Спершу ти, потім бібліотекарка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «міська бібліотека»?",
+          "right": "Městská knihovna",
+          "wrong": [
+            "Dětská kniha",
+            "Napsat příběh"
+          ],
+          "why": "Městská knihovna — міська бібліотека."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, číst před spaním. Dobrá kniha.",
+          "statement": "Це про читання.",
+          "answer": true,
+          "why": "Číst před spaním — читати перед сном."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, to je [detektivní román|městská knihovna].",
+          "why": "Detektivní román — детективний роман."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «книжка» без діакритики.",
+          "sentence": "Dobrý den, to je dětská ___.",
+          "answers": [
+            "kniha"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Dětská kniha — дитяча книжка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Улюблений автор.",
+          "right": "Děkuju, oblíbený autor.",
+          "wrong": [
+            "Děkuju, autor oblíbený je.",
+            "Je děkuju oblíbený autor."
+          ],
+          "why": "Oblíbený autor — улюблений автор."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це гарна книжка». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je dobrá kniha.",
+          "why": "Dobrá kniha — гарна книжка."
+        }
+      ]
+    },
+    {
+      "title": "Електронні й паперові",
+      "goal": "Говорити про електронні книжки й аудіокниги.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "Promiňte",
+        "přečíst"
+      ],
+      "words": [
+        {
+          "cs": "Elektronická kniha",
+          "uk": "електронна книжка",
+          "say": "електронікка книга",
+          "exCs": "Ahoj, to je elektronická kniha.",
+          "exUk": "Привіт, це електронна книжка."
+        },
+        {
+          "cs": "Audiokniha v autě",
+          "uk": "аудіокнига в авто",
+          "say": "аудіокніга в ауте",
+          "exCs": "Dobrý den, to je audiokniha v autě.",
+          "exUk": "Добрий день, у мене аудіокнига в авто."
+        },
+        {
+          "cs": "Přečíst do konce",
+          "uk": "дочитати до кінця",
+          "say": "прчеіст до конце",
+          "exCs": "Promiňte, chci přečíst do konce.",
+          "exUk": "Вибачте, хочу дочитати до кінця."
+        },
+        {
+          "cs": "Záložka do knihy",
+          "uk": "закладка в книжку",
+          "say": "залошка до книгі",
+          "exCs": "Děkuju, to je záložka do knihy.",
+          "exUk": "Дякую, це закладка в книжку."
+        },
+        {
+          "cs": "Obálka knihy",
+          "uk": "обкладинка книжки",
+          "say": "обалка книгі",
+          "exCs": "Ahoj, to je obálka knihy.",
+          "exUk": "Привіт, це обкладинка книжки."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це електронна книжка. Що кажеш?",
+          "right": "To je elektronická kniha.",
+          "wrong": [
+            "To je obálka knihy.",
+            "Chci přečíst do konce."
+          ],
+          "why": "Elektronická kniha — електронна книжка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Co hledáš?"
+            ],
+            [
+              "Ty",
+              "Promiňte, to je záložka do knihy."
+            ]
+          ],
+          "right": "Ти кажеш, що це закладка в книжку.",
+          "wrong": [
+            "Ти кажеш, що книжка читає тебе.",
+            "Ти кажеш, що закладки не потрібні нікому."
+          ],
+          "why": "Záložka do knihy — закладка в книжку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «книжки» без діакритики.",
+          "sentence": "Děkuju, to je záložka do ___.",
+          "answers": [
+            "knihy"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Záložka do knihy — закладка в книжку."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обкладинка книжки.",
+          "sentence": "Ahoj, to je [obálka knihy|elektronická kniha].",
+          "why": "Obálka knihy — обкладинка книжки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дочитати до кінця.",
+          "right": "Promiňte, přečíst do konce.",
+          "wrong": [
+            "Promiňte, do konce přečíst je.",
+            "Je promiňte přečíst do konce."
+          ],
+          "why": "Přečíst do konce — дочитати до кінця."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це електронна книжка». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je elektronická kniha.",
+          "why": "Elektronická kniha — електронна книжка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "електронна книжка",
+              "Elektronická kniha"
+            ],
+            [
+              "аудіокнига в авто",
+              "Audiokniha v autě"
+            ],
+            [
+              "дочитати до кінця",
+              "Přečíst do konce"
+            ],
+            [
+              "закладка в книжку",
+              "Záložka do knihy"
+            ],
+            [
+              "обкладинка книжки",
+              "Obálka knihy"
+            ]
+          ],
+          "why": "Це про формати."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Audiokniha v autě. Elektronická kniha. Káva je tady.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Audiokniha v autě — аудіокнига в авто."
+        }
+      ]
+    },
+    {
+      "title": "Розділи, преса, полиці",
+      "goal": "Розповісти про розділ книжки й пресу.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Kapitola knihy",
+          "uk": "розділ книжки",
+          "say": "капітола книгі",
+          "exCs": "Ahoj, to je kapitola knihy.",
+          "exUk": "Привіт, це розділ книжки."
+        },
+        {
+          "cs": "Zajímavý spisovatel",
+          "uk": "цікавий письменник",
+          "say": "заїмаві списовател",
+          "exCs": "Dobrý den, to je zajímavý spisovatel.",
+          "exUk": "Добрий день, це цікавий письменник."
+        },
+        {
+          "cs": "Časopis pro děti",
+          "uk": "журнал для дітей",
+          "say": "часопіс про дєті",
+          "exCs": "Promiňte, hledám časopis pro děti.",
+          "exUk": "Вибачте, шукаю журнал для дітей."
+        },
+        {
+          "cs": "Noviny ráno",
+          "uk": "газета зранку",
+          "say": "новіні рано",
+          "exCs": "Děkuju, čtu noviny ráno.",
+          "exUk": "Дякую, читаю газету зранку."
+        },
+        {
+          "cs": "Regál s knihami",
+          "uk": "полиця з книжками",
+          "say": "регал с книгамі",
+          "exCs": "Ahoj, to je regál s knihami.",
+          "exUk": "Привіт, це полиця з книжками."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це розділ книжки. Що кажеш?",
+          "right": "To je kapitola knihy.",
+          "wrong": [
+            "To je regál s knihami.",
+            "Čtu noviny ráno."
+          ],
+          "why": "Kapitola knihy — розділ книжки."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «діти» без діакритики.",
+          "sentence": "Promiňte, hledám časopis pro ___.",
+          "answers": [
+            "deti"
+          ],
+          "hint": "Чотири літери, починається на d.",
+          "why": "Časopis pro děti — журнал для дітей."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Полиця з книжками.",
+          "sentence": "Ahoj, to je [regál s knihami|kapitola knihy].",
+          "why": "Regál s knihami — полиця з книжками."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Газета зранку.",
+          "right": "Děkuju, noviny ráno.",
+          "wrong": [
+            "Děkuju, ráno noviny jsou.",
+            "Je děkuju noviny ráno."
+          ],
+          "why": "Noviny ráno — газета зранку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, це цікавий письменник». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, to je zajímavý spisovatel.",
+          "why": "Zajímavý spisovatel — цікавий письменник."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "розділ книжки",
+              "Kapitola knihy"
+            ],
+            [
+              "цікавий письменник",
+              "Zajímavý spisovatel"
+            ],
+            [
+              "журнал для дітей",
+              "Časopis pro děti"
+            ],
+            [
+              "газета зранку",
+              "Noviny ráno"
+            ],
+            [
+              "полиця з книжками",
+              "Regál s knihami"
+            ]
+          ],
+          "why": "Це про книжки й пресу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zajímavý spisovatel. Kapitola knihy. Káva je tady.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Zajímavý spisovatel — цікавий письменник."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кіоску.",
+          "dialogue": [
+            [
+              "Продавець",
+              "Co hledáte?"
+            ],
+            [
+              "Ty",
+              "Promiňte, hledám časopis pro děti."
+            ]
+          ],
+          "right": "Ти кажеш, що шукаєш журнал для дітей.",
+          "wrong": [
+            "Ти кажеш, що журнал для дорослих птахів.",
+            "Ти кажеш, що кіоск полетів."
+          ],
+          "why": "Časopis pro děti — журнал для дітей."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про читання",
+      "goal": "Поговорити про книжки з другом.",
+      "repeat": [
+        "Dobrá kniha",
+        "Půjčit knihu",
+        "Oblíbený autor",
+        "Detektivní román",
+        "Elektronická kniha",
+        "Přečíst do konce",
+        "Kapitola knihy",
+        "Regál s knihami"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, to je dobrá kniha. Oblíbený autor.",
+            "Kamarád: Detektivní román?",
+            "Ty: Ano. Chci přečíst do konce.",
+            "Kamarád: Můžu půjčit knihu?"
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У друга вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Co čteš?"
+            ],
+            [
+              "Ty",
+              "Dobrý den, detektivní román. Kapitola knihy je dlouhá."
+            ]
+          ],
+          "right": "Ти кажеш, що читаєш детектив, а розділ довгий.",
+          "wrong": [
+            "Ти кажеш, що книжка вже на місяці.",
+            "Ти кажеш, що не читаєш нічого ніколи."
+          ],
+          "why": "Detektivní román — детективний роман."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це полиця з книжками». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je regál s knihami.",
+          "why": "Regál s knihami — полиця з книжками."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Позичити книжку",
+              "Půjčit knihu."
+            ],
+            [
+              "Дочитати до кінця",
+              "Přečíst do konce."
+            ],
+            [
+              "Розділ книжки",
+              "Kapitola knihy."
+            ],
+            [
+              "Детективний роман",
+              "Detektivní román."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Улюблений автор.",
+          "right": "Promiňte, oblíbený autor.",
+          "wrong": [
+            "Promiňte, autor oblíbený je.",
+            "Je promiňte oblíbený autor."
+          ],
+          "why": "Oblíbený autor — улюблений автор."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den, elektronická kniha. Půjčit knihu.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Elektronická kniha — електронна книжка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «полиця з книжками»?",
+          "right": "Regál s knihami",
+          "wrong": [
+            "Kapitola knihy",
+            "Půjčit knihu"
+          ],
+          "why": "Regál s knihami — полиця з книжками."
+        }
+      ]
+    },
+    {
+      "title": "Читаємо й купуємо",
+      "goal": "Читати вголос і купувати книжки.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Číst nahlas",
+          "uk": "читати вголос",
+          "say": "чіст нагляс",
+          "exCs": "Ahoj, můj plán je číst nahlas.",
+          "exUk": "Привіт, мій план читати вголос."
+        },
+        {
+          "cs": "Koupit v knihkupectví",
+          "uk": "купити в книгарні",
+          "say": "коупіт в книгкупецтві",
+          "exCs": "Dobrý den, chci koupit v knihkupectví.",
+          "exUk": "Добрий день, хочу купити в книгарні."
+        },
+        {
+          "cs": "Slevy na knihy",
+          "uk": "знижки на книжки",
+          "say": "слеві на книгі",
+          "exCs": "Promiňte, jsou slevy na knihy?",
+          "exUk": "Вибачте, є знижки на книжки?"
+        },
+        {
+          "cs": "Dárek pro čtenáře",
+          "uk": "подарунок для читача",
+          "say": "дарек про чтенаржє",
+          "exCs": "Děkuju, to je dárek pro čtenáře.",
+          "exUk": "Дякую, це подарунок для читача."
+        },
+        {
+          "cs": "Poezie pro děti",
+          "uk": "поезія для дітей",
+          "say": "поезіє про дєті",
+          "exCs": "Ahoj, to je poezie pro děti.",
+          "exUk": "Привіт, це поезія для дітей."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що твій план читати вголос. Що кажеш?",
+          "right": "Můj plán je číst nahlas.",
+          "wrong": [
+            "To je poezie pro děti.",
+            "Chci koupit v knihkupectví."
+          ],
+          "why": "Číst nahlas — читати вголос."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Поезія для дітей.",
+          "sentence": "Ahoj, to je [poezie pro děti|číst nahlas].",
+          "why": "Poezie pro děti — поезія для дітей."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Купити в книгарні.",
+          "right": "Dobrý den, koupit v knihkupectví.",
+          "wrong": [
+            "Dobrý den, v knihkupectví koupit je.",
+            "Je dobrý den koupit v knihkupectví."
+          ],
+          "why": "Koupit v knihkupectví — купити в книгарні."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мій план читати вголос». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, můj plán je číst nahlas.",
+          "why": "Číst nahlas — читати вголос."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "читати вголос",
+              "Číst nahlas"
+            ],
+            [
+              "купити в книгарні",
+              "Koupit v knihkupectví"
+            ],
+            [
+              "знижки на книжки",
+              "Slevy na knihy"
+            ],
+            [
+              "подарунок для читача",
+              "Dárek pro čtenáře"
+            ],
+            [
+              "поезія для дітей",
+              "Poezie pro děti"
+            ]
+          ],
+          "why": "Це про книжки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Slevy na knihy. Číst nahlas. Káva je tady.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Slevy na knihy — знижки на книжки."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У книгарні.",
+          "dialogue": [
+            [
+              "Продавець",
+              "Co hledáte?"
+            ],
+            [
+              "Ty",
+              "Promiňte, jsou slevy na knihy?"
+            ]
+          ],
+          "right": "Ти питаєш, чи є знижки на книжки.",
+          "wrong": [
+            "Ти питаєш, чи книгарня вміє танцювати.",
+            "Ти кажеш, що знижок не буває ніколи."
+          ],
+          "why": "Slevy na knihy — знижки на книжки."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «читача» без діакритики.",
+          "sentence": "Děkuju, to je dárek pro ___.",
+          "answers": [
+            "ctenare"
+          ],
+          "hint": "Сім літер, починається на c.",
+          "why": "Dárek pro čtenáře — подарунок для читача."
+        }
+      ]
+    },
+    {
+      "title": "Довідники й клуб",
+      "goal": "Назвати довідники й клуб читання.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Komiks pro kluky",
+          "uk": "комікс для хлопців",
+          "say": "комікс про клукі",
+          "exCs": "Ahoj, to je komiks pro kluky.",
+          "exUk": "Привіт, це комікс для хлопців."
+        },
+        {
+          "cs": "Slovník do kapsy",
+          "uk": "кишеньковий словник",
+          "say": "словнік до капси",
+          "exCs": "Dobrý den, to je slovník do kapsy.",
+          "exUk": "Добрий день, це кишеньковий словник."
+        },
+        {
+          "cs": "Učebnice češtiny",
+          "uk": "підручник чеської",
+          "say": "учебніце чештіні",
+          "exCs": "Promiňte, hledám učebnici češtiny.",
+          "exUk": "Вибачте, шукаю підручник чеської."
+        },
+        {
+          "cs": "Klubový večer čtení",
+          "uk": "клубний вечір читання",
+          "say": "клубові вечер чтенї",
+          "exCs": "Děkuju, dnes je klubový večer čtení.",
+          "exUk": "Дякую, сьогодні клубний вечір читання."
+        },
+        {
+          "cs": "Doporučit knihu",
+          "uk": "порадити книжку",
+          "say": "допоручіт книгу",
+          "exCs": "Ahoj, chci doporučit knihu.",
+          "exUk": "Привіт, хочу порадити книжку."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це кишеньковий словник. Що кажеш?",
+          "right": "To je slovník do kapsy.",
+          "wrong": [
+            "To je komiks pro kluky.",
+            "Chci doporučit knihu."
+          ],
+          "why": "Slovník do kapsy — кишеньковий словник."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Кишеньковий словник.",
+          "right": "Dobrý den, slovník do kapsy.",
+          "wrong": [
+            "Dobrý den, slovník kapsy do je.",
+            "Je dobrý den slovník do kapsy."
+          ],
+          "why": "Slovník do kapsy — кишеньковий словник."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хочу порадити книжку». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chci doporučit knihu.",
+          "why": "Doporučit knihu — порадити книжку."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "комікс для хлопців",
+              "Komiks pro kluky"
+            ],
+            [
+              "кишеньковий словник",
+              "Slovník do kapsy"
+            ],
+            [
+              "підручник чеської",
+              "Učebnice češtiny"
+            ],
+            [
+              "клубний вечір читання",
+              "Klubový večer čtení"
+            ],
+            [
+              "порадити книжку",
+              "Doporučit knihu"
+            ]
+          ],
+          "why": "Це про книжки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Komiks pro kluky. Učebnice češtiny. Káva je tady.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Komiks pro kluky — комікс для хлопців."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У книгарні.",
+          "dialogue": [
+            [
+              "Продавець",
+              "Co hledáte?"
+            ],
+            [
+              "Ty",
+              "Promiňte, hledám učebnici češtiny."
+            ]
+          ],
+          "right": "Ти кажеш, що шукаєш підручник чеської.",
+          "wrong": [
+            "Ти кажеш, що підручник пішов у кіно.",
+            "Ти кажеш, що чеської не існує."
+          ],
+          "why": "Učebnice češtiny — підручник чеської."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «читання» без діакритики.",
+          "sentence": "Děkuju, dnes je klubový večer ___.",
+          "answers": [
+            "cteni"
+          ],
+          "hint": "П’ять літер, починається на c.",
+          "why": "Klubový večer čtení — клубний вечір читання."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Порадити книжку.",
+          "sentence": "Ahoj, chci [doporučit knihu|komiks pro kluky].",
+          "why": "Doporučit knihu — порадити книжку."
+        }
+      ]
+    },
+    {
+      "title": "З життя: бібліотека пише",
+      "goal": "Прочитати повідомлення бібліотеки.",
+      "repeat": [
+        "Městská knihovna",
+        "Vrátit včas",
+        "Půjčit knihu",
+        "Dětská kniha",
+        "Číst před spaním",
+        "Oblíbený autor",
+        "Klubový večer čtení",
+        "Doporučit knihu"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення.",
+          "title": "Městská knihovna",
+          "fields": [
+            [
+              "Kdy",
+              "v pátek, klubový večer čtení"
+            ],
+            [
+              "Co",
+              "dětská kniha, oblíbený autor"
+            ],
+            [
+              "Pozor",
+              "vrátit včas"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "оголошення бібліотеки",
+          "wrong": [
+            "меню шкільної їдальні",
+            "рахунок за газ"
+          ],
+          "why": "Městská knihovna, klubový večer čtení: оголошення бібліотеки."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Knihovna (zpráva)",
+          "body": "Dobrý den! V pátek je klubový večer čtení. Můžete půjčit knihu a doporučit knihu. Dětská kniha je pro děti. Prosíme vrátit včas.",
+          "question": "Що пише бібліотека?",
+          "right": "що в п’ятницю клубний вечір і книжки треба повернути вчасно",
+          "wrong": [
+            "що бібліотеку закрили через сніг",
+            "що книжки можна не повертати ніколи"
+          ],
+          "why": "Klubový večer čtení: клубний вечір читання."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Klubový večer čtení»?",
+          "right": "клубний вечір читання",
+          "wrong": [
+            "окрема картина на стіні",
+            "стара кулінарна книга"
+          ],
+          "why": "Klubový večer čtení — клубний вечір читання."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "повернути вчасно",
+              "Vrátit včas"
+            ],
+            [
+              "дитяча книжка",
+              "Dětská kniha"
+            ],
+            [
+              "читати перед сном",
+              "Číst před spaním"
+            ],
+            [
+              "порадити книжку",
+              "Doporučit knihu"
+            ]
+          ],
+          "why": "Це слова про бібліотеку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Міська бібліотека.",
+          "right": "Dobrý den, městská knihovna.",
+          "wrong": [
+            "Dobrý den, knihovna městská je.",
+            "Je dobrý den městská knihovna."
+          ],
+          "why": "Městská knihovna — міська бібліотека."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Děkuju! Přijdu v pátek. Chci půjčit knihu a vrátit včas. Můj oblíbený autor je tam.",
+          "question": "Що відповідаєш ти?",
+          "right": "що прийдеш у п’ятницю й хочеш позичити книжку",
+          "wrong": [
+            "що ніколи не читаєш книжок",
+            "що бібліотеку купиш і закриєш"
+          ],
+          "why": "Půjčit knihu: позичити книжку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vrátit včas. Půjčit knihu. Káva je tady.",
+          "statement": "Це про шкільний іспит.",
+          "answer": false,
+          "why": "Vrátit včas — повернути вчасно."
+        }
+      ]
+    },
+    {
+      "title": "Гра: книжки й читання",
+      "goal": "Закріпити слова про книжки в грі.",
+      "repeat": [
+        "Elektronická kniha",
+        "Audiokniha v autě",
+        "Záložka do knihy",
+        "Zajímavý spisovatel",
+        "Časopis pro děti",
+        "Číst nahlas",
+        "Slevy na knihy",
+        "Učebnice češtiny"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "електронна книжка",
+              "Elektronická kniha"
+            ],
+            [
+              "аудіокнига в авто",
+              "Audiokniha v autě"
+            ],
+            [
+              "цікавий письменник",
+              "Zajímavý spisovatel"
+            ],
+            [
+              "журнал для дітей",
+              "Časopis pro děti"
+            ],
+            [
+              "знижки на книжки",
+              "Slevy na knihy"
+            ]
+          ],
+          "why": "Це слова про книжки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, to je audiokniha v autě.",
+            "Kamarád: A elektronická kniha?",
+            "Ty: Ano. Záložka do knihy je tady.",
+            "Kamarád: Zajímavý spisovatel!"
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «підручник чеської»?",
+          "right": "Učebnice češtiny",
+          "wrong": [
+            "Časopis pro děti",
+            "Číst nahlas"
+          ],
+          "why": "Učebnice češtiny — підручник чеської."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, slevy na knihy. Zajímavý spisovatel.",
+          "statement": "Це про книжки.",
+          "answer": true,
+          "why": "Slevy na knihy — знижки на книжки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Читати вголос.",
+          "right": "Dobrý den, číst nahlas.",
+          "wrong": [
+            "Dobrý den, nahlas číst je.",
+            "Je dobrý den číst nahlas."
+          ],
+          "why": "Číst nahlas — читати вголос."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Elektronická} kniha.",
+            "{Časopis} pro děti.",
+            "{Slevy} na knihy."
+          ],
+          "extra": [
+            "kapitola"
+          ],
+          "why": "Це фрази про книжки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це журнал для дітей». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je časopis pro děti.",
+          "why": "Časopis pro děti — журнал для дітей."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «книжки» без діакритики.",
+          "sentence": "Děkuju, to je kapitola ___.",
+          "answers": [
+            "knihy"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Kapitola knihy — розділ книжки."
+        }
+      ]
+    }
+  ]
+}

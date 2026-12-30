@@ -1,0 +1,1336 @@
+{
+ "id": "de-b1-u059",
+ "lessons": [
+  {
+   "title": "Так, згоден",
+   "goal": "Погодитися з другом.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Du hast recht",
+     "uk": "ти маєш рацію",
+     "say": "ду хаст рехт",
+     "exCs": "Hallo, du hast recht.",
+     "exUk": "Привіт, ти маєш рацію."
+    },
+    {
+     "cs": "Genau so",
+     "uk": "саме так",
+     "say": "ґенау зо",
+     "exCs": "Guten Tag, genau so.",
+     "exUk": "Добрий день, саме так."
+    },
+    {
+     "cs": "Das verstehe ich",
+     "uk": "це я розумію",
+     "say": "дас ферштее іх",
+     "exCs": "Entschuldigung, das verstehe ich.",
+     "exUk": "Вибачте, це я розумію."
+    },
+    {
+     "cs": "Gar kein Problem",
+     "uk": "без проблем",
+     "say": "ґар кайн проблем",
+     "exCs": "Hallo, das geht ohne Probleme.",
+     "exUk": "Привіт, це йде без проблем."
+    },
+    {
+     "cs": "Auf jeden Fall",
+     "uk": "звичайно так",
+     "say": "ауф єден фаль",
+     "exCs": "Danke, auf jeden Fall.",
+     "exUk": "Дякую, звичайно так."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш другу, що він має рацію. Що кажеш?",
+     "right": "Du hast recht.",
+     "wrong": [
+      "Auf keinen Fall.",
+      "Eher nicht."
+     ],
+     "why": "Du hast recht — ти маєш рацію."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ти маєш рацію",
+       "Du hast recht"
+      ],
+      [
+       "саме так",
+       "Genau so"
+      ],
+      [
+       "це я розумію",
+       "Das verstehe ich"
+      ],
+      [
+       "без проблем",
+       "Gar kein Problem"
+      ],
+      [
+       "звичайно так",
+       "Auf jeden Fall"
+      ]
+     ],
+     "why": "Це про згоду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Genau so. Du hast recht. Der Kaffee ist hier.",
+     "statement": "Це про згоду.",
+     "answer": true,
+     "why": "Genau so — саме так."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Guten Tag, verstehst du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das verstehe ich."
+      ]
+     ],
+     "right": "Ти кажеш, що це розумієш.",
+     "wrong": [
+      "Ти кажеш, що розуміння — це гарна зелена гора.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Das verstehe ich — це я розумію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «проблем» без діакритики.",
+     "sentence": "Hallo, das geht ohne ___.",
+     "answers": [
+      "Probleme"
+     ],
+     "hint": "Починається на P, вісім літер.",
+     "why": "Gar kein Problem — без проблем."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Звичайно так.",
+     "sentence": "Danke, [auf jeden Fall|auf keinen Fall].",
+     "why": "Auf jeden Fall — звичайно так."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Звичайно так.",
+     "right": "Danke, auf jeden Fall.",
+     "wrong": [
+      "Danke, ja auf jeden ist.",
+      "Ist Danke auf jeden Fall."
+     ],
+     "why": "Auf jeden Fall — звичайно так."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ти маєш рацію». Почни зі слова «Hallo».",
+     "sentence": "Hallo, du hast recht.",
+     "why": "Du hast recht — ти маєш рацію."
+    }
+   ]
+  },
+  {
+   "title": "Сумніви й відмова",
+   "goal": "Сказати «можливо» або «ні».",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Vielleicht ja",
+     "uk": "можливо так",
+     "say": "філайхт я",
+     "exCs": "Hallo, vielleicht ja.",
+     "exUk": "Привіт, можливо так."
+    },
+    {
+     "cs": "Eher nicht",
+     "uk": "швидше ні",
+     "say": "еер ніхт",
+     "exCs": "Guten Tag, eher nicht.",
+     "exUk": "Добрий день, швидше ні."
+    },
+    {
+     "cs": "Auf keinen Fall",
+     "uk": "рішуче ні",
+     "say": "ауф кайнен фаль",
+     "exCs": "Danke, auf keinen Fall.",
+     "exUk": "Дякую, рішуче ні."
+    },
+    {
+     "cs": "Ich bin nicht sicher",
+     "uk": "я не певен",
+     "say": "іх бін ніхт зіхер",
+     "exCs": "Entschuldigung, ich bin nicht sicher.",
+     "exUk": "Вибачте, я не певен."
+    },
+    {
+     "cs": "So nicht",
+     "uk": "це вже ні",
+     "say": "зо ніхт",
+     "exCs": "Hallo, so nicht.",
+     "exUk": "Привіт, це вже ні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що можливо так. Що кажеш?",
+     "right": "Vielleicht ja.",
+     "wrong": [
+      "Auf keinen Fall.",
+      "So nicht."
+     ],
+     "why": "Vielleicht ja — можливо так."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eher nicht. Vielleicht ja. Der Kaffee ist hier.",
+     "statement": "Це про сумніви й відмову.",
+     "answer": true,
+     "why": "Eher nicht — швидше ні."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Guten Tag, gehst du mit?"
+      ],
+      [
+       "Du",
+       "Danke, auf keinen Fall."
+      ]
+     ],
+     "right": "Ти кажеш, що рішуче ні.",
+     "wrong": [
+      "Ти кажеш, що «ні» — це дуже смачний торт.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Auf keinen Fall — рішуче ні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «певний» без діакритики.",
+     "sentence": "Entschuldigung, ich bin nicht ___.",
+     "answers": [
+      "sicher"
+     ],
+     "hint": "Починається на s, шість літер.",
+     "why": "Ich bin nicht sicher — я не певен."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це вже ні.",
+     "sentence": "Hallo, [so nicht|vielleicht ja].",
+     "why": "So nicht — це вже ні."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Це вже ні.",
+     "right": "Hallo, so nicht.",
+     "wrong": [
+      "Hallo, das so nicht ist.",
+      "Ist Hallo so nicht."
+     ],
+     "why": "So nicht — це вже ні."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, можливо так». Почни зі слова «Hallo».",
+     "sentence": "Hallo, vielleicht ja.",
+     "why": "Vielleicht ja — можливо так."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "можливо так",
+       "Vielleicht ja"
+      ],
+      [
+       "швидше ні",
+       "Eher nicht"
+      ],
+      [
+       "рішуче ні",
+       "Auf keinen Fall"
+      ],
+      [
+       "я не певен",
+       "Ich bin nicht sicher"
+      ],
+      [
+       "це вже ні",
+       "So nicht"
+      ]
+     ],
+     "why": "Це про сумніви й відмову."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: відповіді",
+   "goal": "Повторити короткі відповіді.",
+   "repeat": [
+    "Du hast recht",
+    "Genau so",
+    "Das verstehe ich",
+    "Gar kein Problem",
+    "Vielleicht ja",
+    "Eher nicht",
+    "Auf keinen Fall",
+    "Ich bin nicht sicher"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ти маєш рацію",
+       "Du hast recht"
+      ],
+      [
+       "без проблем",
+       "Gar kein Problem"
+      ],
+      [
+       "можливо так",
+       "Vielleicht ja"
+      ],
+      [
+       "рішуче ні",
+       "Auf keinen Fall"
+      ],
+      [
+       "я не певен",
+       "Ich bin nicht sicher"
+      ]
+     ],
+     "why": "Це короткі відповіді."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, genau so. Das verstehe ich.",
+      "Freund: Eher nicht?",
+      "Du: Vielleicht ja. Du hast recht.",
+      "Freund: Gut."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «швидше ні»?",
+     "right": "Eher nicht",
+     "wrong": [
+      "Du hast recht",
+      "Genau so"
+     ],
+     "why": "Eher nicht — швидше ні."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, gar kein Problem. Ich bin nicht sicher.",
+     "statement": "Це про відповіді.",
+     "answer": true,
+     "why": "Gar kein Problem — без проблем."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Саме так.",
+     "sentence": "Entschuldigung, [genau so|eher nicht].",
+     "why": "Genau so — саме так."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «так» без діакритики.",
+     "sentence": "Guten Tag, genau ___.",
+     "answers": [
+      "so"
+     ],
+     "hint": "Починається на s, дві літери.",
+     "why": "Genau so — саме так."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш рацію.",
+     "right": "Danke, du hast recht.",
+     "wrong": [
+      "Danke, recht du hast ist.",
+      "Ist Danke du hast recht."
+     ],
+     "why": "Du hast recht — ти маєш рацію."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це я розумію». Почни зі слова «Danke».",
+     "sentence": "Danke, das verstehe ich.",
+     "why": "Das verstehe ich — це я розумію."
+    }
+   ]
+  },
+  {
+   "title": "Домовляємося",
+   "goal": "Домовитися про зустріч.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Dann einigen wir uns",
+     "uk": "тоді домовимося",
+     "say": "дан айніґен вір унс",
+     "exCs": "Hallo, dann einigen wir uns.",
+     "exUk": "Привіт, тоді домовимося."
+    },
+    {
+     "cs": "Die Abmachung gilt",
+     "uk": "домовленість діє",
+     "say": "ді абмахунг ґільт",
+     "exCs": "Guten Tag, die Abmachung gilt.",
+     "exUk": "Добрий день, домовленість діє."
+    },
+    {
+     "cs": "Einen Termin ausmachen",
+     "uk": "домовитися про дату",
+     "say": "айнен термін аусмахен",
+     "exCs": "Achtung, ich will einen Termin ausmachen.",
+     "exUk": "Увага, хочу домовитися про дату."
+    },
+    {
+     "cs": "Zustimmung zum Plan",
+     "uk": "згода з планом",
+     "say": "цуштіммунг цум плян",
+     "exCs": "Entschuldigung, das ist die Zustimmung zum Plan.",
+     "exUk": "Вибачте, це згода з планом."
+    },
+    {
+     "cs": "Das Treffen bestätigen",
+     "uk": "підтвердити зустріч",
+     "say": "дас треффен бештетіґен",
+     "exCs": "Danke, ich muss das Treffen bestätigen.",
+     "exUk": "Дякую, мушу підтвердити зустріч."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тоді домовимося. Що кажеш?",
+     "right": "Dann einigen wir uns.",
+     "wrong": [
+      "Die Abmachung gilt.",
+      "Eher nicht."
+     ],
+     "why": "Dann einigen wir uns — тоді домовимося."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На роботі.",
+     "dialogue": [
+      [
+       "Колега",
+       "Guten Tag, wann treffen wir uns?"
+      ],
+      [
+       "Du",
+       "Achtung, ich will einen Termin ausmachen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш домовитися про дату.",
+     "wrong": [
+      "Ти кажеш, що дата — це велика жовта риба.",
+      "Ти кажеш, що колеги нема."
+     ],
+     "why": "Einen Termin ausmachen — домовитися про дату."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «планом» без діакритики.",
+     "sentence": "Entschuldigung, das ist die Zustimmung zum ___.",
+     "answers": [
+      "Plan"
+     ],
+     "hint": "Починається на P, чотири літери.",
+     "why": "Zustimmung zum Plan — згода з планом."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підтвердити зустріч.",
+     "sentence": "Danke, ich muss [das Treffen bestätigen|einen Termin ausmachen].",
+     "why": "Das Treffen bestätigen — підтвердити зустріч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Підтвердити зустріч.",
+     "right": "Danke, ich muss das Treffen bestätigen.",
+     "wrong": [
+      "Danke, ich muss Treffen das bestätigen ist.",
+      "Ist Danke ich muss das Treffen bestätigen."
+     ],
+     "why": "Das Treffen bestätigen — підтвердити зустріч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тоді домовимося». Почни зі слова «Hallo».",
+     "sentence": "Hallo, dann einigen wir uns.",
+     "why": "Dann einigen wir uns — тоді домовимося."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тоді домовимося",
+       "Dann einigen wir uns"
+      ],
+      [
+       "домовленість діє",
+       "Die Abmachung gilt"
+      ],
+      [
+       "домовитися про дату",
+       "Einen Termin ausmachen"
+      ],
+      [
+       "згода з планом",
+       "Zustimmung zum Plan"
+      ],
+      [
+       "підтвердити зустріч",
+       "Das Treffen bestätigen"
+      ]
+     ],
+     "why": "Це про домовленість."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Abmachung gilt. Dann einigen wir uns. Der Kaffee ist hier.",
+     "statement": "Це про домовленість.",
+     "answer": true,
+     "why": "Die Abmachung gilt — домовленість діє."
+    }
+   ]
+  },
+  {
+   "title": "Розуміння",
+   "goal": "Сказати, що ти розумієш і що маєш на увазі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich verstehe das",
+     "uk": "я це розумію",
+     "say": "іх ферштее дас",
+     "exCs": "Hallo, ich verstehe das.",
+     "exUk": "Привіт, я це розумію."
+    },
+    {
+     "cs": "Den Grund verstehen",
+     "uk": "зрозуміти причину",
+     "say": "ден ґрунт ферштеен",
+     "exCs": "Guten Tag, ich will den Grund verstehen.",
+     "exUk": "Добрий день, хочу зрозуміти причину."
+    },
+    {
+     "cs": "Genau das meine ich",
+     "uk": "саме це я маю на увазі",
+     "say": "ґенау дас майне іх",
+     "exCs": "Entschuldigung, genau das meine ich.",
+     "exUk": "Вибачте, саме це я маю на увазі."
+    },
+    {
+     "cs": "Die Lage erklären",
+     "uk": "пояснити ситуацію",
+     "say": "ді лаґе ерклерен",
+     "exCs": "Danke, ich muss die Lage erklären.",
+     "exUk": "Дякую, мушу пояснити ситуацію."
+    },
+    {
+     "cs": "Offen antworten",
+     "uk": "відповісти відверто",
+     "say": "оффен антвортен",
+     "exCs": "Hallo, ich will offen antworten.",
+     "exUk": "Привіт, хочу відповісти відверто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що все розумієш. Що кажеш?",
+     "right": "Ich verstehe das.",
+     "wrong": [
+      "Genau das meine ich.",
+      "Ich will den Grund verstehen."
+     ],
+     "why": "Ich verstehe das — я це розумію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ситуацію» без діакритики.",
+     "sentence": "Danke, ich muss die ___ erklären.",
+     "answers": [
+      "Lage"
+     ],
+     "hint": "Починається на L, чотири літери.",
+     "why": "Die Lage erklären — пояснити ситуацію."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Відповісти відверто.",
+     "sentence": "Hallo, ich will [offen antworten|die Lage erklären].",
+     "why": "Offen antworten — відповісти відверто."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відповісти відверто.",
+     "right": "Hallo, ich will offen antworten.",
+     "wrong": [
+      "Hallo, ich will offen antworten ist.",
+      "Ist Hallo ich will offen antworten."
+     ],
+     "why": "Offen antworten — відповісти відверто."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я це розумію». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich verstehe das.",
+     "why": "Ich verstehe das — я це розумію."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я це розумію",
+       "Ich verstehe das"
+      ],
+      [
+       "зрозуміти причину",
+       "Den Grund verstehen"
+      ],
+      [
+       "саме це я маю на увазі",
+       "Genau das meine ich"
+      ],
+      [
+       "пояснити ситуацію",
+       "Die Lage erklären"
+      ],
+      [
+       "відповісти відверто",
+       "Offen antworten"
+      ]
+     ],
+     "why": "Це про розуміння."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Den Grund verstehen. Ich verstehe das. Der Kaffee ist hier.",
+     "statement": "Це про розуміння.",
+     "answer": true,
+     "why": "Den Grund verstehen — зрозуміти причину."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З мамою.",
+     "dialogue": [
+      [
+       "Мама",
+       "Guten Tag, was willst du sagen?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, genau das meine ich."
+      ]
+     ],
+     "right": "Ти кажеш, що саме це маєш на увазі.",
+     "wrong": [
+      "Ти кажеш, що мама — це маленька червона гора.",
+      "Ти кажеш, що мами нема."
+     ],
+     "why": "Genau das meine ich — саме це я маю на увазі."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про домовленість",
+   "goal": "Домовитися з мамою.",
+   "repeat": [
+    "Du hast recht",
+    "Das verstehe ich",
+    "Auf jeden Fall",
+    "So nicht",
+    "Dann einigen wir uns",
+    "Die Abmachung gilt",
+    "Ich verstehe das",
+    "Genau das meine ich"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, du hast recht. Das verstehe ich.",
+      "Mama: Dann einigen wir uns?",
+      "Du: Auf jeden Fall. Die Abmachung gilt.",
+      "Mama: Gut."
+     ],
+     "why": "Спершу ти, потім мама."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З мамою.",
+     "dialogue": [
+      [
+       "Мама",
+       "Guten Tag, verstehst du?"
+      ],
+      [
+       "Du",
+       "Hallo, ich verstehe das."
+      ]
+     ],
+     "right": "Ти кажеш, що ти це розумієш.",
+     "wrong": [
+      "Ти кажеш, що мама — це дуже великий торт.",
+      "Ти кажеш, що мами нема."
+     ],
+     "why": "Ich verstehe das — я це розумію."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, домовленість діє». Почни зі слова «Danke».",
+     "sentence": "Danke, die Abmachung gilt.",
+     "why": "Die Abmachung gilt — домовленість діє."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Це вже ні",
+       "So nicht."
+      ],
+      [
+       "Я це розумію",
+       "Ich verstehe das."
+      ],
+      [
+       "Саме це я маю на увазі",
+       "Genau das meine ich."
+      ],
+      [
+       "Звичайно так",
+       "Auf jeden Fall."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти це розумієш.",
+     "right": "Danke, ich verstehe das.",
+     "wrong": [
+      "Danke, das verstehe ich ist.",
+      "Ist Danke ich verstehe das."
+     ],
+     "why": "Ich verstehe das — я це розумію."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dann einigen wir uns. Die Abmachung gilt. Der Kaffee ist hier.",
+     "statement": "Це про домовленість.",
+     "answer": true,
+     "why": "Dann einigen wir uns — тоді домовимося."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «домовленість діє»?",
+     "right": "Die Abmachung gilt",
+     "wrong": [
+      "So nicht",
+      "Vielleicht ja"
+     ],
+     "why": "Die Abmachung gilt — домовленість діє."
+    }
+   ]
+  },
+  {
+   "title": "Жести й реакції",
+   "goal": "Назвати жести й відповіді на запрошення.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Mit dem Kopf nicken",
+     "uk": "кивнути головою",
+     "say": "міт дем копф нікен",
+     "exCs": "Hallo, ich will mit dem Kopf nicken.",
+     "exUk": "Привіт, хочу кивнути головою."
+    },
+    {
+     "cs": "Kurz warten",
+     "uk": "трохи зачекати",
+     "say": "курц вартен",
+     "exCs": "Guten Tag, ich muss kurz warten.",
+     "exUk": "Добрий день, мушу трохи зачекати."
+    },
+    {
+     "cs": "Ja sagen",
+     "uk": "дати згоду",
+     "say": "я заґен",
+     "exCs": "Entschuldigung, ich will ja sagen.",
+     "exUk": "Вибачте, хочу дати згоду."
+    },
+    {
+     "cs": "Den Kopf schütteln",
+     "uk": "похитати головою",
+     "say": "ден копф шюттельн",
+     "exCs": "Achtung, ich will den Kopf nicht schütteln.",
+     "exUk": "Увага, не хочу хитати головою."
+    },
+    {
+     "cs": "Die Einladung annehmen",
+     "uk": "прийняти запрошення",
+     "say": "ді айнладунг аннемен",
+     "exCs": "Danke, ich will die Einladung annehmen.",
+     "exUk": "Дякую, хочу прийняти запрошення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш кивнути головою. Що кажеш?",
+     "right": "Ich will mit dem Kopf nicken.",
+     "wrong": [
+      "Ich muss kurz warten.",
+      "Ich will zustimmen."
+     ],
+     "why": "Mit dem Kopf nicken — кивнути головою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Прийняти запрошення.",
+     "sentence": "Danke, ich will [die Einladung annehmen|kurz warten].",
+     "why": "Die Einladung annehmen — прийняти запрошення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прийняти запрошення.",
+     "right": "Danke, ich will die Einladung annehmen.",
+     "wrong": [
+      "Danke, ich will Einladung die annehmen ist.",
+      "Ist Danke ich will die Einladung annehmen."
+     ],
+     "why": "Die Einladung annehmen — прийняти запрошення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу кивнути головою». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will mit dem Kopf nicken.",
+     "why": "Mit dem Kopf nicken — кивнути головою."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "кивнути головою",
+       "Mit dem Kopf nicken"
+      ],
+      [
+       "трохи зачекати",
+       "Kurz warten"
+      ],
+      [
+       "дати згоду",
+       "Ja sagen"
+      ],
+      [
+       "похитати головою",
+       "Den Kopf schütteln"
+      ],
+      [
+       "прийняти запрошення",
+       "Die Einladung annehmen"
+      ]
+     ],
+     "why": "Це про жести й реакції."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kurz warten. Mit dem Kopf nicken. Der Kaffee ist hier.",
+     "statement": "Це про жести.",
+     "answer": true,
+     "why": "Kurz warten — трохи зачекати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Guten Tag, was machst du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich will ja sagen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш дати згоду.",
+     "wrong": [
+      "Ти кажеш, що згода — це смачна солодка груша.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Ja sagen — дати згоду."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «головою» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Achtung, ich will den Kopf nicht ___.",
+     "answers": [
+      "schuetteln"
+     ],
+     "hint": "Починається на s, 10 літер.",
+     "why": "Den Kopf schütteln — похитати головою."
+    }
+   ]
+  },
+  {
+   "title": "Мені однаково",
+   "goal": "Сказати, що тобі однаково або заважає.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Mir ist es egal",
+     "uk": "мені однаково",
+     "say": "мір іст ес еґаль",
+     "exCs": "Hallo, mir ist es egal.",
+     "exUk": "Привіт, мені однаково."
+    },
+    {
+     "cs": "Das stört mich nicht",
+     "uk": "мені це не заважає",
+     "say": "дас шторт міх ніхт",
+     "exCs": "Guten Tag, das stört mich nicht.",
+     "exUk": "Добрий день, мені це не заважає."
+    },
+    {
+     "cs": "Das stört mich",
+     "uk": "мені це заважає",
+     "say": "дас шторт міх",
+     "exCs": "Entschuldigung, das stört mich.",
+     "exUk": "Вибачте, мені це заважає."
+    },
+    {
+     "cs": "Nach Plan",
+     "uk": "за планом",
+     "say": "нах плян",
+     "exCs": "Danke, das ist nach Plan.",
+     "exUk": "Дякую, це за планом."
+    },
+    {
+     "cs": "Fifty-fifty",
+     "uk": "навпіл",
+     "say": "фіфті-фіфті",
+     "exCs": "Hallo, das ist fifty-fifty.",
+     "exUk": "Привіт, це навпіл."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі однаково. Що кажеш?",
+     "right": "Mir ist es egal.",
+     "wrong": [
+      "Das stört mich.",
+      "Das stört mich nicht."
+     ],
+     "why": "Mir ist es egal — мені однаково."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Навпіл.",
+     "right": "Hallo, das ist fifty-fifty.",
+     "wrong": [
+      "Hallo, fifty-fifty das ist ist.",
+      "Ist Hallo das fifty-fifty."
+     ],
+     "why": "Fifty-fifty — навпіл."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, мені однаково». Почни зі слова «Hallo».",
+     "sentence": "Hallo, mir ist es egal.",
+     "why": "Mir ist es egal — мені однаково."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мені однаково",
+       "Mir ist es egal"
+      ],
+      [
+       "мені це не заважає",
+       "Das stört mich nicht"
+      ],
+      [
+       "мені це заважає",
+       "Das stört mich"
+      ],
+      [
+       "за планом",
+       "Nach Plan"
+      ],
+      [
+       "навпіл",
+       "Fifty-fifty"
+      ]
+     ],
+     "why": "Це слова про байдужість і заваду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das stört mich nicht. Mir ist es egal. Der Kaffee ist hier.",
+     "statement": "Це про байдужість.",
+     "answer": true,
+     "why": "Das stört mich nicht — мені це не заважає."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Guten Tag, das ist laut?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das stört mich."
+      ]
+     ],
+     "right": "Ти кажеш, що тобі це заважає.",
+     "wrong": [
+      "Ти кажеш, що сусід — це великі білі хмари.",
+      "Ти кажеш, що сусіда нема."
+     ],
+     "why": "Das stört mich — мені це заважає."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «плану» без діакритики.",
+     "sentence": "Danke, das ist nach ___.",
+     "answers": [
+      "Plan"
+     ],
+     "hint": "Починається на P, чотири літери.",
+     "why": "Nach Plan — за планом."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Навпіл.",
+     "sentence": "Hallo, das ist [fifty-fifty|nach Plan].",
+     "why": "Fifty-fifty — навпіл."
+    }
+   ]
+  },
+  {
+   "title": "З життя: запрошення в чаті",
+   "goal": "Прочитати повідомлення про запрошення.",
+   "repeat": [
+    "Du hast recht",
+    "Genau so",
+    "Vielleicht ja",
+    "Auf keinen Fall",
+    "Zustimmung zum Plan",
+    "Das Treffen bestätigen",
+    "Die Einladung annehmen",
+    "Mir ist es egal"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай повідомлення.",
+     "title": "Запрошення на вечірку",
+     "fields": [
+      [
+       "Freund",
+       "die Einladung annehmen, das Treffen bestätigen"
+      ],
+      [
+       "Ich",
+       "vielleicht ja, Zustimmung zum Plan"
+      ],
+      [
+       "Freund",
+       "gut, am Samstag"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "домовленість про зустріч",
+     "wrong": [
+      "розклад занять у школі на тиждень",
+      "рецепт борщу для великої родини"
+     ],
+     "why": "Die Einladung annehmen, das Treffen bestätigen: це домовленість."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Du hast recht. Auf keinen Fall am Samstag, am Sonntag ja.",
+     "question": "Що пише друг?",
+     "right": "що в суботу не вийде",
+     "wrong": [
+      "що купив нову машину сьогодні вранці",
+      "що вже сидить удома з великим собакою"
+     ],
+     "why": "Auf keinen Fall: рішуче ні."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Das Treffen bestätigen»?",
+     "right": "підтвердити зустріч",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Das Treffen bestätigen — підтвердити зустріч."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "згода з планом",
+       "Zustimmung zum Plan"
+      ],
+      [
+       "підтвердити зустріч",
+       "Das Treffen bestätigen"
+      ],
+      [
+       "мені однаково",
+       "Mir ist es egal"
+      ],
+      [
+       "рішуче ні",
+       "Auf keinen Fall"
+      ]
+     ],
+     "why": "Це слова про запрошення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Саме так.",
+     "right": "Guten Tag, genau so.",
+     "wrong": [
+      "Guten Tag, so genau ist.",
+      "Ist Guten Tag genau so."
+     ],
+     "why": "Genau so — саме так."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Danke! Genau so. Mir ist es egal, wohin wir gehen.",
+     "question": "Що відповідаєш ти?",
+     "right": "що тобі все одно",
+     "wrong": [
+      "що хочеш пояснити задачу з математики",
+      "що купив квитки на автобус у місті"
+     ],
+     "why": "Mir ist es egal: мені однаково."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zustimmung zum Plan. Vielleicht ja. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Zustimmung zum Plan — згода з планом."
+    }
+   ]
+  },
+  {
+   "title": "Гра: відповіді",
+   "goal": "Закріпити відповіді у грі.",
+   "repeat": [
+    "Du hast recht",
+    "Ich verstehe das",
+    "Auf jeden Fall",
+    "Eher nicht",
+    "Die Abmachung gilt",
+    "Mit dem Kopf nicken",
+    "Mir ist es egal",
+    "Fifty-fifty"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "ти маєш рацію",
+       "Du hast recht"
+      ],
+      [
+       "я це розумію",
+       "Ich verstehe das"
+      ],
+      [
+       "швидше ні",
+       "Eher nicht"
+      ],
+      [
+       "домовленість діє",
+       "Die Abmachung gilt"
+      ],
+      [
+       "мені однаково",
+       "Mir ist es egal"
+      ]
+     ],
+     "why": "Це короткі відповіді."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, du hast recht. Auf jeden Fall.",
+      "Freund: Mit dem Kopf nicken?",
+      "Du: Fifty-fifty. Mir ist es egal.",
+      "Freund: Gut."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «швидше ні»?",
+     "right": "Eher nicht",
+     "wrong": [
+      "Du hast recht",
+      "Fifty-fifty"
+     ],
+     "why": "Eher nicht — швидше ні."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, die Abmachung gilt. Ich verstehe das.",
+     "statement": "Це про відповіді.",
+     "answer": true,
+     "why": "Die Abmachung gilt — домовленість діє."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Домовленість діє.",
+     "right": "Guten Tag, die Abmachung gilt.",
+     "wrong": [
+      "Guten Tag, gilt Abmachung die ist.",
+      "Ist Guten Tag die Abmachung gilt."
+     ],
+     "why": "Die Abmachung gilt — домовленість діє."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Sind} mir egal.",
+      "{Halbes} halb.",
+      "{Abmachung} gilt."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про відповіді."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, я це розумію». Почни зі слова «Danke».",
+     "sentence": "Danke, ich verstehe das.",
+     "why": "Ich verstehe das — я це розумію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «навпіл» без діакритики.",
+     "sentence": "Hallo, das ist fifty-___.",
+     "answers": [
+      "halben"
+     ],
+     "hint": "Починається на h, шість літер.",
+     "why": "Fifty-fifty — навпіл."
+    }
+   ]
+  }
+ ]
+}

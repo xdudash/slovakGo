@@ -54,6 +54,8 @@ export async function apiRequest<T>(path: string, init: RequestInit = {}, timeou
 export interface CoursePlan {
   course: number;
   levels: Record<string, number>;
+  /** Per level: lessons already in the app and how many learners can see. */
+  state: Record<string, { loaded: number; published: number }>;
   existing: number;
   toInsert: number;
   toUpdate: number;
@@ -332,7 +334,7 @@ export const apiClient = {
     return apiRequest<{ ok: boolean; plan: CoursePlan }>(`/admin/course?app=${app}`, {}, 55_000);
   },
 
-  courseStep(app: AppId, body: { step: "backup" } | { step: "upsert"; offset: number; limit?: number } | { step: "cleanup" }) {
+  courseStep(app: AppId, body: { step: "backup" } | { step: "upsert"; offset: number; limit?: number } | { step: "publish"; level: string; published: boolean } | { step: "cleanup" }) {
     return apiRequest<{ ok: boolean; backupId?: string; lessons?: number; written?: number; next?: number; total?: number; done?: boolean; deleted?: number }>("/admin/course", {
       method: "POST",
       body: JSON.stringify({ ...body, app }),

@@ -1,0 +1,1291 @@
+{
+ "id": "de-a0-u007",
+ "lessons": [
+  {
+   "title": "Відчинено й зачинено",
+   "goal": "Прочитати на дверях, чи відчинений магазин.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Kommen Sie rein",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "geöffnet",
+     "uk": "відчинено",
+     "say": "ґеьофнет",
+     "exCs": "Heute ist geöffnet.",
+     "exUk": "Сьогодні відчинено."
+    },
+    {
+     "cs": "geschlossen",
+     "uk": "зачинено",
+     "say": "ґешлоссен",
+     "exCs": "Heute ist geschlossen.",
+     "exUk": "Сьогодні зачинено."
+    },
+    {
+     "cs": "Es ist geöffnet",
+     "uk": "відчинено",
+     "say": "ез ішт геффнет",
+     "exCs": "Es ist geöffnet, kommen Sie rein.",
+     "exUk": "Відчинено, заходьте."
+    },
+    {
+     "cs": "Es ist geschlossen",
+     "uk": "зачинено",
+     "say": "ез ішт гешлоззен",
+     "exCs": "Entschuldigung, es ist geschlossen.",
+     "exUk": "Вибачте, зачинено."
+    },
+    {
+     "cs": "Heute geschlossen",
+     "uk": "сьогодні зачинено",
+     "say": "хойте гешлоззен",
+     "exCs": "Heute geschlossen, danke.",
+     "exUk": "Сьогодні зачинено, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На дверях пекарні написано «Geöffnet». Що це?",
+     "right": "відчинено",
+     "wrong": [
+      "зачинено",
+      "вихід"
+     ],
+     "why": "Geöffnet — відчинено, можна заходити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відчинено",
+       "geöffnet"
+      ],
+      [
+       "зачинено",
+       "geschlossen"
+      ],
+      [
+       "сьогодні зачинено",
+       "Heute geschlossen"
+      ],
+      [
+       "відчинено, заходьте",
+       "Es ist geöffnet"
+      ]
+     ],
+     "why": "Geöffnet — відчинено, geschlossen — зачинено."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "An der Tür: Geschlossen. Guten Tag, danke.",
+     "statement": "Магазин зараз відчинений.",
+     "answer": false,
+     "why": "Geschlossen — зачинено, тому заходити не можна."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти підійшов до дверей, а там «Geschlossen». Продавець каже «Heute geschlossen». Що ти зрозумів?",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Heute geschlossen."
+      ]
+     ],
+     "right": "Сьогодні зачинено.",
+     "wrong": [
+      "Сьогодні відчинено.",
+      "Зараз вихід."
+     ],
+     "why": "Heute geschlossen — сьогодні зачинено."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «зачинено» без діакритики.",
+     "sentence": "Guten Tag. Es ist ___.",
+     "answers": [
+      "geschlossen"
+     ],
+     "hint": "Починається на g, 11 літер.",
+     "why": "Geschlossen — зачинено. Без діакритики пишемо geschlossen."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Двері відчинені.",
+     "sentence": "Heute ist [geöffnet|geschlossen], kommen Sie rein.",
+     "why": "Geöffnet — відчинено, і тоді заходимо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш сказати, що магазин зачинений.",
+     "right": "Entschuldigung, es ist geschlossen.",
+     "wrong": [
+      "Entschuldigung, es ist geöffnet Eingang.",
+      "Geschlossen, guten Tag danke."
+     ],
+     "why": "Es ist geschlossen — зачинено."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Сьогодні відчинено». Почни зі слова «Heute».",
+     "sentence": "Heute ist geöffnet.",
+     "why": "Heute ist geöffnet — сьогодні відчинено."
+    }
+   ]
+  },
+  {
+   "title": "Вхід, вихід, обережно",
+   "goal": "Знайти вхід і вихід та помітити «обережно».",
+   "repeat": [
+    "geöffnet",
+    "Bitte",
+    "Hier"
+   ],
+   "words": [
+    {
+     "cs": "Eingang",
+     "uk": "вхід",
+     "say": "айнґанґ",
+     "exCs": "Der Eingang ist hier vorne.",
+     "exUk": "Головний вхід тут."
+    },
+    {
+     "cs": "Ausgang",
+     "uk": "вихід",
+     "say": "аусґанґ",
+     "exCs": "Der Ausgang ist links.",
+     "exUk": "Вихід ліворуч."
+    },
+    {
+     "cs": "Vorsicht",
+     "uk": "обережно",
+     "say": "форзіхт",
+     "exCs": "Vorsicht, Stufe!",
+     "exUk": "Обережно, сходинка!"
+    },
+    {
+     "cs": "Stufe",
+     "uk": "сходинка",
+     "say": "штуфе",
+     "exCs": "Vorsicht, Stufe!",
+     "exUk": "Обережно, сходинка!"
+    },
+    {
+     "cs": "Vorsicht, Stufe",
+     "uk": "обережно сходинка",
+     "say": "форзіхт штуфе",
+     "exCs": "Vorsicht, Stufe, guten Tag.",
+     "exUk": "Обережно, сходинка, добрий день."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вхід",
+       "Eingang"
+      ],
+      [
+       "вихід",
+       "Ausgang"
+      ],
+      [
+       "обережно",
+       "Vorsicht"
+      ],
+      [
+       "сходинка",
+       "Stufe"
+      ]
+     ],
+     "why": "Це слова з вивісок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш вихід. Що шукаєш на табличці?",
+     "right": "Ausgang",
+     "wrong": [
+      "Eingang",
+      "Stufe"
+     ],
+     "why": "Ausgang — вихід, Eingang — вхід."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "An der Tür: Eingang. Heute ist geöffnet.",
+     "statement": "Тут можна зайти.",
+     "answer": true,
+     "why": "Eingang — вхід, geöffnet — відчинено."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "На підлозі сходинка. Ти хочеш попередити друга.",
+     "right": "Vorsicht, Stufe!",
+     "wrong": [
+      "Vorsicht, Eingang!",
+      "Stufe, Ausgang!"
+     ],
+     "why": "Vorsicht, Stufe — обережно, сходинка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «вхід» без діакритики.",
+     "sentence": "Der ___ ist hier vorne.",
+     "answers": [
+      "Eingang"
+     ],
+     "hint": "Починається на E, сім літер.",
+     "why": "Eingang — вхід."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти виходиш.",
+     "sentence": "Wo ist der [Ausgang|Eingang]? Ich will raus.",
+     "why": "Ich will raus — хочу вийти, тож шукаємо Ausgang."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець показує на двері.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Der Eingang ist hier."
+      ]
+     ],
+     "right": "Вхід тут.",
+     "wrong": [
+      "Вихід тут.",
+      "Сходинка тут."
+     ],
+     "why": "Der Eingang ist hier — вхід тут."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Обережно, сходинка!». Почни зі слова «Vorsicht».",
+     "sentence": "Vorsicht, Stufe, bitte.",
+     "why": "Vorsicht, Stufe — обережно, сходинка."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: двері й таблички",
+   "goal": "Повторити слова з дверей і табличок.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "geöffnet",
+    "geschlossen",
+    "Eingang",
+    "Ausgang",
+    "Vorsicht",
+    "Heute geschlossen",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відчинено",
+       "geöffnet"
+      ],
+      [
+       "зачинено",
+       "geschlossen"
+      ],
+      [
+       "вхід",
+       "Eingang"
+      ],
+      [
+       "вихід",
+       "Ausgang"
+      ],
+      [
+       "обережно",
+       "Vorsicht"
+      ]
+     ],
+     "why": "Це слова з табличок, які ти вже знаєш."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «зачинено»?",
+     "right": "geschlossen",
+     "wrong": [
+      "geöffnet",
+      "Eingang"
+     ],
+     "why": "Geschlossen — зачинено."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Entschuldigung, ist geöffnet?",
+      "Verkäufer: Heute geschlossen.",
+      "Du: Danke. Auf Wiedersehen."
+     ],
+     "why": "Спершу питання, потім відповідь, потім подяка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Vorsicht, Stufe. Der Ausgang ist hier.",
+     "statement": "Тут написано, де вихід.",
+     "answer": true,
+     "why": "Ausgang — вихід."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Heute ist [geöffnet|Eingang], kommen Sie rein.",
+     "why": "Geöffnet — відчинено, тож можна заходити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «вихід» без діакритики.",
+     "sentence": "___ ist links.",
+     "answers": [
+      "Ausgang"
+     ],
+     "hint": "Починається на A, сім літер.",
+     "why": "Ausgang — вихід. Без діакритики Ausgang."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Двері зачинені. Ти кажеш продавцю.",
+     "right": "Entschuldigung, heute geschlossen?",
+     "wrong": [
+      "Entschuldigung, Ausgang geöffnet?",
+      "Heute geschlossen Vorsicht?"
+     ],
+     "why": "Heute geschlossen — сьогодні зачинено."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, сьогодні зачинено». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, heute geschlossen.",
+     "why": "Entschuldigung — вибачте, heute geschlossen — сьогодні зачинено."
+    }
+   ]
+  },
+  {
+   "title": "Штовхати чи тягти?",
+   "goal": "Відчинити двері правильно й подзвонити в дзвінок.",
+   "repeat": [
+    "geschlossen",
+    "Vorsicht",
+    "Vorsicht, Stufe",
+    "Bitte"
+   ],
+   "words": [
+    {
+     "cs": "Drücken",
+     "uk": "штовхати",
+     "say": "дрюкен",
+     "exCs": "Tür: Drücken.",
+     "exUk": "Двері: штовхати."
+    },
+    {
+     "cs": "Ziehen",
+     "uk": "тягти",
+     "say": "ціен",
+     "exCs": "Tür: Ziehen.",
+     "exUk": "Двері: тягти."
+    },
+    {
+     "cs": "Klingel",
+     "uk": "дзвінок",
+     "say": "клінгел",
+     "exCs": "Die Klingel ist rechts.",
+     "exUk": "Дзвінок праворуч."
+    },
+    {
+     "cs": "klingeln",
+     "uk": "дзвонити",
+     "say": "клінґельн",
+     "exCs": "Darf ich klingeln?",
+     "exUk": "Можна дзвонити?"
+    },
+    {
+     "cs": "Bitte klingeln",
+     "uk": "будь ласка подзвоніть",
+     "say": "бітте клінґельн",
+     "exCs": "Geschlossen. Bitte klingeln.",
+     "exUk": "Зачинено. Будь ласка, подзвоніть."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На дверях «Drücken». Що робиш?",
+     "right": "штовхаєш",
+     "wrong": [
+      "тягнеш",
+      "дзвониш"
+     ],
+     "why": "Drücken — штовхати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "штовхати",
+       "Drücken"
+      ],
+      [
+       "тягти",
+       "Ziehen"
+      ],
+      [
+       "дзвінок",
+       "Klingel"
+      ],
+      [
+       "подзвоніть",
+       "Bitte klingeln"
+      ]
+     ],
+     "why": "Це слова з дверей."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Двері зачинені, але є дзвінок.",
+     "dialogue": [
+      [
+       "Schild",
+       "Geschlossen. Bitte klingeln."
+      ]
+     ],
+     "right": "Треба подзвонити.",
+     "wrong": [
+      "Треба штовхати.",
+      "Треба чекати."
+     ],
+     "why": "Bitte klingeln — будь ласка, подзвоніть."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tür: Ziehen. Klingel: rechts. Vorsicht, Stufe.",
+     "statement": "Двері треба тягти.",
+     "answer": true,
+     "why": "Ziehen — тягти."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «дзвінок» без діакритики.",
+     "sentence": "Geschlossen. ___ ist rechts.",
+     "answers": [
+      "Klingel"
+     ],
+     "hint": "Починається на K, сім літер.",
+     "why": "Klingel — дзвінок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Двері важкі, їх треба від себе.",
+     "sentence": "Tür: [Drücken|Ziehen].",
+     "why": "Drücken — штовхати, від себе."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Двері зачинені, а поруч дзвінок.",
+     "right": "Bitte klingeln.",
+     "wrong": [
+      "Bitte drücken klingeln.",
+      "Klingel, bitte, geschlossen."
+     ],
+     "why": "Bitte klingeln — будь ласка, подзвоніть."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Двері штовхати, будь ласка». Почни зі слова «Tür».",
+     "sentence": "Tür drücken, bitte.",
+     "why": "Tür drücken — двері штовхати."
+    }
+   ]
+  },
+  {
+   "title": "Заборони й собака",
+   "goal": "Зрозуміти таблички «заборонено» й «обережно, пес».",
+   "repeat": [
+    "Vorsicht",
+    "Entschuldigung",
+    "Vorsicht, Stufe",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Zutritt verboten",
+     "uk": "вхід заборонено",
+     "say": "цутріт ферботен",
+     "exCs": "Zutritt verboten, Vorsicht.",
+     "exUk": "Вхід заборонено, обережно."
+    },
+    {
+     "cs": "Rauchen verboten",
+     "uk": "куріння заборонено",
+     "say": "раухен ферботен",
+     "exCs": "Rauchen verboten.",
+     "exUk": "Куріння заборонено."
+    },
+    {
+     "cs": "Hund",
+     "uk": "пес",
+     "say": "гунд",
+     "exCs": "Der Hund ist hier.",
+     "exUk": "Пес тут."
+    },
+    {
+     "cs": "Vorsicht, Hund",
+     "uk": "обережно пес",
+     "say": "форзіхт гунд",
+     "exCs": "Vorsicht, Hund!",
+     "exUk": "Обережно, пес!"
+    },
+    {
+     "cs": "Verbot",
+     "uk": "заборона",
+     "say": "ферботен",
+     "exCs": "Verbot, danke.",
+     "exUk": "Заборона, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На воротах «Vorsicht, Hund». Що це означає?",
+     "right": "обережно, пес",
+     "wrong": [
+      "вхід вільний",
+      "відчинено"
+     ],
+     "why": "Vorsicht, Hund — обережно, пес."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вхід заборонено",
+       "Zutritt verboten"
+      ],
+      [
+       "куріння заборонено",
+       "Rauchen verboten"
+      ],
+      [
+       "пес",
+       "Hund"
+      ],
+      [
+       "обережно пес",
+       "Vorsicht, Hund"
+      ]
+     ],
+     "why": "Це заборони й попередження."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "An der Tür: Zutritt verboten. Vorsicht, Hund.",
+     "statement": "Тут можна заходити.",
+     "answer": false,
+     "why": "Zutritt verboten — вхід заборонено."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Біля воріт собака. Ти попереджаєш друга.",
+     "right": "Vorsicht, Hund!",
+     "wrong": [
+      "Vorsicht, Stufe Hund!",
+      "Verbot, Hund danke!"
+     ],
+     "why": "Vorsicht, Hund — обережно, пес."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «пес» без діакритики.",
+     "sentence": "Vorsicht, ___!",
+     "answers": [
+      "Hund"
+     ],
+     "hint": "Починається на H, чотири літери.",
+     "why": "Hund — пес."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Курити не можна.",
+     "sentence": "[Rauchen verboten|Klingel], bitte.",
+     "why": "Rauchen verboten — куріння заборонено."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід показує на табличку «Zutritt verboten».",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Zutritt verboten."
+      ]
+     ],
+     "right": "Вхід заборонено.",
+     "wrong": [
+      "Вхід відчинено.",
+      "Вихід тут."
+     ],
+     "why": "Zutritt verboten — вхід заборонено."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Обережно, пес!». Почни зі слова «Vorsicht».",
+     "sentence": "Vorsicht, Hund, Entschuldigung.",
+     "why": "Vorsicht, Hund — обережно, пес."
+    }
+   ]
+  },
+  {
+   "title": "Біля дверей: розмова",
+   "goal": "Поговорити з людиною біля дверей і зрозуміти таблички.",
+   "repeat": [
+    "Guten Tag",
+    "Entschuldigung",
+    "Heute geschlossen",
+    "Danke",
+    "Bitte klingeln",
+    "Eingang",
+    "Drücken",
+    "Vorsicht",
+    "Auf Wiedersehen",
+    "geöffnet"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Entschuldigung, ist geöffnet?",
+      "Nachbar: Heute geschlossen.",
+      "Du: Danke. Wo ist der Eingang?",
+      "Nachbar: Der Eingang ist hier. Bitte klingeln."
+     ],
+     "why": "Спершу питання про двері, потім відповідь і вхід."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти бачиш «Geschlossen. Bitte klingeln». Що робиш?",
+     "dialogue": [
+      [
+       "Schild",
+       "Geschlossen. Bitte klingeln."
+      ]
+     ],
+     "right": "Дзвоню в дзвінок.",
+     "wrong": [
+      "Штовхаю двері.",
+      "Іду геть."
+     ],
+     "why": "Bitte klingeln — будь ласка, подзвоніть."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де вхід?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist der Eingang?",
+     "why": "Entschuldigung — вибачте, wo ist der Eingang — де вхід."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Хочеш знати, чи відчинено",
+       "Es ist geöffnet?"
+      ],
+      [
+       "Двері зачинені",
+       "Heute geschlossen."
+      ],
+      [
+       "Треба подзвонити",
+       "Bitte klingeln."
+      ],
+      [
+       "Дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш подякувати й піти.",
+     "right": "Danke. Auf Wiedersehen.",
+     "wrong": [
+      "Vorsicht. Auf Wiedersehen.",
+      "Drücken. Danke."
+     ],
+     "why": "Дякуємо й прощаємося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "An der Tür: Drücken. Der Eingang ist rechts.",
+     "statement": "Двері треба штовхати.",
+     "answer": true,
+     "why": "Drücken — штовхати."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хто питає «Es ist geöffnet?»",
+     "right": "Ти",
+     "wrong": [
+      "Двері",
+      "Табличка"
+     ],
+     "why": "Ти питаєш, чи відчинено."
+    }
+   ]
+  },
+  {
+   "title": "Знижки й акції",
+   "goal": "Прочитати в магазині «знижка», «акція» й «розпродаж».",
+   "repeat": [
+    "Das ist billig",
+    "Zwanzig Euro",
+    "geschlossen",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Rabatt",
+     "uk": "знижка",
+     "say": "раббат",
+     "exCs": "Der Rabatt ist zwanzig Euro.",
+     "exUk": "Знижка двадцять крон."
+    },
+    {
+     "cs": "Angebot",
+     "uk": "акція",
+     "say": "анґебот",
+     "exCs": "Heute gibt es ein Angebot.",
+     "exUk": "Сьогодні акція."
+    },
+    {
+     "cs": "Schlussverkauf",
+     "uk": "розпродаж",
+     "say": "шлюсферкауф",
+     "exCs": "Schlussverkauf, alles billig.",
+     "exUk": "Розпродаж, усе дешево."
+    },
+    {
+     "cs": "neu",
+     "uk": "нове",
+     "say": "ной",
+     "exCs": "Neu: Tee.",
+     "exUk": "Нове: чай."
+    },
+    {
+     "cs": "Heute gibt es ein Angebot",
+     "uk": "сьогодні акція",
+     "say": "ґойте ґібт ес айн анґебот",
+     "exCs": "Heute gibt es ein Angebot auf Kaffee.",
+     "exUk": "Сьогодні акція на каву."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "знижка",
+       "Rabatt"
+      ],
+      [
+       "акція",
+       "Angebot"
+      ],
+      [
+       "розпродаж",
+       "Schlussverkauf"
+      ],
+      [
+       "нове",
+       "neu"
+      ]
+     ],
+     "why": "Це слова з вітрин."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У вітрині «Schlussverkauf». Що це означає?",
+     "right": "розпродаж",
+     "wrong": [
+      "відчинено",
+      "вихід"
+     ],
+     "why": "Schlussverkauf — розпродаж."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "На вітрині все дешево.",
+     "sentence": "[Schlussverkauf|Geschlossen]: alles billig.",
+     "why": "Schlussverkauf — розпродаж, усе дешево."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Сьогодні акція». Почни зі слова «Heute».",
+     "sentence": "Heute gibt es ein Angebot, danke.",
+     "why": "Heute gibt es ein Angebot — сьогодні акція."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «акція» без діакритики.",
+     "sentence": "Heute gibt es ___.",
+     "answers": [
+      "Angebot"
+     ],
+     "hint": "Починається на A, сім літер.",
+     "why": "Angebot — акція."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Heute gibt es ein Angebot. Kaffee: zwanzig Euro. Das ist billig.",
+     "statement": "Сьогодні акція.",
+     "answer": true,
+     "why": "Heute gibt es ein Angebot — сьогодні акція."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти бачиш «Neu: Tee». Продавець пояснює.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Neu ist Tee. Heute gibt es ein Angebot."
+      ]
+     ],
+     "right": "Є новий чай, і сьогодні акція.",
+     "wrong": [
+      "Чаю немає.",
+      "Чай коштує десять."
+     ],
+     "why": "Neu — нове, Angebot — акція."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи є знижка.",
+     "right": "Haben Sie einen Rabatt?",
+     "wrong": [
+      "Haben Sie Rabatt Angebot?",
+      "Rabatt wie viel danke?"
+     ],
+     "why": "Haben Sie einen Rabatt — у вас є знижка."
+    }
+   ]
+  },
+  {
+   "title": "Каса, туалет, ліфт",
+   "goal": "Знайти касу, туалет, інформацію й ліфт у магазині.",
+   "repeat": [
+    "Eingang",
+    "Vorsicht",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Kasse",
+     "uk": "каса",
+     "say": "кассе",
+     "exCs": "Die Kasse ist hier.",
+     "exUk": "Каса тут."
+    },
+    {
+     "cs": "Toiletten",
+     "uk": "туалет",
+     "say": "тоалетен",
+     "exCs": "Die Toiletten sind hier.",
+     "exUk": "Туалет тут."
+    },
+    {
+     "cs": "Information",
+     "uk": "інформація",
+     "say": "інформаціон",
+     "exCs": "Die Information ist links.",
+     "exUk": "Інформація ліворуч."
+    },
+    {
+     "cs": "Aufzug",
+     "uk": "ліфт",
+     "say": "ауфцуг",
+     "exCs": "Der Aufzug ist hier.",
+     "exUk": "Ліфт тут."
+    },
+    {
+     "cs": "Der Aufzug fährt nicht",
+     "uk": "ліфт не працює",
+     "say": "дер ауфцуг фярт ніхт",
+     "exCs": "Entschuldigung, der Aufzug fährt nicht.",
+     "exUk": "Вибачте, ліфт не працює."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш заплатити. Що шукаєш?",
+     "right": "Kasse",
+     "wrong": [
+      "Aufzug",
+      "Toiletten"
+     ],
+     "why": "Kasse — каса."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "каса",
+       "Kasse"
+      ],
+      [
+       "туалет",
+       "Toiletten"
+      ],
+      [
+       "інформація",
+       "Information"
+      ],
+      [
+       "ліфт",
+       "Aufzug"
+      ]
+     ],
+     "why": "Це таблички в магазині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ліфт не їде. Ти кажеш охоронцю.",
+     "right": "Entschuldigung, der Aufzug fährt nicht.",
+     "wrong": [
+      "Entschuldigung, der Aufzug ist Kasse.",
+      "Der Aufzug fährt nicht, Vorsicht Eingang."
+     ],
+     "why": "Der Aufzug fährt nicht — ліфт не працює."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Kasse ist hier. Die Information ist links.",
+     "statement": "Тут написано, де каса.",
+     "answer": true,
+     "why": "Die Kasse ist hier — каса тут."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Каса тут». Почни зі слова «Die».",
+     "sentence": "Die Kasse ist hier.",
+     "why": "Die Kasse ist hier — каса тут."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі потрібен ліфт.",
+     "sentence": "Wo ist [der Aufzug|die Kasse]?",
+     "why": "Aufzug — ліфт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ліфт зупинився. Охоронець каже «Der Aufzug fährt nicht». Що це означає?",
+     "dialogue": [
+      [
+       "Wachmann",
+       "Der Aufzug fährt nicht."
+      ]
+     ],
+     "right": "Ліфт не працює.",
+     "wrong": [
+      "Ліфт відчинено.",
+      "Ліфт безкоштовний."
+     ],
+     "why": "Der Aufzug fährt nicht — ліфт не працює."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «каса» без діакритики.",
+     "sentence": "___ ist hier.",
+     "answers": [
+      "Kasse"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Kasse — каса."
+    }
+   ]
+  },
+  {
+   "title": "З життя: таблички, SMS, чат",
+   "goal": "Прочитати таблички, повідомлення від магазину й чат.",
+   "repeat": [
+    "geöffnet",
+    "geschlossen",
+    "Heute geschlossen",
+    "Zutritt verboten",
+    "Vorsicht, Hund",
+    "Rabatt",
+    "Kasse",
+    "Eingang"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай табличку на дверях.",
+     "title": "Tür",
+     "fields": [
+      [
+       "Heute",
+       "geschlossen"
+      ],
+      [
+       "Eingang",
+       "links"
+      ],
+      [
+       "Vorsicht",
+       "Hund"
+      ]
+     ],
+     "question": "Що робити сьогодні?",
+     "right": "не заходити, зачинено",
+     "wrong": [
+      "заходити через вихід",
+      "штовхати двері"
+     ],
+     "why": "Heute geschlossen — сьогодні зачинено."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від магазину.",
+     "sender": "Laden (SMS)",
+     "body": "Guten Tag. Heute gibt es ein Angebot. Rabatt zwanzig Euro. Die Kasse ist links.",
+     "question": "Що пише магазин?",
+     "right": "сьогодні акція й знижка",
+     "wrong": [
+      "магазин зачинено",
+      "сьогодні вихідний"
+     ],
+     "why": "Angebot — акція, Rabatt — знижка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На вітрині «Schlussverkauf». Що очікуєш?",
+     "right": "дешеві товари",
+     "wrong": [
+      "зачинено",
+      "вхід заборонено"
+     ],
+     "why": "Schlussverkauf — розпродаж, тобто дешево."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай таблички.",
+     "pairs": [
+      [
+       "Zutritt verboten",
+       "вхід заборонено"
+      ],
+      [
+       "Vorsicht, Hund",
+       "обережно, пес"
+      ],
+      [
+       "Rabatt",
+       "знижка"
+      ],
+      [
+       "Kasse",
+       "каса"
+      ]
+     ],
+     "why": "Це таблички, які ти вже знаєш."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Двері зачинені. Ти пишеш другові.",
+     "right": "Heute geschlossen.",
+     "wrong": [
+      "Heute Kasse Eingang.",
+      "Geschlossen geöffnet."
+     ],
+     "why": "Heute geschlossen — сьогодні зачинено."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Nachbar (Chat)",
+     "body": "Hallo! Der Laden ist geschlossen. Der Eingang ist rechts, aber heute geschlossen. Danke!",
+     "question": "Що пише сусід?",
+     "right": "магазин зачинено",
+     "wrong": [
+      "магазин відчинено",
+      "вхід заборонено"
+     ],
+     "why": "Geschlossen — зачинено."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zutritt verboten. Vorsicht, Hund.",
+     "statement": "Сюди заходити не можна.",
+     "answer": true,
+     "why": "Zutritt verboten — вхід заборонено."
+    }
+   ]
+  },
+  {
+   "title": "Гра: де це написано?",
+   "goal": "Закріпити всі таблички в грі.",
+   "repeat": [
+    "Guten Tag",
+    "geöffnet",
+    "Eingang",
+    "Ausgang",
+    "Vorsicht",
+    "Drücken",
+    "Zutritt verboten",
+    "Rabatt",
+    "Kasse"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда переплутав таблички. З’єднай.",
+     "pairs": [
+      [
+       "вхід",
+       "Eingang"
+      ],
+      [
+       "вихід",
+       "Ausgang"
+      ],
+      [
+       "каса",
+       "Kasse"
+      ],
+      [
+       "знижка",
+       "Rabatt"
+      ],
+      [
+       "штовхати",
+       "Drücken"
+      ]
+     ],
+     "why": "Це таблички з усього розділу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ist geöffnet?",
+      "Verkäufer: Ja. Die Kasse ist rechts.",
+      "Du: Danke. Gibt es Rabatt?",
+      "Verkäufer: Heute gibt es ein Angebot."
+     ],
+     "why": "Спершу питання про магазин, потім де каса й знижка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «вхід заборонено»?",
+     "right": "Zutritt verboten",
+     "wrong": [
+      "Rauchen verboten",
+      "Vorsicht, Hund"
+     ],
+     "why": "Zutritt verboten — вхід заборонено."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eingang links, Ausgang rechts.",
+     "statement": "Вихід ліворуч.",
+     "answer": false,
+     "why": "Ausgang rechts — вихід праворуч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш знати, чи відчинено.",
+     "right": "Guten Tag, ist geöffnet?",
+     "wrong": [
+      "Guten Tag, geöffnet ist Ausgang?",
+      "Guten Tag, Vorsicht geöffnet."
+     ],
+     "why": "Es ist geöffnet — відчинено?"
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Tür: {drücken}.",
+      "Heute gibt es {Angebot}.",
+      "{Vorsicht}, Stufe."
+     ],
+     "extra": [
+      "Schlussverkauf"
+     ],
+     "why": "Drücken — штовхати, Angebot — акція, Vorsicht — обережно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, де каса?». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, wo ist die Kasse?",
+     "why": "Guten Tag, wo ist die Kasse — добрий день, де каса?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «знижка» без діакритики.",
+     "sentence": "Haben Sie ___?",
+     "answers": [
+      "Rabatt"
+     ],
+     "hint": "Починається на R, шість літер.",
+     "why": "Rabatt — знижка. У фразі Haben Sie einen Rabatt пишемо Rabatt."
+    }
+   ]
+  }
+ ]
+}

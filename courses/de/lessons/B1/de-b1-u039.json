@@ -1,0 +1,1336 @@
+{
+ "id": "de-b1-u039",
+ "lessons": [
+  {
+   "title": "Замовлення онлайн",
+   "goal": "Замовити товар і слідкувати за доставкою.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Im Internet bestellen",
+     "uk": "замовити через інтернет",
+     "say": "ім інтернет бештеллен",
+     "exCs": "Hallo, ich will im Internet bestellen.",
+     "exUk": "Привіт, хочу замовити через інтернет."
+    },
+    {
+     "cs": "Warenkorb im Shop",
+     "uk": "кошик у магазині",
+     "say": "варенкорб ім шоп",
+     "exCs": "Guten Tag, das ist ein Warenkorb im Shop.",
+     "exUk": "Добрий день, це кошик у магазині."
+    },
+    {
+     "cs": "Online mit Karte zahlen",
+     "uk": "заплатити карткою онлайн",
+     "say": "онлайн міт карте цален",
+     "exCs": "Entschuldigung, ich will online mit Karte zahlen.",
+     "exUk": "Вибачте, хочу заплатити карткою онлайн."
+    },
+    {
+     "cs": "Schnelle Lieferung",
+     "uk": "швидка доставка",
+     "say": "шнелле ліферунг",
+     "exCs": "Danke, ich will schnelle Lieferung.",
+     "exUk": "Дякую, хочу швидку доставку."
+    },
+    {
+     "cs": "Sendung verfolgen",
+     "uk": "стежити за посилкою",
+     "say": "зендунг ферфольґен",
+     "exCs": "Hallo, ich kann Sendung verfolgen?",
+     "exUk": "Привіт, можна стежити за посилкою?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш замовити через інтернет. Що кажеш?",
+     "right": "Ich will im Internet bestellen.",
+     "wrong": [
+      "Das ist ein Warenkorb im Shop.",
+      "Ich will schnelle Lieferung."
+     ],
+     "why": "Im Internet bestellen — замовити через інтернет."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замовити через інтернет",
+       "Im Internet bestellen"
+      ],
+      [
+       "кошик у магазині",
+       "Warenkorb im Shop"
+      ],
+      [
+       "заплатити карткою онлайн",
+       "Online mit Karte zahlen"
+      ],
+      [
+       "швидка доставка",
+       "Schnelle Lieferung"
+      ],
+      [
+       "стежити за посилкою",
+       "Sendung verfolgen"
+      ]
+     ],
+     "why": "Це про онлайн-покупки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Warenkorb im Shop. Schnelle Lieferung. Der Kaffee ist hier.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Warenkorb im Shop — кошик у магазині."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За комп’ютером.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was machst du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich will online mit Karte zahlen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш заплатити карткою онлайн.",
+     "wrong": [
+      "Ти кажеш, що картка вміє літати.",
+      "Ти кажеш, що магазинів не існує."
+     ],
+     "why": "Online mit Karte zahlen — заплатити карткою онлайн."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «доставка» без діакритики.",
+     "sentence": "Danke, ich will schnelle ___.",
+     "answers": [
+      "Lieferung"
+     ],
+     "hint": "Починається на L, дев’ять літер.",
+     "why": "Schnelle Lieferung — швидка доставка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Стежити за посилкою.",
+     "sentence": "Hallo, ich kann [Sendung verfolgen|im Internet bestellen]?",
+     "why": "Sendung verfolgen — стежити за посилкою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Кошик у магазині.",
+     "right": "Guten Tag, Warenkorb im Shop.",
+     "wrong": [
+      "Guten Tag, im Shop Warenkorb ist.",
+      "Ist Guten Tag Warenkorb im Shop."
+     ],
+     "why": "Warenkorb im Shop — кошик у магазині."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу замовити через інтернет». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will im Internet bestellen.",
+     "why": "Im Internet bestellen — замовити через інтернет."
+    }
+   ]
+  },
+  {
+   "title": "Видача й відгук",
+   "goal": "Забрати посилку й написати відгук.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "In der Filiale abholen",
+     "uk": "забрати у відділенні",
+     "say": "ін дер філіале абголен",
+     "exCs": "Hallo, ich will in der Filiale abholen.",
+     "exUk": "Привіт, хочу забрати у відділенні."
+    },
+    {
+     "cs": "Abholstation",
+     "uk": "пункт видачі",
+     "say": "абгольштаціон",
+     "exCs": "Guten Tag, das ist eine Abholstation.",
+     "exUk": "Добрий день, це пункт видачі."
+    },
+    {
+     "cs": "Reklamation der Ware",
+     "uk": "рекламація товару",
+     "say": "рекламаціон дер варе",
+     "exCs": "Entschuldigung, das ist eine Reklamation der Ware.",
+     "exUk": "Вибачте, це рекламація товару."
+    },
+    {
+     "cs": "Eine Rezension schreiben",
+     "uk": "написати відгук",
+     "say": "айне рецензіон шрайбен",
+     "exCs": "Danke, ich will eine Rezension schreiben.",
+     "exUk": "Дякую, хочу написати відгук."
+    },
+    {
+     "cs": "Gute Bewertung",
+     "uk": "хороша оцінка",
+     "say": "ґуте бевертунг",
+     "exCs": "Hallo, das ist eine gute Bewertung.",
+     "exUk": "Привіт, це хороша оцінка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш забрати у відділенні. Що кажеш?",
+     "right": "Ich will in der Filiale abholen.",
+     "wrong": [
+      "Das ist eine Abholstation.",
+      "Das ist eine Reklamation der Ware."
+     ],
+     "why": "In der Filiale abholen — забрати у відділенні."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Abholstation. Reklamation der Ware. Der Kaffee ist hier.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Abholstation — пункт видачі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На пункті видачі.",
+     "dialogue": [
+      [
+       "Працівник",
+       "Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine Reklamation der Ware."
+      ]
+     ],
+     "right": "Ти кажеш, що це рекламація товару.",
+     "wrong": [
+      "Ти кажеш, що товар пішов у гори.",
+      "Ти кажеш, що пункту не існує."
+     ],
+     "why": "Reklamation der Ware — рекламація товару."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «відгук» без діакритики.",
+     "sentence": "Danke, ich will eine ___ schreiben.",
+     "answers": [
+      "Rezension"
+     ],
+     "hint": "Починається на R, дев’ять літер.",
+     "why": "Eine Rezension schreiben — написати відгук."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Хороша оцінка.",
+     "sentence": "Hallo, das ist [eine gute Bewertung|eine Abholstation].",
+     "why": "Gute Bewertung — хороша оцінка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пункт видачі.",
+     "right": "Guten Tag, Abholstation.",
+     "wrong": [
+      "Guten Tag, Station Abholstation ist.",
+      "Ist Guten Tag Abholstation."
+     ],
+     "why": "Abholstation — пункт видачі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу забрати у відділенні». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will in der Filiale abholen.",
+     "why": "In der Filiale abholen — забрати у відділенні."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "забрати у відділенні",
+       "In der Filiale abholen"
+      ],
+      [
+       "пункт видачі",
+       "Abholstation"
+      ],
+      [
+       "рекламація товару",
+       "Reklamation der Ware"
+      ],
+      [
+       "написати відгук",
+       "Eine Rezension schreiben"
+      ],
+      [
+       "хороша оцінка",
+       "Gute Bewertung"
+      ]
+     ],
+     "why": "Це про видачу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: онлайн-покупки",
+   "goal": "Повторити слова про онлайн-покупки.",
+   "repeat": [
+    "Im Internet bestellen",
+    "Warenkorb im Shop",
+    "Online mit Karte zahlen",
+    "Schnelle Lieferung",
+    "In der Filiale abholen",
+    "Abholstation",
+    "Reklamation der Ware",
+    "Eine Rezension schreiben"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замовити через інтернет",
+       "Im Internet bestellen"
+      ],
+      [
+       "кошик у магазині",
+       "Warenkorb im Shop"
+      ],
+      [
+       "швидка доставка",
+       "Schnelle Lieferung"
+      ],
+      [
+       "пункт видачі",
+       "Abholstation"
+      ],
+      [
+       "написати відгук",
+       "Eine Rezension schreiben"
+      ]
+     ],
+     "why": "Це слова про покупки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, ich will im Internet bestellen.",
+      "Verkäufer: Online mit Karte zahlen?",
+      "Du: Ja. Schnelle Lieferung.",
+      "Verkäufer: Oder in der Filiale abholen."
+     ],
+     "why": "Спершу ти, потім продавець."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «рекламація товару»?",
+     "right": "Reklamation der Ware",
+     "wrong": [
+      "Warenkorb im Shop",
+      "Eine Rezension schreiben"
+     ],
+     "why": "Reklamation der Ware — рекламація товару."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Abholstation. Schnelle Lieferung.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Schnelle Lieferung — швидка доставка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, ich will [eine Rezension schreiben|eine Abholstation].",
+     "why": "Eine Rezension schreiben — написати відгук."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «магазині» без діакритики.",
+     "sentence": "Guten Tag, das ist ein Warenkorb im ___.",
+     "answers": [
+      "Shop"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Warenkorb im Shop — кошик у магазині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Забрати у відділенні.",
+     "right": "Danke, in der Filiale abholen.",
+     "wrong": [
+      "Danke, in Filiale abholen ist.",
+      "Ist Danke in der Filiale abholen."
+     ],
+     "why": "In der Filiale abholen — забрати у відділенні."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, хочу швидку доставку». Почни зі слова «Danke».",
+     "sentence": "Danke, ich will schnelle Lieferung.",
+     "why": "Schnelle Lieferung — швидка доставка."
+    }
+   ]
+  },
+  {
+   "title": "Оцінки й знижки",
+   "goal": "Говорити про оцінки, знижки й розмір.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Fünf Sterne",
+     "uk": "п’ять зірочок",
+     "say": "фюнф штерне",
+     "exCs": "Hallo, ich gebe fünf Sterne.",
+     "exUk": "Привіт, ставлю п’ять зірочок."
+    },
+    {
+     "cs": "Schlechte Erfahrung",
+     "uk": "поганий досвід",
+     "say": "шлехте ерфарунг",
+     "exCs": "Guten Tag, das ist eine schlechte Erfahrung.",
+     "exUk": "Добрий день, це поганий досвід."
+    },
+    {
+     "cs": "Rabatt auf den ersten Kauf",
+     "uk": "знижка на першу покупку",
+     "say": "рабат ауф ден ерстен кауф",
+     "exCs": "Entschuldigung, es gibt Rabatt auf den ersten Kauf?",
+     "exUk": "Вибачте, є знижка на першу покупку?"
+    },
+    {
+     "cs": "Bis Freitag auf Lager",
+     "uk": "на складі до п’ятниці",
+     "say": "біс фрайтаґ ауф лаґер",
+     "exCs": "Danke, die Ware ist bis Freitag auf Lager.",
+     "exUk": "Дякую, товар на складі до п’ятниці."
+    },
+    {
+     "cs": "Größe passt nicht",
+     "uk": "розмір не підходить",
+     "say": "ґрьосе пасст ніхт",
+     "exCs": "Hallo, leider: Größe passt nicht.",
+     "exUk": "Привіт, на жаль, розмір не підходить."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ставиш п’ять зірочок. Що кажеш?",
+     "right": "Ich gebe fünf Sterne.",
+     "wrong": [
+      "Das ist eine schlechte Erfahrung.",
+      "Größe passt nicht."
+     ],
+     "why": "Fünf Sterne — п’ять зірочок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, es gibt Rabatt auf den ersten Kauf?"
+      ]
+     ],
+     "right": "Ти питаєш, чи є знижка на першу покупку.",
+     "wrong": [
+      "Ти питаєш, чи знижка вміє співати.",
+      "Ти кажеш, що знижок не буває."
+     ],
+     "why": "Rabatt auf den ersten Kauf — знижка на першу покупку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «п’ятниці» без діакритики.",
+     "sentence": "Danke, die Ware ist bis ___ auf Lager.",
+     "answers": [
+      "Freitag"
+     ],
+     "hint": "Починається на F, сім літер.",
+     "why": "Bis Freitag auf Lager — на складі до п’ятниці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Розмір не підходить.",
+     "sentence": "Hallo, leider: [Größe passt nicht|fünf Sterne].",
+     "why": "Größe passt nicht — розмір не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Поганий досвід.",
+     "right": "Guten Tag, schlechte Erfahrung.",
+     "wrong": [
+      "Guten Tag, Erfahrung schlechte ist.",
+      "Ist Guten Tag schlechte Erfahrung."
+     ],
+     "why": "Schlechte Erfahrung — поганий досвід."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ставлю п’ять зірочок». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich gebe fünf Sterne.",
+     "why": "Fünf Sterne — п’ять зірочок."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "п’ять зірочок",
+       "Fünf Sterne"
+      ],
+      [
+       "поганий досвід",
+       "Schlechte Erfahrung"
+      ],
+      [
+       "знижка на першу покупку",
+       "Rabatt auf den ersten Kauf"
+      ],
+      [
+       "на складі до п’ятниці",
+       "Bis Freitag auf Lager"
+      ],
+      [
+       "розмір не підходить",
+       "Größe passt nicht"
+      ]
+     ],
+     "why": "Це про відгуки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fünf Sterne. Schlechte Erfahrung. Der Kaffee ist hier.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Schlechte Erfahrung — поганий досвід."
+    }
+   ]
+  },
+  {
+   "title": "Акаунт у магазині",
+   "goal": "Створити акаунт і підтвердити замовлення.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Vergessenes Passwort",
+     "uk": "забутий пароль",
+     "say": "ферґессенес пасворт",
+     "exCs": "Hallo, das ist ein vergessenes Passwort.",
+     "exUk": "Привіт, це забутий пароль."
+    },
+    {
+     "cs": "Onlineshop für Kleidung",
+     "uk": "інтернет-магазин одягу",
+     "say": "онлайншоп фюр клайдунг",
+     "exCs": "Guten Tag, das ist ein Onlineshop für Kleidung.",
+     "exUk": "Добрий день, це інтернет-магазин одягу."
+    },
+    {
+     "cs": "Bestellbestätigung",
+     "uk": "підтвердження замовлення",
+     "say": "бештельбештетігунг",
+     "exCs": "Entschuldigung, das ist eine Bestellbestätigung.",
+     "exUk": "Вибачте, це підтвердження замовлення."
+    },
+    {
+     "cs": "Konto beim Shop",
+     "uk": "акаунт у магазині",
+     "say": "конто байм шоп",
+     "exCs": "Danke, das ist ein Konto beim Shop.",
+     "exUk": "Дякую, це акаунт у магазині."
+    },
+    {
+     "cs": "Rechnung per E-Mail",
+     "uk": "рахунок на E-Mail",
+     "say": "рехнунг пер е-майл",
+     "exCs": "Hallo, das ist eine Rechnung per E-Mail.",
+     "exUk": "Привіт, це рахунок на E-Mail."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це забутий пароль. Що кажеш?",
+     "right": "Das ist ein vergessenes Passwort.",
+     "wrong": [
+      "Das ist ein Konto beim Shop.",
+      "Das ist eine Rechnung per E-Mail."
+     ],
+     "why": "Vergessenes Passwort — забутий пароль."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «магазині» без діакритики.",
+     "sentence": "Danke, das ist ein Konto beim ___.",
+     "answers": [
+      "Shop"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Konto beim Shop — акаунт у магазині."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Рахунок на E-Mail.",
+     "sentence": "Hallo, das ist [eine Rechnung per E-Mail|ein vergessenes Passwort].",
+     "why": "Rechnung per E-Mail — рахунок на E-Mail."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Інтернет-магазин одягу.",
+     "right": "Guten Tag, Onlineshop für Kleidung.",
+     "wrong": [
+      "Guten Tag, für Kleidung Onlineshop ist.",
+      "Ist Guten Tag Onlineshop für Kleidung."
+     ],
+     "why": "Onlineshop für Kleidung — інтернет-магазин одягу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це забутий пароль». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist ein vergessenes Passwort.",
+     "why": "Vergessenes Passwort — забутий пароль."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "забутий пароль",
+       "Vergessenes Passwort"
+      ],
+      [
+       "інтернет-магазин одягу",
+       "Onlineshop für Kleidung"
+      ],
+      [
+       "підтвердження замовлення",
+       "Bestellbestätigung"
+      ],
+      [
+       "акаунт у магазині",
+       "Konto beim Shop"
+      ],
+      [
+       "рахунок на E-Mail",
+       "Rechnung per E-Mail"
+      ]
+     ],
+     "why": "Це про акаунт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Onlineshop für Kleidung. Vergessenes Passwort. Der Kaffee ist hier.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Onlineshop für Kleidung — інтернет-магазин одягу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На сайті.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was ist passiert?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine Bestellbestätigung."
+      ]
+     ],
+     "right": "Ти кажеш, що це підтвердження замовлення.",
+     "wrong": [
+      "Ти кажеш, що замовлення пішло в гори.",
+      "Ти кажеш, що сайтів нема."
+     ],
+     "why": "Bestellbestätigung — підтвердження замовлення."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про покупку",
+   "goal": "Поговорити про покупку з другом.",
+   "repeat": [
+    "Im Internet bestellen",
+    "Sendung verfolgen",
+    "Fünf Sterne",
+    "Schlechte Erfahrung",
+    "Rabatt auf den ersten Kauf",
+    "Größe passt nicht",
+    "Vergessenes Passwort",
+    "Bestellbestätigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, ich will im Internet bestellen.",
+      "Freund: Es gibt Rabatt auf den ersten Kauf?",
+      "Du: Ja. Bestellbestätigung ist da.",
+      "Freund: Dann kannst du Sendung verfolgen."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Після покупки.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wie war die Erfahrung?"
+      ],
+      [
+       "Du",
+       "Guten Tag, schlechte Erfahrung. Größe passt nicht."
+      ]
+     ],
+     "right": "Ти кажеш, що досвід поганий, бо розмір не підходить.",
+     "wrong": [
+      "Ти кажеш, що розмір поїхав на море.",
+      "Ти кажеш, що нічого не купував ніколи."
+     ],
+     "why": "Schlechte Erfahrung — поганий досвід."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це підтвердження замовлення». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist eine Bestellbestätigung.",
+     "why": "Bestellbestätigung — підтвердження замовлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "П’ять зірочок",
+       "Fünf Sterne."
+      ],
+      [
+       "Поганий досвід",
+       "Schlechte Erfahrung."
+      ],
+      [
+       "Розмір не підходить",
+       "Größe passt nicht."
+      ],
+      [
+       "Стежити за посилкою",
+       "Sendung verfolgen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Забутий пароль.",
+     "right": "Entschuldigung, vergessenes Passwort.",
+     "wrong": [
+      "Entschuldigung, Passwort vergessenes ist.",
+      "Ist Entschuldigung vergessenes Passwort."
+     ],
+     "why": "Vergessenes Passwort — забутий пароль."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, Rabatt auf den ersten Kauf. Sendung verfolgen.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Rabatt auf den ersten Kauf — знижка на першу покупку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «п’ять зірочок»?",
+     "right": "Fünf Sterne",
+     "wrong": [
+      "Vergessenes Passwort",
+      "Größe passt nicht"
+     ],
+     "why": "Fünf Sterne — п’ять зірочок."
+    }
+   ]
+  },
+  {
+   "title": "Кур’єр і посилка",
+   "goal": "Прийняти посилку від кур’єра.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ungeöffnetes Paket",
+     "uk": "нерозпакована посилка",
+     "say": "унґеьоффнетес пакет",
+     "exCs": "Hallo, das ist ein ungeöffnetes Paket.",
+     "exUk": "Привіт, це нерозпакована посилка."
+    },
+    {
+     "cs": "Beschädigte Verpackung",
+     "uk": "пошкоджена упаковка",
+     "say": "бешедіґте ферпакунг",
+     "exCs": "Guten Tag, das ist eine beschädigte Verpackung.",
+     "exUk": "Добрий день, це пошкоджена упаковка."
+    },
+    {
+     "cs": "Kurier an der Tür",
+     "uk": "кур’єр під дверима",
+     "say": "курір ан дер тюр",
+     "exCs": "Entschuldigung, das ist ein Kurier an der Tür.",
+     "exUk": "Вибачте, це кур’єр під дверима."
+    },
+    {
+     "cs": "Unterschrift bei der Annahme",
+     "uk": "підпис при отриманні",
+     "say": "унтершріфт бай дер аннаме",
+     "exCs": "Danke, das ist die Unterschrift bei der Annahme.",
+     "exUk": "Дякую, це підпис при отриманні."
+    },
+    {
+     "cs": "Sendungsnummer",
+     "uk": "номер посилки",
+     "say": "зендунґснуммер",
+     "exCs": "Hallo, das ist die Sendungsnummer.",
+     "exUk": "Привіт, це номер посилки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кур’єр під дверима. Що кажеш?",
+     "right": "Das ist ein Kurier an der Tür.",
+     "wrong": [
+      "Das ist eine beschädigte Verpackung.",
+      "Das ist die Sendungsnummer."
+     ],
+     "why": "Kurier an der Tür — кур’єр під дверима."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Номер посилки.",
+     "sentence": "Hallo, das ist [die Sendungsnummer|ein ungeöffnetes Paket].",
+     "why": "Sendungsnummer — номер посилки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Нерозпакована посилка.",
+     "right": "Guten Tag, ungeöffnetes Paket.",
+     "wrong": [
+      "Guten Tag, Paket ungeöffnetes ist.",
+      "Ist Guten Tag ungeöffnetes Paket."
+     ],
+     "why": "Ungeöffnetes Paket — нерозпакована посилка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, це кур’єр під дверима». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das ist ein Kurier an der Tür.",
+     "why": "Kurier an der Tür — кур’єр під дверима."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нерозпакована посилка",
+       "Ungeöffnetes Paket"
+      ],
+      [
+       "пошкоджена упаковка",
+       "Beschädigte Verpackung"
+      ],
+      [
+       "кур’єр під дверима",
+       "Kurier an der Tür"
+      ],
+      [
+       "підпис при отриманні",
+       "Unterschrift bei der Annahme"
+      ],
+      [
+       "номер посилки",
+       "Sendungsnummer"
+      ]
+     ],
+     "why": "Це про посилку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Beschädigte Verpackung. Sendungsnummer. Der Kaffee ist hier.",
+     "statement": "Це про посилку.",
+     "answer": true,
+     "why": "Beschädigte Verpackung — пошкоджена упаковка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля дверей.",
+     "dialogue": [
+      [
+       "Кур’єр",
+       "Guten Tag, Paket."
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine beschädigte Verpackung."
+      ]
+     ],
+     "right": "Ти кажеш, що упаковка пошкоджена.",
+     "wrong": [
+      "Ти кажеш, що упаковка вміє говорити.",
+      "Ти кажеш, що посилок нема."
+     ],
+     "why": "Beschädigte Verpackung — пошкоджена упаковка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «отриманні» без діакритики.",
+     "sentence": "Danke, das ist die Unterschrift bei der ___.",
+     "answers": [
+      "Annahme"
+     ],
+     "hint": "Починається на A, сім літер.",
+     "why": "Unterschrift bei der Annahme — підпис при отриманні."
+    }
+   ]
+  },
+  {
+   "title": "Підтримка й повернення",
+   "goal": "Звернутися в підтримку й повернути гроші.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Kundenservice",
+     "uk": "підтримка клієнтів",
+     "say": "кунденсервіс",
+     "exCs": "Hallo, das ist der Kundenservice.",
+     "exUk": "Привіт, це підтримка клієнтів."
+    },
+    {
+     "cs": "Antwort vom Shop",
+     "uk": "відповідь від магазину",
+     "say": "антворт фом шоп",
+     "exCs": "Guten Tag, das ist eine Antwort vom Shop.",
+     "exUk": "Добрий день, це відповідь від магазину."
+    },
+    {
+     "cs": "Geld zurück",
+     "uk": "гроші назад",
+     "say": "ґельд цурюк",
+     "exCs": "Entschuldigung, ich will Geld zurück.",
+     "exUk": "Вибачте, хочу гроші назад."
+    },
+    {
+     "cs": "Gegen anderes tauschen",
+     "uk": "обміняти на інше",
+     "say": "ґеґен андерес таушен",
+     "exCs": "Danke, ich will gegen anderes tauschen.",
+     "exUk": "Дякую, хочу обміняти на інше."
+    },
+    {
+     "cs": "Ware aus dem Shop",
+     "uk": "товар з магазину",
+     "say": "варе аус дем шоп",
+     "exCs": "Hallo, das ist Ware aus dem Shop.",
+     "exUk": "Привіт, це товар з магазину."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це підтримка клієнтів. Що кажеш?",
+     "right": "Das ist der Kundenservice.",
+     "wrong": [
+      "Das ist Ware aus dem Shop.",
+      "Ich will Geld zurück."
+     ],
+     "why": "Kundenservice — підтримка клієнтів."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відповідь від магазину.",
+     "right": "Guten Tag, Antwort vom Shop.",
+     "wrong": [
+      "Guten Tag, vom Shop Antwort ist.",
+      "Ist Guten Tag Antwort vom Shop."
+     ],
+     "why": "Antwort vom Shop — відповідь від магазину."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це підтримка клієнтів». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist der Kundenservice.",
+     "why": "Kundenservice — підтримка клієнтів."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "підтримка клієнтів",
+       "Kundenservice"
+      ],
+      [
+       "відповідь від магазину",
+       "Antwort vom Shop"
+      ],
+      [
+       "гроші назад",
+       "Geld zurück"
+      ],
+      [
+       "обміняти на інше",
+       "Gegen anderes tauschen"
+      ],
+      [
+       "товар з магазину",
+       "Ware aus dem Shop"
+      ]
+     ],
+     "why": "Це про повернення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Geld zurück. Antwort vom Shop. Der Kaffee ist hier.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Geld zurück — гроші назад."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті підтримки.",
+     "dialogue": [
+      [
+       "Оператор",
+       "Was brauchen Sie?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich will Geld zurück."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш гроші назад.",
+     "wrong": [
+      "Ти кажеш, що гроші втекли до лісу.",
+      "Ти кажеш, що підтримки не існує."
+     ],
+     "why": "Geld zurück — гроші назад."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «інше» без діакритики.",
+     "sentence": "Danke, ich will gegen ___ tauschen.",
+     "answers": [
+      "anderes"
+     ],
+     "hint": "Починається на a, сім літер.",
+     "why": "Gegen anderes tauschen — обміняти на інше."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Товар з магазину.",
+     "sentence": "Hallo, das ist [Ware aus dem Shop|der Kundenservice].",
+     "why": "Ware aus dem Shop — товар з магазину."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист від магазину",
+   "goal": "Прочитати лист від інтернет-магазину.",
+   "repeat": [
+    "Bestellbestätigung",
+    "Sendungsnummer",
+    "Kurier an der Tür",
+    "Abholstation",
+    "Geld zurück",
+    "Kundenservice",
+    "Rechnung per E-Mail",
+    "Schnelle Lieferung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай лист.",
+     "title": "Bestellbestätigung",
+     "fields": [
+      [
+       "Was",
+       "Sendungsnummer, schnelle Lieferung"
+      ],
+      [
+       "Wo",
+       "Kurier an der Tür oder Abholstation"
+      ],
+      [
+       "Vorsicht",
+       "Rechnung per E-Mail"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "лист від інтернет-магазину",
+     "wrong": [
+      "меню кафе",
+      "розклад автобусів"
+     ],
+     "why": "Bestellbestätigung, Sendungsnummer: лист від інтернет-магазину."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Onlineshop (Nachricht)",
+     "body": "Guten Tag! Die Bestellbestätigung ist bei Ihnen. Die Sendungsnummer finden Sie in der E-Mail. Der Kurier an der Tür kommt am Freitag. Die Rechnung per E-Mail kommt morgen.",
+     "question": "Що пише магазин?",
+     "right": "що замовлення підтверджено, кур’єр прийде в п’ятницю",
+     "wrong": [
+      "що замовлення скасовано через сніг",
+      "що магазин просить пароль від банку"
+     ],
+     "why": "Bestellbestätigung: підтвердження замовлення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Rechnung per E-Mail»?",
+     "right": "рахунок на E-Mail",
+     "wrong": [
+      "окрема картина на стіні",
+      "стара кулінарна книга"
+     ],
+     "why": "Rechnung per E-Mail — рахунок на E-Mail."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "номер посилки",
+       "Sendungsnummer"
+      ],
+      [
+       "кур’єр під дверима",
+       "Kurier an der Tür"
+      ],
+      [
+       "пункт видачі",
+       "Abholstation"
+      ],
+      [
+       "гроші назад",
+       "Geld zurück"
+      ]
+     ],
+     "why": "Це слова про посилку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Підтримка клієнтів.",
+     "right": "Guten Tag, Kundenservice.",
+     "wrong": [
+      "Guten Tag, Service Kundenservice ist.",
+      "Ist Guten Tag Kundenservice."
+     ],
+     "why": "Kundenservice — підтримка клієнтів."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Danke! Schnelle Lieferung ist super. Wenn es ein Problem gibt, will ich Geld zurück. Der Kundenservice ist dort?",
+     "question": "Що відповідаєш ти?",
+     "right": "що дякуєш за доставку й питаєш про підтримку",
+     "wrong": [
+      "що ніколи не купуєш онлайн",
+      "що магазин купиш сам"
+     ],
+     "why": "Geld zurück: гроші назад."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sendungsnummer. Kurier an der Tür. Der Kaffee ist hier.",
+     "statement": "Це про шкільний іспит.",
+     "answer": false,
+     "why": "Kurier an der Tür — кур’єр під дверима."
+    }
+   ]
+  },
+  {
+   "title": "Гра: інтернет-покупки",
+   "goal": "Закріпити слова про онлайн-покупки в грі.",
+   "repeat": [
+    "Online mit Karte zahlen",
+    "Gute Bewertung",
+    "Bis Freitag auf Lager",
+    "Onlineshop für Kleidung",
+    "Konto beim Shop",
+    "Ungeöffnetes Paket",
+    "Unterschrift bei der Annahme",
+    "Gegen anderes tauschen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "заплатити карткою онлайн",
+       "Online mit Karte zahlen"
+      ],
+      [
+       "хороша оцінка",
+       "Gute Bewertung"
+      ],
+      [
+       "інтернет-магазин одягу",
+       "Onlineshop für Kleidung"
+      ],
+      [
+       "підпис при отриманні",
+       "Unterschrift bei der Annahme"
+      ],
+      [
+       "обміняти на інше",
+       "Gegen anderes tauschen"
+      ]
+     ],
+     "why": "Це слова про покупки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, Onlineshop für Kleidung.",
+      "Verkäufer: Online mit Karte zahlen?",
+      "Du: Ja. Bis Freitag auf Lager?",
+      "Verkäufer: Ja. Unterschrift bei der Annahme."
+     ],
+     "why": "Спершу ти, потім продавець."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «акаунт у магазині»?",
+     "right": "Konto beim Shop",
+     "wrong": [
+      "Gute Bewertung",
+      "Ungeöffnetes Paket"
+     ],
+     "why": "Konto beim Shop — акаунт у магазині."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ungeöffnetes Paket. Gegen anderes tauschen.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Gegen anderes tauschen — обміняти на інше."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Хороша оцінка.",
+     "right": "Guten Tag, gute Bewertung.",
+     "wrong": [
+      "Guten Tag, Bewertung gute ist.",
+      "Ist Guten Tag gute Bewertung."
+     ],
+     "why": "Gute Bewertung — хороша оцінка."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Rechnung} beim Shop.",
+      "{Gut} Bewertung.",
+      "{Ungeöffnetes} Paket."
+     ],
+     "extra": [
+      "Sendung"
+     ],
+     "why": "Це фрази про покупки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це інтернет-магазин одягу». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist ein Onlineshop für Kleidung.",
+     "why": "Onlineshop für Kleidung — інтернет-магазин одягу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «прийом» без діакритики.",
+     "sentence": "Entschuldigung, das ist die Unterschrift bei der ___.",
+     "answers": [
+      "Annahme"
+     ],
+     "hint": "Починається на A, сім літер.",
+     "why": "Unterschrift bei der Annahme — підпис при отриманні."
+    }
+   ]
+  }
+ ]
+}
