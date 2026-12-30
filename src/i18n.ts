@@ -5,10 +5,11 @@ import skData from './locales/sk.json';
 import enData from './locales/en.json';
 import { useAppStore } from './store/useAppStore';
 import type { Locale } from './types';
-import { initialLocale } from './services/localePreference';
+import { getGuestLanguage, setGuestLanguage } from './services/guestLanguage';
 import { isNativeApp } from './services/platform';
 
 export type { Locale };
+export { getGuestLanguage, setGuestLanguage };
 
 const locales: Record<Locale, Record<string, unknown>> = {
   uk: ukData as Record<string, unknown>,
@@ -22,32 +23,6 @@ function dig(dict: Record<string, unknown>, key: string): unknown {
   let v: unknown = dict;
   for (const k of parts) v = (v as Record<string, unknown>)?.[k];
   return v;
-}
-
-let guestLanguageFallback: Locale = initialLocale();
-
-export function getGuestLanguage(): Locale {
-  let saved: string | null = null;
-  try { saved = localStorage.getItem('slovakgo.guest-lang'); } catch { /* Use the default language when storage is unavailable. */ }
-  if (saved && (saved === 'uk' || saved === 'ru' || saved === 'sk' || saved === 'en')) {
-    return saved as Locale;
-  }
-  return guestLanguageFallback;
-}
-
-export function setGuestLanguage(lang: Locale) {
-  guestLanguageFallback = lang;
-  try { localStorage.setItem('slovakgo.guest-lang', lang); } catch { /* Language changes should not crash a private browser. */ }
-  document.documentElement.lang = lang;
-  window.dispatchEvent(new Event('languagechange'));
-}
-
-if (typeof document !== 'undefined') {
-  const requestedLanguage = new URLSearchParams(window.location.search).get('lang');
-  if (requestedLanguage && ['uk', 'ru', 'en', 'sk'].includes(requestedLanguage)) {
-    try { localStorage.setItem('slovakgo.guest-lang', requestedLanguage); } catch { /* Storage may be disabled. */ }
-  }
-  document.documentElement.lang = getGuestLanguage();
 }
 
 function subscribeGuestLanguage(onChange: () => void) {

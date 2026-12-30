@@ -9,8 +9,10 @@ import { storageService } from "../services/storage";
 import { syncService } from "../services/syncService";
 import { apiClient } from "../services/apiClient";
 import { initialLocale } from '../services/localePreference';
+import { getGuestLanguage } from "../services/guestLanguage";
+import { CURRENT_APP } from "../services/currentApp";
 import { isNativeApp } from '../services/platform';
-import type { AnswerRecord, AppData, Lesson, User, UserLevel, UserRole, UserWord } from "../types";
+import type { AnswerRecord, AppData, Lesson, Locale, User, UserLevel, UserRole, UserWord } from "../types";
 
 interface AppStore {
   data: AppData;
@@ -93,6 +95,12 @@ function catalogApp(data: AppData, userId: string): AppId | undefined {
   const user = data.users.find((u) => u.id === userId);
   if (isAdminPreview()) return user?.app;
   return user?.role === "admin" ? getAdminLessonApp() : undefined;
+}
+
+/** Language the lessons are explained in: the same one useT() shows the interface in. */
+function lessonLanguage(data: AppData, userId: string | undefined): Locale {
+  const saved = data.users.find((u) => u.id === userId)?.settings?.language;
+  return isNativeApp ? getGuestLanguage() : saved ?? getGuestLanguage();
 }
 
 function nextLessonId(lessons: Lesson[], completed: string[], level: UserLevel): string | undefined {
@@ -319,15 +327,18 @@ export const useAppStore = create<AppStore>((set, get) => ({
         ? storedVersion
         : undefined;
       const app = catalogApp(currentData, currentUserId);
-      const response = await apiClient.lessonsPull(currentVersion, app);
+      const lang = lessonLanguage(currentData, currentUserId);
+      const response = await apiClient.lessonsPull(lang, currentVersion, app);
       // The admin switched apps (or left the preview) while this request was in flight.
       if (get().currentUserId !== currentUserId || catalogApp(get().data, currentUserId) !== app) return;
+      if (lessonLanguage(get().data, currentUserId) !== lang) return void get().refreshLessons();
       if (response.unchanged) return;
       const incoming = response.lessons as Lesson[] | undefined;
       if (incoming === undefined) return;
       // Keep content already loaded on demand (e.g. the lesson open right now)
       // when the server sends the same lesson version as a shell again.
-      const loaded = new Map(get().data.lessons.filter((l) => l.contentLoaded).map((l) => [l.id, l]));
+      // Not after a language change: that content is in the previous language.
+      const loaded = new Map(get().data.lessons.filter((l) => l.contentLoaded && l.contentLang === lang).map((l) => [l.id, l]));
       const lessons = incoming.map((l) => {
         const kept = l.contentDeferred ? loaded.get(l.id) : undefined;
         return kept && kept.updatedAt === l.updatedAt ? { ...kept, isPublished: l.isPublished } : l;
@@ -347,10 +358,11 @@ export const useAppStore = create<AppStore>((set, get) => ({
     // shares the same request instead of starting a second one.
     const inFlight = lessonContentRequests.get(lessonId);
     if (inFlight) return inFlight;
+    const lang = lessonLanguage(get().data, get().currentUserId);
     const request = (async () => {
       try {
-        const response = await apiClient.getLesson(lessonId);
-        const lesson = { ...(response.lesson as Lesson), contentDeferred: false, contentLoaded: true };
+        const response = await apiClient.getLesson(lessonId, lang);
+        const lesson = { ...(response.lesson as Lesson), contentDeferred: false, contentLoaded: true, contentLang: lang };
         const lessons = get().data.lessons.some((l) => l.id === lessonId)
           ? get().data.lessons.map((l) => (l.id === lessonId ? lesson : l))
           : [...get().data.lessons, lesson];
@@ -379,6 +391,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
     if (isAdminPreview()) return;
     const currentUserId = get().currentUserId;
     if (!currentUserId) return;
+    const language = lessonLanguage(get().data, currentUserId);
     let data: AppData = {
       ...get().data,
       users: get().data.users.map((user) => (user.id === currentUserId ? { ...user, ...patch, lastActiveAt: new Date().toISOString() } : user))
@@ -386,6 +399,8 @@ export const useAppStore = create<AppStore>((set, get) => ({
     data = withSync(data, currentUserId, "profile.update", patch as Record<string, unknown>);
     save(data);
     set({ data });
+    // Lessons of the newer courses are explained in the interface language.
+    if (CURRENT_APP !== "sk" && patch.settings && (isNativeApp || lessonLanguage(data, currentUserId) !== language)) void get().refreshLessons();
     get().drainSync().catch(() => undefined);
   },
 

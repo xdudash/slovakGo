@@ -228,6 +228,53 @@ describe("lessons", () => {
   });
 });
 
+describe("catalog of a packed course", () => {
+  const multi = (id: string, order: number, level = "A0") => lesson(id, order, {
+    level, title: { uk: `${id} укр`, ru: `${id} рус`, en: `${id} eng` },
+    words: [{ id: `${id}-w`, sk: "Guten Tag", uk: "добрий день", translation: { uk: "добрий день", ru: "добрый день", en: "hello" } }],
+    exercises: [{ id: `${id}-e`, type: "true_false_list", order: 1, statements: [{ sk: "x", text: { uk: "так", ru: "да", en: "yes" }, correct: true }], correctAnswer: true }],
+    localization: { targetLanguage: "de" },
+  });
+  const catalog = async (cookie: string, lang: string, version = "") =>
+    (await call("GET", `/lessons?lang=${lang}&version=${version}`, { app: "de", cookie, query: { lang, ...(version ? { version } : {}) } })).body;
+
+  it("is sent in one language, with words only for the lessons in practice, and changes with the language", async () => {
+    for (let i = 1; i <= 3; i++) { await addLesson("de", multi(`de-a0-${i}`, i)); await addLesson("de", multi(`de-b1-${i}`, i, "B1")); }
+    const who = await register("de", "lean@test.com");
+    await db.execute({ sql: "UPDATE users SET sub_status = 'plus', ob_done = 1 WHERE id = ?", args: [who.id] });
+    await db.execute({ sql: "UPDATE progress SET completed_j = '[\"de-b1-2\"]' WHERE user_id = ?", args: [who.id] });
+
+    const ru = await catalog(who.cookie, "ru");
+    const by = (id: string) => ru.lessons.find((l: { id: string }) => l.id === id);
+    expect(by("de-a0-1")).toMatchObject({ title: "de-a0-1 рус", contentDeferred: true, wordsCount: 1, words: [{ sk: "Guten Tag", uk: "добрый день" }] });
+    expect(by("de-b1-2").words).toHaveLength(1); // finished
+    expect(by("de-b1-1").words).toHaveLength(0); // neither finished nor the current level
+    expect(JSON.stringify(ru)).not.toContain("hello");
+
+    expect((await catalog(who.cookie, "ru", ru.version)).unchanged).toBe(true);
+    expect((await catalog(who.cookie, "en", ru.version)).lessons[0].title).toBe("de-a0-1 eng");
+    // Vietnamese is not translated in this course: English is shown rather than Ukrainian.
+    expect((await catalog(who.cookie, "vi")).lessons[0].title).toBe("de-a0-1 eng");
+
+    const full = await call("GET", "/lessons/de-a0-1?lang=ru", { app: "de", cookie: who.cookie, query: { lang: "ru" } });
+    expect(full.body.lesson.exercises[0].statements[0].text).toBe("да");
+    expect(full.body.lesson.words[0].uk).toBe("добрый день");
+  });
+
+  it("keeps every language for the admin, so saving a lesson cannot lose translations", async () => {
+    const list = await call("GET", "/lessons?app=de&lang=ru", { app: "sk", cookie: admin.cookie, query: { app: "de", lang: "ru" } });
+    const row = list.body.lessons.find((l: { id: string }) => l.id === "de-a0-1");
+    expect(row).toMatchObject({ title: { ru: "de-a0-1 рус" }, words: [], wordsCount: 1 });
+    await call("POST", "/sync/push", { app: "sk", cookie: admin.cookie, body: { mutations: [{ id: "hide", type: "lesson.upsert", userId: admin.id, payload: { lesson: { ...row, isPublished: false } } }] } });
+    const stored = JSON.parse(String(await scalar("SELECT data_json FROM lessons WHERE id = 'de-a0-1'")));
+    expect(stored).toMatchObject({ isPublished: false, title: { uk: "de-a0-1 укр", ru: "de-a0-1 рус" }, words: [{ translation: { en: "hello" } }] });
+    expect(stored.exercises).toHaveLength(1);
+    // The change is visible at once, within the same second.
+    const again = await call("GET", "/lessons?app=de", { app: "sk", cookie: admin.cookie, query: { app: "de" } });
+    expect(again.body.lessons.find((l: { id: string }) => l.id === "de-a0-1").isPublished).toBe(false);
+  });
+});
+
 describe("league", () => {
   it("ranks and rewards every app separately", async () => {
     const lastWeek = shiftLearningDay(currentWeekId(), -7);
@@ -278,9 +325,9 @@ describe("admin panel", () => {
   const get = (path: string, app: string) => call("GET", `${path}?app=${app}`, { app: "sk", cookie: admin.cookie, query: { app } });
 
   it("filters people, totals and lessons by the chosen app", async () => {
-    const [sk, cs, all] = await Promise.all(["sk", "cs", "all"].map(app => get("/admin/users", app)));
+    const [sk, cs, de, all] = await Promise.all(["sk", "cs", "de", "all"].map(app => get("/admin/users", app)));
     expect(new Set(cs.body.users.map((u: { app: string }) => u.app))).toEqual(new Set(["cs"]));
-    expect(sk.body.total + cs.body.total).toBe(all.body.total);
+    expect(sk.body.total + cs.body.total + de.body.total).toBe(all.body.total);
     expect((await get("/admin/stats", "cs")).body.summary.totalUsers).toBe(cs.body.total);
     expect((await get("/admin/stats", "all")).body.summary.totalUsers).toBe(all.body.total);
     expect((await get("/lessons", "cs")).body.lessons.every((l: { id: string }) => l.id.startsWith("cs-"))).toBe(true);

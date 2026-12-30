@@ -310,7 +310,7 @@ function LessonsScreen() {
             <LevelPill level={lesson.level} />
             <div className="admin-lesson-info">
               <strong>{toPlainText(lesson.title)}</strong>
-              <span>{toPlainText(lesson.topic)} · {lesson.words.length} слів · {lesson.exercises.length} вправ · {lesson.xpReward} XP</span>
+              <span>{toPlainText(lesson.topic)} · {lesson.wordsCount ?? lesson.words.length} слів · {lesson.exercises.length} вправ · {lesson.xpReward} XP</span>
             </div>
             <div className="admin-lesson-actions">
               <button type="button" className="admin-icon-btn" title="Відкрити урок"

@@ -1,7 +1,8 @@
 import { shiftLearningDay } from "../../shared/learningCalendar";
 import { completedCount } from "../../shared/access";
 import { APPS, adminApp, appOf, isAppId, type AppId } from "./apps";
-import { accessibleLessons, assertLessonAccess, AccessDeniedError } from "./access";
+import { forgetCatalog, isLean } from "./catalog";
+import { accessibleLessons, assertLessonAccess, AccessDeniedError, requestLang } from "./access";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import type { Arg } from "./core";
 import { normalizeLessonPayload } from "./lessonValidation";
@@ -92,7 +93,8 @@ export async function handleLessonsPull(req: VercelRequest, res: VercelResponse)
   const prog = await ensureProgress(uid);
   const requested = role === "teacher" || role === "admin" ? adminApp(req, undefined, appOf(row.app)) : undefined;
   const app = requested ?? appOf(row.app);
-  const version = `${await getLessonVersion(role, app)}:${String(rowToUser(row).subscriptionStatus)}:${row.level}:${row.ob_done}:${String(prog.completed_j)}`;
+  const lang = requestLang(req) ?? "uk";
+  const version = `${await getLessonVersion(role, app)}:${String(rowToUser(row).subscriptionStatus)}:${row.level}:${row.ob_done}:${String(prog.completed_j)}${isLean(app) ? `:${lang}` : ""}`;
   const url = new URL(req.url ?? "/lessons", "http://localhost");
   const currentVersion = typeof req.query.version === "string" ? req.query.version : url.searchParams.get("version");
 
@@ -100,7 +102,7 @@ export async function handleLessonsPull(req: VercelRequest, res: VercelResponse)
     return respond(res, { ok: true, unchanged: true, version });
   }
 
-  respond(res, { ok: true, unchanged: false, version, lessons: await accessibleLessons(uid, app) });
+  respond(res, { ok: true, unchanged: false, version, lessons: await accessibleLessons(uid, app, lang) });
 }
 
 async function getLessonVersion(role: string, app: AppId): Promise<string> {
@@ -188,6 +190,7 @@ async function processMutation(uid: string, mut: Record<string, unknown>): Promi
     case "lesson.delete":
       if (!(await checkRole(uid, "teacher", "admin"))) throw new Error("Insufficient role");
       if (p.lessonId) await exec("DELETE FROM lessons WHERE id = ?", [String(p.lessonId)]);
+      forgetCatalog();
       break;
     case "admin.user.update":
       if (!(await checkRole(uid, "admin"))) throw new Error("Insufficient role");
@@ -557,6 +560,7 @@ async function mutLessonUpsert(uid: string, p: Record<string, unknown>): Promise
      ON CONFLICT(id) DO UPDATE SET data_json = excluded.data_json, published = excluded.published, updated_at = excluded.updated_at`,
     [lesson.id, JSON.stringify(lesson), lesson.isPublished ? 1 : 0, uid, nowIso(), app]
   );
+  forgetCatalog();
 }
 
 async function mutAdminUserUpdate(p: Record<string, unknown>): Promise<void> {

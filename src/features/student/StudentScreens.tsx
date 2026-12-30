@@ -1,5 +1,6 @@
 import { CompanionNote, GuideCharacter } from "../../components/LearningCompanion";
 import { LearningIcon } from '../../components/LearningIcons';
+import { isLessonLang, localizeLesson } from "../../../shared/localizeLesson";
 import { trackMeta } from "../../../shared/metaPixel";
 import offerCopy from "../../../shared/offerCopy.json";
 import { syncMetaBilling } from "../../services/metaConversions";
@@ -806,7 +807,10 @@ function LessonPlayer() {
   const { lessonId } = useParams();
   const { data, user, progress, completeLesson, recordWrongAnswer } = useStudentData();
   const { t, lang } = useT();
-  const lesson = data.lessons.find((item) => item.id === lessonId);
+  const storedLesson = data.lessons.find((item) => item.id === lessonId);
+  // Learners get packed lessons in their language already; an admin preview holds all of them.
+  const lesson = useMemo(() => storedLesson?.localization?.targetLanguage && storedLesson.localization.targetLanguage !== "sk"
+    ? localizeLesson(storedLesson, isLessonLang(lang) ? lang : "uk") : storedLesson, [storedLesson, lang]);
   const { tx, asset } = useLessonLocale(lesson);
   const resolvedIntroImage = lesson?.introImageRef ? asset(lesson.introImageRef, "images") : undefined;
   const introImage = resolvedIntroImage ?? (lesson?.id === "lesson-6-a1" ? {

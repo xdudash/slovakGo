@@ -416,12 +416,16 @@ export interface LessonAudioAsset {
 }
 
 export interface Lesson {
+  /** Catalog rows of the packed courses list words only for some lessons, but always their number. */
+  wordsCount?: number;
   /** API supplied metadata only; teaching content requires an authorized refresh. */
   contentLocked?: boolean;
   /** Catalog shell: readable, but content (exercises, theory…) is loaded when the lesson is opened. */
   contentDeferred?: boolean;
   /** Content was loaded on demand; kept in memory only, stored back as a shell. */
   contentLoaded?: boolean;
+  /** Language that content was requested in. */
+  contentLang?: Locale;
   id: string;
   level: UserLevel;
   title: LocalizedText;

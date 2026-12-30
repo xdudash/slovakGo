@@ -3,6 +3,7 @@ import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { createClient, type Row, type InValue } from "@libsql/client";
 import { SignJWT, jwtVerify } from "jose";
 import { appOf, type AppId } from "../../shared/apps";
+import { getCatalog, isLean } from "./catalog";
 
 export const XP_PER_PRACTICE = 5;
 export const LOGIN_MAX_ATTEMPTS = 10;
@@ -274,6 +275,10 @@ export async function getUserWords(uid: string): Promise<unknown[]> {
  * pull tens of megabytes from the database per request.
  */
 export async function getLessonIndex(role: string, app: AppId): Promise<{ id: string; level: string; order: number; isPublished: boolean }[]> {
+  if (isLean(app)) {
+    const privileged = role === "teacher" || role === "admin";
+    return (await getCatalog(app)).filter(l => privileged || l.isPublished).map(({ id, level, order, isPublished }) => ({ id, level, order: Number(order ?? 0), isPublished }));
+  }
   const sql = (role === "teacher" || role === "admin")
     ? "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE app = ? ORDER BY rowid"
     : "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE app = ? AND published = 1 ORDER BY rowid";

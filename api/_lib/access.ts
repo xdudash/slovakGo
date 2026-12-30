@@ -1,5 +1,7 @@
 import { canReadLesson, fullAccess, type AccessLesson } from "../../shared/access";
 import { APPS, appOf, type AppId } from "./apps";
+import { isLessonLang, localizeLesson, type LessonLang } from "../../shared/localizeLesson";
+import { getCatalog, isLean, leanShell, wordLessons } from "./catalog";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { ensureProgress, ensureCol, exec, fail, getLessonIndex, getLessonShells, query, queryOne, requireUid, respond, rowToUser, safeJson } from "./core";
 
@@ -30,11 +32,17 @@ export async function lessonAccess(uid: string, requested?: AppId) {
  * access, teachers and admins can read 1000+ lessons, so they get shells marked
  * `contentDeferred` and load each lesson's content when they open it.
  */
-export async function accessibleLessons(uid: string, requested?: AppId): Promise<unknown[]> {
-  const { user, app, canRead } = await lessonAccess(uid, requested);
+export async function accessibleLessons(uid: string, requested?: AppId, lang: LessonLang = "uk"): Promise<unknown[]> {
+  const { user, app, completed, canRead } = await lessonAccess(uid, requested);
   const privileged = ["teacher", "admin"].includes(String(user.role));
   const deferAll = privileged || fullAccess(String(rowToUser(user).subscriptionStatus));
-  const shells = await getLessonShells(String(user.role), app) as (AccessLesson & Record<string, unknown>)[];
+  const lean = isLean(app);
+  let shells: (AccessLesson & Record<string, unknown>)[];
+  if (lean) {
+    const catalog = (await getCatalog(app)).filter(l => privileged || l.isPublished);
+    const withWords = wordLessons(catalog, completed, String(user.level));
+    shells = catalog.map(l => leanShell(l, privileged ? undefined : lang, withWords.has(l.id)));
+  } else shells = await getLessonShells(String(user.role), app) as (AccessLesson & Record<string, unknown>)[];
   const fullById = new Map<string, Record<string, unknown>>();
   if (!deferAll) {
     const ids = shells.filter(l => canRead(l.id)).map(l => l.id);
@@ -42,7 +50,7 @@ export async function accessibleLessons(uid: string, requested?: AppId): Promise
       const chunk = ids.slice(i, i + 100);
       for (const r of await query(`SELECT id, data_json FROM lessons WHERE id IN (${chunk.map(() => "?").join(",")})`, chunk)) {
         const lesson = safeJson<Record<string, unknown> | null>(String(r.data_json), null);
-        if (lesson) fullById.set(String(r.id), lesson);
+        if (lesson) fullById.set(String(r.id), lean ? localizeLesson(lesson, lang) : lesson);
       }
     }
   }
@@ -56,6 +64,12 @@ export async function accessibleLessons(uid: string, requested?: AppId): Promise
   });
 }
 
+/** Language of the explanations the learner reads, from the `lang` query parameter. */
+export function requestLang(req: VercelRequest): LessonLang | undefined {
+  const value = req.query?.lang ?? new URL(req.url ?? "/", "http://localhost").searchParams.get("lang");
+  return isLessonLang(value) ? value : undefined;
+}
+
 /** GET /lessons/:id — full content of one lesson the user may read. */
 export async function handleLessonGet(req: VercelRequest, res: VercelResponse, id: string): Promise<void> {
   const uid = await requireUid(req, res); if (!uid) return;
@@ -66,7 +80,10 @@ export async function handleLessonGet(req: VercelRequest, res: VercelResponse, i
   const lesson = row && (privileged || appOf(row.app) === app) ? safeJson<Record<string, unknown> | null>(String(row.data_json), null) : null;
   if (!lesson) return fail(res, "Урок не знайдено", 404);
   // The column, not the JSON, changes on every publish; clients compare it to spot edited lessons.
-  respond(res, { ok: true, lesson: { ...lesson, updatedAt: row!.updated_at } });
+  // Admins get every language: they may save the lesson back.
+  const lang = requestLang(req);
+  const localized = lang && !privileged && isLean(app) ? localizeLesson(lesson, lang) : lesson;
+  respond(res, { ok: true, lesson: { ...localized, updatedAt: row!.updated_at } });
 }
 export async function assertLessonAccess(uid: string, id: string): Promise<void> {
   if (!(await lessonAccess(uid)).canRead(id)) throw new AccessDeniedError("Потрібна підписка для цього уроку");

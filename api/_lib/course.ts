@@ -21,6 +21,7 @@ import { promisify } from "node:util";
 import { gunzip } from "node:zlib";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { DEFAULT_APP, adminApp, appOf, type AppId } from "./apps";
+import { forgetCatalog } from "./catalog";
 import { checkRole, ensureCol, exec, fail, getDb, nowIso, query, queryOne, requireUid, respond } from "./core";
 import { normalizeLessonPayload } from "./lessonValidation";
 
@@ -217,6 +218,7 @@ export async function handleAdminCourse(req: VercelRequest, res: VercelResponse,
           [body.published ? 1 : 0, String(body.published), now, app, body.published ? 1 : 0, ...chunk]
         );
       }
+      forgetCatalog();
       return respond(res, { ok: true });
     }
 

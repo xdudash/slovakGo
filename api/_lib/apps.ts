@@ -66,7 +66,7 @@ export function ensureAppColumns(): Promise<void> {
       }
     }
     await exec("CREATE INDEX IF NOT EXISTS idx_users_app ON users(app)");
-    await exec("CREATE INDEX IF NOT EXISTS idx_lessons_app ON lessons(app, published)");
+    await exec("CREATE INDEX IF NOT EXISTS idx_lessons_app ON lessons(app, published, updated_at)");
   })().catch((err) => { columns = null; throw err; });
   return columns;
 }
