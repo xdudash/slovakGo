@@ -39,7 +39,7 @@ APP=cs IOS_PUSH_ENABLED=1 IOS_PUSH_ENVIRONMENT=production npm run ios:sync
 open ios-cs/App/App.xcodeproj
 ```
 
-Флаги push такие же, как для SlovakGO: см. `docs/IOS-DEVICE.md`. Дальше архив, подпись с entitlements и загрузка — как в `docs/APP-STORE-HANDOFF.md`, но с путями `ios-cs/`:
+Флаги push такие же, как для SlovakGO: см. `docs/IOS-EXPERIENCE.md`. Дальше архив, подпись с entitlements и загрузка — как в `docs/APP-STORE-HANDOFF.md`, но с путями `ios-cs/`:
 
 ```sh
 xcodebuild -project ios-cs/App/App.xcodeproj -scheme App -configuration Release \
