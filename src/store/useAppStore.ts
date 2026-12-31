@@ -1,3 +1,4 @@
+import { misc } from "../locales/misc";
 import type { AppId } from "../../shared/apps";
 import { getAdminLessonApp } from "../services/adminScope";
 import { create } from "zustand";
@@ -146,7 +147,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
 
   async login(email, password) {
     if (!email.trim()) {
-      set({ authError: "Введіть email" });
+      set({ authError: misc().enterEmail });
       return null;
     }
     set({ authError: undefined });
@@ -158,9 +159,9 @@ export const useAppStore = create<AppStore>((set, get) => ({
     } catch (err: unknown) {
       const e = err as { status?: number };
       if (e.status === 401 || e.status === 422 || e.status === 404) {
-        set({ authError: "Невірний email або пароль" });
+        set({ authError: misc().wrongLogin });
       } else {
-        set({ authError: "Сервер недоступний. Перевір з'єднання." });
+        set({ authError: misc().serverDown });
       }
       return null;
     }
@@ -178,7 +179,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
       // loading state and risks overwriting server progress with empty local data.
       if (!data.progress[userId]) {
         await apiClient.logout().catch(() => undefined);
-        set({ authError: "Не вдалося завантажити прогрес. Спробуй увійти ще раз." });
+        set({ authError: misc().progressFailed });
         return null;
       }
       const users = data.users.filter(u => u.id !== userId);
@@ -220,20 +221,20 @@ export const useAppStore = create<AppStore>((set, get) => ({
 
   async register(payload) {
     if (!payload.name.trim()) {
-      set({ authError: "Введіть ім'я" });
+      set({ authError: misc().enterName });
       return null;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
-      set({ authError: "Введіть коректний email" });
+      set({ authError: misc().badEmail });
       return null;
     }
     if (
       payload.password.length < 8 ||
-      !/[A-ZА-ЯІЇЄҐ]/.test(payload.password) ||
-      !/[a-zа-яіїєґ]/.test(payload.password) ||
+      !/\p{Lu}/u.test(payload.password) ||
+      !/\p{Ll}/u.test(payload.password) ||
       !/\d/.test(payload.password)
     ) {
-      set({ authError: "Пароль має містити мінімум 8 символів, велику та малу літеру і цифру" });
+      set({ authError: misc().weakPassword });
       return null;
     }
     set({ authError: undefined });
@@ -290,11 +291,11 @@ export const useAppStore = create<AppStore>((set, get) => ({
     } catch (err: unknown) {
       const e = err as { status?: number; message?: string };
       if (e.status === 409) {
-        set({ authError: "Email вже зареєстрований" });
+        set({ authError: misc().emailTaken });
       } else if (e.status === 422) {
-        set({ authError: e.message || "Перевір введені дані" });
+        set({ authError: (getGuestLanguage() === "uk" && e.message) || misc().checkData });
       } else {
-        set({ authError: "Не вдалося зареєструватися. Перевір з'єднання." });
+        set({ authError: misc().registerFailed });
       }
       return null;
     }

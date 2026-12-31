@@ -16,6 +16,7 @@ import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { createClient, type InValue } from "@libsql/client";
 import { createSign } from "crypto";
 import { ensureAppColumns } from "../_lib/apps";
+import { dropOldUserCopies } from "../_lib/migrateApps";
 
 type Arg = InValue;
 
@@ -182,6 +183,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     res.status(401).json({ ok: false, error: "Unauthorized" });
     return;
   }
+
+  await dropOldUserCopies(getDb()).catch((err) => console.error("[cron] old user copies:", err));
 
   // Load Service Account
   const saJson = process.env.FIREBASE_SERVICE_ACCOUNT_JSON ?? "";

@@ -1,3 +1,5 @@
+import { brand, brandName } from "../brand";
+import { CURRENT_APP } from "../services/currentApp";
 import { GuideCharacter } from "./LearningCompanion";
 import { BookOpen, Dumbbell, House, Medal, Settings, ShoppingBag, Trophy, UserRound, UsersRound } from "lucide-react";
 import { NavLink, Outlet, Routes, Route, useNavigate, useLocation } from "react-router-dom";
@@ -98,7 +100,7 @@ export function AppShell({ role, children, sidebar }: { role: UserRole; children
       </div>
       <nav className="bottom-nav" aria-label={t("nav.aria")}>
           <div className="nav-brand">
-            <img src="/brand-avatar-v1.webp" alt="SlovakGO" className="nav-logo" width={36} height={36} /><span className="nav-wordmark">Slovak<b>GO</b></span>
+            <img src="/brand-avatar-v1.webp" alt={brandName(lang)} className="nav-logo" width={36} height={36} /><span className="nav-wordmark">{CURRENT_APP === "sk" ? <>Slovak<b>GO</b></> : brandName(lang)}</span>
           </div>
           {sidebar}
           {items.map((item) => {
@@ -112,12 +114,12 @@ export function AppShell({ role, children, sidebar }: { role: UserRole; children
                 aria-label={t(item.key)}
               >
                 {isNativeApp && nativeNavIcons[item.to] ? <LearningIcon name={nativeNavIcons[item.to]} /> : <Icon size={20} />}
-                <span>{isNativeApp && item.to === '/app/leaderboard' ? ({ uk: 'Рейтинг', ru: 'Рейтинг', sk: 'Rebríček', en: 'Ranking' })[lang] : t(item.key)}</span>
+                <span>{isNativeApp && item.to === '/app/leaderboard' ? ({ uk: 'Рейтинг', ru: 'Рейтинг', sk: 'Rebríček', en: 'Ranking', vi: 'Xếp hạng' })[lang] : t(item.key)}</span>
               </NavLink>
             );
           })}
           {role === "student" && <>
-            <div className="sidebar-companion"><GuideCharacter /><strong lang="sk">Zvládneš to!</strong><p>{t("student.experience.sidebar_note")}</p></div>
+            <div className="sidebar-companion"><GuideCharacter /><strong lang={CURRENT_APP}>{brand.cheer}</strong><p>{t("student.experience.sidebar_note")}</p></div>
             <button type="button" className="sidebar-profile" onClick={() => navigate("/app/profile")} aria-label={t("nav.student.profile")}>
               <span className="sidebar-avatar">{currentUserName.slice(0, 1).toUpperCase()}</span><span className="sidebar-profile-copy"><strong>{currentUserName}</strong><small>{t("student.experience.your_profile")}</small></span>
             </button>

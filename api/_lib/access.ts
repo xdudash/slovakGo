@@ -60,7 +60,10 @@ export async function accessibleLessons(uid: string, requested?: AppId, lang: Le
       description: "", xpReward: l.xpReward, estimatedMinutes: l.estimatedMinutes,
       isPublished: l.isPublished, isLocked: true, contentLocked: true, words: [], exercises: [], updatedAt: l.updatedAt,
     };
-    return fullById.get(l.id) ?? { ...l, exercises: [], contentDeferred: true };
+    const full = fullById.get(l.id);
+    // The published column decides what learners see; the JSON copy of the flag may lag behind it.
+    if (full) return { ...full, isPublished: l.isPublished };
+    return { ...l, exercises: [], contentDeferred: true };
   });
 }
 

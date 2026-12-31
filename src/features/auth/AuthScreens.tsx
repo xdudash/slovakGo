@@ -5,10 +5,13 @@ import { Button, Card, Field } from "../../components/ui";
 import { roleHome, useAppStore } from "../../store/useAppStore";
 import { apiClient } from "../../services/apiClient";
 import { track } from "../../services/analytics";
-import { setGuestLanguage, useT } from "../../i18n";
+import { getGuestLanguage, setGuestLanguage, useT } from "../../i18n";
 import type { User } from "../../types";
 import { checkEmail } from "../../../shared/email";
-import offerCopy from "../../../shared/offerCopy.json";
+import { brandName } from "../../brand";
+import { misc } from "../../locales/misc";
+import { offerText } from "../../locales/offerText";
+import { supportedLocales } from "../../services/localePreference";
 import { isNativeApp } from "../../services/platform";
 
 function postAuthRoute(user: User): string {
@@ -20,18 +23,13 @@ function postAuthRoute(user: User): string {
 
 function AuthShell({ title, text, children }: { title: string; text: string; children: ReactNode }) {
   const { lang } = useT();
-  const langOptions = [
-    { code: "uk", label: "UA" },
-    { code: "ru", label: "RU" },
-    { code: "sk", label: "SK" },
-    { code: "en", label: "EN" },
-  ] as const;
+  const langOptions = supportedLocales.map((code) => ({ code, label: code === "uk" ? "UA" : code.toUpperCase() }));
 
   return (
     <main className="auth-screen auth-screen--refined">
       <section className="brand-panel">
-        <img src="/brand-avatar-v1.webp" className="auth-companion auth-brand-avatar" alt="SlovakGO" width={150} height={150} />
-        <h1>SlovakGO</h1>
+        <img src="/brand-avatar-v1.webp" className="auth-companion auth-brand-avatar" alt={brandName(getGuestLanguage())} width={150} height={150} />
+        <h1>{brandName(getGuestLanguage())}</h1>
         <p>{text}</p>
       </section>
       <Card className="auth-card">
@@ -144,13 +142,17 @@ export function Register() {
     event.preventDefault();
     const emailCheck = checkEmail(form.email);
     if (!emailCheck.ok) {
-      setEmailIssue({ error: emailCheck.error, suggestion: emailCheck.suggestion });
+      const text = misc(lang);
+      setEmailIssue({
+        error: emailCheck.suggestion ? text.emailSuggestion(emailCheck.suggestion) : emailCheck.reason === "disposable" ? text.emailDisposable : text.emailTypo,
+        suggestion: emailCheck.suggestion,
+      });
       return;
     }
     setEmailIssue(null);
     setLoading(true);
     try {
-      const defaultName = emailCheck.email.split("@")[0] || "Студент";
+      const defaultName = emailCheck.email.split("@")[0] || misc(lang).student;
       const user = await register({
         name: defaultName,
         email: emailCheck.email,
@@ -182,7 +184,7 @@ export function Register() {
       title={t("auth.register_title")}
       text={t("auth.register_subtitle")}
     >
-      <p className="auth-free-note">{offerCopy[lang].free}</p>
+      <p className="auth-free-note">{offerText(lang).free}</p>
       {demoDoneParam && (
         <div className="referred-banner" style={{ background: "#ecfdf5", border: "1px solid #10b981", color: "#065f46" }}>
           🎉 {t("auth.demo_completed")}
@@ -201,14 +203,14 @@ export function Register() {
             {emailIssue.error}{" "}
             {emailIssue.suggestion ? (
               <button type="button" className="link-button" onClick={() => { setForm({ ...form, email: emailIssue.suggestion! }); setEmailIssue(null); }}>
-                Виправити
+                {misc(lang).fix}
               </button>
             ) : null}
           </p>
         ) : null}
         <Field label={t("auth.password")} type="password" autoComplete="new-password" value={form.password} onChange={(event) => setForm({ ...form, password: event.target.value })} />
-        <p>Пароль: щонайменше 8 символів, велика й мала літера та цифра.</p>
-        <label><input type="checkbox" checked={marketingConsent} onChange={e => setMarketingConsent(e.target.checked)} /> Хочу отримувати поради, нагадування та новини SlovakGO поштою. Згода добровільна, відписка — у кожному листі.</label>
+        <p>{misc(lang).passwordRule}</p>
+        <label><input type="checkbox" checked={marketingConsent} onChange={e => setMarketingConsent(e.target.checked)} /> {misc(lang).marketing}</label>
         {authError ? <p className="error-text">{authError}</p> : null}
         <Button type="submit" disabled={loading} loading={loading}>
           {loading
@@ -430,10 +432,10 @@ export function GoogleDone() {
   return (
     <main className="auth-screen auth-screen--refined">
       <section className="brand-panel">
-        <img src="/brand-avatar-v1.webp" className="auth-companion auth-brand-avatar" alt="SlovakGO" width={150} height={150} />
-        <h1>SlovakGO</h1>
+        <img src="/brand-avatar-v1.webp" className="auth-companion auth-brand-avatar" alt={brandName(getGuestLanguage())} width={150} height={150} />
+        <h1>{brandName(getGuestLanguage())}</h1>
       </section>
-      <p style={{ textAlign: "center", color: "var(--muted)", fontWeight: 600 }}>Завантаження…</p>
+      <p style={{ textAlign: "center", color: "var(--muted)", fontWeight: 600 }}>{misc().loading}</p>
     </main>
   );
 }

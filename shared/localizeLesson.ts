@@ -32,7 +32,11 @@ export function localizeWord<T>(word: T, lang: LessonLang): T {
 
 export function localizeLesson<T extends object>(lesson: T, lang: LessonLang): T {
   const { words, ...rest } = lesson as T & { words?: unknown[] };
-  const out = pick(rest, lang) as T & { words?: unknown[] };
-  if (words) out.words = words.map((w) => localizeWord(w, lang));
+  const out = pick(rest, lang) as T & { words?: unknown[]; topic?: unknown };
+  if (words) out.words = words.map((w) => {
+    const word = localizeWord(w, lang) as { topic?: unknown };
+    // Packed words carry the topic in Ukrainian only; the lesson has it in every language.
+    return word?.topic && typeof out.topic === "string" && out.topic ? { ...word, topic: out.topic } : word;
+  });
   return out;
 }

@@ -2,7 +2,6 @@ import { CompanionNote, GuideCharacter } from "../../components/LearningCompanio
 import { LearningIcon } from '../../components/LearningIcons';
 import { isLessonLang, localizeLesson } from "../../../shared/localizeLesson";
 import { trackMeta } from "../../../shared/metaPixel";
-import offerCopy from "../../../shared/offerCopy.json";
 import { syncMetaBilling } from "../../services/metaConversions";
 import { EmailPreferences } from "../../components/EmailPreferences";
 import { useCallback, useEffect, useRef, useState, useMemo } from "react";
@@ -38,6 +37,11 @@ import { NativeNotificationSettings } from "../../components/NativeNotificationS
 import { nativeCopy } from "../../locales/native";
 import type { AnswerRecord, Exercise, ExerciseType, LeaderboardEntry, Lesson, LocalizedText, Locale, TheoryScreen, UserLevel, UserSettings } from "../../types";
 import { getDailyPhrases, getScenarioForGoal } from "../../data/scenarios";
+import { brand, brandName } from "../../brand";
+import { CURRENT_APP, currentApp } from "../../services/currentApp";
+import { supportedLocales } from "../../services/localePreference";
+import { misc } from "../../locales/misc";
+import { offerText, shareLine } from "../../locales/offerText";
 import { downloadCertificate } from "../../services/certificateService";
 import { generateShareCard, shareOrDownloadCard } from "../../services/shareService";
 import { formatWeekTimer, secondsUntilWeekEnd, todayKey } from "../../utils/date";
@@ -276,8 +280,8 @@ function PathScreen() {
         <section className="free-lessons-card" aria-label={nativeFreeCopy[lang].label}>
           <img src="/brand/mascot-wink.webp" alt="" width="64" height="50" />
           <div className="free-lessons-copy">
-            <strong>{nativeFreeCopy[lang].title(Math.min(previewCompleted, 10))}</strong>
-            <div className="free-lessons-track" role="progressbar" aria-valuemin={0} aria-valuemax={10} aria-valuenow={Math.min(previewCompleted, 10)}><span style={{ width: `${Math.min(previewCompleted, 10) * 10}%` }} /></div>
+            <strong>{nativeFreeCopy[lang].title(Math.min(previewCompleted, freeLessons))}</strong>
+            <div className="free-lessons-track" role="progressbar" aria-valuemin={0} aria-valuemax={freeLessons} aria-valuenow={Math.min(previewCompleted, freeLessons)}><span style={{ width: `${Math.min(100, previewCompleted / freeLessons * 100)}%` }} /></div>
             <button type="button" onClick={() => navigate("/app/plus")}>{nativeFreeCopy[lang].cta} <ChevronRight size={16} aria-hidden="true" /></button>
           </div>
         </section>
@@ -285,10 +289,10 @@ function PathScreen() {
       {previewMode && !isNativeApp && (
         <div className="preview-access-banner">
           <div>
-            <strong>{offerCopy[lang].free}</strong>
+            <strong>{offerText(lang).free}</strong>
             <span>{t("student.onboarding.access_later")}</span>
           </div>
-          <span className="preview-access-progress">{previewCompleted}/10</span>
+          <span className="preview-access-progress">{previewCompleted}/{freeLessons}</span>
         </div>
       )}
 
@@ -302,7 +306,7 @@ function PathScreen() {
           <div className="learning-hero-progress" role="progressbar" aria-label={t("student.experience.level_progress")} aria-valuemin={0} aria-valuemax={100} aria-valuenow={levelProgress}><span style={{ width: `${levelProgress}%` }} /></div>
           {current && <Button onClick={() => navigate(`/app/lesson/${current.id}`)}>{t("student.path.continue")} <ChevronRight size={18} /></Button>}
         </div>
-        <div className="learning-hero-friend"><span className="companion-speech" lang="sk">Dobrý deň! <span aria-hidden="true">✦</span></span>{isNativeApp ? <img className="learning-hero-mascot" src="/brand/mascot-wave.webp" alt="" width="104" height="96" /> : <GuideCharacter />}</div>
+        <div className="learning-hero-friend"><span className="companion-speech" lang={CURRENT_APP}>{brand.hello} <span aria-hidden="true">✦</span></span>{isNativeApp ? <img className="learning-hero-mascot" src="/brand/mascot-wave.webp" alt="" width="104" height="96" /> : <GuideCharacter />}</div>
       </section>
       {current && <div className="next-lesson-summary"><BookOpen size={20} /><div><span>{t("student.experience.next_lesson")}</span><strong>{resolveText(current.title, lang)}</strong>{resumeAt && <small className="next-lesson-resume">{t("student.path.resume_at").replace("{n}", String(resumeAt.index + 1)).replace("{total}", String(current.exercises.length))}</small>}</div><span className="next-lesson-duration">{current.estimatedMinutes} {t("student.experience.minutes")}</span></div>}
 
@@ -379,7 +383,7 @@ function PathScreen() {
                             : <Play size={20} style={{ fill: "currentColor" }} />}
                         </button>
                         <div className="lesson-node-label">
-                          <h3>{resolveText(lesson.title, lang)}{!lesson.isPublished && isAdmin && <span style={{ fontSize: "0.65rem", marginLeft: 4, color: "var(--muted)", fontWeight: 400 }}>чернетка</span>}</h3>
+                          <h3>{resolveText(lesson.title, lang)}{!lesson.isPublished && isAdmin && <span style={{ fontSize: "0.65rem", marginLeft: 4, color: "var(--muted)", fontWeight: 400 }}>{misc(lang).draft}</span>}</h3>
                           <p>{lesson.xpReward} XP · {lesson.estimatedMinutes} {t("student.app.minutes")}</p>
                         </div>
                       </div>
@@ -394,7 +398,7 @@ function PathScreen() {
 
       <aside className="path-aside">
       {/* Daily scenario phrases */}
-      <Card className="scenario-card">
+      {brand.slovakExtras && <Card className="scenario-card">
         <div className="scenario-header">
           <span className="scenario-badge">{t("student.path.scenario_label")}</span>
           <span className="scenario-title">{scenario.title}</span>
@@ -407,7 +411,7 @@ function PathScreen() {
             </li>
           ))}
         </ul>
-      </Card>
+      </Card>}
       <PWAInstallBanner />
       </aside>
       </div>
@@ -585,13 +589,17 @@ function ExerciseView({ exercise, lesson, answer, setAnswer, t, disabled = false
   );
 }
 
-const CONFETTI_COLORS = ["#6f57e8", "#ffd21f", "#2fba7f", "#e93d45", "#ff5a2e", "#3b82f6", "#a855f7"];
+const CONFETTI_COLORS = [brand.colors.main, "#ffd21f", "#2fba7f", "#e93d45", "#ff5a2e", "#3b82f6", "#a855f7"];
 
 /** Keep in sync with DEFAULT_REMINDER_TIME in api/_lib/core.ts (set at registration). */
 const DEFAULT_REMINDER_TIME = "19:00";
 
 /** Invite link. `?ref` is claimed on registration (AuthScreens → apiClient.claimReferral). */
-const referralUrl = (userId: string) => `${isNativeApp ? PUBLIC_APP_ORIGIN : window.location.origin}/register?ref=${encodeURIComponent(userId)}`;
+const freeLessons = currentApp.freeLessons;
+/** The web sign-up page belongs to SlovakGO; the other apps point to their App Store page once it exists. */
+const referralUrl = (userId: string) => currentApp.web
+  ? `${isNativeApp ? PUBLIC_APP_ORIGIN : window.location.origin}/register?ref=${encodeURIComponent(userId)}`
+  : currentApp.apple.appId ? `https://apps.apple.com/app/id${currentApp.apple.appId}` : "";
 
 type LessonPhase = "start" | "theory" | "words" | "exercise" | "final" | "result";
 type WrongItem = { question: string; userAnswer: string; correctAnswer: string };
@@ -1522,8 +1530,8 @@ function LessonPlayer() {
               onClick={async () => {
                 setSharing(true);
                 try {
-                  const blob = await generateShareCard({ xp: celebration.xp, label: "в цьому уроці", streakDays: progress.streakDays, userName: user.name, correctCount: celebration.correct, totalCount: celebration.total });
-                  await shareOrDownloadCard(blob, `Я щойно пройшов урок у SlovakGO! +${celebration.xp} XP ${referralUrl(user.id)}`);
+                  const blob = await generateShareCard({ xp: celebration.xp, label: misc(lang).inThisLesson, streakDays: progress.streakDays, userName: user.name, lang, correctCount: celebration.correct, totalCount: celebration.total });
+                  await shareOrDownloadCard(blob, `${shareLine(lang, "lesson")} +${celebration.xp} XP ${referralUrl(user.id)}`.trim());
                 } finally { setSharing(false); }
               }}
             >
@@ -2140,7 +2148,7 @@ function LeaderboardScreen() {
 
   return (
     <main className="page-content">
-      <PageHeader title={t("student.leaderboard.title")} subtitle={`${t(`student.league.${userLeague}`)} · ${formatWeekTimer(weekSeconds)} ${t("student.leaderboard.timer_prefix")}`} />
+      <PageHeader title={t("student.leaderboard.title")} subtitle={`${t(`student.league.${userLeague}`)} · ${formatWeekTimer(weekSeconds, misc(lang).weekTimer)} ${t("student.leaderboard.timer_prefix")}`} />
 
       <Card className="league-card">
         <div className="league-card-top">
@@ -2205,7 +2213,7 @@ function StudyHeatmap({ xpHistory }: { xpHistory: Record<string, number> | undef
   );
 }
 
-const dateLocale: Record<Locale, string> = { uk: "uk-UA", ru: "ru-RU", sk: "sk-SK", en: "en-IE" };
+const dateLocale: Record<Locale, string> = { uk: "uk-UA", ru: "ru-RU", sk: "sk-SK", en: "en-IE", vi: "vi-VN" };
 
 function buildDailyXp(xpDailyHistory: Record<string, number> | undefined, locale: string): { label: string; value: number }[] {
   return Array.from({ length: 7 }, (_, i) => {
@@ -2370,7 +2378,7 @@ function ProfileScreen() {
           <button type="button" className="referral-share-btn" onClick={() => {
             const url = referralUrl(user.id);
             if (navigator.share) {
-              navigator.share({ title: "SlovakGO", text: t("student.profile.referral_share_text"), url }).catch(() => undefined);
+              navigator.share({ title: brandName(lang), text: t("student.profile.referral_share_text"), url }).catch(() => undefined);
             } else {
               navigator.clipboard.writeText(url).catch(() => undefined);
               setReferralCopied(true);
@@ -2396,8 +2404,8 @@ function ProfileScreen() {
           onClick={async () => {
             setSharingProgress(true);
             try {
-              const blob = await generateShareCard({ xp: progress.xpWeekly, label: "цього тижня", streakDays: progress.streakDays, userName: user.name });
-              await shareOrDownloadCard(blob, `Я вивчаю словацьку у SlovakGO! ${progress.xpWeekly} XP цього тижня ${referralUrl(user.id)}`);
+              const blob = await generateShareCard({ xp: progress.xpWeekly, label: misc(lang).thisWeek, streakDays: progress.streakDays, userName: user.name, lang });
+              await shareOrDownloadCard(blob, `${shareLine(lang, "week")} ${progress.xpWeekly} XP ${misc(lang).thisWeek} ${referralUrl(user.id)}`.trim());
             } finally { setSharingProgress(false); }
           }}
         >
@@ -2413,7 +2421,7 @@ function ProfileScreen() {
                 <p>{t("student.profile.certificate_hint").replace("{level}", user.level)}</p>
               </div>
             </div>
-            <Button variant="secondary" onClick={() => downloadCertificate(user.name, user.level)}>
+            <Button variant="secondary" onClick={() => downloadCertificate(user.name, user.level, lang)}>
               <Download size={16} />
               {t("student.profile.certificate_btn")}
             </Button>
@@ -2421,7 +2429,7 @@ function ProfileScreen() {
         )}
 
         <div className="profile-actions-grid">
-          <Button variant="secondary" onClick={() => navigate("/placement-test")}><CheckCircle2 size={16} />{t("student.profile.btn_placement")}</Button>
+          {brand.slovakExtras && <Button variant="secondary" onClick={() => navigate("/placement-test")}><CheckCircle2 size={16} />{t("student.profile.btn_placement")}</Button>}
           <Button variant="secondary" onClick={() => navigate("/app/levels")}><Layers size={16} />{t("student.profile.btn_levels")}</Button>
           <Button variant="secondary" onClick={() => navigate("/app/shop")}><ShoppingBag size={16} />{t("student.profile.btn_shop")}</Button>
           <Button variant="danger" onClick={() => setModal("logout")}><LogOut size={16} />{t("student.profile.btn_logout")}</Button>
@@ -2642,7 +2650,7 @@ function SettingsScreen() {
     }
   }
 
-  function changeLanguage(code: "uk" | "ru" | "sk" | "en") {
+  function changeLanguage(code: Locale) {
     setGuestLanguage(code);
     saveSettings({ language: code });
   }
@@ -2738,7 +2746,7 @@ function SettingsScreen() {
         <h3 className="settings-section-title">{t("student.settings.section_language")}</h3>
         <Card>
           <div className="lang-picker">
-            {(["uk", "ru", "sk", "en"] as const).map((code) => (
+            {supportedLocales.map((code) => (
               <button
                 key={code}
                 type="button"
@@ -2958,11 +2966,12 @@ function SettingsScreen() {
   );
 }
 
-const nativeFreeCopy: Record<"uk" | "ru" | "sk" | "en", { label: string; title: (n: number) => string; cta: string; back: string }> = {
-  uk: { label: "Безкоштовні уроки", title: (n) => `Безкоштовно: ${n} з 10 уроків`, cta: "Що дає Plus", back: "Продовжити безкоштовні уроки" },
-  ru: { label: "Бесплатные уроки", title: (n) => `Бесплатно: ${n} из 10 уроков`, cta: "Что даёт Plus", back: "Продолжить бесплатные уроки" },
-  sk: { label: "Lekcie zadarmo", title: (n) => `Zadarmo: ${n} z 10 lekcií`, cta: "Čo prináša Plus", back: "Pokračovať v lekciách zadarmo" },
-  en: { label: "Free lessons", title: (n) => `Free: ${n} of 10 lessons`, cta: "What Plus gives you", back: "Continue free lessons" },
+const nativeFreeCopy: Record<Locale, { label: string; title: (n: number) => string; cta: string; back: string }> = {
+  uk: { label: "Безкоштовні уроки", title: (n) => `Безкоштовно: ${n} з ${freeLessons} уроків`, cta: "Що дає Plus", back: "Продовжити безкоштовні уроки" },
+  ru: { label: "Бесплатные уроки", title: (n) => `Бесплатно: ${n} из ${freeLessons} уроков`, cta: "Что даёт Plus", back: "Продолжить бесплатные уроки" },
+  sk: { label: "Lekcie zadarmo", title: (n) => `Zadarmo: ${n} z ${freeLessons} lekcií`, cta: "Čo prináša Plus", back: "Pokračovať v lekciách zadarmo" },
+  en: { label: "Free lessons", title: (n) => `Free: ${n} of ${freeLessons} lessons`, cta: "What Plus gives you", back: "Continue free lessons" },
+  vi: { label: "Bài học miễn phí", title: (n) => `Miễn phí: ${n} / ${freeLessons} bài`, cta: "Plus có gì", back: "Học tiếp các bài miễn phí" },
 };
 
 /** iOS: the Plus offer outside onboarding, e.g. from the free-lessons card. */
@@ -3032,7 +3041,7 @@ export function PaywallScreen() {
           <img src="/app-exercise.png" alt="Вправа SlovakGO" width="390" height="844" decoding="async" />
         </div>
         <h1>{t("student.app.finish_first")}</h1>
-        <p>{offerCopy[lang].free}</p>
+        <p>{offerText(lang).free}</p>
         <div className="preview-locked-counter">{t("student.app.free_progress").replace("{n}", String(completed))}</div>
         <Button onClick={() => navigate("/app/path")}>{t("student.app.keep_learning")}</Button>
         <Button variant="ghost" onClick={() => navigate("/app/profile")}>{t("student.app.profile")}</Button>
@@ -3074,7 +3083,7 @@ export function PaywallScreen() {
           Перші 10 уроків пройдено 🎉
         </h1>
         <p style={{ color: "var(--muted)", fontSize: "0.95rem", margin: 0 }}>
-          {offerCopy[lang].trial}
+          {offerText(lang).trial}
         </p>
       </div>
 
@@ -3173,7 +3182,7 @@ function LevelsScreen() {
   return (
     <main className="page-content">
       <PageHeader title={t("student.levels.title")} subtitle={t("student.levels.subtitle")} />
-      {lessonService.levels.map((level) => {
+      {lessonService.levels.slice(0, lessonService.levels.indexOf(brand.topLevel) + 1).map((level) => {
         const percent = lessonService.levelProgress(data.lessons, progress, level);
         return <Card key={level} className="level-row"><div><h2>{level}</h2><p>{t(`student.level_desc.${level}`)}</p><ProgressBar value={percent} /></div><Button variant={user.level === level ? "primary" : "secondary"} onClick={() => setPending(level)}>{user.level === level ? t("student.levels.current") : t("student.levels.change")}</Button></Card>;
       })}
@@ -3312,7 +3321,7 @@ function ShopScreen() {
               <Button variant="secondary" disabled={loading} onClick={() => handleSubscribe("yearly")} className="shop-btn-buy">
                 {loading ? t("student.shop.btn_loading") : t("student.shop.yearly_plan")}
               </Button>
-              <p className="muted text-center sm">{offerCopy[lang].trial}</p>
+              <p className="muted text-center sm">{offerText(lang).trial}</p>
             </div>
         }
       </Card>

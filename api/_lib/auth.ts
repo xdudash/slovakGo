@@ -60,7 +60,7 @@ export async function handleRegister(req: VercelRequest, res: VercelResponse, bo
   if (!row) return fail(res, "Помилка реєстрації", 500);
 
   await sendWelcomeEmail(id, email, name, app);
-  setCookie(res, await signToken(id));
+  setCookie(req, res, await signToken(id));
   respond(res, { ok: true, user: rowToUser(row) }, 201);
 }
 
@@ -104,7 +104,7 @@ export async function handleLogin(req: VercelRequest, res: VercelResponse, body:
     }
 
     await exec("DELETE FROM login_attempts WHERE ip = ?", [ip]);
-    setCookie(res, await signToken(String(adminRow!.id)));
+    setCookie(req, res, await signToken(String(adminRow!.id)));
     respond(res, { ok: true, user: rowToUser(adminRow!) });
     return;
   }
@@ -120,12 +120,12 @@ export async function handleLogin(req: VercelRequest, res: VercelResponse, body:
   }
 
   await exec("DELETE FROM login_attempts WHERE ip = ?", [ip]);
-  setCookie(res, await signToken(String(row!.id)));
+  setCookie(req, res, await signToken(String(row!.id)));
   respond(res, { ok: true, user: rowToUser(row!) });
 }
 
-export async function handleLogout(res: VercelResponse): Promise<void> {
-  clearCookie(res);
+export async function handleLogout(req: VercelRequest, res: VercelResponse): Promise<void> {
+  clearCookie(req, res);
   respond(res, { ok: true });
 }
 
@@ -261,7 +261,7 @@ export async function handleDeleteAccount(req: VercelRequest, res: VercelRespons
   }
   await exec("DELETE FROM users WHERE id = ?", [uid]);
 
-  clearCookie(res);
+  clearCookie(req, res);
   respond(res, { ok: true });
 }
 
@@ -269,7 +269,7 @@ export async function handleDeactivate(req: VercelRequest, res: VercelResponse):
   const uid = await requireUid(req, res);
   if (!uid) return;
   await exec("UPDATE users SET is_blocked = 1, updated_at = ? WHERE id = ?", [nowIso(), uid]);
-  clearCookie(res);
+  clearCookie(req, res);
   respond(res, { ok: true });
 }
 
@@ -339,7 +339,7 @@ export async function handleGoogleCallback(req: VercelRequest, res: VercelRespon
       if (!row.google_sub) {
         await exec("UPDATE users SET google_sub = ?, updated_at = ? WHERE id = ?", [gUser.id, nowIso(), String(row.id)]);
       }
-      setCookie(res, await signToken(String(row.id)));
+      setCookie(req, res, await signToken(String(row.id)));
       res.writeHead(302, { Location: `${appUrl}/auth/google/done` });
     } else {
       const id    = `user-${randomUUID()}`;
@@ -354,7 +354,7 @@ export async function handleGoogleCallback(req: VercelRequest, res: VercelRespon
       );
       await ensureProgress(id);
       await sendWelcomeEmail(id, email, name);
-      setCookie(res, await signToken(id));
+      setCookie(req, res, await signToken(id));
       res.writeHead(302, { Location: `${appUrl}/auth/google/done?new=1` });
     }
     res.end();

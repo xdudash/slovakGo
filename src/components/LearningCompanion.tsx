@@ -34,7 +34,7 @@ export function GuideCharacter({
       />
       <path
         d="M31 39q0-19 19-19h60q19 0 19 19v59q0 19-19 19H86l-23 18v-18H50q-19 0-19-19z"
-        fill="#6f57e8"
+        fill="var(--brand)"
       />
       <path
         d="M47 36q0-5 5-5h20"
