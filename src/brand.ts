@@ -45,7 +45,7 @@ const fromFile = (id: keyof typeof brands) => {
   return { names, locales: locales as Locale[], colors };
 };
 
-const BRANDS: Partial<Record<AppId, Brand>> & { sk: Brand } = {
+const BRANDS: Record<AppId, Brand> = {
   sk: {
     locales: ["uk", "ru", "sk", "en"], names: {}, hello: "Dobrý deň!", cheer: "Zvládneš to!",
     colors: { main: "#6f57e8", deep: "#2b17a8" }, site: "slovakgo.sk", file: "slovakgo",
@@ -61,11 +61,29 @@ const BRANDS: Partial<Record<AppId, Brand>> & { sk: Brand } = {
       en: { lang: "Czech", country: "Czechia" }, vi: { lang: "tiếng Séc", country: "Séc" }, office: "úřad",
     },
   },
+  pl: {
+    ...fromFile("pl"),
+    hello: "Dzień dobry!", cheer: "Dasz radę!",
+    site: "", file: "polish-from-zero", lessons: 3000, topLevel: "C2", slovakExtras: false,
+    words: {
+      uk: { nom: "польська", acc: "польську", gen: "польської", ins: "польською", loc: "польській", adjWhole: "Уся польська", country: "Польщі", around: "Польщею" },
+      ru: { nom: "польский", gen: "польского", loc: "польском", adverb: "по-польски", country: "Польше", around: "по Польше" },
+      en: { lang: "Polish", country: "Poland" }, vi: { lang: "tiếng Ba Lan", country: "Ba Lan" }, office: "urząd",
+    },
+  },
+  de: {
+    ...fromFile("de"),
+    hello: "Guten Tag!", cheer: "Du schaffst das!",
+    site: "", file: "german-from-zero", lessons: 2800, topLevel: "B2", slovakExtras: false,
+    words: {
+      uk: { nom: "німецька", acc: "німецьку", gen: "німецької", ins: "німецькою", loc: "німецькій", adjWhole: "Уся німецька", country: "Німеччині", around: "Німеччиною" },
+      ru: { nom: "немецкий", gen: "немецкого", loc: "немецком", adverb: "по-немецки", country: "Германии", around: "по Германии" },
+      en: { lang: "German", country: "Germany" }, vi: { lang: "tiếng Đức", country: "Đức" }, office: "Amt",
+    },
+  },
 };
 
-const current = BRANDS[CURRENT_APP];
-if (!current) throw new Error(`No texts for the "${CURRENT_APP}" app yet: add them to src/brand.ts`);
-export const brand: Brand = current;
+export const brand: Brand = BRANDS[CURRENT_APP];
 export const isLocale = (value: unknown): value is Locale => brand.locales.includes(value as Locale);
 
 export function brandName(lang: string): string {
