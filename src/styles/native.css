@@ -79,7 +79,8 @@ html.native-app {
 }
 .native-app .app-frame--student .search-box input { font-size: 1rem; }
 .native-app .sticky-stats {
-  grid-template-columns: auto auto auto minmax(0, 1fr);
+  /* level, XP, streak, crowns, then the link to levels */
+  grid-template-columns: repeat(4, auto) minmax(0, 1fr);
   padding: calc(env(safe-area-inset-top, 0px) + 8px) max(14px, env(safe-area-inset-right, 0px)) 8px max(14px, env(safe-area-inset-left, 0px));
   gap: 6px; min-height: 60px; background: var(--bg); border-color: var(--border);
 }

@@ -15,6 +15,7 @@ W, H = 1320, 2868
 PAD = 18  # horizontal padding inside the yellow marker
 ASSETS = Path(__file__).parent / "assets"
 PURPLE_TOP, PURPLE_BOTTOM = (86, 64, 210), (120, 94, 238)
+GLOW = (160, 140, 255)
 YELLOW, INK, WHITE = (255, 210, 31), (33, 25, 70), (255, 255, 255)
 
 HEADLINES = {
@@ -48,7 +49,7 @@ def background(seed: int) -> Image.Image:
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     g = ImageDraw.Draw(glow)
     left = seed % 2 == 0
-    g.ellipse([-420 if left else W - 680, 900, 680 if left else W + 420, 2000], fill=(160, 140, 255, 70))
+    g.ellipse([-420 if left else W - 680, 900, 680 if left else W + 420, 2000], fill=GLOW + (70,))
     g.ellipse([W - 520 if left else -260, -260, W + 260 if left else 520, 520], fill=(255, 255, 255, 28))
     img = Image.alpha_composite(img.convert("RGBA"), glow.filter(ImageFilter.GaussianBlur(120)))
     return img
