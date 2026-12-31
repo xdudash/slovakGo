@@ -106,4 +106,13 @@ describe("language apps", () => {
       expect(existsSync(`apps/${app}/public/brand/mascot-wave.webp`)).toBe(true);
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
+
+  it("ships the built courses to the server", () => {
+    // Both files used to drop every dist folder, and the admin panel then found no lessons.
+    for (const file of [".gitignore", ".vercelignore"]) {
+      const rules = readFileSync(file, "utf8").split("\n").map((line) => line.trim());
+      const dropsDist = rules.some((rule) => /^(\*\*\/)?dist\/?$/.test(rule));
+      expect(dropsDist && !rules.includes("!courses/*/dist/"), file).toBe(false);
+    }
+  });
 });
