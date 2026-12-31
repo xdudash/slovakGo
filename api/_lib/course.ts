@@ -166,6 +166,11 @@ export async function handleAdminCourse(req: VercelRequest, res: VercelResponse,
   try {
     if (req.method === "GET") return respond(res, { ok: true, plan: await plan(app) });
 
+    // Preview deployments may share the production database. Until the live site knows about apps,
+    // it would show these lessons to SlovakGO learners.
+    if (app !== DEFAULT_APP && process.env.VERCEL_ENV === "preview" && process.env.ALLOW_PREVIEW_COURSES !== "1") {
+      return fail(res, "Курс можна завантажити лише на робочому сайті, після вливання PR", 409);
+    }
     const step = String(body.step ?? "");
     if (step === "backup") {
       await ensureBackupTable();

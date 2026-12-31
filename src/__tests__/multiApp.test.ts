@@ -386,4 +386,24 @@ describe("admin panel", () => {
     await step({ step: "publish", level: "A0", published: false });
     expect((await call("GET", "/lessons", { app: "pl", cookie: learner.cookie })).body.lessons).toEqual([]);
   });
+
+  it("keeps sessions of different apps side by side in one browser", async () => {
+    const sk = await register(undefined, "both@test.com"), cs = await register("cs", "both@test.com");
+    const cookie = `${sk.cookie}; ${cs.cookie}`;
+    expect((await call("GET", "/sync/pull", { app: "sk", cookie })).body.user.id).toBe(sk.id);
+    expect((await call("GET", "/sync/pull", { app: "cs", cookie })).body.user.id).toBe(cs.id);
+    // Installed SlovakGO builds send no app header.
+    expect((await call("GET", "/sync/pull", { cookie })).body.user.id).toBe(sk.id);
+    const out = await call("POST", "/auth/logout", { app: "cs", cookie });
+    expect(out.cookie.split("=")[0]).toBe(cs.cookie.split("=")[0]);
+    expect(cs.cookie.split("=")[0]).not.toBe(sk.cookie.split("=")[0]);
+  });
+
+  it("refuses to load a course from a preview deployment", async () => {
+    vi.stubEnv("VERCEL_ENV", "preview");
+    try {
+      const res = await call("POST", "/admin/course", { app: "sk", cookie: admin.cookie, body: { app: "pl", step: "upsert", offset: 0, limit: 1 } });
+      expect(res.status).toBe(409);
+    } finally { vi.unstubAllEnvs(); }
+  });
 });

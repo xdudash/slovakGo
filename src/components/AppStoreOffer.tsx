@@ -11,7 +11,9 @@ import {
   type AppStoreOffer as Offer, type StorePeriod, type StoreProduct,
 } from "../services/appStoreBilling";
 
-export const PRIVACY_POLICY_URL = "https://www.slovakgo.sk/privacy";
+const PRIVACY_POLICY_URL = "https://www.slovakgo.sk/privacy";
+/** The policy exists in Ukrainian and English; those who read Ukrainian or Russian get the first. */
+const privacyUrl = (lang: string) => lang === "uk" || lang === "ru" ? PRIVACY_POLICY_URL : `${PRIVACY_POLICY_URL}-en`;
 /** Apple's standard licence agreement, used until SlovakGO publishes its own terms. */
 export const TERMS_OF_USE_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
@@ -225,7 +227,7 @@ export function AppStoreOffer({ onActivated, onLoaded, disabled = false }: { onA
       <p className="app-store-links">
         <a href={TERMS_OF_USE_URL} target="_blank" rel="noreferrer">{c.terms}</a>
         <span aria-hidden="true">·</span>
-        <a href={PRIVACY_POLICY_URL} target="_blank" rel="noreferrer">{c.privacy}</a>
+        <a href={privacyUrl(lang)} target="_blank" rel="noreferrer">{c.privacy}</a>
       </p>
     </div>
   );
