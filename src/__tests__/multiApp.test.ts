@@ -50,7 +50,7 @@ vi.mock("jose", async (importOriginal) => {
 
 import handler from "../../api/index";
 import { settleLeague } from "../../api/_lib/league";
-import { migrateApps } from "../../scripts/migrate-apps";
+import { dropOldUserCopies, migrateApps } from "../../api/_lib/migrateApps";
 import { currentWeekId } from "../../api/_lib/core";
 import { shiftLearningDay } from "../../shared/learningCalendar";
 
@@ -142,7 +142,14 @@ describe("upgrade of the live database", () => {
     expect((await migrateApps(db, false)).status).toBe("planned");
     expect(String(await scalar("SELECT sql FROM sqlite_master WHERE name = 'users'"))).toMatch(/UNIQUE/);
 
-    expect(await migrateApps(db, true)).toMatchObject({ status: "done", users: before.length });
+    const { copy, ...done } = await migrateApps(db, true);
+    expect(done).toMatchObject({ status: "done", users: before.length });
+    expect(Number((await db.execute(`SELECT COUNT(*) AS n FROM ${copy}`)).rows[0].n)).toBe(before.length);
+    const copies = async () => (await db.execute("SELECT name FROM sqlite_master WHERE name LIKE 'users_copy_%'")).rows.length;
+    await dropOldUserCopies(db);
+    expect(await copies()).toBe(1);
+    await dropOldUserCopies(db, Date.now() + 15 * 86400_000);
+    expect(await copies()).toBe(0);
     expect((await db.execute("SELECT * FROM users ORDER BY id")).rows.map(r => ({ ...r }))).toEqual(before);
     expect(await scalar("SELECT xp_total FROM progress WHERE user_id = 'old'")).toBe(70);
     expect(await scalar("SELECT COUNT(*) FROM sqlite_master WHERE name IN ('idx_users_email', 'idx_users_app', 'idx_users_app_email')")).toBe(3);
@@ -405,5 +412,12 @@ describe("admin panel", () => {
       const res = await call("POST", "/admin/course", { app: "sk", cookie: admin.cookie, body: { app: "pl", step: "upsert", offset: 0, limit: 1 } });
       expect(res.status).toBe(409);
     } finally { vi.unstubAllEnvs(); }
+  });
+
+  it("prepares the database from the admin panel", async () => {
+    const step = (body: object) => call("POST", "/admin/course", { app: "sk", cookie: admin.cookie, body });
+    expect((await get("/admin/course", "pl")).body.plan.prepared).toBe(true);
+    expect((await step({ app: "pl", step: "prepare" })).body).toMatchObject({ ok: true, status: "already" });
+    expect((await step({ app: "sk", step: "prepare" })).status).toBe(422);
   });
 });

@@ -48,7 +48,8 @@ export function makeIosProject(app, brand, { from = 'ios', to = `ios-${app}` } =
   const file = (path, edit) => { const p = join(to, path); writeFileSync(p, edit(readFileSync(p, 'utf8'))); };
 
   editEach(to, (text) => text.replaceAll(SOURCE.bundleId, bundleId));
-  file('App/App/SlovakGO.storekit', (text) => text.replaceAll('SlovakGO Plus', plusName).replaceAll('A0 до C2', `A0 до ${app === 'de' ? 'B2' : 'C2'}`));
+  file('App/App/SlovakGO.storekit', (text) => text.replaceAll('SlovakGO Plus', plusName)
+    .replace('"3.99"', '"6.99"').replace('"29.99"', '"49.99"').replaceAll('A0 до C2', `A0 до ${app === 'de' ? 'B2' : 'C2'}`));
   file('App/AppUITests/IPhoneExperienceTests.swift', (text) => text.replaceAll('SlovakGO —', `${name} —`));
 
   // Launch screen colour: storyboard, first native view and the web splash must match.

@@ -7,6 +7,7 @@
  * well inside the serverless time limit, and every step is idempotent:
  *
  *   GET  /admin/course              plan: what would be inserted / updated / removed
+ *   POST /admin/course {prepare}    once, for the first new app: one email in several apps
  *   POST /admin/course {backup}     copy every current lesson row into lessons_backup
  *   POST /admin/course {upsert}     write one slice of the course (offset/limit)
  *   POST /admin/course {publish}    show or hide a whole level (courses in packs)
@@ -24,6 +25,7 @@ import { DEFAULT_APP, adminApp, appOf, type AppId } from "./apps";
 import { forgetCatalog } from "./catalog";
 import { checkRole, ensureCol, exec, fail, getDb, nowIso, query, queryOne, requireUid, respond } from "./core";
 import { normalizeLessonPayload } from "./lessonValidation";
+import { migrateApps } from "./migrateApps";
 
 type CourseLesson = ReturnType<typeof normalizeLessonPayload>;
 
@@ -143,6 +145,8 @@ async function plan(app: AppId) {
   }
   return {
     app,
+    // One email in several apps needs the users table rebuilt once.
+    prepared: (await migrateApps(getDb(), false)).status === "already",
     course: course.length,
     levels,
     state,
@@ -172,6 +176,11 @@ export async function handleAdminCourse(req: VercelRequest, res: VercelResponse,
       return fail(res, "Курс можна завантажити лише на робочому сайті, після вливання PR", 409);
     }
     const step = String(body.step ?? "");
+    if (step === "prepare") {
+      if (app === DEFAULT_APP) return fail(res, "Підготовка потрібна лише для нових застосунків", 422);
+      return respond(res, { ok: true, ...(await migrateApps(getDb(), true)) });
+    }
+
     if (step === "backup") {
       await ensureBackupTable();
       const backupId = `backup-${nowIso()}-${randomUUID().slice(0, 8)}`;
