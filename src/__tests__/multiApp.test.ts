@@ -388,7 +388,7 @@ describe("admin panel", () => {
   });
 
   it("keeps sessions of different apps side by side in one browser", async () => {
-    const sk = await register(undefined, "both@test.com"), cs = await register("cs", "both@test.com");
+    const sk = await register(undefined, "browser@test.com"), cs = await register("cs", "browser@test.com");
     const cookie = `${sk.cookie}; ${cs.cookie}`;
     expect((await call("GET", "/sync/pull", { app: "sk", cookie })).body.user.id).toBe(sk.id);
     expect((await call("GET", "/sync/pull", { app: "cs", cookie })).body.user.id).toBe(cs.id);
