@@ -122,6 +122,6 @@ export async function handleAppleSignIn(req: VercelRequest, res: VercelResponse,
     } catch (err) { console.error("[apple-signin] code exchange failed:", err); }
   }
 
-  setCookie(res, await signToken(String(row!.id)));
+  setCookie(req, res, await signToken(String(row!.id)));
   respond(res, { ok: true, isNew, user: rowToUser(row!) });
 }

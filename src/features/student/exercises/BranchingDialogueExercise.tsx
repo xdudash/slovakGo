@@ -1,3 +1,4 @@
+import { misc } from "../../../locales/misc";
 import { useT } from "../../../i18n";
 import { useState } from "react";
 import type { Exercise, Lesson } from "../../../types";
@@ -53,7 +54,7 @@ export function BranchingDialogueExercise({ exercise, lesson, setAnswer, disable
   }
 
   if (succeeded) {
-    return <div className="card branching-success">{exercise.successMessage ? tx(exercise.successMessage) : "Діалог пройдено правильно."}</div>;
+    return <div className="card branching-success">{exercise.successMessage ? tx(exercise.successMessage) : misc().dialogueDone}</div>;
   }
 
   if (failed) {

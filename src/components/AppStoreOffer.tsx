@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useState, useMemo } from "react";
+import { brandCopy, brandLine, brandText } from "../brand";
 import { AlertCircle, CheckCircle2 } from "lucide-react";
 import { Button } from "./ui";
 import { useT } from "../i18n";
@@ -10,19 +11,23 @@ import {
   type AppStoreOffer as Offer, type StorePeriod, type StoreProduct,
 } from "../services/appStoreBilling";
 
-export const PRIVACY_POLICY_URL = "https://www.slovakgo.sk/privacy";
+const PRIVACY_POLICY_URL = "https://www.slovakgo.sk/privacy";
+/** The policy exists in Ukrainian and English; those who read Ukrainian or Russian get the first. */
+const privacyUrl = (lang: string) => lang === "uk" || lang === "ru" ? PRIVACY_POLICY_URL : `${PRIVACY_POLICY_URL}-en`;
 /** Apple's standard licence agreement, used until SlovakGO publishes its own terms. */
 export const TERMS_OF_USE_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
-type Lang = "uk" | "ru" | "sk" | "en";
+type Lang = "uk" | "ru" | "sk" | "en" | "vi";
 const unitNames: Record<Lang, Record<StorePeriod["unit"], [string, string, string]>> = {
   uk: { day: ["день", "дні", "днів"], week: ["тиждень", "тижні", "тижнів"], month: ["місяць", "місяці", "місяців"], year: ["рік", "роки", "років"] },
   ru: { day: ["день", "дня", "дней"], week: ["неделя", "недели", "недель"], month: ["месяц", "месяца", "месяцев"], year: ["год", "года", "лет"] },
   sk: { day: ["deň", "dni", "dní"], week: ["týždeň", "týždne", "týždňov"], month: ["mesiac", "mesiace", "mesiacov"], year: ["rok", "roky", "rokov"] },
   en: { day: ["day", "days", "days"], week: ["week", "weeks", "weeks"], month: ["month", "months", "months"], year: ["year", "years", "years"] },
+  vi: { day: ["ngày", "ngày", "ngày"], week: ["tuần", "tuần", "tuần"], month: ["tháng", "tháng", "tháng"], year: ["năm", "năm", "năm"] },
 };
 function periodText(lang: Lang, { unit, value }: StorePeriod): string {
   const [one, few, many] = unitNames[lang][unit];
+  // Vietnamese counts "one day" too: "1 ngày".
   if (value === 1) return one;
   const form = lang === "en" ? few
     : lang === "sk" ? (value >= 2 && value <= 4 ? few : many)
@@ -84,13 +89,25 @@ const copy: Record<Lang, {
     legal: "Payment is charged to your Apple ID at confirmation. The subscription renews automatically unless auto-renew is turned off at least 24 hours before the end of the period. Manage or cancel it in your Apple ID settings.",
     privacy: "Privacy Policy", terms: "Terms of Use",
   },
+  vi: {
+    monthly: "Plus theo tháng", yearly: "Plus theo năm",
+    trial: (p, price, r) => `Miễn phí ${p}, sau đó ${price} / ${r}`, price: (price, r) => `${price} / ${r}`,
+    restore: "Khôi phục giao dịch mua", restoring: "Đang khôi phục…", restored: "Đã khôi phục gói đăng ký.", nothingToRestore: "Không tìm thấy gói đăng ký nào đang hoạt động với Apple ID này.",
+    save: (n) => `Tiết kiệm ${n}%`, perMonth: (v) => `≈ ${v} mỗi tháng`,
+    buying: "Đang mở App Store…", pending: "Giao dịch đang chờ xác nhận. Nội dung sẽ mở ngay khi App Store xác nhận.",
+    unavailable: "Hiện không kết nối được App Store. Hãy kiểm tra mạng và thử lại.", retry: "Thử lại",
+    failed: "Không hoàn tất được giao dịch. Bạn không bị trừ tiền nếu App Store chưa hiện xác nhận.",
+    restoreFailed: "Không khôi phục được giao dịch mua. Hãy kiểm tra mạng và thử lại.",
+    legal: "Tiền được trừ vào Apple ID khi bạn xác nhận. Gói đăng ký tự động gia hạn, trừ khi bạn tắt gia hạn ít nhất 24 giờ trước khi kỳ hạn kết thúc. Bạn có thể quản lý hoặc hủy trong cài đặt Apple ID.",
+    privacy: "Chính sách quyền riêng tư", terms: "Điều khoản sử dụng",
+  },
 };
 
 /** Yearly first: it is the better deal, and Apple shows the same order in Settings. */
 function sortPlans(products: StoreProduct[]): StoreProduct[] {
   return [...products].sort((a, b) => (b.period?.unit === "year" ? 1 : 0) - (a.period?.unit === "year" ? 1 : 0));
 }
-const numberLocale: Record<Lang, string> = { uk: "uk-UA", ru: "ru-RU", sk: "sk-SK", en: "en-IE" };
+const numberLocale: Record<Lang, string> = { uk: "uk-UA", ru: "ru-RU", sk: "sk-SK", en: "en-IE", vi: "vi-VN" };
 function monthlyEquivalent(product: StoreProduct, lang: Lang): string {
   const months = (product.period?.value ?? 1) * 12;
   try {
@@ -210,7 +227,7 @@ export function AppStoreOffer({ onActivated, onLoaded, disabled = false }: { onA
       <p className="app-store-links">
         <a href={TERMS_OF_USE_URL} target="_blank" rel="noreferrer">{c.terms}</a>
         <span aria-hidden="true">·</span>
-        <a href={PRIVACY_POLICY_URL} target="_blank" rel="noreferrer">{c.privacy}</a>
+        <a href={privacyUrl(lang)} target="_blank" rel="noreferrer">{c.privacy}</a>
       </p>
     </div>
   );
@@ -241,6 +258,12 @@ const paywallCopy: Record<Lang, { title: string; includes: string; perks: [strin
       ["Dictionary and mistake practice", "review everything you learned"], ["Detailed statistics", "track your progress"]],
     admin: "Admin preview: a learner sees this screen exactly like this. Purchases are disabled here.", profile: "Profile", logout: "Log out",
   },
+  vi: {
+    title: "Bạn đã học xong 10 bài đầu tiên 🎉", includes: "Plus có gì",
+    perks: [["Mọi trình độ từ A0 đến C2", "hơn 1000 bài học"], ["Chủ đề thực tế", "thuê nhà, công việc, bác sĩ, cảnh sát"],
+      ["Từ vựng và luyện lỗi sai", "ôn lại mọi thứ đã học"], ["Thống kê chi tiết", "theo dõi tiến độ của bạn"]],
+    admin: "Chế độ xem của quản trị viên: học viên thấy màn hình này y như vậy. Ở đây không mua được.", profile: "Hồ sơ", logout: "Đăng xuất",
+  },
 };
 
 /** iOS paywall: every string follows the app language, unlike the Ukrainian-only web paywall. */
@@ -248,7 +271,7 @@ export function AppStorePaywall({ adminPreview, onActivated, onProfile, onLogout
   adminPreview: boolean; onActivated: () => void; onProfile: () => void; onLogout: () => void;
 }) {
   const { lang: rawLang } = useT();
-  const p = paywallCopy[(rawLang in paywallCopy ? rawLang : "uk") as Lang];
+  const p = brandCopy(paywallCopy[(rawLang in paywallCopy ? rawLang : "uk") as Lang], rawLang);
   return (
     <main className="page-content paywall-page app-store-paywall">
       <header className="app-store-paywall-head">
@@ -317,6 +340,15 @@ const introCopy: Record<Lang, {
     planTitle: "Follow your plan with Plus", planText: "The whole course from A0 to C2 opens right away. Or start with 10 free lessons.", planSkip: "Start for free",
     trialSteps: (l, p, r) => [["Today", "The whole course unlocks — free"], [`In ${l}`, `You pay ${p} / ${r} unless you cancel`], ["Any time", "Cancel in your Apple ID settings — no calls, no emails"]],
   },
+  vi: {
+    title: "Trọn khóa học với Plus", text: "10 bài đầu tiên miễn phí. Plus mở toàn bộ khóa học, không giới hạn.",
+    perks: ["Mọi trình độ từ A0 đến C2", "Nhà ở, công việc, bác sĩ, giấy tờ", "Ôn từ và lỗi sai", "Thống kê tiến độ đầy đủ"],
+    skip: "Bắt đầu với 10 bài miễn phí", skipNote: "Bạn có thể đăng ký Plus bất cứ lúc nào trong hồ sơ.", later: "Để sau",
+    winTitle: "Xong bài đầu tiên!", winText: "Giỏi lắm. Các bài miễn phí tiếp theo đang chờ, còn Plus mở ngay toàn bộ khóa học từ A0 đến C2.",
+    winSkip: "Học tiếp miễn phí", trialTitle: "Dùng thử miễn phí hoạt động thế nào",
+    planTitle: "Theo kế hoạch của bạn với Plus", planText: "Toàn bộ khóa học từ A0 đến C2 mở ngay. Hoặc bắt đầu với 10 bài miễn phí.", planSkip: "Bắt đầu miễn phí",
+    trialSteps: (l, p, r) => [["Hôm nay", "Mở toàn bộ khóa học, miễn phí"], [`Sau ${l}`, `Trả ${p} / ${r} nếu bạn không hủy`], ["Bất cứ lúc nào", "Hủy trong cài đặt Apple ID, không cần gọi điện hay viết thư"]],
+  },
 };
 
 /** Soft offer shown after the first lesson and from the free-lessons banner. Always skippable. */
@@ -325,7 +357,7 @@ export function PlusIntro({ onSkip, onActivated, skipLabel, variant = "default" 
 }) {
   const { lang: rawLang } = useT();
   const lang = (rawLang in introCopy ? rawLang : "uk") as Lang;
-  const c = introCopy[lang];
+  const c = useMemo(() => brandCopy(introCopy[lang], lang), [lang]);
   const [trial, setTrial] = useState<TrialStep[] | null>(null);
   const win = variant === "first-lesson";
   const plan = variant === "onboarding";
@@ -346,8 +378,8 @@ export function PlusIntro({ onSkip, onActivated, skipLabel, variant = "default" 
           : plan
             ? <img src="/brand/mascot-plan.webp" alt="" width="128" height="120" className="plus-intro-mascot" />
             : <img src="/brand/mascot-wink.webp" alt="" width="132" height="104" className="plus-intro-mascot" />}
-        <span className="plus-intro-kicker">SlovakGO Plus</span>
-        <h1>{win ? c.winTitle : plan ? c.planTitle : c.title}</h1>
+        <span className="plus-intro-kicker">{brandText("SlovakGO Plus", lang)}</span>
+        <h1>{win ? c.winTitle : plan ? c.planTitle : brandLine(lang, "offer.title", c.title)}</h1>
         <p>{win ? c.winText : plan ? c.planText : c.text}</p>
       </header>
       <ul className="plus-intro-perks">

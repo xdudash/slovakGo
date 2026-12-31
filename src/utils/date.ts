@@ -30,11 +30,13 @@ export function secondsUntilWeekEnd(now = new Date()): number {
   return Math.max(0, Math.floor((end.getTime() - now.getTime()) / 1000));
 }
 
-export function formatWeekTimer(seconds: number): string {
+const ukTimer = (days: number, hours: number, minutes: number) => `${days} д ${hours} год ${minutes} хв`;
+
+export function formatWeekTimer(seconds: number, format = ukTimer): string {
   const days = Math.floor(seconds / 86400);
   const hours = Math.floor((seconds % 86400) / 3600);
   const minutes = Math.floor((seconds % 3600) / 60);
-  return `${days} д ${hours} год ${minutes} хв`;
+  return format(days, hours, minutes);
 }
 
 export function currentWeekId(now = new Date()): string {

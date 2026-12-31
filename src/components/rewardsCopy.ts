@@ -1,6 +1,6 @@
 import { DAILY_XP_GOAL } from "../../shared/economy";
 
-export type RewardsLang = "uk" | "ru" | "sk" | "en";
+export type RewardsLang = "uk" | "ru" | "sk" | "en" | "vi";
 
 export const rewardsCopy: Record<RewardsLang, {
   chestTitle: string; chestDone: string; chestOpen: string; chestWon: (n: number) => string; chestTomorrow: string;
@@ -41,6 +41,14 @@ export const rewardsCopy: Record<RewardsLang, {
     league: (r, c) => `#${r} last week! +${c} crowns`, leagueHint: "This week's top 3 get 100, 60 and 30 crowns.", dismiss: "Close",
     discount: (p, d) => `Streak discount −${p}% · ${d} days in a row`, earnChest: "Daily chest", earnInvite: "A friend finishes a first lesson", earnLeague: "Weekly top 3", earnStreak: "Streak of 3 / 7 / 14 / 30 days",
     cometLock: "30 days",
+  },
+  vi: {
+    chestTitle: "Rương hôm nay", chestDone: "Đã xong hết, mở thôi!", chestOpen: "Mở rương", chestWon: (n) => `+${n} vương miện từ rương`, chestTomorrow: "Ngày mai có rương mới",
+    taskLesson: "Học xong một bài", taskPractice: "Luyện từ", taskXp: `Đạt ${DAILY_XP_GOAL} XP`, goPractice: "Đi luyện tập",
+    milestone: (d, c) => `${d} ngày liên tiếp! +${c} vương miện`, comet: "Và khung Sao chổi là của bạn.",
+    league: (r, c) => `Hạng ${r} tuần trước! +${c} vương miện`, leagueHint: "Top 3 của tuần nhận 100, 60 và 30 vương miện.", dismiss: "Đóng",
+    discount: (p, d) => `Giảm ${p}% nhờ chuỗi · ${d} ngày liên tiếp`, earnChest: "Rương hôm nay", earnInvite: "Bạn bè học xong bài đầu tiên", earnLeague: "Top 3 của tuần", earnStreak: "Chuỗi 3 / 7 / 14 / 30 ngày",
+    cometLock: "30 ngày",
   },
 };
 

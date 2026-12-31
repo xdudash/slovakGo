@@ -35,7 +35,9 @@ export type FunnelEvent =
   | "chest_open";
 
 import { getAttribution } from "./attribution";
+import { APP_HEADER } from "../../shared/apps";
 import { API_BASE_URL } from "./apiClient";
+import { CURRENT_APP } from "./currentApp";
 import { trackMeta } from "../../shared/metaPixel";
 import { askTrackingOnce, trackNativeMeta } from "./nativeMeta";
 import { selectCurrentUser, useAppStore } from "../store/useAppStore";
@@ -63,7 +65,7 @@ function send(events: QueuedEvent[], useBeacon: boolean): void {
   }
   fetch(url, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", [APP_HEADER]: CURRENT_APP },
     credentials: "include",
     keepalive: true,
     body: payload,

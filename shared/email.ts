@@ -5,7 +5,7 @@
  */
 export type EmailCheck =
   | { ok: true; email: string }
-  | { ok: false; email: string; error: string; suggestion?: string };
+  | { ok: false; email: string; error: string; reason: "format" | "typo" | "disposable"; suggestion?: string };
 
 const FORMAT = /^[a-z0-9._%+-]+@(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,}$/;
 
@@ -34,7 +34,7 @@ const DISPOSABLE = new Set([
 export function checkEmail(raw: string): EmailCheck {
   const email = String(raw ?? "").trim().toLowerCase();
   if (!FORMAT.test(email) || email.includes("..") || email.startsWith(".") || email.includes(".@")) {
-    return { ok: false, email, error: "Перевір email: схоже, в адресі помилка." };
+    return { ok: false, email, reason: "format", error: "Перевір email: схоже, в адресі помилка." };
   }
   const at = email.lastIndexOf("@");
   const local = email.slice(0, at);
@@ -46,18 +46,18 @@ export function checkEmail(raw: string): EmailCheck {
     const fixedLocal = local.slice(0, -glued.length).replace(/[.@]+$/, "");
     if (fixedLocal) {
       const suggestion = `${fixedLocal}@${domain}`;
-      return { ok: false, email, suggestion, error: `Схоже, адреса набрана з помилкою. Можливо, ${suggestion}?` };
+      return { ok: false, email, suggestion, reason: "typo", error: `Схоже, адреса набрана з помилкою. Можливо, ${suggestion}?` };
     }
   }
 
   const fixedDomain = TYPOS[domain];
   if (fixedDomain) {
     const suggestion = `${local}@${fixedDomain}`;
-    return { ok: false, email, suggestion, error: `Схоже, адреса набрана з помилкою. Можливо, ${suggestion}?` };
+    return { ok: false, email, suggestion, reason: "typo", error: `Схоже, адреса набрана з помилкою. Можливо, ${suggestion}?` };
   }
 
   if (DISPOSABLE.has(domain)) {
-    return { ok: false, email, error: "Тимчасові поштові скриньки не підтримуються. Вкажи свою постійну пошту." };
+    return { ok: false, email, reason: "disposable", error: "Тимчасові поштові скриньки не підтримуються. Вкажи свою постійну пошту." };
   }
 
   return { ok: true, email };
