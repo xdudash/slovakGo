@@ -59,8 +59,10 @@ export async function courseSource(app: AppId): Promise<CourseSource> {
     for (const l of course) (levels[String(l.level)] ??= []).push(String(l.id));
     return { levels, slice: async (offset, limit) => course.slice(offset, offset + limit) };
   }
-  const dir = resolve(process.env.COURSES_DIR ?? join(process.cwd(), "courses"), app, "dist");
-  const manifest = await readFile(join(dir, "manifest.json"), "utf8").catch((err: NodeJS.ErrnoException) => {
+  // Plain string joining on purpose. Vercel's bundler evaluates path.join/resolve, and for a path
+  // with an unknown part it packs the whole repository and fails. vercel.json ships these files.
+  const dir = [process.env.COURSES_DIR ?? [process.cwd(), "courses"].join("/"), app, "dist"].join("/");
+  const manifest = await readFile([dir, "manifest.json"].join("/"), "utf8").catch((err: NodeJS.ErrnoException) => {
     if (err.code === "ENOENT") return null;
     throw err;
   });
@@ -73,7 +75,7 @@ export async function courseSource(app: AppId): Promise<CourseSource> {
       let start = 0;
       for (const [level, { ids }] of entries) {
         const from = Math.max(0, offset - start), to = Math.min(ids.length, offset + limit - start);
-        if (from < to) for (const line of (await readPack(join(dir, `${level}.jsonl.gz`))).slice(from, to)) out.push(normalizeLessonPayload(JSON.parse(line)));
+        if (from < to) for (const line of (await readPack([dir, `${level}.jsonl.gz`].join("/"))).slice(from, to)) out.push(normalizeLessonPayload(JSON.parse(line)));
         start += ids.length;
       }
       return out;
