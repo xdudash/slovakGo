@@ -1,0 +1,1339 @@
+{
+  "id": "cs-a1-u049",
+  "lessons": [
+    {
+      "title": "Рецепція, ключ, ніч, ночівля",
+      "goal": "Сказати, що маєш бронь.",
+      "repeat": [
+        "hotel",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "recepce",
+          "uk": "рецепція",
+          "say": "рецепце",
+          "exCs": "Recepce je tady.",
+          "exUk": "Рецепція тут."
+        },
+        {
+          "cs": "klíč",
+          "uk": "ключ",
+          "say": "клич",
+          "exCs": "Klíč je tady.",
+          "exUk": "Ключ тут."
+        },
+        {
+          "cs": "noc",
+          "uk": "ніч",
+          "say": "ноц",
+          "exCs": "Noc je tichá.",
+          "exUk": "Ніч тиха."
+        },
+        {
+          "cs": "nocleh",
+          "uk": "ночівля",
+          "say": "ноцлег",
+          "exCs": "Nocleh je levný.",
+          "exUk": "Ночівля дешева."
+        },
+        {
+          "cs": "Mám rezervaci",
+          "uk": "маю бронь",
+          "say": "мам резерваці",
+          "exCs": "Dobrý den, mám rezervaci.",
+          "exUk": "Добрий день, маю бронь."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти на рецепції. Що кажеш?",
+          "right": "Mám rezervaci.",
+          "wrong": [
+            "Klíč je tady.",
+            "Nocleh je levný."
+          ],
+          "why": "Mám rezervaci — маю бронь."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рецепція",
+              "recepce"
+            ],
+            [
+              "ключ",
+              "klíč"
+            ],
+            [
+              "ніч",
+              "noc"
+            ],
+            [
+              "ночівля",
+              "nocleh"
+            ],
+            [
+              "маю бронь",
+              "Mám rezervaci"
+            ]
+          ],
+          "why": "Це слова про готель."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Recepce, klíč, noc, nocleh. To je hotel.",
+          "statement": "Це про готель.",
+          "answer": true,
+          "why": "Klíč — ключ."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В готелі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Mám rezervaci."
+            ],
+            [
+              "Recepce",
+              "Děkuju. Vítejte."
+            ]
+          ],
+          "right": "Ти маєш бронь.",
+          "wrong": [
+            "Ти шукаєш номер.",
+            "Ти йдеш додому."
+          ],
+          "why": "Mám rezervaci — маю бронь."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ключ».",
+          "sentence": "___ je tady.",
+          "answers": [
+            "klic"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Klíč — ключ. Без діакритики klic."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що ночівля дешева.",
+          "sentence": "[Nocleh|Noc] je levný.",
+          "why": "Nocleh — ночівля."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти маєш бронь.",
+          "right": "Mám rezervaci.",
+          "wrong": [
+            "Rezervaci mám je.",
+            "Je mám rezervaci."
+          ],
+          "why": "Mám rezervaci — маю бронь."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Ніч тиха». Почни зі слова «Noc».",
+          "sentence": "Noc je dnes tichá.",
+          "why": "Noc — ніч."
+        }
+      ]
+    },
+    {
+      "title": "Житло, одномісний, двомісний, виселення",
+      "goal": "Запитати ціну за ніч.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Kolik stojí",
+        "padesát"
+      ],
+      "words": [
+        {
+          "cs": "ubytování",
+          "uk": "житло",
+          "say": "убитовані",
+          "exCs": "Ubytování je blízko.",
+          "exUk": "Житло близько."
+        },
+        {
+          "cs": "jednolůžkový",
+          "uk": "одномісний",
+          "say": "єднолужкові",
+          "exCs": "Jednolůžkový pokoj je malý.",
+          "exUk": "Одномісний номер малий."
+        },
+        {
+          "cs": "dvoulůžkový",
+          "uk": "двомісний",
+          "say": "двоулужкові",
+          "exCs": "Dvoulůžkový pokoj je velký.",
+          "exUk": "Двомісний номер великий."
+        },
+        {
+          "cs": "odhlášení",
+          "uk": "виселення",
+          "say": "одглашені",
+          "exCs": "Odhlášení je ráno.",
+          "exUk": "Виселення вранці."
+        },
+        {
+          "cs": "Kolik stojí noc",
+          "uk": "скільки коштує ніч",
+          "say": "колік стої ноц",
+          "exCs": "Dobrý den, kolik stojí noc?",
+          "exUk": "Добрий день, скільки коштує ніч?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш ціну. Що кажеш?",
+          "right": "Kolik stojí noc?",
+          "wrong": [
+            "Ubytování je blízko.",
+            "Odhlášení je ráno."
+          ],
+          "why": "Kolik stojí noc — скільки коштує ніч."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ubytování, jednolůžkový, dvoulůžkový, odhlášení. To je hotel.",
+          "statement": "Це про готель.",
+          "answer": true,
+          "why": "Odhlášení — виселення."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На рецепції.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Kolik stojí noc?"
+            ],
+            [
+              "Recepce",
+              "Děkuju. Sto padesát."
+            ]
+          ],
+          "right": "Ти питаєш ціну.",
+          "wrong": [
+            "Ти питаєш про ключ.",
+            "Ти питаєш про дощ."
+          ],
+          "why": "Kolik stojí noc — скільки коштує ніч."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «житло».",
+          "sentence": "___ je blízko.",
+          "answers": [
+            "ubytovani"
+          ],
+          "hint": "Дев’ять літер, починається на u.",
+          "why": "Ubytování — житло. Без діакритики ubytovani."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що одномісний номер малий.",
+          "sentence": "[Jednolůžkový|Dvoulůžkový] pokoj je malý.",
+          "why": "Jednolůžkový — одномісний."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш ціну.",
+          "right": "Kolik stojí noc?",
+          "wrong": [
+            "Kolik noc stojí je?",
+            "Je kolik stojí noc?"
+          ],
+          "why": "Kolik stojí noc — скільки коштує ніч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Виселення вранці». Почни зі слова «Odhlášení».",
+          "sentence": "Odhlášení je dnes ráno.",
+          "why": "Odhlášení — виселення."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "житло",
+              "ubytování"
+            ],
+            [
+              "одномісний",
+              "jednolůžkový"
+            ],
+            [
+              "двомісний",
+              "dvoulůžkový"
+            ],
+            [
+              "виселення",
+              "odhlášení"
+            ],
+            [
+              "скільки коштує ніч",
+              "Kolik stojí noc"
+            ]
+          ],
+          "why": "Це слова про готель."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: готель",
+      "goal": "Повторити слова про готель.",
+      "repeat": [
+        "recepce",
+        "klíč",
+        "noc",
+        "nocleh",
+        "Mám rezervaci",
+        "ubytování",
+        "odhlášení",
+        "Kolik stojí noc"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рецепція",
+              "recepce"
+            ],
+            [
+              "ключ",
+              "klíč"
+            ],
+            [
+              "ніч",
+              "noc"
+            ],
+            [
+              "житло",
+              "ubytování"
+            ],
+            [
+              "виселення",
+              "odhlášení"
+            ]
+          ],
+          "why": "Це слова про готель."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Mám rezervaci.",
+            "Recepce: Vítejte.",
+            "Ty: Kolik stojí noc?",
+            "Recepce: Sto padesát."
+          ],
+          "why": "Спершу бронь, потім ціна."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «ночівля»?",
+          "right": "nocleh",
+          "wrong": [
+            "noc",
+            "klíč"
+          ],
+          "why": "Nocleh — ночівля."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, recepce je tady. Klíč je tady.",
+          "statement": "Ключ тут.",
+          "answer": true,
+          "why": "Klíč — ключ."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "[Ubytování|Klíč] je blízko.",
+          "why": "Ubytování — житло."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ніч».",
+          "sentence": "___ je tichá.",
+          "answers": [
+            "noc"
+          ],
+          "hint": "Три літери, починається на n.",
+          "why": "Noc — ніч."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш бронь.",
+          "right": "Mám tady rezervaci.",
+          "wrong": [
+            "Tady mám je rezervaci.",
+            "Je mám tady rezervaci."
+          ],
+          "why": "Mám rezervaci — маю бронь."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де рецепція?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je recepce?",
+          "why": "Recepce — рецепція."
+        }
+      ]
+    },
+    {
+      "title": "Турист, гід, пам’ятка, кемпінг",
+      "goal": "Попросити ключ від номера.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "recepce",
+        "blízko"
+      ],
+      "words": [
+        {
+          "cs": "turista",
+          "uk": "турист",
+          "say": "туріста",
+          "exCs": "Turista je tady.",
+          "exUk": "Турист тут."
+        },
+        {
+          "cs": "průvodce",
+          "uk": "гід",
+          "say": "прувотце",
+          "exCs": "Průvodce je milý.",
+          "exUk": "Гід привітний."
+        },
+        {
+          "cs": "památka",
+          "uk": "пам’ятка",
+          "say": "памятка",
+          "exCs": "Památka je stará.",
+          "exUk": "Пам’ятка стара."
+        },
+        {
+          "cs": "kemp",
+          "uk": "кемпінг",
+          "say": "кемп",
+          "exCs": "Kemp je blízko.",
+          "exUk": "Кемпінг близько."
+        },
+        {
+          "cs": "Klíč od pokoje",
+          "uk": "ключ від номера",
+          "say": "клич од покое",
+          "exCs": "Dobrý den, klíč od pokoje prosím.",
+          "exUk": "Добрий день, ключ від номера будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Просиш ключ. Що кажеш?",
+          "right": "Klíč od pokoje prosím.",
+          "wrong": [
+            "Průvodce je milý.",
+            "Kemp je blízko."
+          ],
+          "why": "Klíč od pokoje — ключ від номера."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На рецепції.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Klíč od pokoje prosím."
+            ],
+            [
+              "Recepce",
+              "Děkuju. Tady."
+            ]
+          ],
+          "right": "Ти просиш ключ.",
+          "wrong": [
+            "Ти просиш воду.",
+            "Ти просиш карту."
+          ],
+          "why": "Klíč od pokoje — ключ від номера."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «гід».",
+          "sentence": "___ je milý.",
+          "answers": [
+            "pruvodce"
+          ],
+          "hint": "Вісім літер, починається на p.",
+          "why": "Průvodce — гід. Без діакритики pruvodce."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що пам’ятка стара.",
+          "sentence": "[Památka|Kemp] je stará.",
+          "why": "Památka — пам’ятка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш ключ.",
+          "right": "Klíč od pokoje prosím.",
+          "wrong": [
+            "Prosím klíč je od pokoje.",
+            "Je klíč od pokoje prosím."
+          ],
+          "why": "Klíč od pokoje — ключ від номера."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Турист тут». Почни зі слова «Turista».",
+          "sentence": "Turista je tady vpravo.",
+          "why": "Turista — турист."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "турист",
+              "turista"
+            ],
+            [
+              "гід",
+              "průvodce"
+            ],
+            [
+              "пам’ятка",
+              "památka"
+            ],
+            [
+              "кемпінг",
+              "kemp"
+            ],
+            [
+              "ключ від номера",
+              "Klíč od pokoje"
+            ]
+          ],
+          "why": "Це слова про подорож."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Turista, průvodce, památka, kemp. To je výlet.",
+          "statement": "Це про подорож.",
+          "answer": true,
+          "why": "Památka — пам’ятка."
+        }
+      ]
+    },
+    {
+      "title": "Намет, хостел, вид, покоївка",
+      "goal": "Запитати про вільний номер.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "ubytování",
+        "recepce"
+      ],
+      "words": [
+        {
+          "cs": "stan",
+          "uk": "намет",
+          "say": "стан",
+          "exCs": "Stan je malý.",
+          "exUk": "Намет малий."
+        },
+        {
+          "cs": "hostel",
+          "uk": "хостел",
+          "say": "хостел",
+          "exCs": "Hostel je levný.",
+          "exUk": "Хостел дешевий."
+        },
+        {
+          "cs": "výhled",
+          "uk": "вид",
+          "say": "вихлед",
+          "exCs": "Výhled je dobrý.",
+          "exUk": "Вид добрий."
+        },
+        {
+          "cs": "pokojská",
+          "uk": "покоївка",
+          "say": "покойска",
+          "exCs": "Pokojská je milá.",
+          "exUk": "Покоївка мила."
+        },
+        {
+          "cs": "Máte volný pokoj",
+          "uk": "є вільний номер",
+          "say": "мате волні покой",
+          "exCs": "Dobrý den, máte volný pokoj?",
+          "exUk": "Добрий день, є вільний номер?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Шукаєш номер. Що питаєш?",
+          "right": "Máte volný pokoj?",
+          "wrong": [
+            "Stan je malý.",
+            "Hostel je levný."
+          ],
+          "why": "Máte volný pokoj — є вільний номер."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «намет».",
+          "sentence": "___ je malý.",
+          "answers": [
+            "stan"
+          ],
+          "hint": "Чотири літери, починається на s.",
+          "why": "Stan — намет."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що хостел дешевий.",
+          "sentence": "[Hostel|Stan] je levný.",
+          "why": "Hostel — хостел."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про номер.",
+          "right": "Máte volný pokoj?",
+          "wrong": [
+            "Máte pokoj volný je?",
+            "Je máte volný pokoj?"
+          ],
+          "why": "Máte volný pokoj — є вільний номер."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вид добрий». Почни зі слова «Výhled».",
+          "sentence": "Výhled je tady dobrý.",
+          "why": "Výhled — вид."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "намет",
+              "stan"
+            ],
+            [
+              "хостел",
+              "hostel"
+            ],
+            [
+              "вид",
+              "výhled"
+            ],
+            [
+              "покоївка",
+              "pokojská"
+            ],
+            [
+              "є вільний номер",
+              "Máte volný pokoj"
+            ]
+          ],
+          "why": "Це слова про ночівлю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Stan, hostel, výhled, pokojská. To je ubytování.",
+          "statement": "Це про ночівлю.",
+          "answer": true,
+          "why": "Výhled — вид."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В готелі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Máte volný pokoj?"
+            ],
+            [
+              "Recepce",
+              "Děkuju. Ano."
+            ]
+          ],
+          "right": "Ти питаєш про номер.",
+          "wrong": [
+            "Ти питаєш про їжу.",
+            "Ти питаєш про дощ."
+          ],
+          "why": "Máte volný pokoj — є вільний номер."
+        }
+      ]
+    },
+    {
+      "title": "Розмова на рецепції",
+      "goal": "Закріпити фрази про готель у розмові.",
+      "repeat": [
+        "Mám rezervaci",
+        "Kolik stojí noc",
+        "Klíč od pokoje",
+        "Máte volný pokoj",
+        "recepce",
+        "klíč",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Máte volný pokoj?",
+            "Recepce: Ano.",
+            "Ty: Kolik stojí noc?",
+            "Recepce: Sto padesát."
+          ],
+          "why": "Спершу номер, потім ціна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На рецепції.",
+          "dialogue": [
+            [
+              "Recepce",
+              "Dobrý den. Co si přejete?"
+            ],
+            [
+              "Ty",
+              "Mám rezervaci."
+            ]
+          ],
+          "right": "Ти кажеш про бронь.",
+          "wrong": [
+            "Ти просиш воду.",
+            "Ти питаєш про ціну."
+          ],
+          "why": "Mám rezervaci — маю бронь."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, ключ тут». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, klíč je tady.",
+          "why": "Klíč — ключ."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Кажеш про бронь",
+              "Mám rezervaci."
+            ],
+            [
+              "Питаєш ціну",
+              "Kolik stojí noc?"
+            ],
+            [
+              "Просиш ключ",
+              "Klíč od pokoje prosím."
+            ],
+            [
+              "Питаєш про номер",
+              "Máte volný pokoj?"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш вільний номер.",
+          "right": "Promiňte, máte volný pokoj?",
+          "wrong": [
+            "Promiňte, volný máte pokoj?",
+            "Máte promiňte volný pokoj?"
+          ],
+          "why": "Máte volný pokoj — є вільний номер."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, recepce je tady. Klíč je tady.",
+          "statement": "Рецепція тут.",
+          "answer": true,
+          "why": "Recepce — рецепція."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «ключ від номера»?",
+          "right": "Klíč od pokoje",
+          "wrong": [
+            "Mám rezervaci",
+            "Kolik stojí noc"
+          ],
+          "why": "Klíč od pokoje — ключ від номера."
+        }
+      ]
+    },
+    {
+      "title": "Відпустка, тур, фотоапарат, фото",
+      "goal": "Попросити сфотографувати.",
+      "repeat": [
+        "Děkuju",
+        "Promiňte",
+        "turista",
+        "nový"
+      ],
+      "words": [
+        {
+          "cs": "dovolená",
+          "uk": "відпустка",
+          "say": "доволена",
+          "exCs": "Dovolená je dlouhá.",
+          "exUk": "Відпустка довга."
+        },
+        {
+          "cs": "zájezd",
+          "uk": "тур",
+          "say": "заєзд",
+          "exCs": "Zájezd je levný.",
+          "exUk": "Тур дешевий."
+        },
+        {
+          "cs": "fotoaparát",
+          "uk": "фотоапарат",
+          "say": "фотоапарат",
+          "exCs": "Fotoaparát je nový.",
+          "exUk": "Фотоапарат новий."
+        },
+        {
+          "cs": "fotka",
+          "uk": "фото",
+          "say": "фотка",
+          "exCs": "Fotka je dobrá.",
+          "exUk": "Фото добре."
+        },
+        {
+          "cs": "Můžete mě vyfotit",
+          "uk": "можете мене сфотографувати",
+          "say": "можете мне вифотіт",
+          "exCs": "Promiňte, můžete mě vyfotit?",
+          "exUk": "Вибачте, можете мене сфотографувати?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Просиш про фото. Що кажеш?",
+          "right": "Můžete mě vyfotit?",
+          "wrong": [
+            "Dovolená je dlouhá.",
+            "Fotka je dobrá."
+          ],
+          "why": "Můžete mě vyfotit — можете мене сфотографувати."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що відпустка довга.",
+          "sentence": "[Dovolená|Zájezd] je dlouhá.",
+          "why": "Dovolená — відпустка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш сфотографувати.",
+          "right": "Můžete mě vyfotit?",
+          "wrong": [
+            "Můžete vyfotit mě je?",
+            "Je můžete mě vyfotit?"
+          ],
+          "why": "Můžete mě vyfotit — можете мене сфотографувати."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Фото добре». Почни зі слова «Fotka».",
+          "sentence": "Fotka je docela dobrá.",
+          "why": "Fotka — фото."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відпустка",
+              "dovolená"
+            ],
+            [
+              "тур",
+              "zájezd"
+            ],
+            [
+              "фотоапарат",
+              "fotoaparát"
+            ],
+            [
+              "фото",
+              "fotka"
+            ],
+            [
+              "можете мене сфотографувати",
+              "Můžete mě vyfotit"
+            ]
+          ],
+          "why": "Це слова про відпустку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dovolená, zájezd, fotoaparát, fotka. To je dovolená.",
+          "statement": "Це про відпустку.",
+          "answer": true,
+          "why": "Zájezd — тур."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля пам’ятки.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, můžete mě vyfotit?"
+            ],
+            [
+              "Turista",
+              "Ano. Děkuju."
+            ]
+          ],
+          "right": "Ти просиш сфотографувати.",
+          "wrong": [
+            "Ти питаєш про ціну.",
+            "Ти шукаєш ключ."
+          ],
+          "why": "Můžete mě vyfotit — можете мене сфотографувати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «фотоапарат».",
+          "sentence": "___ je nový.",
+          "answers": [
+            "fotoaparat"
+          ],
+          "hint": "Десять літер, починається на f.",
+          "why": "Fotoaparát — фотоапарат. Без діакритики fotoaparat."
+        }
+      ]
+    },
+    {
+      "title": "Сувенір, листівка, шум, спокій",
+      "goal": "Запитати про сніданок.",
+      "repeat": [
+        "Děkuju",
+        "Promiňte",
+        "snídaně",
+        "recepce"
+      ],
+      "words": [
+        {
+          "cs": "suvenýr",
+          "uk": "сувенір",
+          "say": "сувенір",
+          "exCs": "Suvenýr je malý.",
+          "exUk": "Сувенір малий."
+        },
+        {
+          "cs": "pohlednice",
+          "uk": "листівка",
+          "say": "погледніце",
+          "exCs": "Pohlednice je nová.",
+          "exUk": "Листівка нова."
+        },
+        {
+          "cs": "hluk",
+          "uk": "шум",
+          "say": "глук",
+          "exCs": "Hluk je velký.",
+          "exUk": "Шум великий."
+        },
+        {
+          "cs": "klid",
+          "uk": "спокій",
+          "say": "клід",
+          "exCs": "Klid je dobrý.",
+          "exUk": "Спокій добрий."
+        },
+        {
+          "cs": "Kdy je snídaně",
+          "uk": "коли сніданок",
+          "say": "кди є сніданє",
+          "exCs": "Promiňte, kdy je snídaně?",
+          "exUk": "Вибачте, коли сніданок?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш про сніданок. Що кажеш?",
+          "right": "Kdy je snídaně?",
+          "wrong": [
+            "Suvenýr je malý.",
+            "Hluk je velký."
+          ],
+          "why": "Kdy je snídaně — коли сніданок."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про сніданок.",
+          "right": "Kdy je snídaně?",
+          "wrong": [
+            "Je kdy snídaně?",
+            "Snídaně kdy je?"
+          ],
+          "why": "Kdy je snídaně — коли сніданок."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Тут спокій». Почни зі слова «Klid».",
+          "sentence": "Klid je tady dobrý.",
+          "why": "Klid — спокій."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "сувенір",
+              "suvenýr"
+            ],
+            [
+              "листівка",
+              "pohlednice"
+            ],
+            [
+              "шум",
+              "hluk"
+            ],
+            [
+              "спокій",
+              "klid"
+            ],
+            [
+              "коли сніданок",
+              "Kdy je snídaně"
+            ]
+          ],
+          "why": "Це слова про готель."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Suvenýr, pohlednice, hluk, klid. To je hotel.",
+          "statement": "Це про готель.",
+          "answer": true,
+          "why": "Klid — спокій."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На рецепції.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kdy je snídaně?"
+            ],
+            [
+              "Recepce",
+              "Děkuju. Ráno."
+            ]
+          ],
+          "right": "Ти питаєш про сніданок.",
+          "wrong": [
+            "Ти питаєш про ключ.",
+            "Ти питаєш про хостел."
+          ],
+          "why": "Kdy je snídaně — коли сніданок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «шум».",
+          "sentence": "___ je velký.",
+          "answers": [
+            "hluk"
+          ],
+          "hint": "Чотири літери, починається на h.",
+          "why": "Hluk — шум."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що листівка нова.",
+          "sentence": "[Pohlednice|Suvenýr] je nová.",
+          "why": "Pohlednice — листівка."
+        }
+      ]
+    },
+    {
+      "title": "З життя: прайс, SMS і табличка",
+      "goal": "Прочитати прайс, SMS і табличку.",
+      "repeat": [
+        "Promiňte",
+        "jednolůžkový",
+        "dvoulůžkový",
+        "pohlednice",
+        "sto korun",
+        "odhlášení",
+        "Dobrý den",
+        "dovolená"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай прайс.",
+          "title": "Hotel",
+          "fields": [
+            [
+              "Jednolůžkový",
+              "sto korun"
+            ],
+            [
+              "Dvoulůžkový",
+              "dvě stě korun"
+            ],
+            [
+              "Snídaně",
+              "padesát korun"
+            ]
+          ],
+          "question": "Що найдешевше?",
+          "right": "сніданок",
+          "wrong": [
+            "одномісний номер на ніч",
+            "двомісний номер із видом"
+          ],
+          "why": "Snídaně — сніданок."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS із готелю.",
+          "sender": "Hotel (SMS)",
+          "body": "Dobrý den! Váš pokoj je hotový. Klíč je na recepci. Děkujeme.",
+          "question": "Де ключ?",
+          "right": "на рецепції",
+          "wrong": [
+            "у номері на столі й під ключем",
+            "у гіда біля пам’ятки"
+          ],
+          "why": "Recepce — рецепція."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На табличці «odhlášení». Що це?",
+          "right": "виселення",
+          "wrong": [
+            "пам’ятка біля готелю",
+            "сувенір для друга"
+          ],
+          "why": "Odhlášení — виселення."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відпустка",
+              "dovolená"
+            ],
+            [
+              "тур",
+              "zájezd"
+            ],
+            [
+              "фото",
+              "fotka"
+            ],
+            [
+              "листівка",
+              "pohlednice"
+            ]
+          ],
+          "why": "Це слова про відпустку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про ключ.",
+          "right": "Kde je klíč?",
+          "wrong": [
+            "Je kde klíč?",
+            "Je klíč kde?"
+          ],
+          "why": "Klíč — ключ."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку.",
+          "sender": "Hotel (tabule)",
+          "body": "Pozor! Klid je od deseti hodin. Hluk není dobrý. Děkujeme.",
+          "question": "Що тут важливо?",
+          "right": "спокій",
+          "wrong": [
+            "гучна музика всю ніч поспіль",
+            "швидкий вихід на вулицю"
+          ],
+          "why": "Klid — спокій."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, hostel je levný. Výhled je dobrý.",
+          "statement": "Хостел дешевий.",
+          "answer": true,
+          "why": "Hostel — хостел."
+        }
+      ]
+    },
+    {
+      "title": "Гра: готель",
+      "goal": "Закріпити фрази про готель у грі.",
+      "repeat": [
+        "Mám rezervaci",
+        "Kolik stojí noc",
+        "Klíč od pokoje",
+        "Máte volný pokoj",
+        "Můžete mě vyfotit",
+        "Kdy je snídaně",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сів на ліжко. З’єднай.",
+          "pairs": [
+            [
+              "маю бронь",
+              "Mám rezervaci"
+            ],
+            [
+              "скільки коштує ніч",
+              "Kolik stojí noc"
+            ],
+            [
+              "ключ від номера",
+              "Klíč od pokoje"
+            ],
+            [
+              "є вільний номер",
+              "Máte volný pokoj"
+            ],
+            [
+              "коли сніданок",
+              "Kdy je snídaně"
+            ]
+          ],
+          "why": "Це фрази про готель."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Mám rezervaci.",
+            "Recepce: Vítejte.",
+            "Ty: Klíč od pokoje prosím.",
+            "Recepce: Tady."
+          ],
+          "why": "Спершу бронь, потім ключ."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «скільки коштує ніч»?",
+          "right": "Kolik stojí noc",
+          "wrong": [
+            "Mám rezervaci",
+            "Kdy je snídaně"
+          ],
+          "why": "Kolik stojí noc — скільки коштує ніч."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kemp je blízko. Stan je malý.",
+          "statement": "Намет малий.",
+          "answer": true,
+          "why": "Stan — намет."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про сніданок.",
+          "right": "Promiňte, kdy je snídaně?",
+          "wrong": [
+            "Promiňte, je kdy snídaně?",
+            "Kdy promiňte je snídaně?"
+          ],
+          "why": "Kdy je snídaně — коли сніданок."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Mám {rezervaci}.",
+            "Klíč od {pokoje} prosím.",
+            "Kdy je {snídaně}?"
+          ],
+          "extra": [
+            "noc"
+          ],
+          "why": "Це фрази про готель."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, можете мене сфотографувати?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, můžete mě vyfotit?",
+          "why": "Můžete mě vyfotit — можете мене сфотографувати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «покоївка».",
+          "sentence": "___ je milá.",
+          "answers": [
+            "pokojska"
+          ],
+          "hint": "Вісім літер, починається на p.",
+          "why": "Pokojská — покоївка. Без діакритики pokojska."
+        }
+      ]
+    }
+  ]
+}

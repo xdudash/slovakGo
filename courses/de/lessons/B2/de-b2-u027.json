@@ -1,0 +1,1347 @@
+{
+ "id": "de-b2-u027",
+ "lessons": [
+  {
+   "title": "Що турбує",
+   "goal": "Розповісти лікареві про симптоми.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Schlecht",
+    "Luft"
+   ],
+   "words": [
+    {
+     "cs": "Rückenschmerzen",
+     "uk": "біль у спині",
+     "say": "рюкеншмерцен",
+     "exCs": "Hallo, das sind Rückenschmerzen.",
+     "exUk": "Привіт, це біль у спині."
+    },
+    {
+     "cs": "Fieber und Husten",
+     "uk": "температура й кашель",
+     "say": "фібер унт хустен",
+     "exCs": "Hallo, das sind Fieber und Husten.",
+     "exUk": "Привіт, це температура й кашель."
+    },
+    {
+     "cs": "Ich bekomme schlecht Luft",
+     "uk": "мені важко дихати",
+     "say": "іх бекомме шлехт луфт",
+     "exCs": "Hallo, ich bekomme schlecht Luft.",
+     "exUk": "Привіт, мені важко дихати."
+    },
+    {
+     "cs": "Starke Müdigkeit",
+     "uk": "сильна втома",
+     "say": "штарке мюдіґкайт",
+     "exCs": "Hallo, das ist starke Müdigkeit.",
+     "exUk": "Привіт, це сильна втома."
+    },
+    {
+     "cs": "Übelkeit nach dem Essen",
+     "uk": "нудота після їжі",
+     "say": "юбелькайт нах дем ессен",
+     "exCs": "Hallo, das ist Übelkeit nach dem Essen.",
+     "exUk": "Привіт, це нудота після їжі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «біль у спині»?",
+     "right": "Das sind Rückenschmerzen.",
+     "wrong": [
+      "Das sind Fieber und Husten.",
+      "Ich bekomme schlecht Luft."
+     ],
+     "why": "Rückenschmerzen — біль у спині."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "біль у спині",
+       "Rückenschmerzen"
+      ],
+      [
+       "температура й кашель",
+       "Fieber und Husten"
+      ],
+      [
+       "мені важко дихати",
+       "Ich bekomme schlecht Luft"
+      ],
+      [
+       "сильна втома",
+       "Starke Müdigkeit"
+      ],
+      [
+       "нудота після їжі",
+       "Übelkeit nach dem Essen"
+      ]
+     ],
+     "why": "Це про симптоми."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fieber und Husten. Ich bekomme schlecht Luft. Der Kaffee ist hier.",
+     "statement": "Це про симптоми.",
+     "answer": true,
+     "why": "Ich bekomme schlecht Luft — мені важко дихати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті лікаря.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Guten Tag, was bedrückt Sie?"
+      ],
+      [
+       "Du",
+       "Hallo, ich bekomme schlecht Luft."
+      ]
+     ],
+     "right": "Ти кажеш: «мені важко дихати».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Ich bekomme schlecht Luft — мені важко дихати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «втома» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, das ist eine starke ___.",
+     "answers": [
+      "Muedigkeit"
+     ],
+     "hint": "Починається на M, 10 літер.",
+     "why": "Starke Müdigkeit — сильна втома."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нудота після їжі.",
+     "sentence": "Hallo, das ist [Übelkeit nach dem Essen|Fieber und Husten].",
+     "why": "Übelkeit nach dem Essen — нудота після їжі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Нудота після їжі.",
+     "right": "Hallo, das ist Übelkeit nach dem Essen.",
+     "wrong": [
+      "Hallo, Essen nach Übelkeit ist das ist.",
+      "Ist Hallo das ist Übelkeit nach dem Essen."
+     ],
+     "why": "Übelkeit nach dem Essen — нудота після їжі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це температура й кашель». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das sind Fieber und Husten.",
+     "why": "Fieber und Husten — температура й кашель."
+    }
+   ]
+  },
+  {
+   "title": "Де болить",
+   "goal": "Показати, де болить.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Wo tut es weh",
+    "Hals"
+   ],
+   "words": [
+    {
+     "cs": "Mein Kopf tut seit drei Tagen weh",
+     "uk": "голова болить уже три дні",
+     "say": "майн копф тут зайт драй таґен ве",
+     "exCs": "Hallo, mein Kopf tut seit drei Tagen weh.",
+     "exUk": "Привіт, голова болить уже три дні."
+    },
+    {
+     "cs": "Entzündung im Hals",
+     "uk": "запалення в горлі",
+     "say": "ентцюндунґ ім халь",
+     "exCs": "Hallo, das ist eine Entzündung im Hals.",
+     "exUk": "Привіт, це запалення в горлі."
+    },
+    {
+     "cs": "Gebrochene Hand",
+     "uk": "перелом руки",
+     "say": "ґеброхене ханд",
+     "exCs": "Hallo, das ist eine gebrochene Hand.",
+     "exUk": "Привіт, це перелом руки."
+    },
+    {
+     "cs": "Schmerzen im Magen",
+     "uk": "біль у шлунку",
+     "say": "шмерцен ім маґен",
+     "exCs": "Hallo, das sind Schmerzen im Magen.",
+     "exUk": "Привіт, це біль у шлунку."
+    },
+    {
+     "cs": "Geprelltes Knie",
+     "uk": "забите коліно",
+     "say": "ґепрельтес кні",
+     "exCs": "Hallo, das ist ein geprelltes Knie.",
+     "exUk": "Привіт, це забите коліно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «голова болить уже три дні»?",
+     "right": "Mein Kopf tut seit drei Tagen weh.",
+     "wrong": [
+      "Das ist eine Entzündung im Hals.",
+      "Das ist eine gebrochene Hand."
+     ],
+     "why": "Mein Kopf tut seit drei Tagen weh — голова болить уже три дні."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entzündung im Hals. Gebrochene Hand. Der Kaffee ist hier.",
+     "statement": "Це про біль.",
+     "answer": true,
+     "why": "Gebrochene Hand — перелом руки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На прийомі.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Guten Tag, wo tut es weh?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist eine gebrochene Hand."
+      ]
+     ],
+     "right": "Ти кажеш: «це перелом руки».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Gebrochene Hand — перелом руки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «шлунку» без діакритики.",
+     "sentence": "Hallo, das sind Schmerzen im ___.",
+     "answers": [
+      "Magen"
+     ],
+     "hint": "Починається на M, п’ять літер.",
+     "why": "Schmerzen im Magen — біль у шлунку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Забите коліно.",
+     "sentence": "Hallo, das ist [ein geprelltes Knie|eine Entzündung im Hals].",
+     "why": "Geprelltes Knie — забите коліно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Забите коліно.",
+     "right": "Hallo, das ist ein geprelltes Knie.",
+     "wrong": [
+      "Hallo, Knie geprelltes ist das ist.",
+      "Ist Hallo das ist ein geprelltes Knie."
+     ],
+     "why": "Geprelltes Knie — забите коліно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це запалення в горлі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine Entzündung im Hals.",
+     "why": "Entzündung im Hals — запалення в горлі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "голова болить уже три дні",
+       "Mein Kopf tut seit drei Tagen weh"
+      ],
+      [
+       "запалення в горлі",
+       "Entzündung im Hals"
+      ],
+      [
+       "перелом руки",
+       "Gebrochene Hand"
+      ],
+      [
+       "біль у шлунку",
+       "Schmerzen im Magen"
+      ],
+      [
+       "забите коліно",
+       "Geprelltes Knie"
+      ]
+     ],
+     "why": "Це про біль."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: симптоми й біль",
+   "goal": "Повторити слова про самопочуття.",
+   "repeat": [
+    "Rückenschmerzen",
+    "Fieber und Husten",
+    "Ich bekomme schlecht Luft",
+    "Starke Müdigkeit",
+    "Übelkeit nach dem Essen",
+    "Mein Kopf tut seit drei Tagen weh",
+    "Entzündung im Hals",
+    "Gebrochene Hand"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "біль у спині",
+       "Rückenschmerzen"
+      ],
+      [
+       "температура й кашель",
+       "Fieber und Husten"
+      ],
+      [
+       "мені важко дихати",
+       "Ich bekomme schlecht Luft"
+      ],
+      [
+       "голова болить уже три дні",
+       "Mein Kopf tut seit drei Tagen weh"
+      ],
+      [
+       "запалення в горлі",
+       "Entzündung im Hals"
+      ]
+     ],
+     "why": "Це про візит до лікаря."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, Rückenschmerzen. Fieber und Husten.",
+      "Arzt: Ich bekomme schlecht Luft? Starke Müdigkeit?",
+      "Du: Übelkeit nach dem Essen. Entzündung im Hals.",
+      "Arzt: Gebrochene Hand? Schmerzen im Magen?"
+     ],
+     "why": "Спершу ти, потім лікар."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «перелом руки»?",
+     "right": "Gebrochene Hand",
+     "wrong": [
+      "Fieber und Husten",
+      "Geprelltes Knie"
+     ],
+     "why": "Gebrochene Hand — перелом руки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rückenschmerzen. Fieber und Husten. Der Kaffee ist hier.",
+     "statement": "Це про візит до лікаря.",
+     "answer": true,
+     "why": "Fieber und Husten — температура й кашель."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Біль у спині.",
+     "sentence": "Guten Tag, [Rückenschmerzen|Entzündung im Hals].",
+     "why": "Rückenschmerzen — біль у спині."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «горло» без діакритики.",
+     "sentence": "Hallo, das ist eine Entzündung im ___.",
+     "answers": [
+      "Hals"
+     ],
+     "hint": "Починається на H, чотири літери.",
+     "why": "Entzündung im Hals — запалення в горлі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Біль у спині.",
+     "right": "Hallo, das sind Rückenschmerzen.",
+     "wrong": [
+      "Hallo, Rücken im Schmerz ist das ist.",
+      "Ist Hallo das sind Rückenschmerzen."
+     ],
+     "why": "Rückenschmerzen — біль у спині."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це перелом руки». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine gebrochene Hand.",
+     "why": "Gebrochene Hand — перелом руки."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з лікарем",
+   "goal": "Докладно розповісти лікареві.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Aufschreiben",
+    "Arzt"
+   ],
+   "words": [
+    {
+     "cs": "Dem Arzt die Beschwerden schildern",
+     "uk": "описати проблеми лікареві",
+     "say": "дем арцт ді бешверден шільдерн",
+     "exCs": "Hallo, ich will dem Arzt die Beschwerden schildern.",
+     "exUk": "Привіт, хочу описати проблеми лікареві."
+    },
+    {
+     "cs": "Symptome aufschreiben",
+     "uk": "записати симптоми",
+     "say": "зюмптоме ауфшрайбен",
+     "exCs": "Hallo, ich will Symptome aufschreiben.",
+     "exUk": "Привіт, хочу записати симптоми."
+    },
+    {
+     "cs": "Wann hat es angefangen",
+     "uk": "коли це почалося",
+     "say": "ван хат ес анґефанґен",
+     "exCs": "Hallo, wann hat es angefangen.",
+     "exUk": "Привіт, коли це почалося."
+    },
+    {
+     "cs": "Verschlimmerung der Beschwerden",
+     "uk": "погіршення стану",
+     "say": "фершліммерунґ дер бешверден",
+     "exCs": "Hallo, das ist eine Verschlimmerung der Beschwerden.",
+     "exUk": "Привіт, це погіршення стану."
+    },
+    {
+     "cs": "Allergie gegen Pollen",
+     "uk": "алергія на пилок",
+     "say": "аллерґі ґеґен поллен",
+     "exCs": "Hallo, das ist eine Allergie gegen Pollen.",
+     "exUk": "Привіт, це алергія на пилок."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «описати проблеми лікареві»?",
+     "right": "Ich will dem Arzt die Beschwerden schildern.",
+     "wrong": [
+      "Ich will Symptome aufschreiben.",
+      "Wann hat es angefangen."
+     ],
+     "why": "Dem Arzt die Beschwerden schildern — описати проблеми лікареві."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На прийомі.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Guten Tag, wann hat es angefangen?"
+      ],
+      [
+       "Du",
+       "Hallo, wann hat es angefangen."
+      ]
+     ],
+     "right": "Ти кажеш: «коли це почалося».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Wann hat es angefangen — коли це почалося."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «стану» без діакритики.",
+     "sentence": "Hallo, das ist eine Verschlimmerung der ___.",
+     "answers": [
+      "Beschwerden"
+     ],
+     "hint": "Починається на B, 11 літер.",
+     "why": "Verschlimmerung der Beschwerden — погіршення стану."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Алергія на пилок.",
+     "sentence": "Hallo, das ist [eine Allergie gegen Pollen|Symptome aufschreiben].",
+     "why": "Allergie gegen Pollen — алергія на пилок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Алергія на пилок.",
+     "right": "Hallo, das ist eine Allergie gegen Pollen.",
+     "wrong": [
+      "Hallo, Pollen gegen Allergie ist das ist.",
+      "Ist Hallo das ist eine Allergie gegen Pollen."
+     ],
+     "why": "Allergie gegen Pollen — алергія на пилок."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу записати симптоми». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will Symptome aufschreiben.",
+     "why": "Symptome aufschreiben — записати симптоми."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "описати проблеми лікареві",
+       "Dem Arzt die Beschwerden schildern"
+      ],
+      [
+       "записати симптоми",
+       "Symptome aufschreiben"
+      ],
+      [
+       "коли це почалося",
+       "Wann hat es angefangen"
+      ],
+      [
+       "погіршення стану",
+       "Verschlimmerung der Beschwerden"
+      ],
+      [
+       "алергія на пилок",
+       "Allergie gegen Pollen"
+      ]
+     ],
+     "why": "Це про розмову з лікарем."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Symptome aufschreiben. Wann hat es angefangen. Der Kaffee ist hier.",
+     "statement": "Це про розмову з лікарем.",
+     "answer": true,
+     "why": "Wann hat es angefangen — коли це почалося."
+    }
+   ]
+  },
+  {
+   "title": "Ліки",
+   "goal": "Розібратися з ліками.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was brauchen Sie",
+    "dreimal"
+   ],
+   "words": [
+    {
+     "cs": "Verschriebenes Medikament",
+     "uk": "призначені ліки",
+     "say": "фершрібенес медикамент",
+     "exCs": "Hallo, das ist ein verschriebenes Medikament.",
+     "exUk": "Привіт, це призначені ліки."
+    },
+    {
+     "cs": "Dreimal täglich einnehmen",
+     "uk": "приймати тричі на день",
+     "say": "драйміль теґліх айннемен",
+     "exCs": "Hallo, ich will dreimal täglich einnehmen.",
+     "exUk": "Привіт, хочу приймати тричі на день."
+    },
+    {
+     "cs": "Vor oder nach dem Essen",
+     "uk": "перед їжею або після їжі",
+     "say": "фор одер нах дем ессен",
+     "exCs": "Hallo, vor oder nach dem Essen.",
+     "exUk": "Привіт, перед їжею або після їжі."
+    },
+    {
+     "cs": "Unerwünschte Wirkungen",
+     "uk": "побічні ефекти",
+     "say": "унервюнште віркунґен",
+     "exCs": "Hallo, das sind unerwünschte Wirkungen.",
+     "exUk": "Привіт, це побічні ефекти."
+    },
+    {
+     "cs": "Medikamente aus der Apotheke",
+     "uk": "ліки з аптеки",
+     "say": "медикаменте аус дер апотеке",
+     "exCs": "Hallo, das sind Medikamente aus der Apotheke.",
+     "exUk": "Привіт, це ліки з аптеки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «призначені ліки»?",
+     "right": "Das ist ein verschriebenes Medikament.",
+     "wrong": [
+      "Ich will dreimal täglich einnehmen.",
+      "Vor oder nach dem Essen."
+     ],
+     "why": "Verschriebenes Medikament — призначені ліки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ефекти» без діакритики.",
+     "sentence": "Hallo, das sind unerwünschte ___.",
+     "answers": [
+      "Wirkungen"
+     ],
+     "hint": "Починається на W, дев’ять літер.",
+     "why": "Unerwünschte Wirkungen — побічні ефекти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ліки з аптеки.",
+     "sentence": "Hallo, das sind [Medikamente aus der Apotheke|dreimal täglich einnehmen].",
+     "why": "Medikamente aus der Apotheke — ліки з аптеки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ліки з аптеки.",
+     "right": "Hallo, das sind Medikamente aus der Apotheke.",
+     "wrong": [
+      "Hallo, Apotheke aus Medikamente sind das ist.",
+      "Ist Hallo das sind Medikamente aus der Apotheke."
+     ],
+     "why": "Medikamente aus der Apotheke — ліки з аптеки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу приймати тричі на день». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will dreimal täglich einnehmen.",
+     "why": "Dreimal täglich einnehmen — приймати тричі на день."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "призначені ліки",
+       "Verschriebenes Medikament"
+      ],
+      [
+       "приймати тричі на день",
+       "Dreimal täglich einnehmen"
+      ],
+      [
+       "перед їжею або після їжі",
+       "Vor oder nach dem Essen"
+      ],
+      [
+       "побічні ефекти",
+       "Unerwünschte Wirkungen"
+      ],
+      [
+       "ліки з аптеки",
+       "Medikamente aus der Apotheke"
+      ]
+     ],
+     "why": "Це про ліки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dreimal täglich einnehmen. Vor oder nach dem Essen. Der Kaffee ist hier.",
+     "statement": "Це про ліки.",
+     "answer": true,
+     "why": "Vor oder nach dem Essen — перед їжею або після їжі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Аптекар",
+       "Guten Tag, was brauchen Sie?"
+      ],
+      [
+       "Du",
+       "Hallo, vor oder nach dem Essen."
+      ]
+     ],
+     "right": "Ти кажеш: «перед їжею або після їжі».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Vor oder nach dem Essen — перед їжею або після їжі."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про візит",
+   "goal": "Розповісти другові про візит.",
+   "repeat": [
+    "Rückenschmerzen",
+    "Dem Arzt die Beschwerden schildern",
+    "Symptome aufschreiben",
+    "Wann hat es angefangen",
+    "Verschlimmerung der Beschwerden",
+    "Allergie gegen Pollen",
+    "Verschriebenes Medikament",
+    "Dreimal täglich einnehmen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Arzt: Guten Tag, was brauchen Sie?",
+      "Du: Dem Arzt die Beschwerden schildern. Symptome aufschreiben.",
+      "Arzt: Wann hat es angefangen? Verschlimmerung der Beschwerden?",
+      "Du: Allergie gegen Pollen. Verschriebenes Medikament.",
+      "Arzt: Dreimal täglich einnehmen. Unerwünschte Wirkungen."
+     ],
+     "why": "Спершу лікар, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Після прийому.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, was hat der Arzt gesagt?"
+      ],
+      [
+       "Du",
+       "Hallo, ich will Symptome aufschreiben."
+      ]
+     ],
+     "right": "Ти кажеш: «хочу записати симптоми».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Symptome aufschreiben — записати симптоми."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, коли це почалося». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wann hat es angefangen.",
+     "why": "Wann hat es angefangen — коли це почалося."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Лікар питає, коли почалося",
+       "Wann hat es angefangen."
+      ],
+      [
+       "Тобі виписали ліки",
+       "Verschriebenes Medikament."
+      ],
+      [
+       "У тебе весна й сльози",
+       "Allergie gegen Pollen."
+      ],
+      [
+       "Ліки з побічною дією",
+       "Unerwünschte Wirkungen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перед їжею або після їжі.",
+     "right": "Hallo, vor oder nach dem Essen.",
+     "wrong": [
+      "Hallo, Essen nach oder Essen vor ist.",
+      "Ist Hallo vor oder nach dem Essen."
+     ],
+     "why": "Vor oder nach dem Essen — перед їжею або після їжі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Symptome aufschreiben. Vor oder nach dem Essen. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Vor oder nach dem Essen — перед їжею або після їжі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «призначені ліки»?",
+     "right": "Verschriebenes Medikament",
+     "wrong": [
+      "Dem Arzt die Beschwerden schildern",
+      "Rückenschmerzen"
+     ],
+     "why": "Verschriebenes Medikament — призначені ліки."
+    }
+   ]
+  },
+  {
+   "title": "Обстеження",
+   "goal": "Розповісти про обстеження.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Ultraschall",
+    "Röntgen"
+   ],
+   "words": [
+    {
+     "cs": "Röntgen der Lunge",
+     "uk": "рентген легенів",
+     "say": "рентґен дер лунґе",
+     "exCs": "Hallo, das ist ein Röntgen der Lunge.",
+     "exUk": "Привіт, це рентген легенів."
+    },
+    {
+     "cs": "Untersuchung beim Facharzt",
+     "uk": "обстеження в спеціаліста",
+     "say": "унтерзухунґ байм фахарцт",
+     "exCs": "Hallo, das ist eine Untersuchung beim Facharzt.",
+     "exUk": "Привіт, це обстеження в спеціаліста."
+    },
+    {
+     "cs": "Überweisung vom Arzt",
+     "uk": "рекомендація від лікаря",
+     "say": "юберваізунґ фом арцт",
+     "exCs": "Hallo, das ist eine Überweisung vom Arzt.",
+     "exUk": "Привіт, це рекомендація від лікаря."
+    },
+    {
+     "cs": "Ultraschall vom Bauch",
+     "uk": "УЗД живота",
+     "say": "ультрашаль фом баух",
+     "exCs": "Hallo, das ist Ultraschall vom Bauch.",
+     "exUk": "Привіт, це УЗД живота."
+    },
+    {
+     "cs": "Behandlung mit Antibiotika",
+     "uk": "лікування антибіотиками",
+     "say": "бехандлунґ міт антібіотіка",
+     "exCs": "Hallo, das ist Behandlung mit Antibiotika.",
+     "exUk": "Привіт, це лікування антибіотиками."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «рентген легенів»?",
+     "right": "Das ist ein Röntgen der Lunge.",
+     "wrong": [
+      "Das ist eine Untersuchung beim Facharzt.",
+      "Das ist eine Überweisung vom Arzt."
+     ],
+     "why": "Röntgen der Lunge — рентген легенів."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Лікування антибіотиками.",
+     "sentence": "Hallo, das ist [Behandlung mit Antibiotika|eine Untersuchung beim Facharzt].",
+     "why": "Behandlung mit Antibiotika — лікування антибіотиками."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лікування антибіотиками.",
+     "right": "Hallo, das ist Behandlung mit Antibiotika.",
+     "wrong": [
+      "Hallo, Antibiotika Behandlung ist das ist.",
+      "Ist Hallo das ist Behandlung mit Antibiotika."
+     ],
+     "why": "Behandlung mit Antibiotika — лікування антибіотиками."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це обстеження в спеціаліста». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine Untersuchung beim Facharzt.",
+     "why": "Untersuchung beim Facharzt — обстеження в спеціаліста."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "рентген легенів",
+       "Röntgen der Lunge"
+      ],
+      [
+       "обстеження в спеціаліста",
+       "Untersuchung beim Facharzt"
+      ],
+      [
+       "рекомендація від лікаря",
+       "Überweisung vom Arzt"
+      ],
+      [
+       "УЗД живота",
+       "Ultraschall vom Bauch"
+      ],
+      [
+       "лікування антибіотиками",
+       "Behandlung mit Antibiotika"
+      ]
+     ],
+     "why": "Це про обстеження."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Untersuchung beim Facharzt. Überweisung vom Arzt. Der Kaffee ist hier.",
+     "statement": "Це про обстеження.",
+     "answer": true,
+     "why": "Überweisung vom Arzt — рекомендація від лікаря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У лікарні.",
+     "dialogue": [
+      [
+       "Лікар",
+       "Guten Tag, wir gehen zur Untersuchung."
+      ],
+      [
+       "Du",
+       "Hallo, das ist eine Überweisung vom Arzt."
+      ]
+     ],
+     "right": "Ти кажеш: «це рекомендація від лікаря».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Überweisung vom Arzt — рекомендація від лікаря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «живота» без діакритики.",
+     "sentence": "Hallo, das ist Ultraschall vom ___.",
+     "answers": [
+      "Bauch"
+     ],
+     "hint": "Починається на B, п’ять літер.",
+     "why": "Ultraschall vom Bauch — УЗД живота."
+    }
+   ]
+  },
+  {
+   "title": "Одужання",
+   "goal": "Розповісти про одужання.",
+   "repeat": [
+    "Kaffee",
+    "Ruhe",
+    "wie",
+    "Bett"
+   ],
+   "words": [
+    {
+     "cs": "Behandlung zu Hause",
+     "uk": "лікування вдома",
+     "say": "бехандлунґ цу хаузе",
+     "exCs": "Hallo, das ist Behandlung zu Hause.",
+     "exUk": "Привіт, це лікування вдома."
+    },
+    {
+     "cs": "Ruhe im Bett",
+     "uk": "спокій у ліжку",
+     "say": "руе ім бет",
+     "exCs": "Hallo, das ist Ruhe im Bett.",
+     "exUk": "Привіт, це спокій у ліжку."
+    },
+    {
+     "cs": "Krankschreibung",
+     "uk": "непрацездатність",
+     "say": "кранкшрайбунґ",
+     "exCs": "Hallo, das ist eine Krankschreibung.",
+     "exUk": "Привіт, це непрацездатність."
+    },
+    {
+     "cs": "Kontrolle in einer Woche",
+     "uk": "контроль за тиждень",
+     "say": "контроле ін айнер вохе",
+     "exCs": "Hallo, das ist eine Kontrolle in einer Woche.",
+     "exUk": "Привіт, це контроль за тиждень."
+    },
+    {
+     "cs": "Schnelle Genesung",
+     "uk": "швидке одужання",
+     "say": "шнелле ґенезунґ",
+     "exCs": "Hallo, das ist eine schnelle Genesung.",
+     "exUk": "Привіт, це швидке одужання."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «лікування вдома»?",
+     "right": "Das ist Behandlung zu Hause.",
+     "wrong": [
+      "Das ist Ruhe im Bett.",
+      "Das ist eine Krankschreibung."
+     ],
+     "why": "Behandlung zu Hause — лікування вдома."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Швидке одужання.",
+     "right": "Hallo, das ist eine schnelle Genesung.",
+     "wrong": [
+      "Hallo, Genesung schnelle ist das ist.",
+      "Ist Hallo das ist eine schnelle Genesung."
+     ],
+     "why": "Schnelle Genesung — швидке одужання."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це спокій у ліжку». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist Ruhe im Bett.",
+     "why": "Ruhe im Bett — спокій у ліжку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "лікування вдома",
+       "Behandlung zu Hause"
+      ],
+      [
+       "спокій у ліжку",
+       "Ruhe im Bett"
+      ],
+      [
+       "непрацездатність",
+       "Krankschreibung"
+      ],
+      [
+       "контроль за тиждень",
+       "Kontrolle in einer Woche"
+      ],
+      [
+       "швидке одужання",
+       "Schnelle Genesung"
+      ]
+     ],
+     "why": "Це про одужання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ruhe im Bett. Krankschreibung. Der Kaffee ist hier.",
+     "statement": "Це про одужання.",
+     "answer": true,
+     "why": "Krankschreibung — непрацездатність."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, wie fühlst du dich?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist eine Krankschreibung."
+      ]
+     ],
+     "right": "Ти кажеш: «це непрацездатність».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Krankschreibung — непрацездатність."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тиждень» без діакритики.",
+     "sentence": "Hallo, das ist eine Kontrolle in einer ___.",
+     "answers": [
+      "Woche"
+     ],
+     "hint": "Починається на W, п’ять літер.",
+     "why": "Kontrolle in einer Woche — контроль за тиждень."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Швидке одужання.",
+     "sentence": "Hallo, das ist [eine schnelle Genesung|Ruhe im Bett].",
+     "why": "Schnelle Genesung — швидке одужання."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист від лікаря",
+   "goal": "Прочитати листування про візит.",
+   "repeat": [
+    "Rückenschmerzen",
+    "Fieber und Husten",
+    "Starke Müdigkeit",
+    "Entzündung im Hals",
+    "Verschriebenes Medikament",
+    "Unerwünschte Wirkungen",
+    "Behandlung zu Hause",
+    "Kontrolle in einer Woche"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Лист від лікаря",
+     "fields": [
+      [
+       "Ich",
+       "Rückenschmerzen. Fieber und Husten."
+      ],
+      [
+       "Arzt",
+       "Starke Müdigkeit? Entzündung im Hals?"
+      ],
+      [
+       "Ich",
+       "Verschriebenes Medikament. Unerwünschte Wirkungen."
+      ],
+      [
+       "Arzt",
+       "Behandlung zu Hause. Kontrolle in einer Woche."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "листування про візит до лікаря",
+     "wrong": [
+      "розклад поїздів до великого міста на ранок",
+      "довгий список покупок на весь тиждень у магазині"
+     ],
+     "why": "Rückenschmerzen: це листування про візит до лікаря."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Arzt (повідомлення)",
+     "body": "Guten Tag! Rückenschmerzen. Fieber und Husten. Starke Müdigkeit.",
+     "question": "Що пише лікар?",
+     "right": "що пише про симптоми",
+     "wrong": [
+      "що купив нову машину у сусіда з нашого будинку",
+      "що їде на море з усією родиною вже завтра вранці"
+     ],
+     "why": "Rückenschmerzen — біль у спині."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Starke Müdigkeit»?",
+     "right": "сильна втома",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Starke Müdigkeit — сильна втома."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "біль у спині",
+       "Rückenschmerzen"
+      ],
+      [
+       "температура й кашель",
+       "Fieber und Husten"
+      ],
+      [
+       "запалення в горлі",
+       "Entzündung im Hals"
+      ],
+      [
+       "побічні ефекти",
+       "Unerwünschte Wirkungen"
+      ]
+     ],
+     "why": "Це слова про лікаря."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Лікування вдома.",
+     "right": "Hallo, das ist Behandlung zu Hause.",
+     "wrong": [
+      "Hallo, Hause Behandlung ist das ist.",
+      "Ist Hallo das ist Behandlung zu Hause."
+     ],
+     "why": "Behandlung zu Hause — лікування вдома."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ich (повідомлення)",
+     "body": "Guten Tag! Verschriebenes Medikament, unerwünschte Wirkungen. Behandlung zu Hause, Kontrolle in einer Woche, Entzündung im Hals.",
+     "question": "Що пишеш ти?",
+     "right": "що пишеш про ліки й лікування",
+     "wrong": [
+      "що вже загубив усі ключі від дому в місті",
+      "що не прийдеш на жодну зустріч цього тижня"
+     ],
+     "why": "Verschriebenes Medikament — призначені ліки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rückenschmerzen. Fieber und Husten. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Fieber und Husten — температура й кашель."
+    }
+   ]
+  },
+  {
+   "title": "Гра: лікар",
+   "goal": "Закріпити все у грі.",
+   "repeat": [
+    "Röntgen der Lunge",
+    "Ultraschall vom Bauch",
+    "Behandlung mit Antibiotika",
+    "Ruhe im Bett",
+    "Krankschreibung",
+    "Schnelle Genesung",
+    "Untersuchung beim Facharzt",
+    "Medikamente aus der Apotheke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "рентген легенів",
+       "Röntgen der Lunge"
+      ],
+      [
+       "УЗД живота",
+       "Ultraschall vom Bauch"
+      ],
+      [
+       "спокій у ліжку",
+       "Ruhe im Bett"
+      ],
+      [
+       "непрацездатність",
+       "Krankschreibung"
+      ],
+      [
+       "швидке одужання",
+       "Schnelle Genesung"
+      ]
+     ],
+     "why": "Це слова про лікування."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, Röntgen der Lunge. Ultraschall vom Bauch.",
+      "Arzt: Behandlung mit Antibiotika. Ruhe im Bett.",
+      "Du: Krankschreibung.",
+      "Arzt: Schnelle Genesung. Untersuchung beim Facharzt. Medikamente aus der Apotheke."
+     ],
+     "why": "Спершу ти, потім лікар."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «спокій у ліжку»?",
+     "right": "Ruhe im Bett",
+     "wrong": [
+      "Krankschreibung",
+      "Röntgen der Lunge"
+     ],
+     "why": "Ruhe im Bett — спокій у ліжку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Ruhe im Bett. Schnelle Genesung.",
+     "statement": "Це про візит до лікаря.",
+     "answer": true,
+     "why": "Ruhe im Bett — спокій у ліжку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "УЗД живота.",
+     "right": "Hallo, das ist Ultraschall vom Bauch.",
+     "wrong": [
+      "Hallo, Bauch Ultraschall ist das ist.",
+      "Ist Hallo das ist Ultraschall vom Bauch."
+     ],
+     "why": "Ultraschall vom Bauch — УЗД живота."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Ich möchte {röntgen} der Lunge.",
+      "Mir {Krank} geschrieben.",
+      "Ich wünsche {Schnelle} Genesung."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про лікування."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це швидке одужання». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist eine schnelle Genesung.",
+     "why": "Schnelle Genesung — швидке одужання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ліжко» без діакритики.",
+     "sentence": "Hallo, das ist Ruhe im ___.",
+     "answers": [
+      "Bett"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Ruhe im Bett — спокій у ліжку."
+    }
+   ]
+  }
+ ]
+}

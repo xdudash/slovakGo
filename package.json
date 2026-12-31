@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:test": "node scripts/build-test-apps.mjs",
+    "vercel-build": "npm run build && npm run build:test",
     "build:ios": "node scripts/build-ios.mjs",
     "ios:sync": "npm run build:ios && cap sync ios",
     "ios:open": "npm run ios:sync && cap open ios",
@@ -19,6 +21,7 @@
     "qa:lessons": "tsx scripts/qa-lessons.ts",
     "backup:lessons": "tsx scripts/backup-lessons.ts",
     "migrate": "tsx scripts/migrate.ts",
+    "migrate:apps": "tsx scripts/migrate-apps.ts",
     "sitemap": "node generate-sitemap.js"
   },
   "dependencies": {

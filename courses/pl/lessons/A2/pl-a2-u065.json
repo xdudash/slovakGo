@@ -1,0 +1,1339 @@
+{
+ "id": "pl-a2-u065",
+ "lessons": [
+  {
+   "title": "Рецепт",
+   "goal": "Розібратися з рецептом.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Według przepisu",
+     "uk": "згідно з рецептом",
+     "say": "ведуук пшепісу",
+     "exCs": "Cześć, według przepisu.",
+     "exUk": "Привіт, згідно з рецептом."
+    },
+    {
+     "cs": "Krok po kroku",
+     "uk": "крок за кроком",
+     "say": "крок по кроку",
+     "exCs": "Dzień dobry, krok po kroku.",
+     "exUk": "Добрий день, крок за кроком."
+    },
+    {
+     "cs": "Produkty do przepisu",
+     "uk": "інгредієнти",
+     "say": "продукти до пшепісу",
+     "exCs": "Przepraszam, produkty do przepisu.",
+     "exUk": "Вибачте, інгредієнти."
+    },
+    {
+     "cs": "Proszek do pieczenia",
+     "uk": "розпушувач",
+     "say": "прошек до пєчєня",
+     "exCs": "Dziękuję, proszek do pieczenia.",
+     "exUk": "Дякую, розпушувач."
+    },
+    {
+     "cs": "Kostka drożdży",
+     "uk": "дріжджі",
+     "say": "костка дрожджи",
+     "exCs": "Cześć, kostka drożdży.",
+     "exUk": "Привіт, дріжджі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти читаєш рецепт. Що кажеш?",
+     "right": "Według przepisu.",
+     "wrong": [
+      "Kostka drożdży.",
+      "Produkty do przepisu."
+     ],
+     "why": "Według przepisu — згідно з рецептом."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "згідно з рецептом",
+       "Według przepisu"
+      ],
+      [
+       "крок за кроком",
+       "Krok po kroku"
+      ],
+      [
+       "інгредієнти",
+       "Produkty do przepisu"
+      ],
+      [
+       "розпушувач",
+       "Proszek do pieczenia"
+      ],
+      [
+       "дріжджі",
+       "Kostka drożdży"
+      ]
+     ],
+     "why": "Це слова про рецепт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Produkty do przepisu. Kostka drożdży. Kawa jest tutaj.",
+     "statement": "Це про рецепт.",
+     "answer": true,
+     "why": "Kostka drożdży — дріжджі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Jak to zrobimy?"
+      ],
+      [
+       "Ти",
+       "Według przepisu. Krok po kroku."
+      ]
+     ],
+     "right": "Ви готуєте за рецептом крок за кроком.",
+     "wrong": [
+      "Ви готуєте без рецепта.",
+      "Ви не готуєте."
+     ],
+     "why": "Krok po kroku — крок за кроком."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кроком» без діакритики.",
+     "sentence": "Dzień dobry, krok po ___.",
+     "answers": [
+      "kroku"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "Kroku — кроком."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Розпушувач.",
+     "sentence": "Cześć, [proszek do pieczenia|kostka drożdży].",
+     "why": "Proszek do pieczenia — розпушувач."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Інгредієнти.",
+     "right": "Przepraszam, produkty do przepisu.",
+     "wrong": [
+      "Przepraszam, produkty do przepisu są jest.",
+      "Jest przepraszam produkty do przepisu."
+     ],
+     "why": "Produkty do przepisu — інгредієнти."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, розпушувач». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, proszek do pieczenia jest tutaj.",
+     "why": "Proszek do pieczenia — розпушувач."
+    }
+   ]
+  },
+  {
+   "title": "Скільки чого",
+   "goal": "Відміряти продукти.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Przepraszam",
+    "szczypta"
+   ],
+   "words": [
+    {
+     "cs": "Kubek mąki",
+     "uk": "горня борошна",
+     "say": "кубек монкі",
+     "exCs": "Dzień dobry, kubek mąki.",
+     "exUk": "Добрий день, горня борошна."
+    },
+    {
+     "cs": "Łyżka cukru",
+     "uk": "ложка цукру",
+     "say": "уижка цукру",
+     "exCs": "Cześć, łyżka cukru.",
+     "exUk": "Привіт, ложка цукру."
+    },
+    {
+     "cs": "Szczypta soli",
+     "uk": "дрібка солі",
+     "say": "шчипта солі",
+     "exCs": "Przepraszam, szczypta soli.",
+     "exUk": "Вибачте, дрібка солі."
+    },
+    {
+     "cs": "Dodam sól",
+     "uk": "додам солі",
+     "say": "додам сул",
+     "exCs": "Dziękuję, dodam sól.",
+     "exUk": "Дякую, додам солі."
+    },
+    {
+     "cs": "Mieszamy",
+     "uk": "розмішуємо",
+     "say": "мєшами",
+     "exCs": "Cześć, mieszamy.",
+     "exUk": "Привіт, розмішуємо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Рецепт просить борошно. Що кажеш?",
+     "right": "Kubek mąki.",
+     "wrong": [
+      "Szczypta soli.",
+      "Mieszamy."
+     ],
+     "why": "Kubek mąki — горня борошна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kubek mąki. Łyżka cukru. Kawa jest tutaj.",
+     "statement": "Це про кількість.",
+     "answer": true,
+     "why": "Łyżka cukru — ложка цукру."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Co dodasz?"
+      ],
+      [
+       "Ти",
+       "Szczypta soli. Dodam sól i mieszamy."
+      ]
+     ],
+     "right": "Ти додаєш дрібку солі й розмішуєш.",
+     "wrong": [
+      "Ти додаєш цукор.",
+      "Ти нічого не додаєш."
+     ],
+     "why": "Dodam sól — додам солі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «солі» без діакритики.",
+     "sentence": "Cześć, szczypta ___.",
+     "answers": [
+      "soli"
+     ],
+     "hint": "Починається на s, чотири літери.",
+     "why": "Soli — солі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Розмішуємо.",
+     "sentence": "Dzień dobry, [mieszamy|dodam sól].",
+     "why": "Mieszamy — розмішуємо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Дрібка солі.",
+     "right": "Przepraszam, szczypta soli.",
+     "wrong": [
+      "Przepraszam, soli szczypta jest.",
+      "Jest przepraszam szczypta soli."
+     ],
+     "why": "Szczypta soli — дрібка солі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ложка цукру». Почни зі слова «Cześć».",
+     "sentence": "Cześć, łyżka cukru jest tutaj.",
+     "why": "Łyżka cukru — ложка цукру."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "горня борошна",
+       "Kubek mąki"
+      ],
+      [
+       "ложка цукру",
+       "Łyżka cukru"
+      ],
+      [
+       "дрібка солі",
+       "Szczypta soli"
+      ],
+      [
+       "додам солі",
+       "Dodam sól"
+      ],
+      [
+       "розмішуємо",
+       "Mieszamy"
+      ]
+     ],
+     "why": "Це слова про кількість."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: рецепт",
+   "goal": "Повторити фрази з рецепта.",
+   "repeat": [
+    "Według przepisu",
+    "Krok po kroku",
+    "Produkty do przepisu",
+    "Proszek do pieczenia",
+    "Kubek mąki",
+    "Łyżka cukru",
+    "Szczypta soli",
+    "Dodam sól"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "згідно з рецептом",
+       "Według przepisu"
+      ],
+      [
+       "інгредієнти",
+       "Produkty do przepisu"
+      ],
+      [
+       "розпушувач",
+       "Proszek do pieczenia"
+      ],
+      [
+       "горня борошна",
+       "Kubek mąki"
+      ],
+      [
+       "дрібка солі",
+       "Szczypta soli"
+      ]
+     ],
+     "why": "Це фрази з рецепта."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć. Według przepisu.",
+      "Mama: Kubek mąki.",
+      "Ty: Łyżka cukru.",
+      "Mama: Szczypta soli."
+     ],
+     "why": "Спершу борошно, потім цукор і сіль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «додам солі»?",
+     "right": "Dodam sól",
+     "wrong": [
+      "Kubek mąki dziś",
+      "Krok po kroku zaraz"
+     ],
+     "why": "Dodam sól — додам солі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, produkty do przepisu. Proszek do pieczenia.",
+     "statement": "Це про рецепт.",
+     "answer": true,
+     "why": "Proszek do pieczenia — розпушувач."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Przepraszam, [łyżka cukru|krok po kroku].",
+     "why": "Łyżka cukru — ложка цукру."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «борошна» без діакритики.",
+     "sentence": "Cześć, kubek ___.",
+     "answers": [
+      "maki"
+     ],
+     "hint": "Починається на m, чотири літери.",
+     "why": "Mąki — борошна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Крок за кроком.",
+     "right": "Dzień dobry, krok po kroku.",
+     "wrong": [
+      "Dzień dobry, po kroku krok jest.",
+      "Jest dzień dobry krok po kroku."
+     ],
+     "why": "Krok po kroku — крок за кроком."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, згідно з рецептом». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, według przepisu to jest łatwe.",
+     "why": "Według przepisu — згідно з рецептом."
+    }
+   ]
+  },
+  {
+   "title": "Тісто й овочі",
+   "goal": "Підготувати продукти до готування.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Przepraszam",
+    "Co robisz"
+   ],
+   "words": [
+    {
+     "cs": "Rozwałkuję ciasto",
+     "uk": "розкачаю тісто",
+     "say": "розвауку чясто",
+     "exCs": "Dzień dobry, rozwałkuję ciasto.",
+     "exUk": "Добрий день, розкачаю тісто."
+    },
+    {
+     "cs": "Wymieszamy",
+     "uk": "змішаємо",
+     "say": "вимєшами",
+     "exCs": "Cześć, wymieszamy.",
+     "exUk": "Привіт, змішаємо."
+    },
+    {
+     "cs": "Pokroję",
+     "uk": "наріжу",
+     "say": "покроє",
+     "exCs": "Przepraszam, pokroję.",
+     "exUk": "Вибачте, наріжу."
+    },
+    {
+     "cs": "Zetrę",
+     "uk": "натру",
+     "say": "зетре",
+     "exCs": "Dziękuję, zetrę.",
+     "exUk": "Дякую, натру."
+    },
+    {
+     "cs": "Obiorę",
+     "uk": "почищу",
+     "say": "обьоре",
+     "exCs": "Cześć, obiorę.",
+     "exUk": "Привіт, почищу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти готуєш тісто. Що кажеш?",
+     "right": "Rozwałkuję ciasto.",
+     "wrong": [
+      "Wymieszamy.",
+      "Obiorę."
+     ],
+     "why": "Rozwałkuję ciasto — розкачаю тісто."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Co robisz?"
+      ],
+      [
+       "Ти",
+       "Obiorę i pokroję. Wymieszamy to."
+      ]
+     ],
+     "right": "Ти чистиш, нарізаєш і змішуєш.",
+     "wrong": [
+      "Ти нічого не робиш.",
+      "Ти миєш посуд."
+     ],
+     "why": "Wymieszamy — змішаємо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тісто» без діакритики.",
+     "sentence": "Cześć, rozwałkuję ___.",
+     "answers": [
+      "ciasto"
+     ],
+     "hint": "Починається на c, шість літер.",
+     "why": "ciasto — тісто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Наріжу.",
+     "sentence": "Dzień dobry, [pokroję|zetrę].",
+     "why": "Pokroję — наріжу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Почищу.",
+     "right": "Przepraszam, obiorę.",
+     "wrong": [
+      "Przepraszam, jest obiorę jest.",
+      "Jest przepraszam obiorę."
+     ],
+     "why": "Obiorę — почищу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, змішаємо». Почни зі слова «Cześć».",
+     "sentence": "Cześć, wymieszamy mąkę z wodą.",
+     "why": "Wymieszamy — змішаємо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розкачаю тісто",
+       "Rozwałkuję ciasto"
+      ],
+      [
+       "змішаємо",
+       "Wymieszamy"
+      ],
+      [
+       "наріжу",
+       "Pokroję"
+      ],
+      [
+       "натру",
+       "Zetrę"
+      ],
+      [
+       "почищу",
+       "Obiorę"
+      ]
+     ],
+     "why": "Це слова про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pokroję. Zetrę. Obiorę. Kawa jest tutaj.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Zetrę — натру."
+    }
+   ]
+  },
+  {
+   "title": "Варити й смажити",
+   "goal": "Назвати способи готування.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Ugotuję",
+     "uk": "звару",
+     "say": "уґотує",
+     "exCs": "Dzień dobry, ugotuję.",
+     "exUk": "Добрий день, звару."
+    },
+    {
+     "cs": "Usmażę",
+     "uk": "засмажу",
+     "say": "усмаже",
+     "exCs": "Cześć, usmażę.",
+     "exUk": "Привіт, засмажу."
+    },
+    {
+     "cs": "Upiekę",
+     "uk": "спечу",
+     "say": "упєке",
+     "exCs": "Przepraszam, upiekę.",
+     "exUk": "Вибачте, спечу."
+    },
+    {
+     "cs": "Doprawię",
+     "uk": "приправлю",
+     "say": "доправєн",
+     "exCs": "Dziękuję, doprawię.",
+     "exUk": "Дякую, приправлю."
+    },
+    {
+     "cs": "Dodamy wodę",
+     "uk": "додамо води",
+     "say": "додами воде",
+     "exCs": "Cześć, dodamy wodę.",
+     "exUk": "Привіт, додамо води."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що будеш смажити. Що кажеш?",
+     "right": "Usmażę.",
+     "wrong": [
+      "Ugotuję.",
+      "Upiekę."
+     ],
+     "why": "Usmażę — засмажу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «води» без діакритики.",
+     "sentence": "Przepraszam, dodamy ___.",
+     "answers": [
+      "wode"
+     ],
+     "hint": "Починається на w, чотири літери.",
+     "why": "Wodę — води у фразі «dodamy wodę»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Спечу.",
+     "sentence": "Dzień dobry, [upiekę|usmażę].",
+     "why": "Upiekę — спечу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Звару.",
+     "right": "Cześć, ugotuję.",
+     "wrong": [
+      "Cześć, jest ugotuję jest.",
+      "Jest cześć ugotuję."
+     ],
+     "why": "Ugotuję — звару."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, приправлю». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, doprawię zupę.",
+     "why": "Doprawię — приправлю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "звару",
+       "Ugotuję"
+      ],
+      [
+       "засмажу",
+       "Usmażę"
+      ],
+      [
+       "спечу",
+       "Upiekę"
+      ],
+      [
+       "приправлю",
+       "Doprawię"
+      ],
+      [
+       "додамо води",
+       "Dodamy wodę"
+      ]
+     ],
+     "why": "Це слова про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ugotuję. Upiekę. Kawa jest tutaj.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Upiekę — спечу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Тато",
+       "Co z tego będzie?"
+      ],
+      [
+       "Ти",
+       "Ugotuję i doprawię. Dodamy wodę."
+      ]
+     ],
+     "right": "Ти звариш і приправиш, додавши води.",
+     "wrong": [
+      "Ти засмажиш.",
+      "Ти спечеш."
+     ],
+     "why": "Doprawię — приправлю."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на кухні",
+   "goal": "Закріпити розмову на кухні.",
+   "repeat": [
+    "Według przepisu",
+    "Kubek mąki",
+    "Dodam sól",
+    "Rozwałkuję ciasto",
+    "Pokroję",
+    "Ugotuję",
+    "Usmażę",
+    "Upiekę"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Mama: Według przepisu. Kubek mąki.",
+      "Ty: Dodam sól.",
+      "Mama: Rozwałkuję ciasto.",
+      "Ty: Pokroję i ugotuję."
+     ],
+     "why": "Спершу борошно, потім тісто."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Co teraz?"
+      ],
+      [
+       "Ty",
+       "Według przepisu: usmażę albo upiekę."
+      ]
+     ],
+     "right": "Ти готуєш за рецептом.",
+     "wrong": [
+      "Ти не знаєш рецепту.",
+      "Ти йдеш у магазин."
+     ],
+     "why": "Według przepisu — згідно з рецептом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, спечу». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, upiekę placek jutro.",
+     "why": "Upiekę — спечу."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Рецепт",
+       "Według przepisu."
+      ],
+      [
+       "Борошно",
+       "Kubek mąki."
+      ],
+      [
+       "Сіль",
+       "Dodam sól."
+      ],
+      [
+       "Смажити",
+       "Usmażę."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Додам солі.",
+     "right": "Dzień dobry, dodam sól.",
+     "wrong": [
+      "Dzień dobry, sól dodam jest.",
+      "Jest dzień dobry dodam sól."
+     ],
+     "why": "Dodam sól — додам солі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, kubek mąki. Pokroję.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Kubek mąki — горня борошна."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «розкачаю тісто»?",
+     "right": "Rozwałkuję ciasto",
+     "wrong": [
+      "Dodam sól dziś",
+      "Ugotuję zaraz"
+     ],
+     "why": "Rozwałkuję ciasto — розкачаю тісто."
+    }
+   ]
+  },
+  {
+   "title": "Духовка і плита",
+   "goal": "Описати, що готується.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Nagrzejcie piekarnik",
+     "uk": "розігрійте духовку",
+     "say": "наґжейцє пєкарнік",
+     "exCs": "Dzień dobry, nagrzejcie piekarnik.",
+     "exUk": "Добрий день, розігрійте духовку."
+    },
+    {
+     "cs": "Piecze się",
+     "uk": "випікається",
+     "say": "пєче шє",
+     "exCs": "Cześć, piecze się.",
+     "exUk": "Привіт, випікається."
+    },
+    {
+     "cs": "Gotuje się",
+     "uk": "вариться",
+     "say": "ґотує шє",
+     "exCs": "Przepraszam, gotuje się.",
+     "exUk": "Вибачте, вариться."
+    },
+    {
+     "cs": "Smaży się",
+     "uk": "смажиться",
+     "say": "смажи шє",
+     "exCs": "Dziękuję, smaży się.",
+     "exUk": "Дякую, смажиться."
+    },
+    {
+     "cs": "Czekamy",
+     "uk": "чекаємо",
+     "say": "чеками",
+     "exCs": "Cześć, czekamy.",
+     "exUk": "Привіт, чекаємо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пиріг у духовці. Що кажеш?",
+     "right": "Piecze się.",
+     "wrong": [
+      "Gotuje się.",
+      "Smaży się."
+     ],
+     "why": "Piecze się — випікається."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Чекаємо.",
+     "sentence": "Cześć, [czekamy|piecze się].",
+     "why": "Czekamy — чекаємо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розігрійте духовку.",
+     "right": "Przepraszam, nagrzejcie piekarnik.",
+     "wrong": [
+      "Przepraszam, nagrzejcie piekarnik jest.",
+      "Jest przepraszam nagrzejcie piekarnik."
+     ],
+     "why": "Nagrzejcie piekarnik — розігрійте духовку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, смажиться». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, smaży się już chwilę.",
+     "why": "Smaży się — смажиться."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розігрійте духовку",
+       "Nagrzejcie piekarnik"
+      ],
+      [
+       "випікається",
+       "Piecze się"
+      ],
+      [
+       "вариться",
+       "Gotuje się"
+      ],
+      [
+       "смажиться",
+       "Smaży się"
+      ],
+      [
+       "чекаємо",
+       "Czekamy"
+      ]
+     ],
+     "why": "Це слова про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Piecze się. Gotuje się. Kawa jest tutaj.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Gotuje się — вариться."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Co się dzieje?"
+      ],
+      [
+       "Ty",
+       "Smaży się kotlet. Czekamy."
+      ]
+     ],
+     "right": "Шніцель смажиться, ви чекаєте.",
+     "wrong": [
+      "Пиріг випікається.",
+      "Суп вариться."
+     ],
+     "why": "Smaży się — смажиться."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вариться» без діакритики.",
+     "sentence": "Dzień dobry, ___ się.",
+     "answers": [
+      "gotuje"
+     ],
+     "hint": "Починається на g, шість літер.",
+     "why": "Gotuje — варить."
+    }
+   ]
+  },
+  {
+   "title": "Кухонне приладдя",
+   "goal": "Назвати приладдя для випічки.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Za chwilę",
+    "Przepraszam"
+   ],
+   "words": [
+    {
+     "cs": "Papier do pieczenia",
+     "uk": "пергамент для випічки",
+     "say": "папьер до пєчєня",
+     "exCs": "Dzień dobry, papier do pieczenia.",
+     "exUk": "Добрий день, пергамент для випічки."
+    },
+    {
+     "cs": "Brytfanna",
+     "uk": "деко",
+     "say": "бритфанна",
+     "exCs": "Cześć, brytfanna.",
+     "exUk": "Привіт, деко."
+    },
+    {
+     "cs": "Kubek miarowy",
+     "uk": "мірна склянка",
+     "say": "кубек мярови",
+     "exCs": "Przepraszam, kubek miarowy.",
+     "exUk": "Вибачте, мірна склянка."
+    },
+    {
+     "cs": "Nie oparzę się",
+     "uk": "не обпечуся",
+     "say": "нє опаже шє",
+     "exCs": "Dziękuję, nie oparzę się.",
+     "exUk": "Дякую, не обпечуся."
+    },
+    {
+     "cs": "Gotowe za chwilę",
+     "uk": "скоро буде готово",
+     "say": "ґотове за хвіле",
+     "exCs": "Cześć, gotowe za chwilę.",
+     "exUk": "Привіт, скоро буде готово."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш пергамент для випічки. Що кажеш?",
+     "right": "Papier do pieczenia.",
+     "wrong": [
+      "Brytfanna.",
+      "Kubek miarowy."
+     ],
+     "why": "Papier do pieczenia — пергамент для випічки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мірна склянка.",
+     "right": "Przepraszam, kubek miarowy.",
+     "wrong": [
+      "Przepraszam, jest kubek miarowy jest.",
+      "Jest przepraszam kubek miarowy."
+     ],
+     "why": "Kubek miarowy — мірна склянка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, деко». Почни зі слова «Cześć».",
+     "sentence": "Cześć, brytfanna jest w szafce.",
+     "why": "Brytfanna — деко."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пергамент для випічки",
+       "Papier do pieczenia"
+      ],
+      [
+       "деко",
+       "Brytfanna"
+      ],
+      [
+       "мірна склянка",
+       "Kubek miarowy"
+      ],
+      [
+       "не обпечуся",
+       "Nie oparzę się"
+      ],
+      [
+       "скоро буде готово",
+       "Gotowe za chwilę"
+      ]
+     ],
+     "why": "Це слова про кухню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Brytfanna. Kubek miarowy. Kawa jest tutaj.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Kubek miarowy — мірна склянка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Masz wszystko?"
+      ],
+      [
+       "Ty",
+       "Papier do pieczenia i brytfanna. Gotowe za chwilę."
+      ]
+     ],
+     "right": "Папір і деко є, скоро буде готово.",
+     "wrong": [
+      "Нічого немає.",
+      "Ще довго чекати."
+     ],
+     "why": "Gotowe za chwilę — скоро буде готово."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «папір» без діакритики.",
+     "sentence": "Cześć, ___ do pieczenia.",
+     "answers": [
+      "papier"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Papier — папір."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Не обпечуся.",
+     "sentence": "Dzień dobry, [nie oparzę się|brytfanna].",
+     "why": "Nie oparzę się — не обпечуся."
+    }
+   ]
+  },
+  {
+   "title": "З життя: рецепт у повідомленні",
+   "goal": "Прочитати рецепт у повідомленні.",
+   "repeat": [
+    "Według przepisu",
+    "Kubek mąki",
+    "Dodamy wodę",
+    "Nagrzejcie piekarnik",
+    "Piecze się",
+    "Papier do pieczenia",
+    "Gotowe za chwilę",
+    "Nie oparzę się"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запис у кулінарному блокноті.",
+     "title": "Ciastko",
+     "fields": [
+      [
+       "Krok 1",
+       "kubek mąki"
+      ],
+      [
+       "Krok 2",
+       "dodamy wodę"
+      ],
+      [
+       "Krok 3",
+       "piecze się"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "короткий рецепт пирога",
+     "wrong": [
+      "список покупок для супермаркету",
+      "оголошення про розпродаж посуду"
+     ],
+     "why": "Kubek mąki, dodamy wodę, piecze się: короткий рецепт пирога."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Babcia (SMS)",
+     "body": "Cześć! Dodaj kubek mąki i dodamy wodę. Nagrzejcie piekarnik. Papier do pieczenia znajdziesz w szufladzie. Gotowe za chwilę.",
+     "question": "Що в SMS?",
+     "right": "бабуся пояснює, як зробити пиріг",
+     "wrong": [
+      "бабуся просить купити тістечка в крамниці",
+      "бабуся пише, що кухня закрита"
+     ],
+     "why": "Nagrzejcie piekarnik — розігрійте духовку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Kubek miarowy»?",
+     "right": "мірна склянка",
+     "wrong": [
+      "деко",
+      "дріжджі"
+     ],
+     "why": "Kubek miarowy — мірна склянка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "випікається",
+       "Piecze się"
+      ],
+      [
+       "деко",
+       "Brytfanna"
+      ],
+      [
+       "горня борошна",
+       "Kubek mąki"
+      ],
+      [
+       "додамо води",
+       "Dodamy wodę"
+      ]
+     ],
+     "why": "Це слова про кухню."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Не обпечуся.",
+     "right": "Cześć, nie oparzę się.",
+     "wrong": [
+      "Cześć, się nie oparzę jest.",
+      "Jest cześć nie oparzę się."
+     ],
+     "why": "Nie oparzę się — не обпечуся."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (SMS)",
+     "body": "Cześć! Dziękuję, babciu. Według przepisu dodam sól. Piecze się i nie oparzę się. Gotowe za chwilę.",
+     "question": "Що в SMS?",
+     "right": "ти готуєш за рецептом і дякуєш",
+     "wrong": [
+      "ти скасовуєш пиріг і просиш піцу",
+      "ти скаржишся, що не знайшов духовку"
+     ],
+     "why": "Według przepisu — згідно з рецептом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, piecze się. Gotowe za chwilę.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Gotowe za chwilę — скоро буде готово."
+    }
+   ]
+  },
+  {
+   "title": "Гра: день на кухні",
+   "goal": "Закріпити фрази про готування у грі.",
+   "repeat": [
+    "Według przepisu",
+    "Kubek mąki",
+    "Dodamy wodę",
+    "Nagrzejcie piekarnik",
+    "Piecze się",
+    "Papier do pieczenia",
+    "Gotowe za chwilę",
+    "Nie oparzę się"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт-кухар. З’єднай.",
+     "pairs": [
+      [
+       "згідно з рецептом",
+       "Według przepisu"
+      ],
+      [
+       "горня борошна",
+       "Kubek mąki"
+      ],
+      [
+       "додамо води",
+       "Dodamy wodę"
+      ],
+      [
+       "випікається",
+       "Piecze się"
+      ],
+      [
+       "пергамент для випічки",
+       "Papier do pieczenia"
+      ]
+     ],
+     "why": "Це фрази кухаря."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kot: Miau. Według przepisu.",
+      "Ty: Kubek mąki. Dodamy wodę.",
+      "Kot: Nagrzejcie piekarnik.",
+      "Ty: Piecze się. Nie oparzę się. Gotowe za chwilę."
+     ],
+     "why": "Спершу рецепт, потім духовка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «скоро буде готово»?",
+     "right": "Gotowe za chwilę",
+     "wrong": [
+      "Piecze się dziś",
+      "Według przepisu zaraz"
+     ],
+     "why": "Gotowe za chwilę — скоро буде готово."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, dodamy wodę. Piecze się.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Dodamy wodę — додамо води."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розігрійте духовку.",
+     "right": "Dzień dobry, nagrzejcie piekarnik.",
+     "wrong": [
+      "Dzień dobry, nagrzejcie piekarnik jest.",
+      "Jest dzień dobry nagrzejcie piekarnik."
+     ],
+     "why": "Nagrzejcie piekarnik — розігрійте духовку."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Dodamy} wodę.",
+      "{Piecze} się.",
+      "{Gotowe} za chwilę."
+     ],
+     "extra": [
+      "gotuje"
+     ],
+     "why": "Це фрази про готування."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не обпечуся». Почни зі слова «Cześć».",
+     "sentence": "Cześć, nie oparzę się przy piekarniku.",
+     "why": "Nie oparzę się — не обпечуся."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Закінчи фразу словом «мить». Без діакритики.",
+     "sentence": "Dzień dobry, gotowe za ___.",
+     "answers": [
+      "chwile"
+     ],
+     "hint": "Починається на c, шість літер.",
+     "why": "chwilę — мить, хвилинка."
+    }
+   ]
+  }
+ ]
+}

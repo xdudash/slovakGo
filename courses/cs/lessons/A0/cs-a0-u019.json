@@ -1,0 +1,1331 @@
+{
+  "id": "cs-a0-u019",
+  "lessons": [
+    {
+      "title": "Яка сьогодні погода",
+      "goal": "Спитати про погоду й сказати, що холодно, тепло чи жарко.",
+      "repeat": [
+        "dnes",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "počasí",
+          "uk": "погода",
+          "say": "почасі",
+          "exCs": "Dnes je dobré počasí.",
+          "exUk": "Сьогодні гарна погода."
+        },
+        {
+          "cs": "Jaké je počasí",
+          "uk": "яка погода",
+          "say": "яке е почасі",
+          "exCs": "Promiňte, jaké je počasí?",
+          "exUk": "Вибачте, яка погода?"
+        },
+        {
+          "cs": "Je zima",
+          "uk": "холодно",
+          "say": "е зима",
+          "exCs": "Dnes je zima.",
+          "exUk": "Сьогодні холодно."
+        },
+        {
+          "cs": "Je teplo",
+          "uk": "тепло",
+          "say": "е тепло",
+          "exCs": "Dnes je teplo.",
+          "exUk": "Сьогодні тепло."
+        },
+        {
+          "cs": "Je horko",
+          "uk": "жарко",
+          "say": "е горко",
+          "exCs": "Dnes je horko.",
+          "exUk": "Сьогодні жарко."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Надворі морозно. Що кажеш?",
+          "right": "Je zima.",
+          "wrong": [
+            "Je horko.",
+            "Je teplo."
+          ],
+          "why": "Je zima — холодно."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "погода",
+              "počasí"
+            ],
+            [
+              "яка погода",
+              "Jaké je počasí"
+            ],
+            [
+              "холодно",
+              "Je zima"
+            ],
+            [
+              "тепло",
+              "Je teplo"
+            ],
+            [
+              "жарко",
+              "Je horko"
+            ]
+          ],
+          "why": "Це слова про погоду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, dnes je teplo. Je horko.",
+          "statement": "Сьогодні тепло.",
+          "answer": true,
+          "why": "Je teplo — тепло."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід питає про погоду.",
+          "dialogue": [
+            [
+              "Soused",
+              "Jaké je počasí?"
+            ],
+            [
+              "Ty",
+              "Dnes je zima."
+            ]
+          ],
+          "right": "Сьогодні холодно.",
+          "wrong": [
+            "Сьогодні жарко.",
+            "Сьогодні тепло."
+          ],
+          "why": "Je zima — холодно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «погода» без діакритики.",
+          "sentence": "Jaké je ___?",
+          "answers": [
+            "pocasi"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Počasí — погода. Без діакритики pocasi."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що жарко.",
+          "sentence": "Dnes [je horko|je zima].",
+          "why": "Je horko — жарко."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про погоду.",
+          "right": "Jaké je počasí?",
+          "wrong": [
+            "Je jaké počasí?",
+            "Počasí jaké je je?"
+          ],
+          "why": "Jaké je počasí — яка погода."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Сьогодні тепло». Почни зі слова «Dnes».",
+          "sentence": "Dnes je teplo.",
+          "why": "Dnes je teplo — сьогодні тепло."
+        }
+      ]
+    },
+    {
+      "title": "Дощ, сніг, сонце",
+      "goal": "Сказати, що йде дощ чи сніг, що світить сонце й дме вітер.",
+      "repeat": [
+        "dnes",
+        "zítra",
+        "Je zima"
+      ],
+      "words": [
+        {
+          "cs": "Prší",
+          "uk": "іде дощ",
+          "say": "пршї",
+          "exCs": "Dnes prší.",
+          "exUk": "Сьогодні йде дощ."
+        },
+        {
+          "cs": "Sněží",
+          "uk": "іде сніг",
+          "say": "снєжі",
+          "exCs": "Zítra sněží.",
+          "exUk": "Завтра йде сніг."
+        },
+        {
+          "cs": "Svítí slunce",
+          "uk": "світить сонце",
+          "say": "світі слунце",
+          "exCs": "Dnes svítí slunce.",
+          "exUk": "Сьогодні світить сонце."
+        },
+        {
+          "cs": "Fouká vítr",
+          "uk": "дме вітер",
+          "say": "фоука вітр",
+          "exCs": "Dnes fouká vítr.",
+          "exUk": "Сьогодні дме вітер."
+        },
+        {
+          "cs": "Je mráz",
+          "uk": "мороз",
+          "say": "е мраз",
+          "exCs": "Zítra je mráz.",
+          "exUk": "Завтра мороз."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "іде дощ",
+              "Prší"
+            ],
+            [
+              "іде сніг",
+              "Sněží"
+            ],
+            [
+              "світить сонце",
+              "Svítí slunce"
+            ],
+            [
+              "дме вітер",
+              "Fouká vítr"
+            ],
+            [
+              "мороз",
+              "Je mráz"
+            ]
+          ],
+          "why": "Це слова про погоду."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Надворі дощ. Що кажеш?",
+          "right": "Prší.",
+          "wrong": [
+            "Sněží.",
+            "Svítí slunce."
+          ],
+          "why": "Prší — іде дощ."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dnes svítí slunce. Zítra sněží.",
+          "statement": "Завтра йде сніг.",
+          "answer": true,
+          "why": "Sněží — іде сніг."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід питає про завтра.",
+          "dialogue": [
+            [
+              "Soused",
+              "Jaké je zítra počasí?"
+            ],
+            [
+              "Ty",
+              "Zítra je mráz."
+            ]
+          ],
+          "right": "Завтра мороз.",
+          "wrong": [
+            "Завтра жарко.",
+            "Завтра дощ."
+          ],
+          "why": "Je mráz — мороз."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «дощ» у фразі «prší».",
+          "sentence": "Dnes ___.",
+          "answers": [
+            "prsi"
+          ],
+          "hint": "Чотири літери, починається на p.",
+          "why": "Prší — іде дощ. Без діакритики prsi."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш про вітер.",
+          "sentence": "Dnes [fouká vítr|svítí slunce].",
+          "why": "Fouká vítr — дме вітер."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що світить сонце.",
+          "right": "Svítí slunce.",
+          "wrong": [
+            "Slunce je svítí.",
+            "Je svítí slunce."
+          ],
+          "why": "Svítí slunce — світить сонце."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Сьогодні холодно, завтра йде сніг». Почни зі слова «Dnes».",
+          "sentence": "Dnes je zima, zítra sněží.",
+          "why": "Zítra sněží — завтра йде сніг."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: погода",
+      "goal": "Повторити погоду.",
+      "repeat": [
+        "počasí",
+        "Je zima",
+        "Je teplo",
+        "Je horko",
+        "Prší",
+        "Sněží",
+        "dnes",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "погода",
+              "počasí"
+            ],
+            [
+              "холодно",
+              "Je zima"
+            ],
+            [
+              "жарко",
+              "Je horko"
+            ],
+            [
+              "іде дощ",
+              "Prší"
+            ],
+            [
+              "іде сніг",
+              "Sněží"
+            ]
+          ],
+          "why": "Це слова про погоду."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Soused: Dobrý den. Jaké je počasí?",
+            "Ty: Dnes prší.",
+            "Soused: A zítra?",
+            "Ty: Zítra svítí slunce."
+          ],
+          "why": "Спершу питання про погоду, потім про завтра."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «сьогодні жарко»?",
+          "right": "Dnes je horko",
+          "wrong": [
+            "Dnes je zima",
+            "Dnes sněží"
+          ],
+          "why": "Je horko — жарко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, dnes prší. Je zima.",
+          "statement": "Сьогодні холодно.",
+          "answer": true,
+          "why": "Je zima — холодно."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Dnes [je teplo|sněží], prosím.",
+          "why": "Je teplo — тепло."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «сніг» у фразі «sněží» без діакритики.",
+          "sentence": "Dnes ___.",
+          "answers": [
+            "snezi"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Sněží — іде сніг. Без діакритики snezi."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що холодно.",
+          "right": "Je zima.",
+          "wrong": [
+            "Zima je je.",
+            "Je je zima."
+          ],
+          "why": "Je zima — холодно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, сьогодні жарко». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, dnes je horko.",
+          "why": "Promiňte, dnes je horko — вибачте, сьогодні жарко."
+        }
+      ]
+    },
+    {
+      "title": "Куртка й шапка",
+      "goal": "Назвати куртку, пальто, шапку, шарф і сказати, що потрібна куртка.",
+      "repeat": [
+        "Je zima",
+        "dnes",
+        "prosím"
+      ],
+      "words": [
+        {
+          "cs": "bunda",
+          "uk": "куртка",
+          "say": "бунда",
+          "exCs": "Bunda je tady.",
+          "exUk": "Куртка тут."
+        },
+        {
+          "cs": "kabát",
+          "uk": "пальто",
+          "say": "кабат",
+          "exCs": "Kabát je tady.",
+          "exUk": "Пальто тут."
+        },
+        {
+          "cs": "čepice",
+          "uk": "шапка",
+          "say": "чепице",
+          "exCs": "Čepice je tady.",
+          "exUk": "Шапка тут."
+        },
+        {
+          "cs": "šála",
+          "uk": "шарф",
+          "say": "шала",
+          "exCs": "Šála je tady.",
+          "exUk": "Шарф тут."
+        },
+        {
+          "cs": "Potřebuju bundu",
+          "uk": "мені потрібна куртка",
+          "say": "потребую бунду",
+          "exCs": "Je zima, potřebuju bundu.",
+          "exUk": "Холодно, мені потрібна куртка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Надворі холодно. Що кажеш?",
+          "right": "Potřebuju bundu.",
+          "wrong": [
+            "Potřebuju lékaře.",
+            "Mám pas."
+          ],
+          "why": "Potřebuju bundu — мені потрібна куртка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dnes je zima. Bunda je tady. Čepice je vlevo.",
+          "statement": "Шапка ліворуч.",
+          "answer": true,
+          "why": "Čepice — шапка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід дивиться на тебе.",
+          "dialogue": [
+            [
+              "Soused",
+              "Je vám zima?"
+            ],
+            [
+              "Ty",
+              "Ano, potřebuju bundu."
+            ]
+          ],
+          "right": "Тобі потрібна куртка.",
+          "wrong": [
+            "Тобі жарко.",
+            "Тобі потрібен лікар."
+          ],
+          "why": "Potřebuju bundu — мені потрібна куртка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «шапка» без діакритики.",
+          "sentence": "___ je tady.",
+          "answers": [
+            "cepice"
+          ],
+          "hint": "Шість літер, починається на c.",
+          "why": "Čepice — шапка. Без діакритики cepice."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш про шарф.",
+          "sentence": "[Šála|Bunda] je tady.",
+          "why": "Šála — шарф."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що потрібна куртка.",
+          "right": "Potřebuju bundu.",
+          "wrong": [
+            "Bundu potřebuju je.",
+            "Potřebuju je bundu."
+          ],
+          "why": "Potřebuju bundu — мені потрібна куртка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Пальто тут, прошу». Почни зі слова «Kabát».",
+          "sentence": "Kabát je tady, prosím.",
+          "why": "Kabát je tady — пальто тут."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "куртка",
+              "bunda"
+            ],
+            [
+              "пальто",
+              "kabát"
+            ],
+            [
+              "шапка",
+              "čepice"
+            ],
+            [
+              "шарф",
+              "šála"
+            ],
+            [
+              "мені потрібна куртка",
+              "Potřebuju bundu"
+            ]
+          ],
+          "why": "Це слова про одяг."
+        }
+      ]
+    },
+    {
+      "title": "Взуття й одяг",
+      "goal": "Назвати взуття, штани, светр, футболку й шкарпетки.",
+      "repeat": [
+        "bunda",
+        "prosím",
+        "tady"
+      ],
+      "words": [
+        {
+          "cs": "boty",
+          "uk": "взуття",
+          "say": "боти",
+          "exCs": "Boty jsou tady.",
+          "exUk": "Взуття тут."
+        },
+        {
+          "cs": "kalhoty",
+          "uk": "штани",
+          "say": "калготи",
+          "exCs": "Kalhoty jsou tady.",
+          "exUk": "Штани тут."
+        },
+        {
+          "cs": "svetr",
+          "uk": "светр",
+          "say": "светр",
+          "exCs": "Svetr je tady.",
+          "exUk": "Светр тут."
+        },
+        {
+          "cs": "tričko",
+          "uk": "футболка",
+          "say": "тричко",
+          "exCs": "Tričko je tady.",
+          "exUk": "Футболка тут."
+        },
+        {
+          "cs": "Kde jsou ponožky",
+          "uk": "де шкарпетки",
+          "say": "кде су понощки",
+          "exCs": "Promiňte, kde jsou ponožky?",
+          "exUk": "Вибачте, де шкарпетки?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "взуття",
+              "boty"
+            ],
+            [
+              "штани",
+              "kalhoty"
+            ],
+            [
+              "светр",
+              "svetr"
+            ],
+            [
+              "футболка",
+              "tričko"
+            ],
+            [
+              "де шкарпетки",
+              "Kde jsou ponožky"
+            ]
+          ],
+          "why": "Це слова про одяг."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, boty jsou tady. Svetr je vlevo.",
+          "statement": "Светр ліворуч.",
+          "answer": true,
+          "why": "Svetr — светр."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині одягу.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kde jsou kalhoty?"
+            ],
+            [
+              "Prodavač",
+              "Kalhoty jsou vpravo."
+            ]
+          ],
+          "right": "Штани праворуч.",
+          "wrong": [
+            "Штани ліворуч.",
+            "Штанів немає."
+          ],
+          "why": "Kalhoty — штани."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «штани» без діакритики.",
+          "sentence": "___ jsou tady.",
+          "answers": [
+            "kalhoty"
+          ],
+          "hint": "Сім літер, починається на k.",
+          "why": "Kalhoty — штани."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш про футболку.",
+          "sentence": "[Tričko|Svetr] je tady.",
+          "why": "Tričko — футболка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де шкарпетки.",
+          "right": "Kde jsou ponožky?",
+          "wrong": [
+            "Jsou ponožky kde je?",
+            "Kde je jsou ponožky?"
+          ],
+          "why": "Kde jsou ponožky — де шкарпетки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Взуття тут, прошу». Почни зі слова «Boty».",
+          "sentence": "Boty jsou tady, prosím.",
+          "why": "Boty jsou tady — взуття тут."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Тобі треба взуття. Що кажеш?",
+          "right": "Boty, prosím.",
+          "wrong": [
+            "Svetr, prosím.",
+            "Bunda je tady."
+          ],
+          "why": "Boty — взуття."
+        }
+      ]
+    },
+    {
+      "title": "У магазині одягу",
+      "goal": "Спитати в магазині про куртку й штани.",
+      "repeat": [
+        "Dobrý den",
+        "Promiňte",
+        "bunda",
+        "kalhoty",
+        "Je zima",
+        "Děkuju",
+        "prosím",
+        "boty",
+        "svetr"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Je zima.",
+            "Prodavač: Dobrý den. Co potřebujete?",
+            "Ty: Potřebuju bundu.",
+            "Prodavač: Bunda je vpravo."
+          ],
+          "why": "Спершу привітання, потім що потрібно."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає, що треба.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Co potřebujete?"
+            ]
+          ],
+          "right": "Potřebuju bundu, prosím.",
+          "wrong": [
+            "Je zamčeno.",
+            "Dám si kuře."
+          ],
+          "why": "Potřebuju bundu — мені потрібна куртка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Мені потрібен светр, будь ласка». Почни зі слова «Potřebuju».",
+          "sentence": "Potřebuju svetr, prosím.",
+          "why": "Potřebuju svetr — мені потрібен светр."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Кажеш, що холодно",
+              "Je zima."
+            ],
+            [
+              "Просиш куртку",
+              "Potřebuju bundu."
+            ],
+            [
+              "Питаєш про штани",
+              "Kde jsou kalhoty?"
+            ],
+            [
+              "Дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де штани.",
+          "right": "Promiňte, kde jsou kalhoty?",
+          "wrong": [
+            "Kde jsou promiňte kalhoty?",
+            "Kalhoty kde jsou je?"
+          ],
+          "why": "Kde jsou kalhoty — де штани."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, boty jsou tady. Děkuju.",
+          "statement": "Взуття тут.",
+          "answer": true,
+          "why": "Boty — взуття."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «холодно»?",
+          "right": "Je zima",
+          "wrong": [
+            "Je teplo",
+            "Je horko"
+          ],
+          "why": "Je zima — холодно."
+        }
+      ]
+    },
+    {
+      "title": "Парасолька й мокро",
+      "goal": "Сказати, що потрібна парасолька, що мокро, холодно чи тепло.",
+      "repeat": [
+        "Prší",
+        "Promiňte",
+        "Potřebuju bundu",
+        "Svítí slunce"
+      ],
+      "words": [
+        {
+          "cs": "deštník",
+          "uk": "парасолька",
+          "say": "дештнік",
+          "exCs": "Deštník je tady.",
+          "exUk": "Парасолька тут."
+        },
+        {
+          "cs": "Potřebuju deštník",
+          "uk": "мені потрібна парасолька",
+          "say": "потребую дештнік",
+          "exCs": "Prší, potřebuju deštník.",
+          "exUk": "Іде дощ, мені потрібна парасолька."
+        },
+        {
+          "cs": "Je mi zima",
+          "uk": "мені холодно",
+          "say": "е мі зима",
+          "exCs": "Promiňte, je mi zima.",
+          "exUk": "Вибачте, мені холодно."
+        },
+        {
+          "cs": "Je mi teplo",
+          "uk": "мені тепло",
+          "say": "е мі тепло",
+          "exCs": "Promiňte, je mi teplo.",
+          "exUk": "Вибачте, мені тепло."
+        },
+        {
+          "cs": "Jsem mokrý",
+          "uk": "я мокрий",
+          "say": "сем мокри",
+          "exCs": "Prší a jsem mokrý.",
+          "exUk": "Іде дощ, і я мокрий."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Іде дощ, а парасольки немає. Що кажеш?",
+          "right": "Potřebuju deštník.",
+          "wrong": [
+            "Potřebuju bundu.",
+            "Svítí slunce."
+          ],
+          "why": "Potřebuju deštník — мені потрібна парасолька."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід питає, чому ти мокрий.",
+          "dialogue": [
+            [
+              "Soused",
+              "Proč jste mokrý?"
+            ],
+            [
+              "Ty",
+              "Prší a nemám deštník."
+            ]
+          ],
+          "right": "Іде дощ, а парасольки немає.",
+          "wrong": [
+            "Світить сонце.",
+            "Тобі жарко."
+          ],
+          "why": "Prší — іде дощ."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «парасолька» без діакритики.",
+          "sentence": "Potřebuju ___.",
+          "answers": [
+            "destnik"
+          ],
+          "hint": "Сім літер, починається на d.",
+          "why": "Deštník — парасолька. Без діакритики destnik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що тобі тепло.",
+          "sentence": "Promiňte, [je mi teplo|je mi zima].",
+          "why": "Je mi teplo — мені тепло."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що тобі холодно.",
+          "right": "Je mi zima.",
+          "wrong": [
+            "Mi je zima je.",
+            "Zima je mi je."
+          ],
+          "why": "Je mi zima — мені холодно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, я мокрий». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, jsem mokrý.",
+          "why": "Promiňte, jsem mokrý — вибачте, я мокрий."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "парасолька",
+              "deštník"
+            ],
+            [
+              "мені потрібна парасолька",
+              "Potřebuju deštník"
+            ],
+            [
+              "мені холодно",
+              "Je mi zima"
+            ],
+            [
+              "мені тепло",
+              "Je mi teplo"
+            ],
+            [
+              "я мокрий",
+              "Jsem mokrý"
+            ]
+          ],
+          "why": "Це фрази про погоду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, prší. Jsem mokrý a je mi zima.",
+          "statement": "Людині холодно.",
+          "answer": true,
+          "why": "Je mi zima — мені холодно."
+        }
+      ]
+    },
+    {
+      "title": "Розмір і приміряти",
+      "goal": "Спитати розмір і сказати, що завелике чи замале.",
+      "repeat": [
+        "Promiňte",
+        "nevím"
+      ],
+      "words": [
+        {
+          "cs": "velikost",
+          "uk": "розмір",
+          "say": "велікост",
+          "exCs": "Jaká velikost?",
+          "exUk": "Який розмір?"
+        },
+        {
+          "cs": "Jaká velikost",
+          "uk": "який розмір",
+          "say": "яка велікост",
+          "exCs": "Promiňte, jaká velikost?",
+          "exUk": "Вибачте, який розмір?"
+        },
+        {
+          "cs": "Je mi to malé",
+          "uk": "мені це замале",
+          "say": "е мі то мале",
+          "exCs": "Promiňte, je mi to malé.",
+          "exUk": "Вибачте, мені це замале."
+        },
+        {
+          "cs": "Je mi to velké",
+          "uk": "мені це завелике",
+          "say": "е мі то велке",
+          "exCs": "Promiňte, je mi to velké.",
+          "exUk": "Вибачте, мені це завелике."
+        },
+        {
+          "cs": "Zkusím to",
+          "uk": "я це приміряю",
+          "say": "зкусім то",
+          "exCs": "Promiňte, zkusím to.",
+          "exUk": "Вибачте, я це приміряю."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "розмір",
+              "velikost"
+            ],
+            [
+              "який розмір",
+              "Jaká velikost"
+            ],
+            [
+              "мені це замале",
+              "Je mi to malé"
+            ],
+            [
+              "мені це завелике",
+              "Je mi to velké"
+            ],
+            [
+              "я це приміряю",
+              "Zkusím to"
+            ]
+          ],
+          "why": "Це фрази про одяг."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Jaká velikost?"
+            ],
+            [
+              "Ty",
+              "Nevím. Zkusím to."
+            ]
+          ],
+          "right": "Ти приміряєш.",
+          "wrong": [
+            "Ти купуєш.",
+            "Ти йдеш додому."
+          ],
+          "why": "Zkusím to — я це приміряю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «розмір» без діакритики.",
+          "sentence": "Jaká ___?",
+          "answers": [
+            "velikost"
+          ],
+          "hint": "Вісім літер, починається на v.",
+          "why": "Velikost — розмір."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що замале.",
+          "sentence": "Promiňte, [je mi to malé|je mi to velké].",
+          "why": "Je mi to malé — мені це замале."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що приміряєш.",
+          "right": "Zkusím to.",
+          "wrong": [
+            "To zkusím je.",
+            "Zkusím je to."
+          ],
+          "why": "Zkusím to — я це приміряю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, який розмір?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, jaká velikost?",
+          "why": "Promiňte, jaká velikost — вибачте, який розмір?"
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Куртка тисне. Що кажеш?",
+          "right": "Je mi to malé.",
+          "wrong": [
+            "Je mi to velké.",
+            "Zkusím to."
+          ],
+          "why": "Je mi to malé — мені це замале."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, zkusím to. Je mi to velké.",
+          "statement": "Людині завелике.",
+          "answer": true,
+          "why": "Je mi to velké — мені це завелике."
+        }
+      ]
+    },
+    {
+      "title": "З життя: прогноз, SMS, чат",
+      "goal": "Прочитати прогноз погоди, SMS від школи й чат про одяг.",
+      "repeat": [
+        "zítra",
+        "dnes",
+        "Prší",
+        "Je zima",
+        "bunda",
+        "Děkuju",
+        "Promiňte",
+        "deštník"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай прогноз.",
+          "title": "Počasí",
+          "fields": [
+            [
+              "Dnes",
+              "prší"
+            ],
+            [
+              "Zítra",
+              "svítí slunce"
+            ],
+            [
+              "Pozítří",
+              "je zima"
+            ]
+          ],
+          "question": "Яка погода завтра?",
+          "right": "світить сонце",
+          "wrong": [
+            "іде дощ",
+            "іде сніг"
+          ],
+          "why": "Zítra svítí slunce — завтра світить сонце."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від школи.",
+          "sender": "Škola (SMS)",
+          "body": "Dobrý den. Zítra je zima. Dítě potřebuje bundu a čepici. Děkujeme.",
+          "question": "Що потрібно дитині завтра?",
+          "right": "куртка й шапка",
+          "wrong": [
+            "парасолька",
+            "лише взуття"
+          ],
+          "why": "Bunda, čepice — куртка, шапка."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У прогнозі «Mráz». Що це?",
+          "right": "мороз",
+          "wrong": [
+            "спека",
+            "дощ"
+          ],
+          "why": "Mráz — мороз."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "куртка",
+              "bunda"
+            ],
+            [
+              "шапка",
+              "čepice"
+            ],
+            [
+              "взуття",
+              "boty"
+            ],
+            [
+              "парасолька",
+              "deštník"
+            ]
+          ],
+          "why": "Це слова про одяг."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що іде дощ.",
+          "right": "Prší.",
+          "wrong": [
+            "Je prší.",
+            "Prší je."
+          ],
+          "why": "Prší — іде дощ."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із подругою.",
+          "sender": "Kamarádka (chat)",
+          "body": "Ahoj! Dnes je zima a prší. Máš bundu? Děkuju.",
+          "question": "Що питає подруга?",
+          "right": "чи є в тебе куртка",
+          "wrong": [
+            "чи є в тебе паспорт",
+            "коли виплата"
+          ],
+          "why": "Bunda — куртка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, dnes prší. Potřebuju deštník.",
+          "statement": "Людині потрібна парасолька.",
+          "answer": true,
+          "why": "Deštník — парасолька."
+        }
+      ]
+    },
+    {
+      "title": "Гра: що вдягнути",
+      "goal": "Закріпити погоду й одяг в грі.",
+      "repeat": [
+        "bunda",
+        "deštník",
+        "Je zima",
+        "Prší",
+        "Je teplo",
+        "Promiňte",
+        "dnes"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда розкидав одяг. З’єднай.",
+          "pairs": [
+            [
+              "куртка",
+              "bunda"
+            ],
+            [
+              "штани",
+              "kalhoty"
+            ],
+            [
+              "светр",
+              "svetr"
+            ],
+            [
+              "шапка",
+              "čepice"
+            ],
+            [
+              "парасолька",
+              "deštník"
+            ]
+          ],
+          "why": "Це слова про одяг."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Jaké je počasí?",
+            "Soused: Dnes prší.",
+            "Ty: Potřebuju deštník.",
+            "Soused: A je zima."
+          ],
+          "why": "Спершу погода, потім що потрібно."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «мені холодно»?",
+          "right": "Je mi zima",
+          "wrong": [
+            "Je mi teplo",
+            "Jsem mokrý"
+          ],
+          "why": "Je mi zima — мені холодно."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dnes je teplo. Svítí slunce.",
+          "statement": "Сьогодні світить сонце.",
+          "answer": true,
+          "why": "Svítí slunce — світить сонце."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що тобі тепло.",
+          "right": "Je mi teplo.",
+          "wrong": [
+            "Mi je teplo je.",
+            "Teplo je mi je."
+          ],
+          "why": "Je mi teplo — мені тепло."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Dnes {prší}.",
+            "Potřebuju {deštník}.",
+            "Je mi {zima}."
+          ],
+          "extra": [
+            "horko"
+          ],
+          "why": "Dnes prší — сьогодні йде дощ, potřebuju deštník — мені потрібна парасолька, je mi zima — мені холодно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, мені холодно». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, je mi zima.",
+          "why": "Promiňte, je mi zima — вибачте, мені холодно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «куртка».",
+          "sentence": "Potřebuju ___.",
+          "answers": [
+            "bundu"
+          ],
+          "hint": "П’ять літер, починається на b. Пиши «bundu».",
+          "why": "Bunda — куртка. У фразі пишемо bundu."
+        }
+      ]
+    }
+  ]
+}

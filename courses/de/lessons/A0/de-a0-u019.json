@@ -1,0 +1,1331 @@
+{
+ "id": "de-a0-u019",
+ "lessons": [
+  {
+   "title": "Яка сьогодні погода",
+   "goal": "Спитати про погоду й сказати, що холодно, тепло чи жарко.",
+   "repeat": [
+    "heute",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Wetter",
+     "uk": "погода",
+     "say": "веттер",
+     "exCs": "Heute ist das Wetter gut.",
+     "exUk": "Сьогодні гарна погода."
+    },
+    {
+     "cs": "Wie ist das Wetter",
+     "uk": "яка погода",
+     "say": "ві іст дас веттер",
+     "exCs": "Entschuldigung, wie ist das Wetter?",
+     "exUk": "Вибачте, яка погода?"
+    },
+    {
+     "cs": "Ist es kalt",
+     "uk": "холодно",
+     "say": "ішт ез калт",
+     "exCs": "Heute ist es kalt.",
+     "exUk": "Сьогодні холодно."
+    },
+    {
+     "cs": "Es ist warm",
+     "uk": "тепло",
+     "say": "ес іст варм",
+     "exCs": "Heute ist es warm.",
+     "exUk": "Сьогодні тепло."
+    },
+    {
+     "cs": "Es ist heiß",
+     "uk": "жарко",
+     "say": "ес іст хайс",
+     "exCs": "Heute ist es heiß.",
+     "exUk": "Сьогодні жарко."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Надворі морозно. Що кажеш?",
+     "right": "Ist es kalt.",
+     "wrong": [
+      "Es ist heiß.",
+      "Es ist warm."
+     ],
+     "why": "Ist es kalt — холодно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "погода",
+       "Wetter"
+      ],
+      [
+       "яка погода",
+       "Wie ist das Wetter"
+      ],
+      [
+       "холодно",
+       "Ist es kalt"
+      ],
+      [
+       "тепло",
+       "Es ist warm"
+      ],
+      [
+       "жарко",
+       "Es ist heiß"
+      ]
+     ],
+     "why": "Це слова про погоду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, heute ist es warm. Es ist heiß.",
+     "statement": "Сьогодні тепло.",
+     "answer": true,
+     "why": "Es ist warm — тепло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає про погоду.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Wie ist das Wetter?"
+      ],
+      [
+       "Du",
+       "Heute ist es kalt."
+      ]
+     ],
+     "right": "Сьогодні холодно.",
+     "wrong": [
+      "Сьогодні жарко.",
+      "Сьогодні тепло."
+     ],
+     "why": "Ist es kalt — холодно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «погода» без діакритики.",
+     "sentence": "Wie ist das ___?",
+     "answers": [
+      "Wetter"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Wetter — погода. Без діакритики Wetter."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що жарко.",
+     "sentence": "Heute ist es [heiß|kalt].",
+     "why": "Es ist heiß — жарко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про погоду.",
+     "right": "Wie ist das Wetter?",
+     "wrong": [
+      "Ist wie Wetter?",
+      "Wetter wie ist ist?"
+     ],
+     "why": "Wie ist das Wetter — яка погода."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Сьогодні тепло». Почни зі слова «Heute».",
+     "sentence": "Heute ist es warm.",
+     "why": "Heute ist es warm — сьогодні тепло."
+    }
+   ]
+  },
+  {
+   "title": "Дощ, сніг, сонце",
+   "goal": "Сказати, що йде дощ чи сніг, що світить сонце й дме вітер.",
+   "repeat": [
+    "heute",
+    "morgen",
+    "Ist es kalt"
+   ],
+   "words": [
+    {
+     "cs": "Regnet",
+     "uk": "іде дощ",
+     "say": "регнет",
+     "exCs": "Heute regnet es.",
+     "exUk": "Сьогодні йде дощ."
+    },
+    {
+     "cs": "Schneit",
+     "uk": "іде сніг",
+     "say": "шнайт",
+     "exCs": "Morgen schneit es.",
+     "exUk": "Завтра йде сніг."
+    },
+    {
+     "cs": "Die Sonne scheint",
+     "uk": "світить сонце",
+     "say": "ді зонне шайнт",
+     "exCs": "Heute scheint die Sonne.",
+     "exUk": "Сьогодні світить сонце."
+    },
+    {
+     "cs": "Es ist windig",
+     "uk": "дме вітер",
+     "say": "ес іст віндіх",
+     "exCs": "Heute ist es windig.",
+     "exUk": "Сьогодні дме вітер."
+    },
+    {
+     "cs": "Es friert",
+     "uk": "мороз",
+     "say": "ес фрірт",
+     "exCs": "Morgen friert es.",
+     "exUk": "Завтра мороз."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "іде дощ",
+       "Regnet"
+      ],
+      [
+       "іде сніг",
+       "Schneit"
+      ],
+      [
+       "світить сонце",
+       "Die Sonne scheint"
+      ],
+      [
+       "дме вітер",
+       "Es ist windig"
+      ],
+      [
+       "мороз",
+       "Es friert"
+      ]
+     ],
+     "why": "Це слова про погоду."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Надворі дощ. Що кажеш?",
+     "right": "Regnet.",
+     "wrong": [
+      "Schneit.",
+      "Die Sonne scheint."
+     ],
+     "why": "Regnet — іде дощ."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Heute scheint die Sonne. Morgen schneit es.",
+     "statement": "Завтра йде сніг.",
+     "answer": true,
+     "why": "Schneit — іде сніг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає про завтра.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Wie ist morgen das Wetter?"
+      ],
+      [
+       "Du",
+       "Morgen friert es."
+      ]
+     ],
+     "right": "Завтра мороз.",
+     "wrong": [
+      "Завтра жарко.",
+      "Завтра дощ."
+     ],
+     "why": "Es friert — мороз."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «дощ» у фразі «regnet».",
+     "sentence": "Heute ___ es.",
+     "answers": [
+      "regnet"
+     ],
+     "hint": "Починається на r, шість літер.",
+     "why": "Regnet — іде дощ. Без діакритики regnet."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про вітер.",
+     "sentence": "Heute [ist es windig|scheint die Sonne].",
+     "why": "Es ist windig — дме вітер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що світить сонце.",
+     "right": "Die Sonne scheint.",
+     "wrong": [
+      "Sonne ist scheint.",
+      "Ist scheint Sonne."
+     ],
+     "why": "Die Sonne scheint — світить сонце."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Сьогодні холодно, завтра йде сніг». Почни зі слова «Heute».",
+     "sentence": "Heute ist es kalt, morgen schneit es.",
+     "why": "Morgen schneit es — завтра йде сніг."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: погода",
+   "goal": "Повторити погоду.",
+   "repeat": [
+    "Wetter",
+    "Ist es kalt",
+    "Es ist warm",
+    "Es ist heiß",
+    "Regnet",
+    "Schneit",
+    "heute",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "погода",
+       "Wetter"
+      ],
+      [
+       "холодно",
+       "Ist es kalt"
+      ],
+      [
+       "жарко",
+       "Es ist heiß"
+      ],
+      [
+       "іде дощ",
+       "Regnet"
+      ],
+      [
+       "іде сніг",
+       "Schneit"
+      ]
+     ],
+     "why": "Це слова про погоду."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Wie ist das Wetter?",
+      "Du: Heute regnet es.",
+      "Nachbar: Und morgen?",
+      "Du: Morgen scheint die Sonne."
+     ],
+     "why": "Спершу питання про погоду, потім про завтра."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «сьогодні жарко»?",
+     "right": "Heute ist es heiß",
+     "wrong": [
+      "Heute ist es kalt",
+      "Heute schneit es"
+     ],
+     "why": "Es ist heiß — жарко."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, heute regnet es. Es ist kalt.",
+     "statement": "Сьогодні холодно.",
+     "answer": true,
+     "why": "Ist es kalt — холодно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Heute [ist es warm|schneit es], bitte.",
+     "why": "Es ist warm — тепло."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «сніг» у фразі «schneit» без діакритики.",
+     "sentence": "Heute ___ es.",
+     "answers": [
+      "schneit"
+     ],
+     "hint": "Починається на s, сім літер.",
+     "why": "Schneit — іде сніг. Без діакритики schneit."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що холодно.",
+     "right": "Ist es kalt.",
+     "wrong": [
+      "Kalt ist ist.",
+      "Ist ist kalt."
+     ],
+     "why": "Ist es kalt — холодно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, сьогодні жарко». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, heute ist es heiß.",
+     "why": "Entschuldigung, heute ist es heiß — вибачте, сьогодні жарко."
+    }
+   ]
+  },
+  {
+   "title": "Куртка й шапка",
+   "goal": "Назвати куртку, пальто, шапку, шарф і сказати, що потрібна куртка.",
+   "repeat": [
+    "Ist es kalt",
+    "heute",
+    "bitte"
+   ],
+   "words": [
+    {
+     "cs": "Jacke",
+     "uk": "куртка",
+     "say": "яке",
+     "exCs": "Die Jacke ist da.",
+     "exUk": "Куртка тут."
+    },
+    {
+     "cs": "Mantel",
+     "uk": "пальто",
+     "say": "мантель",
+     "exCs": "Der Mantel ist da.",
+     "exUk": "Пальто тут."
+    },
+    {
+     "cs": "Mütze",
+     "uk": "шапка",
+     "say": "мюцце",
+     "exCs": "Die Mütze ist da.",
+     "exUk": "Шапка тут."
+    },
+    {
+     "cs": "Schal",
+     "uk": "шарф",
+     "say": "шаль",
+     "exCs": "Der Schal ist da.",
+     "exUk": "Шарф тут."
+    },
+    {
+     "cs": "Ich brauche eine Jacke",
+     "uk": "мені потрібна куртка",
+     "say": "іх браухе айне яке",
+     "exCs": "Es ist kalt, ich brauche eine Jacke.",
+     "exUk": "Холодно, мені потрібна куртка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Надворі холодно. Що кажеш?",
+     "right": "Ich brauche eine Jacke.",
+     "wrong": [
+      "Ich brauche einen Arzt.",
+      "Ich habe einen Reisepass."
+     ],
+     "why": "Ich brauche eine Jacke — мені потрібна куртка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Heute ist es kalt. Die Jacke ist da. Die Mütze ist links.",
+     "statement": "Шапка ліворуч.",
+     "answer": true,
+     "why": "Mütze — шапка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід дивиться на тебе.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Ist Ihnen kalt?"
+      ],
+      [
+       "Du",
+       "Ja, ich brauche eine Jacke."
+      ]
+     ],
+     "right": "Тобі потрібна куртка.",
+     "wrong": [
+      "Тобі жарко.",
+      "Тобі потрібен лікар."
+     ],
+     "why": "Ich brauche eine Jacke — мені потрібна куртка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «шапка» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "___ ist hier.",
+     "answers": [
+      "Muetze"
+     ],
+     "hint": "Починається на M, шість літер.",
+     "why": "Mütze — шапка. Без діакритики Mütze."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про шарф.",
+     "sentence": "[Der Schal|Die Jacke] ist da.",
+     "why": "Schal — шарф."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що потрібна куртка.",
+     "right": "Ich brauche eine Jacke.",
+     "wrong": [
+      "Jacke brauche ich ist.",
+      "Ich brauche ist Jacke."
+     ],
+     "why": "Ich brauche eine Jacke — мені потрібна куртка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Пальто тут, прошу». Почни зі слова «Der».",
+     "sentence": "Der Mantel ist da, bitte.",
+     "why": "Der Mantel ist da — пальто тут."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "куртка",
+       "Jacke"
+      ],
+      [
+       "пальто",
+       "Mantel"
+      ],
+      [
+       "шапка",
+       "Mütze"
+      ],
+      [
+       "шарф",
+       "Schal"
+      ],
+      [
+       "мені потрібна куртка",
+       "Ich brauche eine Jacke"
+      ]
+     ],
+     "why": "Це слова про одяг."
+    }
+   ]
+  },
+  {
+   "title": "Взуття й одяг",
+   "goal": "Назвати взуття, штани, светр, футболку й шкарпетки.",
+   "repeat": [
+    "Jacke",
+    "bitte",
+    "da"
+   ],
+   "words": [
+    {
+     "cs": "Schuhe",
+     "uk": "взуття",
+     "say": "шуе",
+     "exCs": "Die Schuhe sind da.",
+     "exUk": "Взуття тут."
+    },
+    {
+     "cs": "Hose",
+     "uk": "штани",
+     "say": "гозе",
+     "exCs": "Die Hose ist da.",
+     "exUk": "Штани тут."
+    },
+    {
+     "cs": "Pullover",
+     "uk": "светр",
+     "say": "пулловер",
+     "exCs": "Der Pullover ist da.",
+     "exUk": "Светр тут."
+    },
+    {
+     "cs": "T-Shirt",
+     "uk": "футболка",
+     "say": "ті-шьорт",
+     "exCs": "Das T-Shirt ist da.",
+     "exUk": "Футболка тут."
+    },
+    {
+     "cs": "Wo sind die Socken",
+     "uk": "де шкарпетки",
+     "say": "во зінт ді соккен",
+     "exCs": "Entschuldigung, wo sind die Socken?",
+     "exUk": "Вибачте, де шкарпетки?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "взуття",
+       "Schuhe"
+      ],
+      [
+       "штани",
+       "Hose"
+      ],
+      [
+       "светр",
+       "Pullover"
+      ],
+      [
+       "футболка",
+       "T-Shirt"
+      ],
+      [
+       "де шкарпетки",
+       "Wo sind die Socken"
+      ]
+     ],
+     "why": "Це слова про одяг."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Schuhe sind da. Der Pullover ist links.",
+     "statement": "Светр ліворуч.",
+     "answer": true,
+     "why": "Pullover — светр."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині одягу.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo ist die Hose?"
+      ],
+      [
+       "Verkäufer",
+       "Die Hose ist rechts."
+      ]
+     ],
+     "right": "Штани праворуч.",
+     "wrong": [
+      "Штани ліворуч.",
+      "Штанів немає."
+     ],
+     "why": "Hose — штани."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «штани» без діакритики.",
+     "sentence": "Der ___ ist da.",
+     "answers": [
+      "Hose"
+     ],
+     "hint": "Починається на H, чотири літери.",
+     "why": "Hose — штани."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш про футболку.",
+     "sentence": "[Das T-Shirt|Der Pullover] ist da.",
+     "why": "T-Shirt — футболка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де шкарпетки.",
+     "right": "Wo sind die Socken?",
+     "wrong": [
+      "Sind Socken wo ist?",
+      "Wo ist sind Socken?"
+     ],
+     "why": "Wo sind die Socken — де шкарпетки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Взуття тут, прошу». Почни зі слова «Die».",
+     "sentence": "Die Schuhe sind da, bitte.",
+     "why": "Die Schuhe sind da — взуття тут."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі треба взуття. Що кажеш?",
+     "right": "Schuhe, bitte.",
+     "wrong": [
+      "Pullover, bitte.",
+      "Die Jacke ist da."
+     ],
+     "why": "Schuhe — взуття."
+    }
+   ]
+  },
+  {
+   "title": "У магазині одягу",
+   "goal": "Спитати в магазині про куртку й штани.",
+   "repeat": [
+    "Guten Tag",
+    "Entschuldigung",
+    "Jacke",
+    "Hose",
+    "Ist es kalt",
+    "Danke",
+    "bitte",
+    "Schuhe",
+    "Pullover"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Es ist kalt.",
+      "Verkäufer: Guten Tag. Was brauchen Sie?",
+      "Du: Ich brauche eine Jacke.",
+      "Verkäufer: Die Jacke ist rechts."
+     ],
+     "why": "Спершу привітання, потім що потрібно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, що треба.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Was brauchen Sie?"
+      ]
+     ],
+     "right": "Ich brauche bitte eine Jacke.",
+     "wrong": [
+      "Es ist abgeschlossen.",
+      "Ich nehme Hähnchen."
+     ],
+     "why": "Ich brauche eine Jacke — мені потрібна куртка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Мені потрібен светр, будь ласка». Почни зі слова «Ich».",
+     "sentence": "Ich brauche bitte einen Pullover.",
+     "why": "Ich brauche einen Pullover — мені потрібен светр."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Кажеш, що холодно",
+       "Ist es kalt."
+      ],
+      [
+       "Просиш куртку",
+       "Ich brauche eine Jacke."
+      ],
+      [
+       "Питаєш про штани",
+       "Wo ist die Hose?"
+      ],
+      [
+       "Дякуєш",
+       "Danke."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де штани.",
+     "right": "Entschuldigung, wo ist die Hose?",
+     "wrong": [
+      "Wo ist Entschuldigung Hose?",
+      "Hose wo ist ist?"
+     ],
+     "why": "Wo ist die Hose — де штани."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Schuhe sind da. Danke.",
+     "statement": "Взуття тут.",
+     "answer": true,
+     "why": "Schuhe — взуття."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «холодно»?",
+     "right": "Ist es kalt",
+     "wrong": [
+      "Es ist warm",
+      "Es ist heiß"
+     ],
+     "why": "Ist es kalt — холодно."
+    }
+   ]
+  },
+  {
+   "title": "Парасолька й мокро",
+   "goal": "Сказати, що потрібна парасолька, що мокро, холодно чи тепло.",
+   "repeat": [
+    "Regnet",
+    "Entschuldigung",
+    "Ich brauche eine Jacke",
+    "Die Sonne scheint"
+   ],
+   "words": [
+    {
+     "cs": "Regenschirm",
+     "uk": "парасолька",
+     "say": "реґеншірм",
+     "exCs": "Der Regenschirm ist da.",
+     "exUk": "Парасолька тут."
+    },
+    {
+     "cs": "Ich brauche einen Regenschirm",
+     "uk": "мені потрібна парасолька",
+     "say": "іх браухе айнен регеншірм",
+     "exCs": "Es regnet, ich brauche einen Regenschirm.",
+     "exUk": "Іде дощ, мені потрібна парасолька."
+    },
+    {
+     "cs": "Mir ist kalt",
+     "uk": "мені холодно",
+     "say": "мір ішт калт",
+     "exCs": "Entschuldigung, mir ist kalt.",
+     "exUk": "Вибачте, мені холодно."
+    },
+    {
+     "cs": "Mir ist warm",
+     "uk": "мені тепло",
+     "say": "мір іст варм",
+     "exCs": "Entschuldigung, mir ist warm.",
+     "exUk": "Вибачте, мені тепло."
+    },
+    {
+     "cs": "Ich bin nass",
+     "uk": "я мокрий",
+     "say": "іх бін насс",
+     "exCs": "Es regnet und ich bin nass.",
+     "exUk": "Іде дощ, і я мокрий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Іде дощ, а парасольки немає. Що кажеш?",
+     "right": "Ich brauche einen Regenschirm.",
+     "wrong": [
+      "Ich brauche eine Jacke.",
+      "Die Sonne scheint."
+     ],
+     "why": "Ich brauche einen Regenschirm — мені потрібна парасолька."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає, чому ти мокрий.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Warum sind Sie nass?"
+      ],
+      [
+       "Du",
+       "Es regnet und ich habe keinen Regenschirm."
+      ]
+     ],
+     "right": "Іде дощ, а парасольки немає.",
+     "wrong": [
+      "Світить сонце.",
+      "Тобі жарко."
+     ],
+     "why": "Regnet — іде дощ."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «парасолька» без діакритики.",
+     "sentence": "Ich brauche ein ___.",
+     "answers": [
+      "Regenschirm"
+     ],
+     "hint": "Починається на R, 11 літер.",
+     "why": "Regenschirm — парасолька. Без діакритики Regenschirm."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що тобі тепло.",
+     "sentence": "Entschuldigung, [mir ist warm|mir ist kalt].",
+     "why": "Mir ist warm — мені тепло."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що тобі холодно.",
+     "right": "Mir ist kalt.",
+     "wrong": [
+      "Mir ist kalt ist.",
+      "Kalt ist mir ist."
+     ],
+     "why": "Mir ist kalt — мені холодно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я мокрий». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich bin nass.",
+     "why": "Entschuldigung, ich bin nass — вибачте, я мокрий."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "парасолька",
+       "Regenschirm"
+      ],
+      [
+       "мені потрібна парасолька",
+       "Ich brauche einen Regenschirm"
+      ],
+      [
+       "мені холодно",
+       "Mir ist kalt"
+      ],
+      [
+       "мені тепло",
+       "Mir ist warm"
+      ],
+      [
+       "я мокрий",
+       "Ich bin nass"
+      ]
+     ],
+     "why": "Це фрази про погоду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, es regnet. Ich bin nass und mir ist kalt.",
+     "statement": "Людині холодно.",
+     "answer": true,
+     "why": "Mir ist kalt — мені холодно."
+    }
+   ]
+  },
+  {
+   "title": "Розмір і приміряти",
+   "goal": "Спитати розмір і сказати, що завелике чи замале.",
+   "repeat": [
+    "Entschuldigung",
+    "Ich weiß nicht"
+   ],
+   "words": [
+    {
+     "cs": "Größe",
+     "uk": "розмір",
+     "say": "ґрьозе",
+     "exCs": "Welche Größe?",
+     "exUk": "Який розмір?"
+    },
+    {
+     "cs": "Welche Größe",
+     "uk": "який розмір",
+     "say": "вельхе ґрьозе",
+     "exCs": "Entschuldigung, welche Größe?",
+     "exUk": "Вибачте, який розмір?"
+    },
+    {
+     "cs": "Das ist mir zu klein",
+     "uk": "мені це замале",
+     "say": "дас іст мір цу клайн",
+     "exCs": "Entschuldigung, das ist mir zu klein.",
+     "exUk": "Вибачте, мені це замале."
+    },
+    {
+     "cs": "Das ist mir zu groß",
+     "uk": "мені це завелике",
+     "say": "дас іст мір цу ґрос",
+     "exCs": "Entschuldigung, das ist mir zu groß.",
+     "exUk": "Вибачте, мені це завелике."
+    },
+    {
+     "cs": "Ich probiere das an",
+     "uk": "я це приміряю",
+     "say": "іх пробірє дас ан",
+     "exCs": "Entschuldigung, ich probiere das an.",
+     "exUk": "Вибачте, я це приміряю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розмір",
+       "Größe"
+      ],
+      [
+       "який розмір",
+       "Welche Größe"
+      ],
+      [
+       "мені це замале",
+       "Das ist mir zu klein"
+      ],
+      [
+       "мені це завелике",
+       "Das ist mir zu groß"
+      ],
+      [
+       "я це приміряю",
+       "Ich probiere das an"
+      ]
+     ],
+     "why": "Це фрази про одяг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Welche Größe?"
+      ],
+      [
+       "Du",
+       "Ich weiß nicht. Ich probiere das an."
+      ]
+     ],
+     "right": "Ти приміряєш.",
+     "wrong": [
+      "Ти купуєш.",
+      "Ти йдеш додому."
+     ],
+     "why": "Ich probiere das an — я це приміряю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «розмір» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Welche ___?",
+     "answers": [
+      "Groesse"
+     ],
+     "hint": "Починається на G, сім літер.",
+     "why": "Größe — розмір."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що замале.",
+     "sentence": "Entschuldigung, [das ist mir zu klein|das ist mir zu groß].",
+     "why": "Das ist mir zu klein — мені це замале."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що приміряєш.",
+     "right": "Ich probiere das an.",
+     "wrong": [
+      "Das probiere ich an ist.",
+      "Ich probiere ist das an."
+     ],
+     "why": "Ich probiere das an — я це приміряю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, який розмір?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, welche Größe?",
+     "why": "Entschuldigung, welche Größe — вибачте, який розмір?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Куртка тисне. Що кажеш?",
+     "right": "Das ist mir zu klein.",
+     "wrong": [
+      "Das ist mir zu groß.",
+      "Ich probiere das an."
+     ],
+     "why": "Das ist mir zu klein — мені це замале."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich probiere das an. Das ist mir zu groß.",
+     "statement": "Людині завелике.",
+     "answer": true,
+     "why": "Das ist mir zu groß — мені це завелике."
+    }
+   ]
+  },
+  {
+   "title": "З життя: прогноз, SMS, чат",
+   "goal": "Прочитати прогноз погоди, SMS від школи й чат про одяг.",
+   "repeat": [
+    "morgen",
+    "heute",
+    "Regnet",
+    "Ist es kalt",
+    "Jacke",
+    "Danke",
+    "Entschuldigung",
+    "Regenschirm"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай прогноз.",
+     "title": "Wetter",
+     "fields": [
+      [
+       "Heute",
+       "regnet"
+      ],
+      [
+       "Morgen",
+       "die Sonne scheint"
+      ],
+      [
+       "Übermorgen",
+       "ist es kalt"
+      ]
+     ],
+     "question": "Яка погода завтра?",
+     "right": "світить сонце",
+     "wrong": [
+      "іде дощ",
+      "іде сніг"
+     ],
+     "why": "Morgen scheint die Sonne — завтра світить сонце."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від школи.",
+     "sender": "Schule (SMS)",
+     "body": "Guten Tag. Morgen ist es kalt. Das Kind braucht eine Jacke und eine Mütze. Danke.",
+     "question": "Що потрібно дитині завтра?",
+     "right": "куртка й шапка",
+     "wrong": [
+      "парасолька",
+      "лише взуття"
+     ],
+     "why": "Jacke, Mütze — куртка, шапка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У прогнозі «Frost». Що це?",
+     "right": "мороз",
+     "wrong": [
+      "спека",
+      "дощ"
+     ],
+     "why": "Frost — мороз."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "куртка",
+       "Jacke"
+      ],
+      [
+       "шапка",
+       "Mütze"
+      ],
+      [
+       "взуття",
+       "Schuhe"
+      ],
+      [
+       "парасолька",
+       "Regenschirm"
+      ]
+     ],
+     "why": "Це слова про одяг."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що іде дощ.",
+     "right": "Regnet.",
+     "wrong": [
+      "Ist regnet.",
+      "Regnet ist."
+     ],
+     "why": "Regnet — іде дощ."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із подругою.",
+     "sender": "Freundin (Chat)",
+     "body": "Hallo! Heute ist es kalt und es regnet. Hast du eine Jacke? Danke.",
+     "question": "Що питає подруга?",
+     "right": "чи є в тебе куртка",
+     "wrong": [
+      "чи є в тебе паспорт",
+      "коли виплата"
+     ],
+     "why": "Jacke — куртка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, heute regnet es. Ich brauche einen Regenschirm.",
+     "statement": "Людині потрібна парасолька.",
+     "answer": true,
+     "why": "Regenschirm — парасолька."
+    }
+   ]
+  },
+  {
+   "title": "Гра: що вдягнути",
+   "goal": "Закріпити погоду й одяг в грі.",
+   "repeat": [
+    "Jacke",
+    "Regenschirm",
+    "Regnet",
+    "Entschuldigung",
+    "heute",
+    "Das",
+    "Guten Tag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда розкидав одяг. З’єднай.",
+     "pairs": [
+      [
+       "куртка",
+       "Jacke"
+      ],
+      [
+       "штани",
+       "Hose"
+      ],
+      [
+       "светр",
+       "Pullover"
+      ],
+      [
+       "шапка",
+       "Mütze"
+      ],
+      [
+       "парасолька",
+       "Regenschirm"
+      ]
+     ],
+     "why": "Це слова про одяг."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Wie ist das Wetter?",
+      "Nachbar: Heute regnet es.",
+      "Du: Ich brauche einen Regenschirm.",
+      "Nachbar: Und es ist kalt."
+     ],
+     "why": "Спершу погода, потім що потрібно."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «мені холодно»?",
+     "right": "Mir ist kalt",
+     "wrong": [
+      "Mir ist warm",
+      "Ich bin nass"
+     ],
+     "why": "Mir ist kalt — мені холодно."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Heute ist es warm. Die Sonne scheint.",
+     "statement": "Сьогодні світить сонце.",
+     "answer": true,
+     "why": "Die Sonne scheint — світить сонце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що тобі тепло.",
+     "right": "Mir ist warm.",
+     "wrong": [
+      "Mir ist warm ist.",
+      "Warm ist mir ist."
+     ],
+     "why": "Mir ist warm — мені тепло."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Heute {regnet}.",
+      "Ich brauche {Regenschirm}.",
+      "Mir ist {kalt}."
+     ],
+     "extra": [
+      "heiß"
+     ],
+     "why": "Heute regnet es — сьогодні йде дощ, ich brauche einen Regenschirm — мені потрібна парасолька, mir ist kalt — мені холодно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені холодно». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, mir ist kalt.",
+     "why": "Entschuldigung, mir ist kalt — вибачте, мені холодно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши німецькою слово «куртка».",
+     "sentence": "Ich brauche ein ___.",
+     "answers": [
+      "eine Jacke"
+     ],
+     "hint": "Починається на e, 10 літер.",
+     "why": "Jacke — куртка. У фразі пишемо eine Jacke."
+    }
+   ]
+  }
+ ]
+}

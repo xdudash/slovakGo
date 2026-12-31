@@ -1,0 +1,1340 @@
+{
+ "id": "de-a1-u069",
+ "lessons": [
+  {
+   "title": "Чат, група, контакт, голосове",
+   "goal": "Попросити написати вам.",
+   "repeat": [
+    "Nachricht",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Messenger-Chat",
+     "uk": "чат",
+     "say": "месенджер-чат",
+     "exCs": "Der Messenger-Chat ist hier.",
+     "exUk": "Чат тут."
+    },
+    {
+     "cs": "Gruppe",
+     "uk": "група",
+     "say": "ґруппе",
+     "exCs": "Das ist eine Gruppe.",
+     "exUk": "Це група."
+    },
+    {
+     "cs": "Kontakt",
+     "uk": "контакт",
+     "say": "контакт",
+     "exCs": "Der Kontakt ist hier.",
+     "exUk": "Контакт тут."
+    },
+    {
+     "cs": "Sprachnachricht",
+     "uk": "голосове повідомлення",
+     "say": "шпрахнахріхт",
+     "exCs": "Die Sprachnachricht ist hier.",
+     "exUk": "Голосове повідомлення тут."
+    },
+    {
+     "cs": "Schreib mir",
+     "uk": "напиши мені",
+     "say": "шрайб мір",
+     "exCs": "Guten Tag, schreib mir.",
+     "exUk": "Добрий день, напиши мені."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш написати. Що кажеш?",
+     "right": "Schreib mir.",
+     "wrong": [
+      "Der Messenger-Chat und die Gruppe sind hier.",
+      "Der Kontakt und die Sprachnachricht sind gut."
+     ],
+     "why": "Schreib mir — напиши мені."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чат",
+       "Messenger-Chat"
+      ],
+      [
+       "група",
+       "Gruppe"
+      ],
+      [
+       "контакт",
+       "Kontakt"
+      ],
+      [
+       "голосове повідомлення",
+       "Sprachnachricht"
+      ],
+      [
+       "напиши мені",
+       "Schreib mir"
+      ]
+     ],
+     "why": "Це слова про чат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Messenger-Chat, Gruppe, Kontakt, Sprachnachricht. Die Nachricht ist hier.",
+     "statement": "Це про чат.",
+     "answer": true,
+     "why": "Sprachnachricht — голосове повідомлення."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Freund",
+       "Guten Tag. Was möchtest du?"
+      ],
+      [
+       "Du",
+       "Schreib mir."
+      ]
+     ],
+     "right": "Ти просиш написати.",
+     "wrong": [
+      "Ти просиш не писати.",
+      "Ти питаєш, де зупинка."
+     ],
+     "why": "Schreib mir — напиши мені."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «група».",
+     "sentence": "Das ist eine ___.",
+     "answers": [
+      "Gruppe"
+     ],
+     "hint": "Починається на G, шість літер.",
+     "why": "Gruppe — група."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що чат тут.",
+     "sentence": "[Der Messenger-Chat|Der Kontakt] ist hier.",
+     "why": "Messenger-Chat — чат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш написати.",
+     "right": "Guten Tag, schreib mir.",
+     "wrong": [
+      "Guten Tag, mir schreib ist.",
+      "Ist guten Tag schreib mir."
+     ],
+     "why": "Schreib mir — напиши мені."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, контакт тут». Почни зі слова «Danke».",
+     "sentence": "Danke, der Kontakt ist hier.",
+     "why": "Kontakt — контакт."
+    }
+   ]
+  },
+  {
+   "title": "Відповісти, надіслати, прочитати, видалити",
+   "goal": "Попросити надіслати фото.",
+   "repeat": [
+    "Nachricht",
+    "Guten Tag",
+    "Freund",
+    "Was"
+   ],
+   "words": [
+    {
+     "cs": "antworten",
+     "uk": "відповісти",
+     "say": "антвортен",
+     "exCs": "Ich möchte antworten.",
+     "exUk": "Хочу відповісти."
+    },
+    {
+     "cs": "abschicken",
+     "uk": "надіслати",
+     "say": "абшікен",
+     "exCs": "Ich möchte eine Nachricht abschicken.",
+     "exUk": "Хочу надіслати повідомлення."
+    },
+    {
+     "cs": "durchlesen",
+     "uk": "прочитати",
+     "say": "дурхлезен",
+     "exCs": "Ich möchte die Nachricht durchlesen.",
+     "exUk": "Хочу прочитати повідомлення."
+    },
+    {
+     "cs": "löschen",
+     "uk": "видалити",
+     "say": "льошен",
+     "exCs": "Ich möchte die Nachricht löschen.",
+     "exUk": "Хочу видалити повідомлення."
+    },
+    {
+     "cs": "Schick mir ein Foto",
+     "uk": "надішли мені фото",
+     "say": "шік мір айн фото",
+     "exCs": "Guten Tag, schick mir ein Foto.",
+     "exUk": "Добрий день, надішли мені фото."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш фото. Що кажеш?",
+     "right": "Schick mir ein Foto.",
+     "wrong": [
+      "Ich möchte antworten und abschicken.",
+      "Ich möchte die Nachricht durchlesen und löschen."
+     ],
+     "why": "Schick mir ein Foto — надішли мені фото."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Antworten, abschicken, durchlesen, löschen. Die Nachricht ist hier.",
+     "statement": "Це про чат.",
+     "answer": true,
+     "why": "Löschen — видалити."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Freund",
+       "Guten Tag. Was möchtest du?"
+      ],
+      [
+       "Du",
+       "Schick mir ein Foto."
+      ]
+     ],
+     "right": "Ти просиш надіслати фото.",
+     "wrong": [
+      "Ти просиш видалити чат.",
+      "Ти просиш не відповідати."
+     ],
+     "why": "Schick mir ein Foto — надішли мені фото."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «надіслати».",
+     "sentence": "Ich möchte die Nachricht ___.",
+     "answers": [
+      "abschicken"
+     ],
+     "hint": "Починається на a, 10 літер.",
+     "why": "Abschicken — надіслати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш відповісти.",
+     "sentence": "Ich möchte [antworten|löschen].",
+     "why": "Antworten — відповісти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш надіслати фото.",
+     "right": "Guten Tag, schick mir ein Foto.",
+     "wrong": [
+      "Guten Tag, Foto schick mir ist.",
+      "Ist guten Tag schick mir ein Foto."
+     ],
+     "why": "Schick mir ein Foto — надішли мені фото."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Хочу прочитати повідомлення». Почни зі слова «Ich».",
+     "sentence": "Ich möchte heute die Nachricht durchlesen.",
+     "why": "Durchlesen — прочитати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відповісти",
+       "antworten"
+      ],
+      [
+       "надіслати",
+       "abschicken"
+      ],
+      [
+       "прочитати",
+       "durchlesen"
+      ],
+      [
+       "видалити",
+       "löschen"
+      ],
+      [
+       "надішли мені фото",
+       "Schick mir ein Foto"
+      ]
+     ],
+     "why": "Це слова про чат."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: чат",
+   "goal": "Повторити слова про чат.",
+   "repeat": [
+    "Messenger-Chat",
+    "Gruppe",
+    "Kontakt",
+    "Sprachnachricht",
+    "Schreib mir",
+    "antworten",
+    "abschicken",
+    "Schick mir ein Foto"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чат",
+       "Messenger-Chat"
+      ],
+      [
+       "контакт",
+       "Kontakt"
+      ],
+      [
+       "голосове повідомлення",
+       "Sprachnachricht"
+      ],
+      [
+       "відповісти",
+       "antworten"
+      ],
+      [
+       "надішли мені фото",
+       "Schick mir ein Foto"
+      ]
+     ],
+     "why": "Це слова про чат."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Guten Tag. Was möchtest du?",
+      "Du: Schreib mir. Schick mir ein Foto.",
+      "Freund: Gut.",
+      "Du: Danke."
+     ],
+     "why": "Спершу прохання, потім відповідь."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «група»?",
+     "right": "Gruppe",
+     "wrong": [
+      "abschicken und Messenger-Chat",
+      "zu Hause antworten"
+     ],
+     "why": "Gruppe — група."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, schreib mir. Ich möchte eine Nachricht abschicken.",
+     "statement": "Хочу надіслати повідомлення.",
+     "answer": true,
+     "why": "Abschicken — надіслати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Ich möchte eine Nachricht [abschicken|beantworten].",
+     "why": "Abschicken — надіслати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «чат».",
+     "sentence": "Entschuldigung, der ___ ist hier.",
+     "answers": [
+      "Messenger-Chat"
+     ],
+     "hint": "Починається на M, 14 літер.",
+     "why": "Messenger-Chat — чат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш написати.",
+     "right": "Entschuldigung, schreib mir.",
+     "wrong": [
+      "Entschuldigung, mir schreib ist.",
+      "Ist Entschuldigung schreib mir."
+     ],
+     "why": "Schreib mir — напиши мені."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, пошли мені фото». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, schick mir heute ein Foto.",
+     "why": "Schick mir ein Foto — надішли мені фото."
+    }
+   ]
+  },
+  {
+   "title": "Смайлик, онлайн, офлайн, заблокувати",
+   "goal": "Запитати, чи є час.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Ich bin"
+   ],
+   "words": [
+    {
+     "cs": "Smiley",
+     "uk": "смайлик",
+     "say": "смайлі",
+     "exCs": "Der Smiley ist hier.",
+     "exUk": "Смайлик тут."
+    },
+    {
+     "cs": "online",
+     "uk": "онлайн",
+     "say": "онлайн",
+     "exCs": "Ich bin online.",
+     "exUk": "Я онлайн."
+    },
+    {
+     "cs": "offline",
+     "uk": "офлайн",
+     "say": "оффлайн",
+     "exCs": "Ich bin offline.",
+     "exUk": "Я офлайн."
+    },
+    {
+     "cs": "blockieren",
+     "uk": "заблокувати",
+     "say": "блокірен",
+     "exCs": "Ich möchte den Kontakt blockieren.",
+     "exUk": "Хочу заблокувати контакт."
+    },
+    {
+     "cs": "Hast du Zeit",
+     "uk": "маєш час",
+     "say": "гаст ду цайт",
+     "exCs": "Guten Tag, hast du Zeit?",
+     "exUk": "Добрий день, маєш час?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш, чи є час. Що кажеш?",
+     "right": "Hast du Zeit?",
+     "wrong": [
+      "Der Smiley und online sind hier.",
+      "Offline und heute blockieren."
+     ],
+     "why": "Hast du Zeit — маєш час."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Hast du Zeit?"
+      ],
+      [
+       "Freund",
+       "Ja. Ich bin online."
+      ]
+     ],
+     "right": "Ти питаєш, чи є час.",
+     "wrong": [
+      "Ти питаєш, де аптека.",
+      "Ти просиш рахунок."
+     ],
+     "why": "Hast du Zeit — маєш час."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «смайлик».",
+     "sentence": "Ich möchte ___.",
+     "answers": [
+      "Smiley"
+     ],
+     "hint": "Починається на S, шість літер.",
+     "why": "Smiley — смайлик. Без діакритики Smiley."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що ти онлайн.",
+     "sentence": "Ich bin [online|offline].",
+     "why": "Online — онлайн."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи є час.",
+     "right": "Guten Tag, hast du Zeit?",
+     "wrong": [
+      "Guten Tag, Zeit hast du ist?",
+      "Ist guten Tag hast du Zeit?"
+     ],
+     "why": "Hast du Zeit — маєш час."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, смайлик тут». Почни зі слова «Danke».",
+     "sentence": "Danke, der Smiley ist hier.",
+     "why": "Smiley — смайлик."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "смайлик",
+       "Smiley"
+      ],
+      [
+       "онлайн",
+       "online"
+      ],
+      [
+       "офлайн",
+       "offline"
+      ],
+      [
+       "заблокувати",
+       "blockieren"
+      ],
+      [
+       "маєш час",
+       "Hast du Zeit"
+      ]
+     ],
+     "why": "Це слова про чат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Smiley, online, offline, blockieren. Das Telefon ist hier.",
+     "statement": "Це про чат.",
+     "answer": true,
+     "why": "Online — онлайн."
+    }
+   ]
+  },
+  {
+   "title": "Відписати, емодзі, гаразд, супер",
+   "goal": "Запитати, чи ти онлайн.",
+   "repeat": [
+    "Guten Tag",
+    "Entschuldigung",
+    "Freund",
+    "Ich möchte"
+   ],
+   "words": [
+    {
+     "cs": "zurückschreiben",
+     "uk": "відписати",
+     "say": "цурюкшрайбен",
+     "exCs": "Ich möchte zurückschreiben.",
+     "exUk": "Хочу відписати."
+    },
+    {
+     "cs": "Emoji",
+     "uk": "емодзі",
+     "say": "емоджі",
+     "exCs": "Das Emoji ist hier.",
+     "exUk": "Емодзі тут."
+    },
+    {
+     "cs": "prima",
+     "uk": "гаразд",
+     "say": "пріма",
+     "exCs": "Das ist prima.",
+     "exUk": "Це гаразд."
+    },
+    {
+     "cs": "klasse",
+     "uk": "супер",
+     "say": "классе",
+     "exCs": "Das ist klasse.",
+     "exUk": "Це супер."
+    },
+    {
+     "cs": "Bist du online",
+     "uk": "ти онлайн",
+     "say": "бист ду онлайн",
+     "exCs": "Guten Tag, bist du online?",
+     "exUk": "Добрий день, ти онлайн?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш, чи він онлайн. Що кажеш?",
+     "right": "Bist du online?",
+     "wrong": [
+      "Zurückschreiben und das Emoji sind hier.",
+      "Das ist prima und klasse."
+     ],
+     "why": "Bist du online — ти онлайн."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «гаразд».",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "prima"
+     ],
+     "hint": "Починається на p, п’ять літер.",
+     "why": "Prima — гаразд."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що це супер.",
+     "sentence": "Das ist [klasse|prima].",
+     "why": "Klasse — супер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи він онлайн.",
+     "right": "Guten Tag, bist du online?",
+     "wrong": [
+      "Guten Tag, online bist du ist?",
+      "Ist guten Tag bist du online?"
+     ],
+     "why": "Bist du online — ти онлайн."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу відписати». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich möchte heute zurückschreiben.",
+     "why": "Zurückschreiben — відписати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відписати",
+       "zurückschreiben"
+      ],
+      [
+       "емодзі",
+       "Emoji"
+      ],
+      [
+       "гаразд",
+       "prima"
+      ],
+      [
+       "супер",
+       "klasse"
+      ],
+      [
+       "ти онлайн",
+       "Bist du online"
+      ]
+     ],
+     "why": "Це слова про чат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zurückschreiben, Emoji, prima, klasse. Das Telefon ist hier.",
+     "statement": "Це про чат.",
+     "answer": true,
+     "why": "Prima — гаразд."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Bist du online?"
+      ],
+      [
+       "Freund",
+       "Ja. Das ist klasse."
+      ]
+     ],
+     "right": "Ти питаєш, чи він онлайн.",
+     "wrong": [
+      "Ти питаєш про ціну.",
+      "Ти питаєш про погоду."
+     ],
+     "why": "Bist du online — ти онлайн."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в чаті",
+   "goal": "Закріпити чат у розмові.",
+   "repeat": [
+    "Schreib mir",
+    "Schick mir ein Foto",
+    "Hast du Zeit",
+    "Bist du online",
+    "Messenger-Chat",
+    "Gruppe",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Guten Tag. Bist du online?",
+      "Du: Ich bin online. Hast du Zeit?",
+      "Freund: Ja. Schreib mir.",
+      "Du: Danke."
+     ],
+     "why": "Спершу онлайн, потім час."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Freund",
+       "Guten Tag. Was möchtest du?"
+      ],
+      [
+       "Du",
+       "Hast du Zeit? Schick mir ein Foto."
+      ]
+     ],
+     "right": "Ти питаєш про час і просиш фото.",
+     "wrong": [
+      "Ти просиш видалити чат.",
+      "Ти прощаєшся і йдеш спати."
+     ],
+     "why": "Hast du Zeit — маєш час."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, чат тут». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, der Messenger-Chat ist heute hier.",
+     "why": "Messenger-Chat — чат."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Просиш написати",
+       "Schreib mir."
+      ],
+      [
+       "Просиш фото",
+       "Schick mir ein Foto."
+      ],
+      [
+       "Питаєш про час",
+       "Hast du Zeit?"
+      ],
+      [
+       "Питаєш про онлайн",
+       "Bist du online?"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш надіслати фото.",
+     "right": "Entschuldigung, schick mir ein Foto.",
+     "wrong": [
+      "Entschuldigung, Foto schick mir ist.",
+      "Ist Entschuldigung schick mir ein Foto."
+     ],
+     "why": "Schick mir ein Foto — надішли мені фото."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Messenger-Chat ist hier. Die Gruppe ist dort.",
+     "statement": "Група там.",
+     "answer": true,
+     "why": "Gruppe — група."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «ти онлайн»?",
+     "right": "Bist du online",
+     "wrong": [
+      "Schreib mir heute",
+      "Schick mir ein Foto"
+     ],
+     "why": "Bist du online — ти онлайн."
+    }
+   ]
+  },
+  {
+   "title": "Надішлю тобі, відпиши, зателефонуй",
+   "goal": "Попросити зателефонувати.",
+   "repeat": [
+    "Guten Tag",
+    "Entschuldigung",
+    "Freund",
+    "Was"
+   ],
+   "words": [
+    {
+     "cs": "Ich schicke dir",
+     "uk": "надішлю тобі",
+     "say": "іх шіке дір",
+     "exCs": "Guten Tag, ich schicke dir ein Foto.",
+     "exUk": "Добрий день, надішлю тобі фото."
+    },
+    {
+     "cs": "Ich lese es mir durch",
+     "uk": "прочитаю це",
+     "say": "іх лезе ес мір дурх",
+     "exCs": "Guten Tag, ich lese es mir durch.",
+     "exUk": "Добрий день, прочитаю це."
+    },
+    {
+     "cs": "Antworte mir",
+     "uk": "відпиши мені",
+     "say": "антворте мір",
+     "exCs": "Bitte, antworte mir.",
+     "exUk": "Будь ласка, відпиши мені."
+    },
+    {
+     "cs": "Ruf mich an",
+     "uk": "зателефонуй мені",
+     "say": "руф міх ан",
+     "exCs": "Bitte, ruf mich an.",
+     "exUk": "Будь ласка, зателефонуй мені."
+    },
+    {
+     "cs": "Was ist los",
+     "uk": "що сталося",
+     "say": "вас іст лос",
+     "exCs": "Guten Tag, was ist los?",
+     "exUk": "Добрий день, що сталося?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш зателефонувати. Що кажеш?",
+     "right": "Ruf mich an.",
+     "wrong": [
+      "Ich schicke dir und lese es mir durch.",
+      "Antworte mir und was ist los."
+     ],
+     "why": "Ruf mich an — зателефонуй мені."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти просиш відписати.",
+     "sentence": "[Antworte mir|Ruf mich an].",
+     "why": "Antworte mir — відпиши мені."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що надішлеш.",
+     "right": "Guten Tag, ich schicke dir ein Foto.",
+     "wrong": [
+      "Guten Tag, Foto schicke ich dir ist.",
+      "Ist guten Tag ich schicke dir ein Foto."
+     ],
+     "why": "Ich schicke dir — надішлю тобі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, що сталося?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, was ist heute los?",
+     "why": "Was ist los — що сталося?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "надішлю тобі",
+       "Ich schicke dir"
+      ],
+      [
+       "прочитаю це",
+       "Ich lese es mir durch"
+      ],
+      [
+       "відпиши мені",
+       "Antworte mir"
+      ],
+      [
+       "зателефонуй мені",
+       "Ruf mich an"
+      ],
+      [
+       "що сталося",
+       "Was ist los"
+      ]
+     ],
+     "why": "Це фрази чату."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich schicke dir ein Foto. Ich lese es mir durch. Das Handy ist hier.",
+     "statement": "Це про чат.",
+     "answer": true,
+     "why": "Ich schicke dir — надішлю тобі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Freund",
+       "Guten Tag. Was ist los?"
+      ],
+      [
+       "Du",
+       "Ruf mich an."
+      ]
+     ],
+     "right": "Ти просиш зателефонувати.",
+     "wrong": [
+      "Ти просиш не телефонувати.",
+      "Ти питаєш, де вихід."
+     ],
+     "why": "Ruf mich an — зателефонуй мені."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши фразу.",
+     "sentence": "Was ist ___?",
+     "answers": [
+      "los"
+     ],
+     "hint": "Починається на l, три літери.",
+     "why": "Los — відбувається. Без діакритики los."
+    }
+   ]
+  },
+  {
+   "title": "Не бачу повідомлення, я офлайн",
+   "goal": "Сказати, що повідомлення не прийшло.",
+   "repeat": [
+    "Guten Tag",
+    "Entschuldigung",
+    "offline",
+    "Ich bin"
+   ],
+   "words": [
+    {
+     "cs": "Ich sehe die Nachricht nicht",
+     "uk": "не бачу повідомлення",
+     "say": "іх зеє ді нахріхт ніхт",
+     "exCs": "Guten Tag, ich sehe die Nachricht nicht.",
+     "exUk": "Добрий день, не бачу повідомлення."
+    },
+    {
+     "cs": "Die Nachricht ist nicht angekommen",
+     "uk": "мені не прийшло повідомлення",
+     "say": "ді нахріхт іст ніхт анґекоммен",
+     "exCs": "Guten Tag, die Nachricht ist nicht angekommen.",
+     "exUk": "Добрий день, мені не прийшло повідомлення."
+    },
+    {
+     "cs": "Wann bist du online",
+     "uk": "коли ти будеш онлайн",
+     "say": "ван бист ду онлайн",
+     "exCs": "Guten Tag, wann bist du online?",
+     "exUk": "Добрий день, коли ти будеш онлайн?"
+    },
+    {
+     "cs": "Ich bin offline",
+     "uk": "я офлайн",
+     "say": "іх бін оффліне",
+     "exCs": "Entschuldigung, ich bin offline.",
+     "exUk": "Вибачте, я офлайн."
+    },
+    {
+     "cs": "Na ja",
+     "uk": "ой леле",
+     "say": "на я",
+     "exCs": "Entschuldigung, na ja.",
+     "exUk": "Вибачте, ой леле."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Повідомлення не прийшло. Що кажеш?",
+     "right": "Die Nachricht ist nicht angekommen.",
+     "wrong": [
+      "Ich bin offline und na ja.",
+      "Wann bist du online und ich sehe nicht."
+     ],
+     "why": "Die Nachricht ist nicht angekommen — мені не прийшло повідомлення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що ти офлайн.",
+     "right": "Entschuldigung, ich bin offline.",
+     "wrong": [
+      "Entschuldigung, offline bin ich ist.",
+      "Ist Entschuldigung ich bin offline."
+     ],
+     "why": "Ich bin offline — я офлайн."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, не бачу повідомлення». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich sehe heute die Nachricht nicht.",
+     "why": "Ich sehe die Nachricht nicht — не бачу повідомлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "не бачу повідомлення",
+       "Ich sehe die Nachricht nicht"
+      ],
+      [
+       "мені не прийшло повідомлення",
+       "Die Nachricht ist nicht angekommen"
+      ],
+      [
+       "коли ти будеш онлайн",
+       "Wann bist du online"
+      ],
+      [
+       "я офлайн",
+       "Ich bin offline"
+      ],
+      [
+       "ой леле",
+       "Na ja"
+      ]
+     ],
+     "why": "Це фрази чату."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich sehe die Nachricht nicht. Ich bin offline. Das Telefon ist hier.",
+     "statement": "Це про чат.",
+     "answer": true,
+     "why": "Ich bin offline — я офлайн."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У чаті.",
+     "dialogue": [
+      [
+       "Freund",
+       "Guten Tag. Ich habe eine Nachricht geschickt."
+      ],
+      [
+       "Du",
+       "Ich sehe die Nachricht nicht."
+      ]
+     ],
+     "right": "Ти кажеш, що не бачиш повідомлення.",
+     "wrong": [
+      "Ти кажеш, що все прочитав.",
+      "Ти кажеш, що видалив чат."
+     ],
+     "why": "Ich sehe die Nachricht nicht — не бачу повідомлення."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши фразу.",
+     "sentence": "Ich bin ___.",
+     "answers": [
+      "offline"
+     ],
+     "hint": "Починається на o, сім літер.",
+     "why": "Offline — офлайн."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, коли він онлайн.",
+     "sentence": "[Wann bist du online|Ich bin offline]?",
+     "why": "Wann bist du online — коли ти будеш онлайн."
+    }
+   ]
+  },
+  {
+   "title": "З життя: група, SMS і табличка",
+   "goal": "Прочитати групу, SMS і табличку.",
+   "repeat": [
+    "Hast du Zeit",
+    "Ruf mich an",
+    "Ich bin offline",
+    "Entschuldigung",
+    "blockieren",
+    "Antworte mir",
+    "Guten Tag",
+    "Ich schicke dir"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай опис групи.",
+     "title": "Gruppe",
+     "fields": [
+      [
+       "Wer",
+       "Freunde aus dem Kurs"
+      ],
+      [
+       "Wann",
+       "jeden Abend"
+      ],
+      [
+       "Was",
+       "Fotos und Sprachnachrichten"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "група друзів у чаті",
+     "wrong": [
+      "список покупок на цілий тиждень вперед",
+      "оголошення про роботу в далекому місті"
+     ],
+     "why": "Gruppe — група."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Ich schicke dir ein Foto. Antworte mir. Hast du Zeit?",
+     "question": "Що в SMS?",
+     "right": "обіцяє надіслати фото",
+     "wrong": [
+      "просить видалити всі повідомлення негайно",
+      "скаржиться, що телефон зламаний уже тиждень"
+     ],
+     "why": "Ich schicke dir — надішлю тобі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У чаті «Ich bin offline». Що це?",
+     "right": "я офлайн",
+     "wrong": [
+      "я вже на зупинці біля дому",
+      "я не маю вільного часу ввечері"
+     ],
+     "why": "Ich bin offline — я офлайн."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "смайлик",
+       "Smiley"
+      ],
+      [
+       "онлайн",
+       "online"
+      ],
+      [
+       "офлайн",
+       "offline"
+      ],
+      [
+       "заблокувати",
+       "blockieren"
+      ]
+     ],
+     "why": "Це слова про чат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш зателефонувати.",
+     "right": "Entschuldigung, ruf mich an.",
+     "wrong": [
+      "Entschuldigung, mich ruf an ist.",
+      "Ist Entschuldigung ruf mich an."
+     ],
+     "why": "Ruf mich an — зателефонуй мені."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай табличку.",
+     "sender": "Café (Tafel)",
+     "body": "Das Internet ist gratis. Vielen Dank.",
+     "question": "Що це означає?",
+     "right": "інтернет безкоштовний",
+     "wrong": [
+      "інтернет працює лише вночі для всіх",
+      "інтернет коштує дуже дорого для гостей"
+     ],
+     "why": "Internet — інтернет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Messenger-Chat ist hier. Die Sprachnachricht ist dort.",
+     "statement": "Чат тут.",
+     "answer": true,
+     "why": "Messenger-Chat — чат."
+    }
+   ]
+  },
+  {
+   "title": "Гра: чат",
+   "goal": "Закріпити чат у грі.",
+   "repeat": [
+    "Schreib mir",
+    "Schick mir ein Foto",
+    "Hast du Zeit",
+    "Bist du online",
+    "Ruf mich an",
+    "Ich bin offline",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт ходить по клавіатурі. З’єднай.",
+     "pairs": [
+      [
+       "напиши мені",
+       "Schreib mir"
+      ],
+      [
+       "надішли мені фото",
+       "Schick mir ein Foto"
+      ],
+      [
+       "маєш час",
+       "Hast du Zeit"
+      ],
+      [
+       "ти онлайн",
+       "Bist du online"
+      ],
+      [
+       "зателефонуй мені",
+       "Ruf mich an"
+      ]
+     ],
+     "why": "Це фрази чату."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Guten Tag. Bist du online?",
+      "Du: Ich bin offline. Ruf mich an.",
+      "Freund: Gut.",
+      "Du: Danke."
+     ],
+     "why": "Спершу офлайн, потім дзвінок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я офлайн»?",
+     "right": "Ich bin offline",
+     "wrong": [
+      "Bist du heute online",
+      "Hast du abends Zeit"
+     ],
+     "why": "Ich bin offline — я офлайн."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Messenger-Chat ist hier. Ruf mich an.",
+     "statement": "Зателефонуй мені.",
+     "answer": true,
+     "why": "Ruf mich an — зателефонуй мені."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи є час.",
+     "right": "Entschuldigung, hast du Zeit?",
+     "wrong": [
+      "Entschuldigung, Zeit hast du ist?",
+      "Ist Entschuldigung hast du Zeit?"
+     ],
+     "why": "Hast du Zeit — маєш час."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Schreib} mir.",
+      "{Schick} mir ein Foto.",
+      "Ich bin {offline}."
+     ],
+     "extra": [
+      "klasse"
+     ],
+     "why": "Це фрази чату."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, ти онлайн?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, bist du heute online?",
+     "why": "Bist du online — ти онлайн."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «група».",
+     "sentence": "Entschuldigung, der ___ ist hier.",
+     "answers": [
+      "Gruppe"
+     ],
+     "hint": "Починається на G, шість літер.",
+     "why": "Gruppe — група."
+    }
+   ]
+  }
+ ]
+}

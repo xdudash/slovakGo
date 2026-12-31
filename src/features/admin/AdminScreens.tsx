@@ -1,10 +1,13 @@
 import { IntegrationHealth } from "../../components/IntegrationHealth";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Route, Routes, useNavigate, useParams } from "react-router-dom";
 import {
   AlertCircle, Bell, BookOpen, CheckCircle2, ChevronRight, Crown, Download,
   Eye, EyeOff, FileJson, Medal, Play, RefreshCw, Search, Send, Trash2, Upload, UserRound, Users, X
 } from "lucide-react";
+import { APPS, type AppId } from "../../../shared/apps";
+import { getAdminLessonApp, useAdminScope } from "../../services/adminScope";
+import { AdminAppSwitcher, AppBadge } from "./AdminAppSwitcher";
 import { AppShell } from "../../components/AppShell";
 import { Button, Card, Field, Modal, PageHeader } from "../../components/ui";
 import { apiClient, fetchAllLessons, type CoursePlan } from "../../services/apiClient";
@@ -14,14 +17,17 @@ import { toPlainText } from "../../utils/lessonLocale";
 import { parseImportJson } from "../../services/lessonImport";
 
 export function AdminLayout() {
+  const scope = useAdminScope();
   return (
-    <AppShell role="admin">
-      <Routes>
+    <AppShell role="admin" sidebar={<AdminAppSwitcher placement="sidebar" />}>
+      <AdminAppSwitcher placement="top" />
+      {/* A new key reloads the open screen for the chosen app. */}
+      <Routes key={scope}>
         <Route path="/"             element={<Dashboard />} />
         <Route path="users"         element={<UsersScreen />} />
         <Route path="users/:userId" element={<UserDetail />} />
-        <Route path="lessons"       element={<LessonsScreen />} />
-        <Route path="import"        element={<ImportScreen />} />
+        <Route path="lessons"       element={<OneApp><LessonsScreen /></OneApp>} />
+        <Route path="import"        element={<OneApp><ImportScreen /></OneApp>} />
         <Route path="subscriptions" element={<Subscriptions />} />
         <Route path="stats"         element={<Stats />} />
         <Route path="errors"        element={<Errors />} />
@@ -29,6 +35,22 @@ export function AdminLayout() {
       </Routes>
     </AppShell>
   );
+}
+
+/** Lessons are edited, imported and deleted for one app at a time. */
+function OneApp({ children }: { children: ReactNode }) {
+  if (useAdminScope() !== "all") return children;
+  return (
+    <main className="page-content">
+      <PageHeader title="Уроки" />
+      <Card><p>Обери один застосунок. Уроки кожної мови змінюються окремо, щоб не зачепити інші курси.</p></Card>
+    </main>
+  );
+}
+
+function useScopeName(): string {
+  const scope = useAdminScope();
+  return scope === "all" ? "Усі застосунки" : APPS[scope].name;
 }
 
 function useAdminData() {
@@ -39,9 +61,12 @@ function useAdminData() {
 
 // ── DASHBOARD ───────────────────────────────────────────────────────────────
 function Dashboard() {
-  const { data } = useAdminData();
+  const scope = useAdminScope();
+  const scopeName = useScopeName();
   const navigate = useNavigate();
-  const published = data.lessons.filter((l) => l.isPublished);
+  const [apps, setApps] = useState<Awaited<ReturnType<typeof apiClient.getAdminApps>>["apps"]>([]);
+  const inScope = apps.filter((a) => scope === "all" || a.app === scope);
+  const lessonTotals = apps.length ? inScope.reduce((sum, a) => ({ published: sum.published + a.published, all: sum.all + a.lessons }), { published: 0, all: 0 }) : null;
   const [summary, setSummary] = useState<{ totalUsers: number; active7d: number; plusUsers: number } | null>(null);
   const [summaryError, setSummaryError] = useState(false);
 
@@ -52,11 +77,12 @@ function Dashboard() {
         setSummaryError(false);
       })
       .catch(() => setSummaryError(true));
+    apiClient.getAdminApps().then((d) => setApps(d.apps)).catch(() => setSummaryError(true));
   }, []);
 
   return (
     <main className="page-content">
-      <PageHeader title="Адмін-панель" subtitle="SlovakGO MVP" />
+      <PageHeader title="Адмін-панель" subtitle={scopeName} />
       <IntegrationHealth />
       {summaryError && <p className="error-text">Не вдалося завантажити серверну статистику.</p>}
       <div className="admin-stats-grid">
@@ -77,10 +103,26 @@ function Dashboard() {
         </Card>
         <Card className="admin-stat-card">
           <BookOpen size={22} color="var(--orange)" />
-          <strong>{published.length} / {data.lessons.length}</strong>
+          <strong>{lessonTotals ? `${lessonTotals.published} / ${lessonTotals.all}` : "…"}</strong>
           <span>Уроків (опубл.)</span>
         </Card>
       </div>
+
+      {scope === "all" && apps.length > 0 && (
+        <>
+          <h3 className="admin-section-title">Порівняння застосунків</h3>
+          <Card className="admin-table-card">
+            <table className="admin-apps-table">
+              <thead><tr><th scope="col">Застосунок</th><th scope="col">Користувачів</th><th scope="col">Активні (7д)</th><th scope="col">Plus</th><th scope="col">Уроків (опубл.)</th></tr></thead>
+              <tbody>
+                {apps.map((a) => (
+                  <tr key={a.app}><th scope="row">{APPS[a.app].name}</th><td>{a.users}</td><td>{a.active7d}</td><td>{a.plus}</td><td>{a.published} / {a.lessons}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </Card>
+        </>
+      )}
 
       <h3 className="admin-section-title">Швидкий доступ</h3>
       <div className="admin-quick-links">
@@ -112,18 +154,19 @@ type ImportState =
 async function exportJson(fallback: Lesson[]) {
   // The catalog holds content-less shells for most lessons, so export fetches
   // every lesson in full from the server.
-  const lessons = await fetchAllLessons().catch(() => fallback.filter((l) => !l.contentDeferred));
+  const app = getAdminLessonApp();
+  const lessons = await fetchAllLessons(app).catch(() => fallback.filter((l) => !l.contentDeferred));
   const blob = new Blob([JSON.stringify({ lessons }, null, 2)], { type: "application/json" });
   const url  = URL.createObjectURL(blob);
   const a    = document.createElement("a");
   a.href     = url;
-  a.download = `lessons-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `lessons-${app}-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   URL.revokeObjectURL(url);
 }
 
 interface AdminServerUser {
-  id: string; email: string; name: string; avatar: string | null;
+  id: string; app: AppId; email: string; name: string; avatar: string | null;
   role: string; level: string; country: string;
   subscriptionStatus: string; billingProvider: "app_store" | "stripe" | null; isBlocked: boolean;
   createdAt: string; lastSeenAt: string | null;
@@ -212,7 +255,7 @@ function LessonsScreen() {
 
   return (
     <main className="page-content">
-      <PageHeader title="Уроки" subtitle={`${data.lessons.length} уроків · ${data.lessons.filter((l) => l.isPublished).length} опубліковано`} />
+      <PageHeader title="Уроки" subtitle={`${useScopeName()} · ${data.lessons.length} уроків · ${data.lessons.filter((l) => l.isPublished).length} опубліковано`} />
 
       {/* Toolbar */}
       <div className="admin-toolbar">
@@ -267,7 +310,7 @@ function LessonsScreen() {
             <LevelPill level={lesson.level} />
             <div className="admin-lesson-info">
               <strong>{toPlainText(lesson.title)}</strong>
-              <span>{toPlainText(lesson.topic)} · {lesson.words.length} слів · {lesson.exercises.length} вправ · {lesson.xpReward} XP</span>
+              <span>{toPlainText(lesson.topic)} · {lesson.wordsCount ?? lesson.words.length} слів · {lesson.exercises.length} вправ · {lesson.xpReward} XP</span>
             </div>
             <div className="admin-lesson-actions">
               <button type="button" className="admin-icon-btn" title="Відкрити урок"
@@ -370,7 +413,46 @@ type CourseRun =
   | { phase: "done"; deleted: number; lessons: number; backupId: string }
   | { phase: "error"; message: string };
 
+/** Packed courses arrive hidden; whole levels are opened and closed for learners here. */
+function CourseLevels({ app, plan, disabled, onChange }: { app: AppId; plan: CoursePlan; disabled: boolean; onChange: () => void }) {
+  const [saving, setSaving] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function publish(level: string, published: boolean) {
+    setSaving(level); setError(null);
+    try {
+      await apiClient.courseStep(app, { step: "publish", level, published });
+      await useAppStore.getState().refreshLessons();
+      onChange();
+    } catch (e) { setError((e as Error).message); }
+    finally { setSaving(null); }
+  }
+
+  return (
+    <>
+      <table className="admin-apps-table">
+        <thead><tr><th scope="col">Рівень</th><th scope="col">Уроків у курсі</th><th scope="col">Завантажено</th><th scope="col">Бачать учні</th><th scope="col"><span className="sr-only">Дія</span></th></tr></thead>
+        <tbody>
+          {Object.entries(plan.state).map(([level, { loaded, published }]) => (
+            <tr key={level}>
+              <th scope="row"><LevelPill level={level as UserLevel} /></th><td>{plan.levels[level]}</td><td>{loaded}</td><td>{published}</td>
+              <td>
+                <button type="button" className="chip chip--sm" disabled={disabled || saving !== null || loaded === 0} onClick={() => publish(level, published < loaded)}>
+                  {saving === level ? "Зберігаємо…" : loaded > 0 && published === loaded ? "Приховати" : "Опублікувати"}
+                </button>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {error && <p className="error-text">{error}</p>}
+    </>
+  );
+}
+
 function CourseDeployCard() {
+  // Fixed for the whole run: switching apps mid-deploy must not redirect the remaining steps.
+  const [app] = useState(getAdminLessonApp);
   const [plan, setPlan] = useState<CoursePlan | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [confirming, setConfirming] = useState(false);
@@ -378,26 +460,37 @@ function CourseDeployCard() {
 
   const load = useCallback(() => {
     setLoadError(null);
-    apiClient.getCoursePlan()
+    apiClient.getCoursePlan(app)
       .then((r) => setPlan(r.plan))
       .catch((e: Error) => setLoadError(e.message));
-  }, []);
+  }, [app]);
   useEffect(() => { load(); }, [load]);
 
-  async function deploy() {
+  async function deploy(open = false) {
     setConfirming(false);
     try {
+      if (app !== "sk" && plan && !plan.prepared) {
+        setRun({ phase: "running", label: "Готуємо базу: зберігаємо копію користувачів…", done: 0, total: 0 });
+        await apiClient.courseStep(app, { step: "prepare" });
+      }
       setRun({ phase: "running", label: "Резервна копія поточних уроків…", done: 0, total: plan?.course ?? 0 });
-      const backup = await apiClient.courseStep({ step: "backup" });
+      const backup = await apiClient.courseStep(app, { step: "backup" });
       let offset = 0;
       for (;;) {
         setRun({ phase: "running", label: "Завантаження уроків курсу…", done: offset, total: plan?.course ?? 0 });
-        const r = await apiClient.courseStep({ step: "upsert", offset, limit: 40 });
+        const r = await apiClient.courseStep(app, { step: "upsert", offset, limit: 40 });
         offset = r.next ?? offset;
         if (r.done || !r.written) break;
       }
       setRun({ phase: "running", label: "Прибираємо старі уроки…", done: offset, total: offset });
-      const cleanup = await apiClient.courseStep({ step: "cleanup" });
+      const cleanup = await apiClient.courseStep(app, { step: "cleanup" });
+      if (open) {
+        const levels = Object.keys(plan?.levels ?? {});
+        for (const [i, level] of levels.entries()) {
+          setRun({ phase: "running", label: "Відкриваємо рівні учням…", done: i, total: levels.length });
+          await apiClient.courseStep(app, { step: "publish", level, published: true });
+        }
+      }
       setRun({ phase: "done", deleted: cleanup.deleted ?? 0, lessons: cleanup.lessons ?? 0, backupId: backup.backupId ?? "" });
       await useAppStore.getState().refreshLessons().catch(() => undefined);
       load();
@@ -409,10 +502,11 @@ function CourseDeployCard() {
   const busy = run.phase === "running";
   return (
     <Card className="course-deploy-card">
-      <h3 style={{ marginTop: 0 }}>Курс SlovakGO A0–C2</h3>
+      <h3 style={{ marginTop: 0 }}>Курс «{APPS[app].name}»</h3>
       {loadError && <p className="error-text">Не вдалося прочитати курс: {loadError} <button type="button" className="link-button" onClick={load}>Ще раз</button></p>}
       {!plan && !loadError && <p style={{ color: "var(--muted)" }}>Перевіряємо файли курсу…</p>}
-      {plan && (
+      {plan && plan.course === 0 && <p>Уроків цього курсу ще немає в репозиторії.</p>}
+      {plan && plan.course > 0 && (
         <>
           <p>
             У курсі <strong>{plan.course}</strong> уроків ({Object.entries(plan.levels).map(([l, n]) => `${l}: ${n}`).join(", ")}).
@@ -423,6 +517,7 @@ function CourseDeployCard() {
             <li>Старих уроків, яких немає в курсі: <strong>{plan.toDelete}</strong> (спершу збережуться в резервну копію)</li>
             {plan.lastBackup && <li>Остання резервна копія: {new Date(plan.lastBackup.at).toLocaleString()} · {plan.lastBackup.lessons} уроків</li>}
           </ul>
+          {app !== "sk" && <CourseLevels app={app} plan={plan} disabled={busy} onChange={load} />}
           {plan.toInsert === 0 && plan.toDelete === 0 && run.phase !== "done" && <p>✓ Курс уже розгорнуто.</p>}
           {(plan.toInsert > 0 || plan.toDelete > 0 || plan.toUpdate > 0) && (
             <Button disabled={busy} onClick={() => setConfirming(true)}>Розгорнути курс</Button>
@@ -441,10 +536,11 @@ function CourseDeployCard() {
       {confirming && plan && (
         <Modal label="Підтвердження розгортання курсу">
           <Card className="modal-card">
-            <h2>Розгорнути курс?</h2>
+            <h2>Розгорнути курс «{APPS[app].name}»?</h2>
             <p>Буде завантажено {plan.course} уроків курсу. {plan.toDelete > 0 ? `${plan.toDelete} старих уроків буде видалено після резервної копії.` : ""}</p>
-            <p>Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт.</p>
-            <Button onClick={deploy}>Так, розгорнути</Button>
+            <p>{app !== "sk" && !plan.prepared && "Спочатку збережемо копію користувачів і дозволимо одному email мати акаунт у кількох застосунках. "}{app !== "sk" && "Уроки можна одразу відкрити учням або завантажити прихованими. "}{app === "sk" && "Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт."}</p>
+            {app !== "sk" && <Button onClick={() => void deploy(true)}>Завантажити й відкрити учням</Button>}
+            <Button variant={app === "sk" ? "primary" : "secondary"} onClick={() => void deploy()}>{app === "sk" ? "Так, розгорнути" : "Завантажити прихованими"}</Button>
             <Button variant="secondary" onClick={() => setConfirming(false)}>Скасувати</Button>
           </Card>
         </Modal>
@@ -759,7 +855,7 @@ function UsersScreen() {
 
   return (
     <main className="page-content">
-      <PageHeader title="Користувачі" subtitle={loading ? "…" : error ? "Помилка завантаження" : `${total} акаунтів`} />
+      <PageHeader title="Користувачі" subtitle={`${useScopeName()} · ${loading ? "…" : error ? "Помилка завантаження" : `${total} акаунтів`}`} />
       <div className="admin-toolbar">
         <div className="admin-search-box">
           <Search size={15} />
@@ -805,6 +901,7 @@ function UsersScreen() {
               <span>{u.email}</span>
             </div>
             <div className="admin-user-badges">
+              <AppBadge app={u.app} />
               <span className={`admin-role-badge role-${u.role}`}>{u.role}</span>
               {u.subscriptionStatus === "plus" && <Crown size={14} color="var(--yellow-dark)" />}
               {u.subscriptionStatus === "trial" && <span className="sub-badge sub-badge--trial">trial</span>}
@@ -951,6 +1048,7 @@ function UserDetail() {
       {/* Profile info */}
       <h3 className="admin-section-title">Профіль</h3>
       <Card>
+        <div className="admin-detail-row"><span>Застосунок</span><strong>{APPS[u.app ?? "sk"].name}</strong></div>
         <div className="admin-detail-row"><span>Роль</span><strong>{u.role}</strong></div>
         <div className="admin-detail-row"><span>Рівень</span><LevelPill level={u.level as UserLevel} /></div>
         <div className="admin-detail-row"><span>Підписка</span><strong>{u.subscriptionStatus}{u.billingProvider === "app_store" ? " · App Store" : u.billingProvider === "stripe" ? " · Stripe" : ""}</strong></div>
@@ -1044,7 +1142,7 @@ function Subscriptions() {
 
   return (
     <main className="page-content">
-      <PageHeader title="Підписки" />
+      <PageHeader title="Підписки" subtitle={useScopeName()} />
       <div className="admin-stats-grid">
         <Card className="admin-stat-card"><Crown size={20} color="var(--yellow-dark)" /><strong>{loading ? "…" : counts.plus}</strong><span>Plus</span></Card>
         <Card className="admin-stat-card"><strong>{loading ? "…" : counts.trial}</strong><span>Пробний</span></Card>
@@ -1067,6 +1165,7 @@ function Subscriptions() {
           <div key={u.id} className="admin-user-row">
             <div className="admin-user-avatar">{u.avatar || u.name.slice(0, 2).toUpperCase()}</div>
             <div className="admin-user-info"><strong>{u.name}</strong><span>{u.email}</span></div>
+            <AppBadge app={u.app} />
             <span className={`sub-badge sub-badge--${u.subscriptionStatus}`}>{u.subscriptionStatus}</span>
             {u.billingProvider === "app_store"
               ? <span className="admin-role-badge" title="Підпискою керує App Store">App Store</span>
@@ -1095,6 +1194,7 @@ interface AdminStats {
 }
 
 function Stats() {
+  const scopeName = useScopeName();
   const { data } = useAdminData();
   const [stats,   setStats]   = useState<AdminStats | null>(null);
   const [loading, setLoading] = useState(true);
@@ -1115,7 +1215,7 @@ function Stats() {
 
   return (
     <main className="page-content">
-      <PageHeader title="Статистика 2.0" subtitle="Глибока аналітика" />
+      <PageHeader title="Статистика 2.0" subtitle={scopeName} />
       
       {/* Key Metrics */}
       <div className="admin-stats-grid">
@@ -1290,7 +1390,7 @@ function Errors() {
 
   return (
     <main className="page-content">
-      <PageHeader title="Помилки" subtitle="Застосунок і вправи" />
+      <PageHeader title="Помилки" subtitle={useScopeName()} />
 
       <p className="admin-section-title">Помилки застосунку {jsTotal > 0 && <span className="admin-role-badge">{jsTotal}</span>}</p>
       <Card>
@@ -1375,7 +1475,7 @@ function NotifyScreen() {
 
   return (
     <main className="page-content">
-      <PageHeader title="Push-сповіщення" subtitle="Відправити повідомлення студентам" />
+      <PageHeader title="Push-сповіщення" subtitle={`Отримають учні: ${useScopeName()}`} />
 
       <h3 className="admin-section-title">Шаблони</h3>
       <div className="notify-templates">

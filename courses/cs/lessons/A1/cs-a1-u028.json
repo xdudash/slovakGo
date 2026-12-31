@@ -1,0 +1,1341 @@
+{
+  "id": "cs-a1-u028",
+  "lessons": [
+    {
+      "title": "Кошик, візок, стелаж, самообслуговування",
+      "goal": "Взяти візок у магазині.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Co potřebujete",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "košík",
+          "uk": "кошик",
+          "say": "кошік",
+          "exCs": "Košík je u dveří.",
+          "exUk": "Кошик біля дверей."
+        },
+        {
+          "cs": "vozík",
+          "uk": "візок",
+          "say": "возік",
+          "exCs": "Vozík je těžký.",
+          "exUk": "Візок важкий."
+        },
+        {
+          "cs": "regál",
+          "uk": "стелаж",
+          "say": "регал",
+          "exCs": "Regál je plný.",
+          "exUk": "Стелаж повний."
+        },
+        {
+          "cs": "samoobsluha",
+          "uk": "самообслуговування",
+          "say": "самообслуга",
+          "exCs": "Samoobsluha je otevřená.",
+          "exUk": "Самообслуговування відкрите."
+        },
+        {
+          "cs": "Potřebuji vozík",
+          "uk": "мені потрібен візок",
+          "say": "потржебую возік",
+          "exCs": "Dobrý den, potřebuji vozík.",
+          "exUk": "Добрий день, мені потрібен візок."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти входиш у великий магазин. Що кажеш?",
+          "right": "Potřebuji vozík.",
+          "wrong": [
+            "Košík je u dveří.",
+            "Regál je plný."
+          ],
+          "why": "Potřebuji vozík — мені потрібен візок."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кошик",
+              "košík"
+            ],
+            [
+              "візок",
+              "vozík"
+            ],
+            [
+              "стелаж",
+              "regál"
+            ],
+            [
+              "самообслуговування",
+              "samoobsluha"
+            ],
+            [
+              "мені потрібен візок",
+              "Potřebuji vozík"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Košík, vozík, regál, samoobsluha. To je v obchodě.",
+          "statement": "Це в магазині.",
+          "answer": true,
+          "why": "Vozík — візок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вході.",
+          "dialogue": [
+            [
+              "Ochranka",
+              "Dobrý den. Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Potřebuji vozík."
+            ]
+          ],
+          "right": "Тобі потрібен візок.",
+          "wrong": [
+            "Тобі потрібен кошик.",
+            "Тобі потрібна сумка."
+          ],
+          "why": "Potřebuji vozík — мені потрібен візок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «кошик».",
+          "sentence": "___ je u dveří.",
+          "answers": [
+            "kosik"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Košík — кошик. Без діакритики kosik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що стелаж повний.",
+          "sentence": "[Regál|Vozík] je plný.",
+          "why": "Regál — стелаж."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш візок.",
+          "right": "Potřebuji vozík.",
+          "wrong": [
+            "Vozík potřebuji je.",
+            "Potřebuji je vozík."
+          ],
+          "why": "Potřebuji vozík — мені потрібен візок."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Візок важкий». Почни зі слова «Vozík».",
+          "sentence": "Vozík je dnes hodně těžký.",
+          "why": "Vozík — візок."
+        }
+      ]
+    },
+    {
+      "title": "Відділ, прохід, товар, покупка",
+      "goal": "Спитати, де молоко.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "prodavač",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "oddělení",
+          "uk": "відділ",
+          "say": "оддєлєні",
+          "exCs": "Oddělení je vzadu.",
+          "exUk": "Відділ позаду."
+        },
+        {
+          "cs": "ulička",
+          "uk": "прохід між полицями",
+          "say": "улічка",
+          "exCs": "Ulička je úzká.",
+          "exUk": "Прохід вузький."
+        },
+        {
+          "cs": "zboží",
+          "uk": "товар",
+          "say": "збожі",
+          "exCs": "Zboží je nové.",
+          "exUk": "Товар новий."
+        },
+        {
+          "cs": "nákup",
+          "uk": "покупка",
+          "say": "накуп",
+          "exCs": "Nákup je těžký.",
+          "exUk": "Покупка важка."
+        },
+        {
+          "cs": "Kde najdu mléko",
+          "uk": "де знайти молоко",
+          "say": "кде найду млеко",
+          "exCs": "Dobrý den, kde najdu mléko?",
+          "exUk": "Добрий день, де знайти молоко?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти шукаєш молоко. Що кажеш?",
+          "right": "Kde najdu mléko?",
+          "wrong": [
+            "Oddělení je vzadu.",
+            "Zboží je nové."
+          ],
+          "why": "Kde najdu mléko — де знайти молоко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Oddělení, ulička, zboží, nákup. To je v obchodě.",
+          "statement": "Це в магазині.",
+          "answer": true,
+          "why": "Zboží — товар."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Kde najdu mléko?"
+            ],
+            [
+              "Prodavač",
+              "Děkuju. V uličce tři."
+            ]
+          ],
+          "right": "Молоко в третьому проході.",
+          "wrong": [
+            "Молоко біля каси.",
+            "Молоко на вулиці."
+          ],
+          "why": "Kde najdu mléko — де знайти молоко."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «товар».",
+          "sentence": "___ je nové.",
+          "answers": [
+            "zbozi"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Zboží — товар. Без діакритики zbozi."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що відділ позаду.",
+          "sentence": "[Oddělení|Ulička] je vzadu.",
+          "why": "Oddělení — відділ."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де молоко.",
+          "right": "Kde najdu mléko?",
+          "wrong": [
+            "Najdu kde mléko?",
+            "Mléko kde najdu je?"
+          ],
+          "why": "Kde najdu mléko — де знайти молоко."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Покупка важка». Почни зі слова «Nákup».",
+          "sentence": "Nákup je dnes dost těžký.",
+          "why": "Nákup — покупка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відділ",
+              "oddělení"
+            ],
+            [
+              "прохід між полицями",
+              "ulička"
+            ],
+            [
+              "товар",
+              "zboží"
+            ],
+            [
+              "покупка",
+              "nákup"
+            ],
+            [
+              "де знайти молоко",
+              "Kde najdu mléko"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: магазин",
+      "goal": "Повторити вісім слів про магазин.",
+      "repeat": [
+        "košík",
+        "vozík",
+        "regál",
+        "oddělení",
+        "ulička",
+        "Potřebuji vozík",
+        "Kde najdu mléko"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кошик",
+              "košík"
+            ],
+            [
+              "стелаж",
+              "regál"
+            ],
+            [
+              "відділ",
+              "oddělení"
+            ],
+            [
+              "мені потрібен візок",
+              "Potřebuji vozík"
+            ],
+            [
+              "де знайти молоко",
+              "Kde najdu mléko"
+            ]
+          ],
+          "why": "Це магазин."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Potřebuji vozík.",
+            "Ochranka: Děkuju. Tamhle.",
+            "Ty: A kde najdu mléko?",
+            "Ochranka: V uličce tři."
+          ],
+          "why": "Спершу візок, потім молоко."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «прохід між полицями»?",
+          "right": "ulička",
+          "wrong": [
+            "regál",
+            "vozík"
+          ],
+          "why": "Ulička — прохід між полицями."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, vozík je těžký. Ulička je úzká.",
+          "statement": "Прохід вузький.",
+          "answer": true,
+          "why": "Ulička — прохід."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "[Košík|Regál] je u dveří.",
+          "why": "Košík — кошик."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «візок».",
+          "sentence": "___ je těžký.",
+          "answers": [
+            "vozik"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Vozík — візок. Без діакритики vozik."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш візок.",
+          "right": "Potřebuji vozík.",
+          "wrong": [
+            "Je potřebuji vozík.",
+            "Vozík je potřebuji."
+          ],
+          "why": "Potřebuji vozík — мені потрібен візок."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де стелаж?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je ten regál?",
+          "why": "Regál — стелаж."
+        }
+      ]
+    },
+    {
+      "title": "Список, прилавок, касирка, покупець",
+      "goal": "Піти за покупками.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "maminka",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "nákupní seznam",
+          "uk": "список покупок",
+          "say": "накупні сезнам",
+          "exCs": "Nákupní seznam je dlouhý.",
+          "exUk": "Список покупок довгий."
+        },
+        {
+          "cs": "pult",
+          "uk": "прилавок",
+          "say": "пульт",
+          "exCs": "Pult je čistý.",
+          "exUk": "Прилавок чистий."
+        },
+        {
+          "cs": "pokladní",
+          "uk": "касир",
+          "say": "покладні",
+          "exCs": "Pokladní je milá.",
+          "exUk": "Касирка мила."
+        },
+        {
+          "cs": "zákazník",
+          "uk": "покупець",
+          "say": "закажнік",
+          "exCs": "Zákazník je spokojený.",
+          "exUk": "Покупець задоволений."
+        },
+        {
+          "cs": "Jdu na nákup",
+          "uk": "іду за покупками",
+          "say": "йду на накуп",
+          "exCs": "Dobrý den, jdu na nákup.",
+          "exUk": "Добрий день, іду за покупками."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти йдеш в магазин. Що кажеш?",
+          "right": "Jdu na nákup.",
+          "wrong": [
+            "Pult je čistý.",
+            "Pokladní je milá."
+          ],
+          "why": "Jdu na nákup — іду за покупками."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Maminka",
+              "Dobrý den. Kam jdeš?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Jdu na nákup."
+            ]
+          ],
+          "right": "Ти йдеш по покупки.",
+          "wrong": [
+            "Ти йдеш до школи.",
+            "Ти йдеш додому."
+          ],
+          "why": "Jdu na nákup — іду за покупками."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «касир».",
+          "sentence": "___ je milá.",
+          "answers": [
+            "pokladni"
+          ],
+          "hint": "Вісім літер, починається на p.",
+          "why": "Pokladní — касир. Без діакритики pokladni."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що прилавок чистий.",
+          "sentence": "[Pult|Zákazník] je čistý.",
+          "why": "Pult — прилавок."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти йдеш по покупки.",
+          "right": "Jdu na nákup.",
+          "wrong": [
+            "Na nákup jdu je.",
+            "Jdu je na nákup."
+          ],
+          "why": "Jdu na nákup — іду за покупками."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Список покупок довгий». Почни зі слова «Nákupní».",
+          "sentence": "Nákupní seznam je dnes dlouhý.",
+          "why": "Nákupní seznam — список покупок."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "список покупок",
+              "nákupní seznam"
+            ],
+            [
+              "прилавок",
+              "pult"
+            ],
+            [
+              "касир",
+              "pokladní"
+            ],
+            [
+              "покупець",
+              "zákazník"
+            ],
+            [
+              "іду за покупками",
+              "Jdu na nákup"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nákupní seznam, pult, pokladní, zákazník. To je v obchodě.",
+          "statement": "Це в магазині.",
+          "answer": true,
+          "why": "Pokladní — касир."
+        }
+      ]
+    },
+    {
+      "title": "Прайс, ціна, мішок, охоронець",
+      "goal": "Шукати певний товар.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "prodavač",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "ceník",
+          "uk": "прайс",
+          "say": "ценнік",
+          "exCs": "Ceník je na zdi.",
+          "exUk": "Прайс на стіні."
+        },
+        {
+          "cs": "cena",
+          "uk": "ціна",
+          "say": "цена",
+          "exCs": "Cena je nízká.",
+          "exUk": "Ціна низька."
+        },
+        {
+          "cs": "pytel",
+          "uk": "мішок",
+          "say": "пител",
+          "exCs": "Pytel je těžký.",
+          "exUk": "Мішок важкий."
+        },
+        {
+          "cs": "hlídač",
+          "uk": "охоронець",
+          "say": "глідач",
+          "exCs": "Hlídač je u vchodu.",
+          "exUk": "Охоронець біля входу."
+        },
+        {
+          "cs": "Hledám tohle",
+          "uk": "шукаю оце",
+          "say": "глєдам тогле",
+          "exCs": "Dobrý den, hledám tohle.",
+          "exUk": "Добрий день, шукаю оце."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти показуєш товар. Що кажеш?",
+          "right": "Hledám tohle.",
+          "wrong": [
+            "Ceník je na zdi.",
+            "Cena je nízká."
+          ],
+          "why": "Hledám tohle — шукаю оце."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ціна».",
+          "sentence": "___ je nízká.",
+          "answers": [
+            "cena"
+          ],
+          "hint": "Чотири літери, починається на c.",
+          "why": "Cena — ціна."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що охоронець біля входу.",
+          "sentence": "[Hlídač|Pytel] je u vchodu.",
+          "why": "Hlídač — охоронець."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш товар.",
+          "right": "Hledám tohle.",
+          "wrong": [
+            "Tohle hledám je.",
+            "Hledám je tohle."
+          ],
+          "why": "Hledám tohle — шукаю оце."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Мішок важкий». Почни зі слова «Pytel».",
+          "sentence": "Pytel je opravdu těžký.",
+          "why": "Pytel — мішок."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прайс",
+              "ceník"
+            ],
+            [
+              "ціна",
+              "cena"
+            ],
+            [
+              "мішок",
+              "pytel"
+            ],
+            [
+              "охоронець",
+              "hlídač"
+            ],
+            [
+              "шукаю оце",
+              "Hledám tohle"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ceník, cena, pytel, hlídač. To je v obchodě.",
+          "statement": "Це в магазині.",
+          "answer": true,
+          "why": "Cena — ціна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Hledám tohle."
+            ],
+            [
+              "Prodavač",
+              "Děkuju. Je to tamhle."
+            ]
+          ],
+          "right": "Товар поряд.",
+          "wrong": [
+            "Товару немає.",
+            "Товар у складі."
+          ],
+          "why": "Hledám tohle — шукаю оце."
+        }
+      ]
+    },
+    {
+      "title": "Розмова: шукаємо товар",
+      "goal": "Закріпити слова про магазин у розмові.",
+      "repeat": [
+        "Potřebuji vozík",
+        "Kde najdu mléko",
+        "Jdu na nákup",
+        "Hledám tohle",
+        "košík",
+        "cena",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Promiňte. Hledám tohle.",
+            "Prodavač: Děkuju. Je to v uličce pět.",
+            "Ty: A kde najdu mléko?",
+            "Prodavač: Hned vedle."
+          ],
+          "why": "Спершу пошук, потім питання."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Promiňte, co hledáte?"
+            ],
+            [
+              "Ty",
+              "Mléko."
+            ]
+          ],
+          "right": "Ти шукаєш молоко.",
+          "wrong": [
+            "Ти шукаєш хліб.",
+            "Ти шукаєш сир."
+          ],
+          "why": "Kde najdu mléko — де знайти молоко."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, знайшов». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, už jsem to našel.",
+          "why": "Nákup — покупка."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Потрібен візок",
+              "Potřebuji vozík."
+            ],
+            [
+              "Де молоко?",
+              "Kde najdu mléko?"
+            ],
+            [
+              "Іду за покупками",
+              "Jdu na nákup."
+            ],
+            [
+              "Шукаєш оце",
+              "Hledám tohle."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш товар.",
+          "right": "Hledám tohle.",
+          "wrong": [
+            "Je hledám tohle.",
+            "Tohle je hledám."
+          ],
+          "why": "Hledám tohle — шукаю оце."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, košík je u dveří. Cena je nízká.",
+          "statement": "Ціна низька.",
+          "answer": true,
+          "why": "Cena — ціна."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «іду за покупками»?",
+          "right": "Jdu na nákup",
+          "wrong": [
+            "Potřebuji vozík",
+            "Hledám tohle"
+          ],
+          "why": "Jdu na nákup — іду за покупками."
+        }
+      ]
+    },
+    {
+      "title": "Вітрина, штрихкод, вхід, вихід",
+      "goal": "Показати, що воно тут.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Tady je",
+        "kamarád"
+      ],
+      "words": [
+        {
+          "cs": "výloha",
+          "uk": "вітрина",
+          "say": "віглога",
+          "exCs": "Výloha je velká.",
+          "exUk": "Вітрина велика."
+        },
+        {
+          "cs": "čárový kód",
+          "uk": "штрихкод",
+          "say": "чарови кот",
+          "exCs": "Čárový kód je na obalu.",
+          "exUk": "Штрихкод на етикетці."
+        },
+        {
+          "cs": "vstup",
+          "uk": "вхід",
+          "say": "вступ",
+          "exCs": "Vstup je vpravo.",
+          "exUk": "Вхід праворуч."
+        },
+        {
+          "cs": "výstup",
+          "uk": "вихід",
+          "say": "віступ",
+          "exCs": "Výstup je vlevo.",
+          "exUk": "Вихід ліворуч."
+        },
+        {
+          "cs": "Je to tady",
+          "uk": "воно тут",
+          "say": "є то тади",
+          "exCs": "Dobrý den, je to tady.",
+          "exUk": "Добрий день, воно тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти знайшов товар. Що кажеш?",
+          "right": "Je to tady.",
+          "wrong": [
+            "Výloha je velká.",
+            "Vstup je vpravo."
+          ],
+          "why": "Je to tady — воно тут."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що вітрина велика.",
+          "sentence": "[Výloha|Vstup] je velká.",
+          "why": "Výloha — вітрина."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти показуєш товар.",
+          "right": "Je to tady.",
+          "wrong": [
+            "To je tady je.",
+            "Je tady to je."
+          ],
+          "why": "Je to tady — воно тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вихід ліворуч». Почни зі слова «Výstup».",
+          "sentence": "Výstup je hned vlevo.",
+          "why": "Výstup — вихід."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вітрина",
+              "výloha"
+            ],
+            [
+              "штрихкод",
+              "čárový kód"
+            ],
+            [
+              "вхід",
+              "vstup"
+            ],
+            [
+              "вихід",
+              "výstup"
+            ],
+            [
+              "воно тут",
+              "Je to tady"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Výloha, čárový kód, vstup, výstup. To je v obchodě.",
+          "statement": "Це в магазині.",
+          "answer": true,
+          "why": "Vstup — вхід, výstup — вихід."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Kamarád",
+              "Dobrý den. Našel jsi to?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Je to tady."
+            ]
+          ],
+          "right": "Ти знайшов товар.",
+          "wrong": [
+            "Ти не знайшов.",
+            "Ти втратив."
+          ],
+          "why": "Je to tady — воно тут."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «вхід».",
+          "sentence": "___ je vpravo.",
+          "answers": [
+            "vstup"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Vstup — вхід."
+        }
+      ]
+    },
+    {
+      "title": "Листівка, запас, розпродано, новинка",
+      "goal": "Спитати, чи немає.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "prodavač",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "leták",
+          "uk": "рекламний листок",
+          "say": "летак",
+          "exCs": "Leták je v poště.",
+          "exUk": "Рекламний листок у пошті."
+        },
+        {
+          "cs": "zásoba",
+          "uk": "запас",
+          "say": "засоба",
+          "exCs": "Zásoba je na týden.",
+          "exUk": "Запас на тиждень."
+        },
+        {
+          "cs": "vyprodáno",
+          "uk": "розпродано",
+          "say": "випродано",
+          "exCs": "Zboží je vyprodáno.",
+          "exUk": "Товар розпродано."
+        },
+        {
+          "cs": "novinka",
+          "uk": "новинка",
+          "say": "новинка",
+          "exCs": "Novinka je v regálu.",
+          "exUk": "Новинка на стелажі."
+        },
+        {
+          "cs": "Nemáte to",
+          "uk": "у вас цього немає",
+          "say": "немате то",
+          "exCs": "Dobrý den, nemáte to?",
+          "exUk": "Добрий день, у вас цього немає?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, чи немає. Що кажеш?",
+          "right": "Nemáte to?",
+          "wrong": [
+            "Leták je v poště.",
+            "Zásoba je na týden."
+          ],
+          "why": "Nemáte to — у вас цього немає."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи немає.",
+          "right": "Nemáte to?",
+          "wrong": [
+            "Máte nemáte to?",
+            "To nemáte je?"
+          ],
+          "why": "Nemáte to — у вас цього немає."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Товар розпродано». Почни зі слова «Zboží».",
+          "sentence": "Zboží je bohužel vyprodáno.",
+          "why": "Vyprodáno — розпродано."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рекламний листок",
+              "leták"
+            ],
+            [
+              "запас",
+              "zásoba"
+            ],
+            [
+              "розпродано",
+              "vyprodáno"
+            ],
+            [
+              "новинка",
+              "novinka"
+            ],
+            [
+              "у вас цього немає",
+              "Nemáte to"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Leták, zásoba, vyprodáno, novinka. To je v obchodě.",
+          "statement": "Це в магазині.",
+          "answer": true,
+          "why": "Vyprodáno — розпродано."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Nemáte to?"
+            ],
+            [
+              "Prodavač",
+              "Děkuju. Bohužel vyprodáno."
+            ]
+          ],
+          "right": "Товар розпродано.",
+          "wrong": [
+            "Товар є.",
+            "Товар привезуть."
+          ],
+          "why": "Nemáte to — у вас цього немає."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «запас».",
+          "sentence": "___ je na týden.",
+          "answers": [
+            "zasoba"
+          ],
+          "hint": "Шість літер, починається на z.",
+          "why": "Zásoba — запас."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що новинка на стелажі.",
+          "sentence": "[Novinka|Leták] je v regálu.",
+          "why": "Novinka — новинка."
+        }
+      ]
+    },
+    {
+      "title": "З життя: список, SMS і записка про магазин",
+      "goal": "Прочитати список, SMS і записку.",
+      "repeat": [
+        "Hledám tohle",
+        "cena",
+        "Děkuju",
+        "Promiňte",
+        "vyprodáno",
+        "Dobrý den",
+        "novinka",
+        "maminka"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай список покупок.",
+          "title": "Nákup",
+          "fields": [
+            [
+              "Mléko",
+              "dva litry"
+            ],
+            [
+              "Chleba",
+              "jeden"
+            ],
+            [
+              "Sýr",
+              "pět set gramů"
+            ]
+          ],
+          "question": "Скільки хліба?",
+          "right": "один",
+          "wrong": [
+            "два",
+            "п’ять"
+          ],
+          "why": "Jeden — один."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від мами.",
+          "sender": "Maminka (SMS)",
+          "body": "Dobrý den! Jdeš na nákup? Vezmi vozík. Kup mléko a chleba. Děkuju.",
+          "question": "Що купити?",
+          "right": "молоко й хліб",
+          "wrong": [
+            "сир і масло",
+            "рибу й м’ясо"
+          ],
+          "why": "Mléko — молоко, chleba — хліб."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У списку «jeden». Що це?",
+          "right": "один",
+          "wrong": [
+            "два",
+            "десять"
+          ],
+          "why": "Jeden — один."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вхід",
+              "vstup"
+            ],
+            [
+              "вихід",
+              "výstup"
+            ],
+            [
+              "запас",
+              "zásoba"
+            ],
+            [
+              "новинка",
+              "novinka"
+            ]
+          ],
+          "why": "Це слова з магазину."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про магазин.",
+          "right": "Kde je obchod?",
+          "wrong": [
+            "Je kde obchod?",
+            "Obchod kde je?"
+          ],
+          "why": "Kde je obchod — де магазин."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай записку від сусіда.",
+          "sender": "Soused (lístek)",
+          "body": "Dobrý den! Hledám tohle. Výloha je velká, ale zboží je vyprodáno. Zkusím jiný obchod.",
+          "question": "Що з товаром?",
+          "right": "розпродано",
+          "wrong": [
+            "новинка",
+            "дешево"
+          ],
+          "why": "Vyprodáno — розпродано."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, hlídač je u vchodu. Cena je nízká.",
+          "statement": "Охоронець біля входу.",
+          "answer": true,
+          "why": "Hlídač — охоронець."
+        }
+      ]
+    },
+    {
+      "title": "Гра: магазин",
+      "goal": "Закріпити слова про магазин у грі.",
+      "repeat": [
+        "Potřebuji vozík",
+        "Kde najdu mléko",
+        "Jdu na nákup",
+        "Hledám tohle",
+        "Je to tady",
+        "Nemáte to",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда сів у візок. З’єднай.",
+          "pairs": [
+            [
+              "мені потрібен візок",
+              "Potřebuji vozík"
+            ],
+            [
+              "де знайти молоко",
+              "Kde najdu mléko"
+            ],
+            [
+              "іду за покупками",
+              "Jdu na nákup"
+            ],
+            [
+              "шукаю оце",
+              "Hledám tohle"
+            ],
+            [
+              "у вас цього немає",
+              "Nemáte to"
+            ]
+          ],
+          "why": "Це фрази для магазину."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Hledám tohle.",
+            "Prodavač: Je to tady.",
+            "Ty: Děkuju. Kde najdu mléko?",
+            "Prodavač: V uličce tři."
+          ],
+          "why": "Спершу пошук, потім молоко."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «воно тут»?",
+          "right": "Je to tady",
+          "wrong": [
+            "Nemáte to",
+            "Hledám tohle"
+          ],
+          "why": "Je to tady — воно тут."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, výloha je velká. Čárový kód je na obalu.",
+          "statement": "Штрихкод на етикетці.",
+          "answer": true,
+          "why": "Čárový kód — штрихкод."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де молоко.",
+          "right": "Kde najdu mléko?",
+          "wrong": [
+            "Je kde najdu mléko?",
+            "Najdu je kde mléko?"
+          ],
+          "why": "Kde najdu mléko — де знайти молоко."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Potřebuji {vozík}.",
+            "Jdu na {nákup}.",
+            "Zboží je {vyprodáno}."
+          ],
+          "extra": [
+            "pytel"
+          ],
+          "why": "Vozík — візок, nákup — покупка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де каса?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je tady pokladna?",
+          "why": "Pokladna — каса."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «стелаж».",
+          "sentence": "___ je plný.",
+          "answers": [
+            "regal"
+          ],
+          "hint": "П’ять літер, починається на r.",
+          "why": "Regál — стелаж. Без діакритики regal."
+        }
+      ]
+    }
+  ]
+}

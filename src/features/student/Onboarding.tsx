@@ -12,7 +12,8 @@ import { accessService } from "../../services/accessService";
 import { markPlusOfferSeen } from "../../services/plusOffer";
 import { selectCurrentUser, useAppStore } from "../../store/useAppStore";
 import type { UserLevel } from "../../types";
-import offerCopy from "../../../shared/offerCopy.json";
+import { brand } from "../../brand";
+import { offerText } from "../../locales/offerText";
 import "../../styles/start-onboarding.css";
 
 type Step = "goal" | "pace" | "start" | "plan";
@@ -184,14 +185,14 @@ export function Onboarding() {
               {level ? `${t("student.onboarding.start_level")} ${level}` : t("student.onboarding.choose_level")}
               <ArrowRight size={18} aria-hidden="true" />
             </Button>
-            <div className="start-test-option">
+            {brand.slovakExtras && <div className="start-test-option">
               <FileText size={22} aria-hidden="true" />
               <div>
                 <strong>{t("student.onboarding.unsure")}</strong>
                 <p>{t("student.onboarding.test_text")}</p>
                 <button type="button" className="start-text-link" onClick={openTest}>{t("student.onboarding.placement")}</button>
               </div>
-            </div>
+            </div>}
           </>
         ) : (
           <div className="start-choices">
@@ -238,7 +239,7 @@ export function Onboarding() {
           </>
         )}
 
-        {step !== "goal" && <p className="start-free-note"><CheckCircle2 size={18} aria-hidden="true" />{offerCopy[lang].free}</p>}
+        {step !== "goal" && <p className="start-free-note"><CheckCircle2 size={18} aria-hidden="true" />{offerText(lang).free}</p>}
       </section>
     </main>
   );

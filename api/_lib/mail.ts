@@ -1,4 +1,5 @@
 import { randomUUID } from "node:crypto";
+import { APPS, DEFAULT_APP, type AppId } from "../../shared/apps";
 import { exec, nowIso } from "./core";
 /**
  * Transactional email via Resend.
@@ -17,6 +18,8 @@ export interface EmailContent {
   /** Headline colour — defaults to the brand purple; billing errors use red. */
   accent?: string;
   unsubscribeUrl?: string;
+  /** App whose name the email carries; SlovakGO by default. */
+  app?: AppId;
 }
 
 export function appUrl(): string {
@@ -28,7 +31,8 @@ function escapeHtml(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
-export function renderEmail({ title, paragraphs, ctaText, ctaUrl, accent = "#6c47ff", unsubscribeUrl }: EmailContent): string {
+export function renderEmail({ title, paragraphs, ctaText, ctaUrl, accent = "#6c47ff", unsubscribeUrl, app = DEFAULT_APP }: EmailContent): string {
+  const brand = APPS[app];
   const body = paragraphs
     .map(p => `<p style="color:#374151;line-height:1.6;margin:0 0 16px;">${escapeHtml(p)}</p>`)
     .join("");
@@ -39,14 +43,14 @@ export function renderEmail({ title, paragraphs, ctaText, ctaUrl, accent = "#6c4
   return `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8f7ff;margin:0;padding:40px 20px;">
 <div style="max-width:480px;margin:0 auto;background:#fff;border-radius:16px;padding:40px;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
-  <h1 style="font-size:22px;font-weight:800;color:#1a1040;margin:0 0 4px;">SlovakGO</h1>
-  <p style="color:#9ca3af;margin:0 0 32px;font-size:13px;">Вивчення словацької мови</p>
+  <h1 style="font-size:22px;font-weight:800;color:#1a1040;margin:0 0 4px;">${brand.name}</h1>
+  <p style="color:#9ca3af;margin:0 0 32px;font-size:13px;">${brand.tagline}</p>
   <h2 style="font-size:18px;font-weight:700;color:${accent};margin:0 0 12px;">${escapeHtml(title)}</h2>
   ${body}
   ${cta}
   ${unsubscribeUrl ? `<p><a href="${escapeHtml(unsubscribeUrl)}">Відписатися від маркетингових листів</a></p>` : ""}
   <hr style="border:none;border-top:1px solid #e5e7eb;margin:24px 0;">
-  <p style="color:#d1d5db;font-size:11px;margin:0;">© 2026 SlovakGO</p>
+  <p style="color:#d1d5db;font-size:11px;margin:0;">© 2026 ${brand.name}</p>
 </div></body></html>`;
 }
 

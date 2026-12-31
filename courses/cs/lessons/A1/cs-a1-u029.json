@@ -1,0 +1,1341 @@
+{
+  "id": "cs-a1-u029",
+  "lessons": [
+    {
+      "title": "Купон, картка, платити, готівка",
+      "goal": "Сказати, що платиш карткою.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Chci platit",
+        "pokladní"
+      ],
+      "words": [
+        {
+          "cs": "slevový kupon",
+          "uk": "купон на знижку",
+          "say": "слевови купон",
+          "exCs": "Mám slevový kupon.",
+          "exUk": "У мене є купон на знижку."
+        },
+        {
+          "cs": "věrnostní karta",
+          "uk": "картка клієнта",
+          "say": "верностні карта",
+          "exCs": "Věrnostní karta je v peněžence.",
+          "exUk": "Картка клієнта в гаманці."
+        },
+        {
+          "cs": "platit",
+          "uk": "платити",
+          "say": "платит",
+          "exCs": "Chci platit u pokladny.",
+          "exUk": "Хочу платити на касі."
+        },
+        {
+          "cs": "hotovost",
+          "uk": "готівка",
+          "say": "готовост",
+          "exCs": "Hotovost je v peněžence.",
+          "exUk": "Готівка в гаманці."
+        },
+        {
+          "cs": "Platím kartou",
+          "uk": "плачу карткою",
+          "say": "платім картоу",
+          "exCs": "Dobrý den, platím kartou.",
+          "exUk": "Добрий день, плачу карткою."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти стоїш біля каси. Що кажеш?",
+          "right": "Platím kartou.",
+          "wrong": [
+            "Mám slevový kupon.",
+            "Hotovost je v peněžence."
+          ],
+          "why": "Platím kartou — плачу карткою."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "купон на знижку",
+              "slevový kupon"
+            ],
+            [
+              "картка клієнта",
+              "věrnostní karta"
+            ],
+            [
+              "платити",
+              "platit"
+            ],
+            [
+              "готівка",
+              "hotovost"
+            ],
+            [
+              "плачу карткою",
+              "Platím kartou"
+            ]
+          ],
+          "why": "Це слова про оплату."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Slevový kupon, věrnostní karta, hotovost. To je u pokladny.",
+          "statement": "Це про оплату.",
+          "answer": true,
+          "why": "Hotovost — готівка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Pokladní",
+              "Dobrý den. Hotově, nebo kartou?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Platím kartou."
+            ]
+          ],
+          "right": "Ти платиш карткою.",
+          "wrong": [
+            "Ти платиш готівкою.",
+            "Ти нічого не купуєш."
+          ],
+          "why": "Platím kartou — плачу карткою."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «готівка».",
+          "sentence": "___ je v peněžence.",
+          "answers": [
+            "hotovost"
+          ],
+          "hint": "Вісім літер, починається на h.",
+          "why": "Hotovost — готівка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що в тебе є купон.",
+          "sentence": "Mám [slevový kupon|hotovost].",
+          "why": "Slevový kupon — купон на знижку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що платиш карткою.",
+          "right": "Platím kartou.",
+          "wrong": [
+            "Kartou platím je.",
+            "Platím je kartou."
+          ],
+          "why": "Platím kartou — плачу карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Хочу платити на касі». Почни зі слова «Chci».",
+          "sentence": "Chci platit u pokladny.",
+          "why": "Platit — платити."
+        }
+      ]
+    },
+    {
+      "title": "Дрібні, знижка, термінал, пін",
+      "goal": "Спитати, чи є дрібні.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "pokladní",
+        "tričko"
+      ],
+      "words": [
+        {
+          "cs": "drobné",
+          "uk": "дрібні гроші",
+          "say": "дробне",
+          "exCs": "Mám jen drobné.",
+          "exUk": "У мене лише дрібні."
+        },
+        {
+          "cs": "zlevněno",
+          "uk": "зі знижкою",
+          "say": "злевнєно",
+          "exCs": "Tričko je zlevněno.",
+          "exUk": "Футболка зі знижкою."
+        },
+        {
+          "cs": "terminál",
+          "uk": "термінал",
+          "say": "термінал",
+          "exCs": "Terminál je u pokladny.",
+          "exUk": "Термінал біля каси."
+        },
+        {
+          "cs": "pin",
+          "uk": "пін-код",
+          "say": "пін",
+          "exCs": "Můj pin je tajný.",
+          "exUk": "Мій пін таємний."
+        },
+        {
+          "cs": "Máte drobné",
+          "uk": "у вас є дрібні",
+          "say": "мате дробне",
+          "exCs": "Dobrý den, máte drobné?",
+          "exUk": "Добрий день, у вас є дрібні?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Тобі потрібні дрібні. Що кажеш?",
+          "right": "Máte drobné?",
+          "wrong": [
+            "Tričko je zlevněno.",
+            "Terminál je u pokladny."
+          ],
+          "why": "Máte drobné — у вас є дрібні."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Drobné, zlevněno, terminál, pin. To je u pokladny.",
+          "statement": "Це про оплату.",
+          "answer": true,
+          "why": "Terminál — термінал."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Máte drobné?"
+            ],
+            [
+              "Pokladní",
+              "Děkuju. Bohužel ne."
+            ]
+          ],
+          "right": "У касирки немає дрібних.",
+          "wrong": [
+            "У касирки є дрібні.",
+            "Касирка не чує."
+          ],
+          "why": "Máte drobné — у вас є дрібні."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «дрібні».",
+          "sentence": "Mám jen ___.",
+          "answers": [
+            "drobne"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Drobné — дрібні гроші. Без діакритики drobne."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що футболка зі знижкою.",
+          "sentence": "Tričko je [zlevněno|tajný].",
+          "why": "Zlevněno — зі знижкою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про дрібні.",
+          "right": "Máte drobné?",
+          "wrong": [
+            "Drobné máte je?",
+            "Je máte drobné?"
+          ],
+          "why": "Máte drobné — у вас є дрібні."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Термінал біля каси». Почни зі слова «Terminál».",
+          "sentence": "Terminál je hned u pokladny.",
+          "why": "Terminál — термінал."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "дрібні гроші",
+              "drobné"
+            ],
+            [
+              "зі знижкою",
+              "zlevněno"
+            ],
+            [
+              "термінал",
+              "terminál"
+            ],
+            [
+              "пін-код",
+              "pin"
+            ],
+            [
+              "у вас є дрібні",
+              "Máte drobné"
+            ]
+          ],
+          "why": "Це слова про оплату."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: каса",
+      "goal": "Повторити слова про оплату.",
+      "repeat": [
+        "slevový kupon",
+        "platit",
+        "hotovost",
+        "drobné",
+        "zlevněno",
+        "Platím kartou",
+        "Máte drobné"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "купон на знижку",
+              "slevový kupon"
+            ],
+            [
+              "платити",
+              "platit"
+            ],
+            [
+              "дрібні гроші",
+              "drobné"
+            ],
+            [
+              "плачу карткою",
+              "Platím kartou"
+            ],
+            [
+              "у вас є дрібні",
+              "Máte drobné"
+            ]
+          ],
+          "why": "Це слова про оплату."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Pokladní: Dobrý den. Hotovost, nebo karta?",
+            "Ty: Platím kartou.",
+            "Pokladní: Máte věrnostní kartu?",
+            "Ty: Ano, tady."
+          ],
+          "why": "Спершу спосіб оплати, потім картка клієнта."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «зі знижкою»?",
+          "right": "zlevněno",
+          "wrong": [
+            "hotovost",
+            "platit"
+          ],
+          "why": "Zlevněno — зі знижкою."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, mám jen drobné. Platím hotovost.",
+          "statement": "Платиш готівкою.",
+          "answer": true,
+          "why": "Hotovost — готівка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Mám [slevový kupon|terminál].",
+          "why": "Slevový kupon — купон на знижку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «платити».",
+          "sentence": "Chci ___ u pokladny.",
+          "answers": [
+            "platit"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Platit — платити."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про дрібні.",
+          "right": "Máte drobné?",
+          "wrong": [
+            "Máte je drobné?",
+            "Drobné je máte?"
+          ],
+          "why": "Máte drobné — у вас є дрібні."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «У мене лише готівка». Почни зі слова «Mám».",
+          "sentence": "Mám jen hotovost.",
+          "why": "Hotovost — готівка."
+        }
+      ]
+    },
+    {
+      "title": "Оплата, чайові, скарга, каса",
+      "goal": "Сказати, що товар зі знижкою.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "prodavač",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "platba",
+          "uk": "оплата",
+          "say": "платба",
+          "exCs": "Platba je rychlá.",
+          "exUk": "Оплата швидка."
+        },
+        {
+          "cs": "spropitné",
+          "uk": "чайові",
+          "say": "спропітне",
+          "exCs": "Spropitné je malé.",
+          "exUk": "Чайові малі."
+        },
+        {
+          "cs": "reklamace",
+          "uk": "скарга на товар",
+          "say": "реклямаце",
+          "exCs": "Reklamace je u pokladny.",
+          "exUk": "Скарга на товар біля каси."
+        },
+        {
+          "cs": "kasa",
+          "uk": "каса",
+          "say": "каса",
+          "exCs": "Kasa je tam.",
+          "exUk": "Каса там."
+        },
+        {
+          "cs": "Je to v akci",
+          "uk": "це зі знижкою",
+          "say": "є то в акци",
+          "exCs": "Dobrý den, je to v akci?",
+          "exUk": "Добрий день, це зі знижкою?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш про знижку. Що кажеш?",
+          "right": "Je to v akci?",
+          "wrong": [
+            "Platba je rychlá.",
+            "Kasa je tam."
+          ],
+          "why": "Je to v akci — це зі знижкою."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Je to v akci?"
+            ],
+            [
+              "Prodavač",
+              "Děkuju. Ano, je."
+            ]
+          ],
+          "right": "Товар зі знижкою.",
+          "wrong": [
+            "Товар без знижки.",
+            "Товару немає."
+          ],
+          "why": "Je to v akci — це зі знижкою."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «каса».",
+          "sentence": "___ je tam.",
+          "answers": [
+            "kasa"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Kasa — каса."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що оплата швидка.",
+          "sentence": "[Platba|Kasa] je rychlá.",
+          "why": "Platba — оплата."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про знижку.",
+          "right": "Je to v akci?",
+          "wrong": [
+            "To je v akci je?",
+            "Je v akci to?"
+          ],
+          "why": "Je to v akci — це зі знижкою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Чайові малі». Почни зі слова «Spropitné».",
+          "sentence": "Spropitné je dnes malé.",
+          "why": "Spropitné — чайові."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "оплата",
+              "platba"
+            ],
+            [
+              "чайові",
+              "spropitné"
+            ],
+            [
+              "скарга на товар",
+              "reklamace"
+            ],
+            [
+              "каса",
+              "kasa"
+            ],
+            [
+              "це зі знижкою",
+              "Je to v akci"
+            ]
+          ],
+          "why": "Це слова про оплату."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Platba, spropitné, reklamace, kasa. To je u pokladny.",
+          "statement": "Це про оплату.",
+          "answer": true,
+          "why": "Platba — оплата."
+        }
+      ]
+    },
+    {
+      "title": "Цінник, ваучер, монети, банкноти",
+      "goal": "Відмовитися від чека.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "pokladní",
+        "Nechci"
+      ],
+      "words": [
+        {
+          "cs": "cenovka",
+          "uk": "цінник",
+          "say": "ценовка",
+          "exCs": "Cenovka je na regálu.",
+          "exUk": "Цінник на стелажі."
+        },
+        {
+          "cs": "poukaz",
+          "uk": "ваучер",
+          "say": "поуказ",
+          "exCs": "Poukaz je na dárek.",
+          "exUk": "Ваучер на подарунок."
+        },
+        {
+          "cs": "mince",
+          "uk": "монети",
+          "say": "минце",
+          "exCs": "V peněžence jsou mince.",
+          "exUk": "У гаманці монети."
+        },
+        {
+          "cs": "bankovka",
+          "uk": "банкнота",
+          "say": "банковка",
+          "exCs": "Bankovka je nová.",
+          "exUk": "Банкнота нова."
+        },
+        {
+          "cs": "Nechci účtenku",
+          "uk": "мені не треба чека",
+          "say": "нехци учтенку",
+          "exCs": "Děkuju, nechci účtenku.",
+          "exUk": "Дякую, мені не треба чека."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Касирка дає чек. Що кажеш?",
+          "right": "Nechci účtenku.",
+          "wrong": [
+            "Cenovka je na regálu.",
+            "Mince jsou v peněžence."
+          ],
+          "why": "Nechci účtenku — мені не треба чека."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «монети».",
+          "sentence": "V peněžence jsou ___.",
+          "answers": [
+            "mince"
+          ],
+          "hint": "П’ять літер, починається на m.",
+          "why": "Mince — монети."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що банкнота нова.",
+          "sentence": "[Bankovka|Cenovka] je nová.",
+          "why": "Bankovka — банкнота."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти відмовляєшся від чека.",
+          "right": "Nechci účtenku.",
+          "wrong": [
+            "Účtenku nechci je.",
+            "Je nechci účtenku."
+          ],
+          "why": "Nechci účtenku — мені не треба чека."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Цінник на стелажі». Почни зі слова «Cenovka».",
+          "sentence": "Cenovka je na tom regálu.",
+          "why": "Cenovka — цінник."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "цінник",
+              "cenovka"
+            ],
+            [
+              "ваучер",
+              "poukaz"
+            ],
+            [
+              "монети",
+              "mince"
+            ],
+            [
+              "банкнота",
+              "bankovka"
+            ],
+            [
+              "мені не треба чека",
+              "Nechci účtenku"
+            ]
+          ],
+          "why": "Це слова про гроші."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cenovka, poukaz, mince, bankovka. To je o penězích.",
+          "statement": "Це про гроші.",
+          "answer": true,
+          "why": "Mince — монети."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Pokladní",
+              "Dobrý den. Chcete účtenku?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Nechci účtenku."
+            ]
+          ],
+          "right": "Ти не береш чек.",
+          "wrong": [
+            "Ти береш чек.",
+            "Ти нічого не береш."
+          ],
+          "why": "Nechci účtenku — мені не треба чека."
+        }
+      ]
+    },
+    {
+      "title": "Розмова на касі",
+      "goal": "Закріпити слова про оплату в розмові.",
+      "repeat": [
+        "Platím kartou",
+        "Máte drobné",
+        "Je to v akci",
+        "Nechci účtenku",
+        "platit",
+        "kasa",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Pokladní: Dobrý den. To je dvacet korun.",
+            "Ty: Máte drobné?",
+            "Pokladní: Ano. Chcete účtenku?",
+            "Ty: Ne, děkuju."
+          ],
+          "why": "Спершу дрібні, потім чек."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Касирка питає.",
+          "dialogue": [
+            [
+              "Pokladní",
+              "Hotově, nebo kartou?"
+            ],
+            [
+              "Ty",
+              "Kartou."
+            ]
+          ],
+          "right": "Ти платиш карткою.",
+          "wrong": [
+            "Ти платиш готівкою.",
+            "Ти нічого не купуєш."
+          ],
+          "why": "Platím kartou — плачу карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, платити тут?». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, mám platit tady?",
+          "why": "Platit — платити."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Потрібні дрібні",
+              "Máte drobné?"
+            ],
+            [
+              "Платиш карткою",
+              "Platím kartou."
+            ],
+            [
+              "Не хочеш чека",
+              "Nechci účtenku."
+            ],
+            [
+              "Питаєш про знижку",
+              "Je to v akci?"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти платиш на касі.",
+          "right": "Platím kartou.",
+          "wrong": [
+            "Je platím kartou.",
+            "Kartou je platím."
+          ],
+          "why": "Platím kartou — плачу карткою."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kasa je tam. Platba je rychlá.",
+          "statement": "Оплата швидка.",
+          "answer": true,
+          "why": "Platba — оплата."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «це зі знижкою»?",
+          "right": "Je to v akci",
+          "wrong": [
+            "Nechci účtenku",
+            "Máte drobné"
+          ],
+          "why": "Je to v akci — це зі знижкою."
+        }
+      ]
+    },
+    {
+      "title": "Завдаток, доплата, бонус, бали",
+      "goal": "Віддати гроші на касі.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "pokladní",
+        "Tady je"
+      ],
+      "words": [
+        {
+          "cs": "záloha",
+          "uk": "завдаток",
+          "say": "залога",
+          "exCs": "Záloha je malá.",
+          "exUk": "Завдаток малий."
+        },
+        {
+          "cs": "doplatek",
+          "uk": "доплата",
+          "say": "доплатек",
+          "exCs": "Doplatek je dvacet korun.",
+          "exUk": "Доплата двадцять крон."
+        },
+        {
+          "cs": "bonus",
+          "uk": "бонус",
+          "say": "бонус",
+          "exCs": "Bonus je v aplikaci.",
+          "exUk": "Бонус у застосунку."
+        },
+        {
+          "cs": "body",
+          "uk": "бали",
+          "say": "боді",
+          "exCs": "Body jsou na kartě.",
+          "exUk": "Бали на картці."
+        },
+        {
+          "cs": "Tady máte",
+          "uk": "ось вам",
+          "say": "тади мате",
+          "exCs": "Dobrý den, tady máte.",
+          "exUk": "Добрий день, ось вам."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти даєш гроші касирці. Що кажеш?",
+          "right": "Tady máte.",
+          "wrong": [
+            "Záloha je malá.",
+            "Bonus je v aplikaci."
+          ],
+          "why": "Tady máte — ось вам."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що завдаток малий.",
+          "sentence": "[Záloha|Body] je malá.",
+          "why": "Záloha — завдаток."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти даєш гроші.",
+          "right": "Tady máte.",
+          "wrong": [
+            "Máte tady je.",
+            "Je tady máte."
+          ],
+          "why": "Tady máte — ось вам."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Бали на картці». Почни зі слова «Body».",
+          "sentence": "Body jsou na mé kartě.",
+          "why": "Body — бали."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "завдаток",
+              "záloha"
+            ],
+            [
+              "доплата",
+              "doplatek"
+            ],
+            [
+              "бонус",
+              "bonus"
+            ],
+            [
+              "бали",
+              "body"
+            ],
+            [
+              "ось вам",
+              "Tady máte"
+            ]
+          ],
+          "why": "Це слова про гроші."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Záloha, doplatek, bonus, body. To je o penězích.",
+          "statement": "Це про гроші.",
+          "answer": true,
+          "why": "Doplatek — доплата."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Tady máte."
+            ],
+            [
+              "Pokladní",
+              "Děkuju. Doplatek je dvacet."
+            ]
+          ],
+          "right": "Треба доплатити.",
+          "wrong": [
+            "Все вже сплачено.",
+            "Касирка віддає гроші."
+          ],
+          "why": "Doplatek — доплата."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «бонус».",
+          "sentence": "___ je v aplikaci.",
+          "answers": [
+            "bonus"
+          ],
+          "hint": "П’ять літер, починається на b.",
+          "why": "Bonus — бонус."
+        }
+      ]
+    },
+    {
+      "title": "Етикетка, гроші, кредитка, точно",
+      "goal": "Спитати, чи можна платити карткою.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "Dvacet korun",
+        "pokladní"
+      ],
+      "words": [
+        {
+          "cs": "štítek",
+          "uk": "етикетка",
+          "say": "штітек",
+          "exCs": "Štítek je na tričku.",
+          "exUk": "Етикетка на футболці."
+        },
+        {
+          "cs": "peníze",
+          "uk": "гроші",
+          "say": "пенізе",
+          "exCs": "Peníze jsou v peněžence.",
+          "exUk": "Гроші в гаманці."
+        },
+        {
+          "cs": "kreditka",
+          "uk": "кредитка",
+          "say": "кредитка",
+          "exCs": "Kreditka je v peněžence.",
+          "exUk": "Кредитка в гаманці."
+        },
+        {
+          "cs": "přesně",
+          "uk": "точно",
+          "say": "пржесне",
+          "exCs": "Mám přesně dvacet korun.",
+          "exUk": "У мене рівно двадцять крон."
+        },
+        {
+          "cs": "Můžu platit kartou",
+          "uk": "можна платити карткою",
+          "say": "можу платит картоу",
+          "exCs": "Dobrý den, můžu platit kartou?",
+          "exUk": "Добрий день, можна платити карткою?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш про картку. Що кажеш?",
+          "right": "Můžu platit kartou?",
+          "wrong": [
+            "Štítek je na tričku.",
+            "Kreditka je v peněžence."
+          ],
+          "why": "Můžu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про картку.",
+          "right": "Můžu platit kartou?",
+          "wrong": [
+            "Platit můžu kartou je?",
+            "Je můžu platit kartou?"
+          ],
+          "why": "Můžu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Гроші в гаманці». Почни зі слова «Peníze».",
+          "sentence": "Peníze jsou v mé peněžence.",
+          "why": "Peníze — гроші."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "етикетка",
+              "štítek"
+            ],
+            [
+              "гроші",
+              "peníze"
+            ],
+            [
+              "кредитка",
+              "kreditka"
+            ],
+            [
+              "точно",
+              "přesně"
+            ],
+            [
+              "можна платити карткою",
+              "Můžu platit kartou"
+            ]
+          ],
+          "why": "Це слова про оплату."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Štítek, peníze, kreditka, přesně. To je o penězích.",
+          "statement": "Це про гроші.",
+          "answer": true,
+          "why": "Peníze — гроші."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Můžu platit kartou?"
+            ],
+            [
+              "Pokladní",
+              "Děkuju. Ano, můžete."
+            ]
+          ],
+          "right": "Карткою платити можна.",
+          "wrong": [
+            "Карткою платити не можна.",
+            "Каса зачинена."
+          ],
+          "why": "Můžu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «кредитка».",
+          "sentence": "___ je v peněžence.",
+          "answers": [
+            "kreditka"
+          ],
+          "hint": "Вісім літер, починається на k.",
+          "why": "Kreditka — кредитка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що в тебе рівно двадцять крон.",
+          "sentence": "Mám [přesně|štítek] dvacet korun.",
+          "why": "Přesně — точно."
+        }
+      ]
+    },
+    {
+      "title": "З життя: чек, SMS і оголошення",
+      "goal": "Прочитати чек, SMS і оголошення.",
+      "repeat": [
+        "Platím kartou",
+        "kasa",
+        "Děkuju",
+        "Promiňte",
+        "věrnostní karta",
+        "Dvacet korun",
+        "spropitné",
+        "Dobrý den"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай чек.",
+          "title": "Účtenka",
+          "fields": [
+            [
+              "Chléb",
+              "dvacet korun"
+            ],
+            [
+              "Mléko",
+              "patnáct korun"
+            ],
+            [
+              "Platba",
+              "kartou"
+            ]
+          ],
+          "question": "Чим заплатили?",
+          "right": "карткою",
+          "wrong": [
+            "готівкою",
+            "купоном"
+          ],
+          "why": "Kartou — карткою."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від мами.",
+          "sender": "Maminka (SMS)",
+          "body": "Dobrý den! Jdeš na nákup? Mléko je v akci. Platíš kartou. Děkuju.",
+          "question": "Що в акції?",
+          "right": "молоко",
+          "wrong": [
+            "хліб",
+            "сир"
+          ],
+          "why": "Mléko je v akci — молоко зі знижкою."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На чеку «doplatek». Що це?",
+          "right": "доплата",
+          "wrong": [
+            "знижка",
+            "монета"
+          ],
+          "why": "Doplatek — доплата."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "цінник",
+              "cenovka"
+            ],
+            [
+              "монети",
+              "mince"
+            ],
+            [
+              "банкнота",
+              "bankovka"
+            ],
+            [
+              "доплата",
+              "doplatek"
+            ]
+          ],
+          "why": "Це слова про гроші."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про оплату.",
+          "right": "Platím kartou?",
+          "wrong": [
+            "Je platím kartou?",
+            "Kartou je platím?"
+          ],
+          "why": "Platím kartou — плачу карткою."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай оголошення в магазині.",
+          "sender": "Obchod (lístek)",
+          "body": "Dobrý den! Věrnostní karta dává body. Platba kartou je rychlá. Spropitné není nutné.",
+          "question": "Що дає картка клієнта?",
+          "right": "бали",
+          "wrong": [
+            "чайові",
+            "завдаток"
+          ],
+          "why": "Body — бали."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kasa je tam. Terminál je u pokladny.",
+          "statement": "Термінал біля каси.",
+          "answer": true,
+          "why": "Terminál — термінал."
+        }
+      ]
+    },
+    {
+      "title": "Гра: каса",
+      "goal": "Закріпити слова про оплату в грі.",
+      "repeat": [
+        "Platím kartou",
+        "Máte drobné",
+        "Je to v akci",
+        "Nechci účtenku",
+        "Tady máte",
+        "Můžu platit kartou",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда сів на касу. З’єднай.",
+          "pairs": [
+            [
+              "плачу карткою",
+              "Platím kartou"
+            ],
+            [
+              "у вас є дрібні",
+              "Máte drobné"
+            ],
+            [
+              "це зі знижкою",
+              "Je to v akci"
+            ],
+            [
+              "мені не треба чека",
+              "Nechci účtenku"
+            ],
+            [
+              "можна платити карткою",
+              "Můžu platit kartou"
+            ]
+          ],
+          "why": "Це фрази для каси."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Je to v akci?",
+            "Prodavač: Ano. Chcete platit kartou?",
+            "Ty: Ano. Tady máte.",
+            "Prodavač: Děkuju."
+          ],
+          "why": "Спершу акція, потім оплата."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «ось вам»?",
+          "right": "Tady máte",
+          "wrong": [
+            "Máte drobné",
+            "Nechci účtenku"
+          ],
+          "why": "Tady máte — ось вам."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kreditka je v peněžence. Mám přesně dvacet korun.",
+          "statement": "У тебе рівно двадцять крон.",
+          "answer": true,
+          "why": "Přesně — точно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про дрібні.",
+          "right": "Máte drobné?",
+          "wrong": [
+            "Je máte drobné?",
+            "Drobné máte je?"
+          ],
+          "why": "Máte drobné — у вас є дрібні."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Platím {kartou}.",
+            "Nechci {účtenku}.",
+            "Je to v {akci}."
+          ],
+          "extra": [
+            "pytel"
+          ],
+          "why": "Kartou — карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де термінал?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je ten terminál?",
+          "why": "Terminál — термінал."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пін-код».",
+          "sentence": "Můj ___ je tajný.",
+          "answers": [
+            "pin"
+          ],
+          "hint": "Три літери, починається на p.",
+          "why": "Pin — пін-код."
+        }
+      ]
+    }
+  ]
+}

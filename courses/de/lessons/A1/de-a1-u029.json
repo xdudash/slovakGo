@@ -1,0 +1,1341 @@
+{
+ "id": "de-a1-u029",
+ "lessons": [
+  {
+   "title": "Купон, картка, платити, готівка",
+   "goal": "Сказати, що платиш карткою.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Kassiererin",
+    "Ich habe"
+   ],
+   "words": [
+    {
+     "cs": "Rabattgutschein",
+     "uk": "купон на знижку",
+     "say": "рабатґутшайн",
+     "exCs": "Ich habe einen Rabattgutschein.",
+     "exUk": "У мене є купон на знижку."
+    },
+    {
+     "cs": "Kundenkarte",
+     "uk": "картка клієнта",
+     "say": "кунденкарте",
+     "exCs": "Die Kundenkarte ist im Portemonnaie.",
+     "exUk": "Картка клієнта в гаманці."
+    },
+    {
+     "cs": "bezahlen",
+     "uk": "платити",
+     "say": "безален",
+     "exCs": "Ich möchte an der Kasse bezahlen.",
+     "exUk": "Хочу платити на касі."
+    },
+    {
+     "cs": "Bargeld",
+     "uk": "готівка",
+     "say": "барґельт",
+     "exCs": "Das Bargeld ist im Portemonnaie.",
+     "exUk": "Готівка в гаманці."
+    },
+    {
+     "cs": "Ich zahle mit Karte",
+     "uk": "плачу карткою",
+     "say": "іх цале міт карте",
+     "exCs": "Guten Tag, ich zahle mit Karte.",
+     "exUk": "Добрий день, плачу карткою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти стоїш біля каси. Що кажеш?",
+     "right": "Ich zahle mit Karte.",
+     "wrong": [
+      "Ich habe einen Rabattgutschein.",
+      "Das Bargeld ist im Portemonnaie."
+     ],
+     "why": "Ich zahle mit Karte — плачу карткою."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "купон на знижку",
+       "Rabattgutschein"
+      ],
+      [
+       "картка клієнта",
+       "Kundenkarte"
+      ],
+      [
+       "платити",
+       "bezahlen"
+      ],
+      [
+       "готівка",
+       "Bargeld"
+      ],
+      [
+       "плачу карткою",
+       "Ich zahle mit Karte"
+      ]
+     ],
+     "why": "Це слова про оплату."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rabattgutschein, Kundenkarte, Bargeld. Das gibt es an der Kasse.",
+     "statement": "Це про оплату.",
+     "answer": true,
+     "why": "Bargeld — готівка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Kassiererin",
+       "Guten Tag. Bar oder mit Karte?"
+      ],
+      [
+       "Du",
+       "Danke. Ich zahle mit Karte."
+      ]
+     ],
+     "right": "Ти платиш карткою.",
+     "wrong": [
+      "Ти платиш готівкою.",
+      "Ти нічого не купуєш."
+     ],
+     "why": "Ich zahle mit Karte — плачу карткою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «готівка».",
+     "sentence": "Das ___ ist im Portemonnaie.",
+     "answers": [
+      "Bargeld"
+     ],
+     "hint": "Починається на B, сім літер.",
+     "why": "Bargeld — готівка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що в тебе є купон.",
+     "sentence": "Ich habe [einen Rabattgutschein|Bargeld].",
+     "why": "Rabattgutschein — купон на знижку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що платиш карткою.",
+     "right": "Ich zahle mit Karte.",
+     "wrong": [
+      "Mit Karte zahle ich ist.",
+      "Zahle ist mit Karte."
+     ],
+     "why": "Ich zahle mit Karte — плачу карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Хочу платити на касі». Почни зі слова «Ich».",
+     "sentence": "Ich möchte an der Kasse bezahlen.",
+     "why": "Bezahlen — платити."
+    }
+   ]
+  },
+  {
+   "title": "Дрібні, знижка, термінал, пін",
+   "goal": "Спитати, чи є дрібні.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Kassiererin",
+    "T-Shirt"
+   ],
+   "words": [
+    {
+     "cs": "Kleingeld",
+     "uk": "дрібні гроші",
+     "say": "клайнґельт",
+     "exCs": "Ich habe nur Kleingeld.",
+     "exUk": "У мене лише дрібні."
+    },
+    {
+     "cs": "reduziert",
+     "uk": "зі знижкою",
+     "say": "редуцірт",
+     "exCs": "Das T-Shirt ist reduziert.",
+     "exUk": "Футболка зі знижкою."
+    },
+    {
+     "cs": "Kartenterminal",
+     "uk": "термінал",
+     "say": "картентермінал",
+     "exCs": "Das Kartenterminal ist an der Kasse.",
+     "exUk": "Термінал біля каси."
+    },
+    {
+     "cs": "Geheimzahl",
+     "uk": "пін-код",
+     "say": "ґегаймцаль",
+     "exCs": "Meine Geheimzahl ist geheim.",
+     "exUk": "Мій пін таємний."
+    },
+    {
+     "cs": "Haben Sie Kleingeld",
+     "uk": "у вас є дрібні",
+     "say": "габен зі клайнґельт",
+     "exCs": "Guten Tag, haben Sie Kleingeld?",
+     "exUk": "Добрий день, у вас є дрібні?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі потрібні дрібні. Що кажеш?",
+     "right": "Haben Sie Kleingeld?",
+     "wrong": [
+      "Das T-Shirt ist reduziert.",
+      "Das Kartenterminal ist an der Kasse."
+     ],
+     "why": "Haben Sie Kleingeld — у вас є дрібні."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kleingeld, reduziert, Kartenterminal, Geheimzahl. Das gibt es an der Kasse.",
+     "statement": "Це про оплату.",
+     "answer": true,
+     "why": "Kartenterminal — термінал."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Haben Sie Kleingeld?"
+      ],
+      [
+       "Kassiererin",
+       "Danke. Leider nicht."
+      ]
+     ],
+     "right": "У касирки немає дрібних.",
+     "wrong": [
+      "У касирки є дрібні.",
+      "Касирка не чує."
+     ],
+     "why": "Haben Sie Kleingeld — у вас є дрібні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «дрібні».",
+     "sentence": "Ich habe nur ___.",
+     "answers": [
+      "Kleingeld"
+     ],
+     "hint": "Починається на K, дев’ять літер.",
+     "why": "Kleingeld — дрібні гроші. Без діакритики Kleingeld."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що футболка зі знижкою.",
+     "sentence": "Das T-Shirt ist [reduziert|geheim].",
+     "why": "Reduziert — зі знижкою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про дрібні.",
+     "right": "Haben Sie Kleingeld?",
+     "wrong": [
+      "Kleingeld haben Sie ist?",
+      "Ist haben Sie Kleingeld?"
+     ],
+     "why": "Haben Sie Kleingeld — у вас є дрібні."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Термінал біля каси». Почни зі слова «Das».",
+     "sentence": "Das Kartenterminal ist gleich an der Kasse.",
+     "why": "Kartenterminal — термінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дрібні гроші",
+       "Kleingeld"
+      ],
+      [
+       "зі знижкою",
+       "reduziert"
+      ],
+      [
+       "термінал",
+       "Kartenterminal"
+      ],
+      [
+       "пін-код",
+       "Geheimzahl"
+      ],
+      [
+       "у вас є дрібні",
+       "Haben Sie Kleingeld"
+      ]
+     ],
+     "why": "Це слова про оплату."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: каса",
+   "goal": "Повторити слова про оплату.",
+   "repeat": [
+    "Rabattgutschein",
+    "bezahlen",
+    "Bargeld",
+    "Kleingeld",
+    "reduziert",
+    "Ich zahle mit Karte",
+    "Haben Sie Kleingeld"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "купон на знижку",
+       "Rabattgutschein"
+      ],
+      [
+       "платити",
+       "bezahlen"
+      ],
+      [
+       "дрібні гроші",
+       "Kleingeld"
+      ],
+      [
+       "плачу карткою",
+       "Ich zahle mit Karte"
+      ],
+      [
+       "у вас є дрібні",
+       "Haben Sie Kleingeld"
+      ]
+     ],
+     "why": "Це слова про оплату."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kassiererin: Guten Tag. Bargeld oder Karte?",
+      "Du: Ich zahle mit Karte.",
+      "Kassiererin: Haben Sie eine Kundenkarte?",
+      "Du: Ja, hier."
+     ],
+     "why": "Спершу спосіб оплати, потім картка клієнта."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «зі знижкою»?",
+     "right": "reduziert",
+     "wrong": [
+      "Bargeld",
+      "bezahlen"
+     ],
+     "why": "Reduziert — зі знижкою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich habe nur Kleingeld. Ich zahle bar.",
+     "statement": "Платиш готівкою.",
+     "answer": true,
+     "why": "Bargeld — готівка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Ich habe [einen Rabattgutschein|ein Kartenterminal].",
+     "why": "Rabattgutschein — купон на знижку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «платити».",
+     "sentence": "Ich möchte an der Kasse ___.",
+     "answers": [
+      "bezahlen"
+     ],
+     "hint": "Починається на b, вісім літер.",
+     "why": "Bezahlen — платити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про дрібні.",
+     "right": "Haben Sie Kleingeld?",
+     "wrong": [
+      "Haben ist Sie Kleingeld?",
+      "Kleingeld ist haben Sie?"
+     ],
+     "why": "Haben Sie Kleingeld — у вас є дрібні."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «У мене лише готівка». Почни зі слова «Ich».",
+     "sentence": "Ich habe nur Bargeld.",
+     "why": "Bargeld — готівка."
+    }
+   ]
+  },
+  {
+   "title": "Оплата, чайові, скарга, каса",
+   "goal": "Сказати, що товар зі знижкою.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Verkäufer",
+    "klein"
+   ],
+   "words": [
+    {
+     "cs": "Zahlung",
+     "uk": "оплата",
+     "say": "цалунґ",
+     "exCs": "Die Zahlung ist schnell.",
+     "exUk": "Оплата швидка."
+    },
+    {
+     "cs": "Trinkgeld",
+     "uk": "чайові",
+     "say": "трінкґельт",
+     "exCs": "Das Trinkgeld ist klein.",
+     "exUk": "Чайові малі."
+    },
+    {
+     "cs": "Reklamation",
+     "uk": "скарга на товар",
+     "say": "реклямаціон",
+     "exCs": "Die Reklamation ist an der Kasse.",
+     "exUk": "Скарга на товар біля каси."
+    },
+    {
+     "cs": "Kassenbereich",
+     "uk": "каса",
+     "say": "кассенберайх",
+     "exCs": "Der Kassenbereich ist dort.",
+     "exUk": "Каса там."
+    },
+    {
+     "cs": "Ist das im Angebot",
+     "uk": "це зі знижкою",
+     "say": "іст дас ім ангебот",
+     "exCs": "Guten Tag, ist das im Angebot?",
+     "exUk": "Добрий день, це зі знижкою?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про знижку. Що кажеш?",
+     "right": "Ist das im Angebot?",
+     "wrong": [
+      "Die Zahlung ist schnell.",
+      "Der Kassenbereich ist dort."
+     ],
+     "why": "Ist das im Angebot — це зі знижкою."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Ist das im Angebot?"
+      ],
+      [
+       "Verkäufer",
+       "Danke. Ja, ist es."
+      ]
+     ],
+     "right": "Товар зі знижкою.",
+     "wrong": [
+      "Товар без знижки.",
+      "Товару немає."
+     ],
+     "why": "Ist das im Angebot — це зі знижкою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «каса».",
+     "sentence": "Der ___ ist dort.",
+     "answers": [
+      "Kassenbereich"
+     ],
+     "hint": "Починається на K, 13 літер.",
+     "why": "Kassenbereich — каса."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що оплата швидка.",
+     "sentence": "[Die Zahlung|Der Kassenbereich] ist schnell.",
+     "why": "Zahlung — оплата."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про знижку.",
+     "right": "Ist das im Angebot?",
+     "wrong": [
+      "Das ist im Angebot ist?",
+      "Ist im Angebot das?"
+     ],
+     "why": "Ist das im Angebot — це зі знижкою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Чайові малі». Почни зі слова «Das».",
+     "sentence": "Das Trinkgeld ist heute klein.",
+     "why": "Trinkgeld — чайові."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "оплата",
+       "Zahlung"
+      ],
+      [
+       "чайові",
+       "Trinkgeld"
+      ],
+      [
+       "скарга на товар",
+       "Reklamation"
+      ],
+      [
+       "каса",
+       "Kassenbereich"
+      ],
+      [
+       "це зі знижкою",
+       "Ist das im Angebot"
+      ]
+     ],
+     "why": "Це слова про оплату."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zahlung, Trinkgeld, Reklamation, Kassenbereich. Das gibt es an der Kasse.",
+     "statement": "Це про оплату.",
+     "answer": true,
+     "why": "Zahlung — оплата."
+    }
+   ]
+  },
+  {
+   "title": "Цінник, ваучер, монети, банкноти",
+   "goal": "Відмовитися від чека.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Kassiererin",
+    "Regal"
+   ],
+   "words": [
+    {
+     "cs": "Preisschild",
+     "uk": "цінник",
+     "say": "прайсшільт",
+     "exCs": "Das Preisschild ist am Regal.",
+     "exUk": "Цінник на стелажі."
+    },
+    {
+     "cs": "Geschenkgutschein",
+     "uk": "ваучер",
+     "say": "ґешенкґутшайн",
+     "exCs": "Der Geschenkgutschein ist für ein Geschenk.",
+     "exUk": "Ваучер на подарунок."
+    },
+    {
+     "cs": "Münzen",
+     "uk": "монети",
+     "say": "мюнцен",
+     "exCs": "Im Portemonnaie sind Münzen.",
+     "exUk": "У гаманці монети."
+    },
+    {
+     "cs": "Geldschein",
+     "uk": "банкнота",
+     "say": "ґельтшайн",
+     "exCs": "Der Geldschein ist neu.",
+     "exUk": "Банкнота нова."
+    },
+    {
+     "cs": "Ich brauche keinen Kassenzettel",
+     "uk": "мені не треба чека",
+     "say": "іх брауге кайнен кассенцеттель",
+     "exCs": "Danke, ich brauche keinen Kassenzettel.",
+     "exUk": "Дякую, мені не треба чека."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Касирка дає чек. Що кажеш?",
+     "right": "Ich brauche keinen Kassenzettel.",
+     "wrong": [
+      "Das Preisschild ist am Regal.",
+      "Die Münzen sind im Portemonnaie."
+     ],
+     "why": "Ich brauche keinen Kassenzettel — мені не треба чека."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «монети». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Im Portemonnaie sind ___.",
+     "answers": [
+      "Muenzen"
+     ],
+     "hint": "Починається на M, сім літер.",
+     "why": "Münzen — монети."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що банкнота нова.",
+     "sentence": "[Der Geldschein|Das Preisschild] ist neu.",
+     "why": "Geldschein — банкнота."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти відмовляєшся від чека.",
+     "right": "Ich brauche keinen Kassenzettel.",
+     "wrong": [
+      "Kassenzettel brauche ich keinen ist.",
+      "Ist brauche keinen Kassenzettel."
+     ],
+     "why": "Ich brauche keinen Kassenzettel — мені не треба чека."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Цінник на стелажі». Почни зі слова «Das».",
+     "sentence": "Das Preisschild ist an diesem Regal.",
+     "why": "Preisschild — цінник."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "цінник",
+       "Preisschild"
+      ],
+      [
+       "ваучер",
+       "Geschenkgutschein"
+      ],
+      [
+       "монети",
+       "Münzen"
+      ],
+      [
+       "банкнота",
+       "Geldschein"
+      ],
+      [
+       "мені не треба чека",
+       "Ich brauche keinen Kassenzettel"
+      ]
+     ],
+     "why": "Це слова про гроші."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Preisschild, Geschenkgutschein, Münzen, Geldschein. Das geht ums Geld.",
+     "statement": "Це про гроші.",
+     "answer": true,
+     "why": "Münzen — монети."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Kassiererin",
+       "Guten Tag. Möchten Sie einen Kassenzettel?"
+      ],
+      [
+       "Du",
+       "Danke. Ich brauche keinen Kassenzettel."
+      ]
+     ],
+     "right": "Ти не береш чек.",
+     "wrong": [
+      "Ти береш чек.",
+      "Ти нічого не береш."
+     ],
+     "why": "Ich brauche keinen Kassenzettel — мені не треба чека."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на касі",
+   "goal": "Закріпити слова про оплату в розмові.",
+   "repeat": [
+    "Ich zahle mit Karte",
+    "Haben Sie Kleingeld",
+    "Ist das im Angebot",
+    "Ich brauche keinen Kassenzettel",
+    "bezahlen",
+    "Kassenbereich",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kassiererin: Guten Tag. Das macht zwanzig Euro.",
+      "Du: Haben Sie Kleingeld?",
+      "Kassiererin: Ja. Möchten Sie einen Kassenzettel?",
+      "Du: Nein, danke."
+     ],
+     "why": "Спершу дрібні, потім чек."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Касирка питає.",
+     "dialogue": [
+      [
+       "Kassiererin",
+       "Bar oder mit Karte?"
+      ],
+      [
+       "Du",
+       "Mit Karte."
+      ]
+     ],
+     "right": "Ти платиш карткою.",
+     "wrong": [
+      "Ти платиш готівкою.",
+      "Ти нічого не купуєш."
+     ],
+     "why": "Ich zahle mit Karte — плачу карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, платити тут?». Почни зі слова «Danke».",
+     "sentence": "Danke, ich soll hier bezahlen?",
+     "why": "Bezahlen — платити."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Потрібні дрібні",
+       "Haben Sie Kleingeld?"
+      ],
+      [
+       "Платиш карткою",
+       "Ich zahle mit Karte."
+      ],
+      [
+       "Не хочеш чека",
+       "Ich brauche keinen Kassenzettel."
+      ],
+      [
+       "Питаєш про знижку",
+       "Ist das im Angebot?"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти платиш на касі.",
+     "right": "Ich zahle mit Karte.",
+     "wrong": [
+      "Ist zahle ich mit Karte.",
+      "Mit Karte ist zahle ich."
+     ],
+     "why": "Ich zahle mit Karte — плачу карткою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Kassenbereich ist dort. Die Zahlung ist schnell.",
+     "statement": "Оплата швидка.",
+     "answer": true,
+     "why": "Zahlung — оплата."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це зі знижкою»?",
+     "right": "Ist das im Angebot",
+     "wrong": [
+      "Ich brauche keinen Kassenzettel",
+      "Haben Sie Kleingeld"
+     ],
+     "why": "Ist das im Angebot — це зі знижкою."
+    }
+   ]
+  },
+  {
+   "title": "Завдаток, доплата, бонус, бали",
+   "goal": "Віддати гроші на касі.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Kassiererin",
+    "zwanzig"
+   ],
+   "words": [
+    {
+     "cs": "Anzahlung",
+     "uk": "завдаток",
+     "say": "анцалунґ",
+     "exCs": "Die Anzahlung ist klein.",
+     "exUk": "Завдаток малий."
+    },
+    {
+     "cs": "Restbetrag",
+     "uk": "доплата",
+     "say": "рештбетраґ",
+     "exCs": "Der Restbetrag ist zwanzig Euro.",
+     "exUk": "Доплата двадцять крон."
+    },
+    {
+     "cs": "Bonus",
+     "uk": "бонус",
+     "say": "бонус",
+     "exCs": "Der Bonus ist in der App.",
+     "exUk": "Бонус у застосунку."
+    },
+    {
+     "cs": "Punkte",
+     "uk": "бали",
+     "say": "пункте",
+     "exCs": "Die Punkte sind auf der Karte.",
+     "exUk": "Бали на картці."
+    },
+    {
+     "cs": "Hier bitte",
+     "uk": "ось вам",
+     "say": "гір біте",
+     "exCs": "Guten Tag, hier bitte.",
+     "exUk": "Добрий день, ось вам."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти даєш гроші касирці. Що кажеш?",
+     "right": "Hier bitte.",
+     "wrong": [
+      "Die Anzahlung ist klein.",
+      "Der Bonus ist in der App."
+     ],
+     "why": "Hier bitte — ось вам."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що завдаток малий.",
+     "sentence": "[Die Anzahlung|Die Punkte] sind klein.",
+     "why": "Anzahlung — завдаток."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти даєш гроші.",
+     "right": "Hier bitte.",
+     "wrong": [
+      "Haben Sie hier ist.",
+      "Ist hier haben Sie."
+     ],
+     "why": "Hier bitte — ось вам."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Бали на картці». Почни зі слова «Die».",
+     "sentence": "Die Punkte sind auf meiner Karte.",
+     "why": "Punkte — бали."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "завдаток",
+       "Anzahlung"
+      ],
+      [
+       "доплата",
+       "Restbetrag"
+      ],
+      [
+       "бонус",
+       "Bonus"
+      ],
+      [
+       "бали",
+       "Punkte"
+      ],
+      [
+       "ось вам",
+       "Hier bitte"
+      ]
+     ],
+     "why": "Це слова про гроші."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Anzahlung, Restbetrag, Bonus, Punkte. Das geht ums Geld.",
+     "statement": "Це про гроші.",
+     "answer": true,
+     "why": "Restbetrag — доплата."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Hier bitte."
+      ],
+      [
+       "Kassiererin",
+       "Danke. Der Restbetrag ist zwanzig."
+      ]
+     ],
+     "right": "Треба доплатити.",
+     "wrong": [
+      "Все вже сплачено.",
+      "Касирка віддає гроші."
+     ],
+     "why": "Restbetrag — доплата."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «бонус».",
+     "sentence": "Der ___ ist in der App.",
+     "answers": [
+      "Bonus"
+     ],
+     "hint": "Починається на B, п’ять літер.",
+     "why": "Bonus — бонус."
+    }
+   ]
+  },
+  {
+   "title": "Етикетка, гроші, кредитка, точно",
+   "goal": "Спитати, чи можна платити карткою.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Zwanzig Euro",
+    "Kassiererin"
+   ],
+   "words": [
+    {
+     "cs": "Etikett",
+     "uk": "етикетка",
+     "say": "етікет",
+     "exCs": "Das Etikett ist am T-Shirt.",
+     "exUk": "Етикетка на футболці."
+    },
+    {
+     "cs": "Geld",
+     "uk": "гроші",
+     "say": "ґельт",
+     "exCs": "Das Geld ist im Portemonnaie.",
+     "exUk": "Гроші в гаманці."
+    },
+    {
+     "cs": "Kreditkarte",
+     "uk": "кредитка",
+     "say": "кредіткарте",
+     "exCs": "Die Kreditkarte ist im Portemonnaie.",
+     "exUk": "Кредитка в гаманці."
+    },
+    {
+     "cs": "genau",
+     "uk": "точно",
+     "say": "ґенау",
+     "exCs": "Ich habe genau zwanzig Euro.",
+     "exUk": "У мене рівно двадцять крон."
+    },
+    {
+     "cs": "Kann ich mit Karte zahlen",
+     "uk": "можна платити карткою",
+     "say": "кан іх міт карте цален",
+     "exCs": "Guten Tag, kann ich mit Karte zahlen?",
+     "exUk": "Добрий день, можна платити карткою?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про картку. Що кажеш?",
+     "right": "Kann ich mit Karte zahlen?",
+     "wrong": [
+      "Das Etikett ist am T-Shirt.",
+      "Die Kreditkarte ist im Portemonnaie."
+     ],
+     "why": "Kann ich mit Karte zahlen — можна платити карткою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про картку.",
+     "right": "Kann ich mit Karte zahlen?",
+     "wrong": [
+      "Zahlen kann ich mit Karte ist?",
+      "Ist kann ich mit Karte zahlen?"
+     ],
+     "why": "Kann ich mit Karte zahlen — можна платити карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Гроші в гаманці». Почни зі слова «Das».",
+     "sentence": "Das Geld ist in meinem Portemonnaie.",
+     "why": "Geld — гроші."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "етикетка",
+       "Etikett"
+      ],
+      [
+       "гроші",
+       "Geld"
+      ],
+      [
+       "кредитка",
+       "Kreditkarte"
+      ],
+      [
+       "точно",
+       "genau"
+      ],
+      [
+       "можна платити карткою",
+       "Kann ich mit Karte zahlen"
+      ]
+     ],
+     "why": "Це слова про оплату."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Etikett, Geld, Kreditkarte, genau. Das geht ums Geld.",
+     "statement": "Це про гроші.",
+     "answer": true,
+     "why": "Geld — гроші."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Kann ich mit Karte zahlen?"
+      ],
+      [
+       "Kassiererin",
+       "Danke. Ja, das geht."
+      ]
+     ],
+     "right": "Карткою платити можна.",
+     "wrong": [
+      "Карткою платити не можна.",
+      "Каса зачинена."
+     ],
+     "why": "Kann ich mit Karte zahlen — можна платити карткою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кредитка».",
+     "sentence": "Das ___ ist im Portemonnaie.",
+     "answers": [
+      "Kreditkarte"
+     ],
+     "hint": "Починається на K, 11 літер.",
+     "why": "Kreditkarte — кредитка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що в тебе рівно двадцять крон.",
+     "sentence": "Ich habe [genau|Etikett] zwanzig Euro.",
+     "why": "Genau — точно."
+    }
+   ]
+  },
+  {
+   "title": "З життя: чек, SMS і оголошення",
+   "goal": "Прочитати чек, SMS і оголошення.",
+   "repeat": [
+    "Ich zahle mit Karte",
+    "Kassenbereich",
+    "Danke",
+    "Entschuldigung",
+    "Kundenkarte",
+    "Zwanzig Euro",
+    "Trinkgeld",
+    "Guten Tag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай чек.",
+     "title": "Kassenbon",
+     "fields": [
+      [
+       "Brot",
+       "zwanzig Euro"
+      ],
+      [
+       "Milch",
+       "fünfzehn Euro"
+      ],
+      [
+       "Zahlung",
+       "mit Karte"
+      ]
+     ],
+     "question": "Чим заплатили?",
+     "right": "карткою",
+     "wrong": [
+      "готівкою",
+      "купоном"
+     ],
+     "why": "Mit Karte — карткою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від мами.",
+     "sender": "Mutti (SMS)",
+     "body": "Guten Tag! Gehst du einkaufen? Die Milch ist im Angebot. Du zahlst mit Karte. Danke.",
+     "question": "Що в акції?",
+     "right": "молоко",
+     "wrong": [
+      "хліб",
+      "сир"
+     ],
+     "why": "Die Milch ist im Angebot — молоко зі знижкою."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На чеку «Restbetrag». Що це?",
+     "right": "доплата",
+     "wrong": [
+      "знижка",
+      "монета"
+     ],
+     "why": "Restbetrag — доплата."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "цінник",
+       "Preisschild"
+      ],
+      [
+       "монети",
+       "Münzen"
+      ],
+      [
+       "банкнота",
+       "Geldschein"
+      ],
+      [
+       "доплата",
+       "Restbetrag"
+      ]
+     ],
+     "why": "Це слова про гроші."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про оплату.",
+     "right": "Ich zahle mit Karte?",
+     "wrong": [
+      "Ist zahle ich mit Karte?",
+      "Mit Karte ist zahle ich?"
+     ],
+     "why": "Ich zahle mit Karte — плачу карткою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай оголошення в магазині.",
+     "sender": "Laden (Zettel)",
+     "body": "Guten Tag! Die Kundenkarte gibt Punkte. Die Zahlung mit Karte ist schnell. Trinkgeld ist nicht nötig.",
+     "question": "Що дає картка клієнта?",
+     "right": "бали",
+     "wrong": [
+      "чайові",
+      "завдаток"
+     ],
+     "why": "Punkte — бали."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Kassenbereich ist dort. Das Kartenterminal ist an der Kasse.",
+     "statement": "Термінал біля каси.",
+     "answer": true,
+     "why": "Kartenterminal — термінал."
+    }
+   ]
+  },
+  {
+   "title": "Гра: каса",
+   "goal": "Закріпити слова про оплату в грі.",
+   "repeat": [
+    "Ich zahle mit Karte",
+    "Haben Sie Kleingeld",
+    "Ist das im Angebot",
+    "Ich brauche keinen Kassenzettel",
+    "Hier bitte",
+    "Kann ich mit Karte zahlen",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда сів на касу. З’єднай.",
+     "pairs": [
+      [
+       "плачу карткою",
+       "Ich zahle mit Karte"
+      ],
+      [
+       "у вас є дрібні",
+       "Haben Sie Kleingeld"
+      ],
+      [
+       "це зі знижкою",
+       "Ist das im Angebot"
+      ],
+      [
+       "мені не треба чека",
+       "Ich brauche keinen Kassenzettel"
+      ],
+      [
+       "можна платити карткою",
+       "Kann ich mit Karte zahlen"
+      ]
+     ],
+     "why": "Це фрази для каси."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ist das im Angebot?",
+      "Verkäufer: Ja. Möchten Sie mit Karte zahlen?",
+      "Du: Ja. Hier bitte.",
+      "Verkäufer: Danke."
+     ],
+     "why": "Спершу акція, потім оплата."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «ось вам»?",
+     "right": "Hier bitte",
+     "wrong": [
+      "Haben Sie Kleingeld",
+      "Ich brauche keinen Kassenzettel"
+     ],
+     "why": "Hier bitte — ось вам."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Kreditkarte ist im Portemonnaie. Ich habe genau zwanzig Euro.",
+     "statement": "У тебе рівно двадцять крон.",
+     "answer": true,
+     "why": "Genau — точно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про дрібні.",
+     "right": "Haben Sie Kleingeld?",
+     "wrong": [
+      "Ist haben Sie Kleingeld?",
+      "Kleingeld haben Sie ist?"
+     ],
+     "why": "Haben Sie Kleingeld — у вас є дрібні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Ich zahle {mit Karte}.",
+      "Ich möchte nicht {Kassenzettel}.",
+      "Ist das im {Angebot}."
+     ],
+     "extra": [
+      "Sack"
+     ],
+     "why": "Mit Karte — карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де термінал?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist das Kartenterminal?",
+     "why": "Kartenterminal — термінал."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пін-код».",
+     "sentence": "Meine ___ ist geheim.",
+     "answers": [
+      "Geheimzahl"
+     ],
+     "hint": "Починається на G, 10 літер.",
+     "why": "Geheimzahl — пін-код."
+    }
+   ]
+  }
+ ]
+}

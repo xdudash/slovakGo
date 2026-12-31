@@ -1,3 +1,4 @@
+import { APPS, DEFAULT_APP, requestApp } from "./apps";
 import { checkEmail } from "../../shared/email";
 import { sendWelcomeEmail } from "./welcome";
 import { ensureActivity } from "./activity";
@@ -38,7 +39,8 @@ export async function handleRegister(req: VercelRequest, res: VercelResponse, bo
   if (password.length < 8 || !/[A-ZА-ЯІЇЄҐ]/.test(password) || !/[a-zа-яіїєґ]/.test(password) || !/\d/.test(password))
     return fail(res, "Пароль має містити мінімум 8 символів, велику та малу літеру і цифру", 422);
 
-  if (await queryOne("SELECT id FROM users WHERE email = ? LIMIT 1", [email]))
+  const app = requestApp(req);
+  if (await queryOne("SELECT id FROM users WHERE email = ? AND app = ? LIMIT 1", [email, app]))
     return fail(res, "Email вже зареєстрований", 409);
 
   const id    = cliId || `user-${randomUUID()}`;
@@ -47,9 +49,9 @@ export async function handleRegister(req: VercelRequest, res: VercelResponse, bo
   const defS  = defaultSettingsJson();
 
   await exec(
-    `INSERT INTO users (id, email, pw_hash, name_text, role, level, goal, sub_status, trial_ends, ob_done, settings_j, created_at, updated_at)
-     VALUES (?, ?, ?, ?, 'student', 'A0', ?, 'free', NULL, 0, ?, ?, ?)`,
-    [id, email, hash, name, goal || null, defS, now, now]
+    `INSERT INTO users (id, email, pw_hash, name_text, role, level, goal, sub_status, trial_ends, ob_done, settings_j, created_at, updated_at, app)
+     VALUES (?, ?, ?, ?, 'student', 'A0', ?, 'free', NULL, 0, ?, ?, ?, ?)`,
+    [id, email, hash, name, goal || null, defS, now, now, app]
   );
   await ensureProgress(id);
   await saveConsent(id, body.marketingConsent === true);
@@ -57,8 +59,8 @@ export async function handleRegister(req: VercelRequest, res: VercelResponse, bo
   const row = await queryOne("SELECT * FROM users WHERE id = ? LIMIT 1", [id]);
   if (!row) return fail(res, "Помилка реєстрації", 500);
 
-  await sendWelcomeEmail(id, email, name);
-  setCookie(res, await signToken(id));
+  await sendWelcomeEmail(id, email, name, app);
+  setCookie(req, res, await signToken(id));
   respond(res, { ok: true, user: rowToUser(row) }, 201);
 }
 
@@ -79,8 +81,9 @@ export async function handleLogin(req: VercelRequest, res: VercelResponse, body:
   const adminEmail = process.env.ADMIN_EMAIL?.toLowerCase().trim();
   const adminPassword = process.env.ADMIN_PASSWORD;
 
-  if (adminEmail && adminPassword && email === adminEmail && password === adminPassword) {
-    let adminRow = await queryOne("SELECT * FROM users WHERE email = ? LIMIT 1", [adminEmail]);
+  const app = requestApp(req);
+  if (app === DEFAULT_APP && adminEmail && adminPassword && email === adminEmail && password === adminPassword) {
+    let adminRow = await queryOne("SELECT * FROM users WHERE email = ? AND app = 'sk' LIMIT 1", [adminEmail]);
     const now = nowIso();
     if (!adminRow) {
       const id = `user-admin-${randomUUID()}`;
@@ -94,19 +97,19 @@ export async function handleLogin(req: VercelRequest, res: VercelResponse, body:
         [id, adminEmail, hash, trial, defS, now, now]
       );
       await ensureProgress(id);
-      adminRow = await queryOne("SELECT * FROM users WHERE email = ? LIMIT 1", [adminEmail]);
+      adminRow = await queryOne("SELECT * FROM users WHERE email = ? AND app = 'sk' LIMIT 1", [adminEmail]);
     } else if (adminRow.role !== "admin") {
-      await exec("UPDATE users SET role = 'admin', updated_at = ? WHERE email = ?", [now, adminEmail]);
-      adminRow = await queryOne("SELECT * FROM users WHERE email = ? LIMIT 1", [adminEmail]);
+      await exec("UPDATE users SET role = 'admin', updated_at = ? WHERE email = ? AND app = 'sk'", [now, adminEmail]);
+      adminRow = await queryOne("SELECT * FROM users WHERE email = ? AND app = 'sk' LIMIT 1", [adminEmail]);
     }
 
     await exec("DELETE FROM login_attempts WHERE ip = ?", [ip]);
-    setCookie(res, await signToken(String(adminRow!.id)));
+    setCookie(req, res, await signToken(String(adminRow!.id)));
     respond(res, { ok: true, user: rowToUser(adminRow!) });
     return;
   }
 
-  const row      = await queryOne("SELECT * FROM users WHERE email = ? AND is_blocked = 0 LIMIT 1", [email]);
+  const row      = await queryOne("SELECT * FROM users WHERE email = ? AND app = ? AND is_blocked = 0 LIMIT 1", [email, app]);
   const hash     = String(row?.pw_hash ?? "");
   if (row && hash === "") return fail(res, "Цей акаунт використовує вхід через Google", 401);
   const valid    = row && (hash === "DEV:skip" || await bcrypt.compare(password, hash));
@@ -117,12 +120,12 @@ export async function handleLogin(req: VercelRequest, res: VercelResponse, body:
   }
 
   await exec("DELETE FROM login_attempts WHERE ip = ?", [ip]);
-  setCookie(res, await signToken(String(row!.id)));
+  setCookie(req, res, await signToken(String(row!.id)));
   respond(res, { ok: true, user: rowToUser(row!) });
 }
 
-export async function handleLogout(res: VercelResponse): Promise<void> {
-  clearCookie(res);
+export async function handleLogout(req: VercelRequest, res: VercelResponse): Promise<void> {
+  clearCookie(req, res);
   respond(res, { ok: true });
 }
 
@@ -139,7 +142,8 @@ export async function handleForgot(req: VercelRequest, res: VercelResponse, body
   await exec("INSERT INTO login_attempts (ip, attempted_at) VALUES (?, ?)", [ip, nowIso()]);
 
   const email = String(body.email ?? "").toLowerCase().trim().slice(0, 150);
-  const row   = await queryOne("SELECT id FROM users WHERE email = ? LIMIT 1", [email]);
+  const app   = requestApp(req);
+  const row   = await queryOne("SELECT id FROM users WHERE email = ? AND app = ? LIMIT 1", [email, app]);
   if (!row) return respond(res, { ok: true });
 
   const uid     = String(row.id);
@@ -160,19 +164,19 @@ export async function handleForgot(req: VercelRequest, res: VercelResponse, body
     const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8f7ff;margin:0;padding:40px 20px;">
 <div style="max-width:480px;margin:0 auto;background:#ffffff;border-radius:16px;padding:40px;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
-  <h1 style="font-size:22px;font-weight:800;color:#1a1040;margin:0 0 4px;">SlovakGO</h1>
-  <p style="color:#9ca3af;margin:0 0 32px;font-size:13px;">Вивчення словацької мови</p>
+  <h1 style="font-size:22px;font-weight:800;color:#1a1040;margin:0 0 4px;">${APPS[app].name}</h1>
+  <p style="color:#9ca3af;margin:0 0 32px;font-size:13px;">${APPS[app].tagline}</p>
   <h2 style="font-size:18px;font-weight:700;color:#1a1040;margin:0 0 12px;">Скидання пароля</h2>
   <p style="color:#374151;line-height:1.6;margin:0 0 24px;">Натисни кнопку нижче, щоб встановити новий пароль. Посилання дійсне <strong>30 хвилин</strong>.</p>
   <a href="${resetUrl}" style="display:inline-block;background:#6c47ff;color:#ffffff;text-decoration:none;padding:14px 28px;border-radius:10px;font-weight:700;font-size:15px;">Скинути пароль →</a>
   <p style="color:#9ca3af;font-size:12px;margin:28px 0 0;line-height:1.5;">Якщо ти не запитував скидання пароля — просто ігноруй цей лист. Твій пароль залишиться без змін.</p>
   <hr style="border:none;border-top:1px solid #e5e7eb;margin:24px 0;">
-  <p style="color:#d1d5db;font-size:11px;margin:0;">© 2026 SlovakGO</p>
+  <p style="color:#d1d5db;font-size:11px;margin:0;">© 2026 ${APPS[app].name}</p>
 </div></body></html>`;
     const r = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${process.env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from, to: email, subject: "Скидання пароля — SlovakGO", html }),
+      body: JSON.stringify({ from, to: email, subject: `Скидання пароля — ${APPS[app].name}`, html }),
     });
     if (!r.ok) console.error("[resend] email send failed:", r.status, await r.text().catch(() => ""));
   } else {
@@ -257,7 +261,7 @@ export async function handleDeleteAccount(req: VercelRequest, res: VercelRespons
   }
   await exec("DELETE FROM users WHERE id = ?", [uid]);
 
-  clearCookie(res);
+  clearCookie(req, res);
   respond(res, { ok: true });
 }
 
@@ -265,7 +269,7 @@ export async function handleDeactivate(req: VercelRequest, res: VercelResponse):
   const uid = await requireUid(req, res);
   if (!uid) return;
   await exec("UPDATE users SET is_blocked = 1, updated_at = ? WHERE id = ?", [nowIso(), uid]);
-  clearCookie(res);
+  clearCookie(req, res);
   respond(res, { ok: true });
 }
 
@@ -329,13 +333,13 @@ export async function handleGoogleCallback(req: VercelRequest, res: VercelRespon
 
     try { await exec("ALTER TABLE users ADD COLUMN google_sub TEXT"); } catch { /* already exists */ }
 
-    const row = await queryOne("SELECT * FROM users WHERE email = ? OR google_sub = ? LIMIT 1", [email, gUser.id]);
+    const row = await queryOne("SELECT * FROM users WHERE (email = ? OR google_sub = ?) AND app = 'sk' LIMIT 1", [email, gUser.id]);
 
     if (row) {
       if (!row.google_sub) {
         await exec("UPDATE users SET google_sub = ?, updated_at = ? WHERE id = ?", [gUser.id, nowIso(), String(row.id)]);
       }
-      setCookie(res, await signToken(String(row.id)));
+      setCookie(req, res, await signToken(String(row.id)));
       res.writeHead(302, { Location: `${appUrl}/auth/google/done` });
     } else {
       const id    = `user-${randomUUID()}`;
@@ -350,7 +354,7 @@ export async function handleGoogleCallback(req: VercelRequest, res: VercelRespon
       );
       await ensureProgress(id);
       await sendWelcomeEmail(id, email, name);
-      setCookie(res, await signToken(id));
+      setCookie(req, res, await signToken(id));
       res.writeHead(302, { Location: `${appUrl}/auth/google/done?new=1` });
     }
     res.end();

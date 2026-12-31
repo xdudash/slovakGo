@@ -2,6 +2,8 @@ import { learningDay, learningWeek } from "../../shared/learningCalendar";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { createClient, type Row, type InValue } from "@libsql/client";
 import { SignJWT, jwtVerify } from "jose";
+import { DEFAULT_APP, appOf, type AppId } from "../../shared/apps";
+import { getCatalog, isLean } from "./catalog";
 
 export const XP_PER_PRACTICE = 5;
 export const LOGIN_MAX_ATTEMPTS = 10;
@@ -67,8 +69,8 @@ export async function logEvent(userId: string | null, name: string, props: Recor
          props_j TEXT NOT NULL DEFAULT '{}', created_at TEXT NOT NULL)`
     );
     await exec(
-      "INSERT INTO events (user_id, name, props_j, created_at) VALUES (?, ?, ?, ?)",
-      [userId, name, JSON.stringify(props).slice(0, 1000), nowIso()]
+      "INSERT INTO events (user_id, name, props_j, created_at, app) VALUES (?, ?, ?, ?, COALESCE((SELECT app FROM users WHERE id = ?), 'sk'))",
+      [userId, name, JSON.stringify(props).slice(0, 1000), nowIso(), userId]
     );
   } catch (err) {
     console.error("[events] insert failed:", err);
@@ -115,12 +117,20 @@ export async function verifyToken(token: string): Promise<string | null> {
   try { const { payload } = await jwtVerify(token, jwtKey()); return (payload.uid as string) ?? null; }
   catch { return null; }
 }
-export function setCookie(res: VercelResponse, token: string): void {
-  const exp = new Date(Date.now() + 30 * 86400 * 1000).toUTCString();
-  appendCookie(res, `${JWT_COOKIE}=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${30 * 86400}; Expires=${exp}${isProd ? "; Secure" : ""}`);
+/**
+ * SlovakGO keeps the cookie name it always had. The other apps get their own, so their
+ * browser test versions (/test/cs/) do not sign anyone out of SlovakGO or the admin panel.
+ */
+function sessionCookie(req: VercelRequest): string {
+  const app = appOf(req.headers["x-app"]);
+  return app === DEFAULT_APP ? JWT_COOKIE : `${JWT_COOKIE}_${app}`;
 }
-export function clearCookie(res: VercelResponse): void {
-  appendCookie(res, `${JWT_COOKIE}=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0`);
+export function setCookie(req: VercelRequest, res: VercelResponse, token: string): void {
+  const exp = new Date(Date.now() + 30 * 86400 * 1000).toUTCString();
+  appendCookie(res, `${sessionCookie(req)}=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${30 * 86400}; Expires=${exp}${isProd ? "; Secure" : ""}`);
+}
+export function clearCookie(req: VercelRequest, res: VercelResponse): void {
+  appendCookie(res, `${sessionCookie(req)}=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0`);
 }
 function appendCookie(res: VercelResponse, cookie: string): void {
   const current = res.getHeader("Set-Cookie");
@@ -138,19 +148,25 @@ export function fail(res: VercelResponse, msg: string, status = 400): void {
 
 // ─── Auth helpers ─────────────────────────────────────────────────────────────
 export async function getUid(req: VercelRequest): Promise<string | null> {
-  const token = parseCookies(req.headers.cookie ?? "")[JWT_COOKIE];
+  const token = parseCookies(req.headers.cookie ?? "")[sessionCookie(req)];
   return token ? verifyToken(token) : null;
 }
 export async function requireUid(req: VercelRequest, res: VercelResponse): Promise<string | null> {
   const uid = await getUid(req);
   if (!uid) { fail(res, "Необхідна авторизація", 401); return null; }
-  const user = await queryOne("SELECT is_blocked FROM users WHERE id = ? LIMIT 1", [uid]);
-  if (!user || Boolean(user.is_blocked)) {
-    clearCookie(res);
+  const user = await queryOne("SELECT is_blocked, app FROM users WHERE id = ? LIMIT 1", [uid]);
+  // A session only works in the app its account belongs to.
+  const app = req.headers["x-app"];
+  if (!user || Boolean(user.is_blocked) || (app && app !== appOf(user.app))) {
+    clearCookie(req, res);
     fail(res, "Сесію завершено", 401);
     return null;
   }
   return uid;
+}
+/** The app an account belongs to. */
+export async function userApp(uid: string): Promise<AppId> {
+  return appOf((await queryOne("SELECT app FROM users WHERE id = ? LIMIT 1", [uid]))?.app);
 }
 export async function checkRole(uid: string, ...roles: string[]): Promise<boolean> {
   const row = await queryOne("SELECT role FROM users WHERE id = ? LIMIT 1", [uid]);
@@ -230,6 +246,7 @@ export function rowToUser(r: Row): Record<string, unknown> {
     email:              String(r.email),
     name:               String(r.name_text),
     role:               String(r.role),
+    app:                appOf(r.app),
     level:              String(r.level),
     goal:               r.goal ?? null,
     avatar:             r.avatar ?? null,
@@ -265,11 +282,15 @@ export async function getUserWords(uid: string): Promise<unknown[]> {
  * the full lesson JSON (~19 KB each, 1000+ lessons) on every completion would
  * pull tens of megabytes from the database per request.
  */
-export async function getLessonIndex(role: string): Promise<{ id: string; level: string; order: number; isPublished: boolean }[]> {
+export async function getLessonIndex(role: string, app: AppId): Promise<{ id: string; level: string; order: number; isPublished: boolean }[]> {
+  if (isLean(app)) {
+    const privileged = role === "teacher" || role === "admin";
+    return (await getCatalog(app)).filter(l => privileged || l.isPublished).map(({ id, level, order, isPublished }) => ({ id, level, order: Number(order ?? 0), isPublished }));
+  }
   const sql = (role === "teacher" || role === "admin")
-    ? "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons ORDER BY rowid"
-    : "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE published = 1 ORDER BY rowid";
-  return (await query(sql)).map(r => ({ id: String(r.id), level: String(r.level ?? ""), order: Number(r.ord ?? 0), isPublished: Number(r.published) === 1 }));
+    ? "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE app = ? ORDER BY rowid"
+    : "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE app = ? AND published = 1 ORDER BY rowid";
+  return (await query(sql, [app])).map(r => ({ id: String(r.id), level: String(r.level ?? ""), order: Number(r.ord ?? 0), isPublished: Number(r.published) === 1 }));
 }
 
 /** Heavy per-lesson fields, loaded on demand (GET /lessons/:id) instead of in the catalog. */
@@ -280,17 +301,10 @@ export const LESSON_CONTENT_FIELDS = ["exercises", "theoryScreens", "wordsScreen
  * course is ~19 MB of JSON — far above Vercel's 4.5 MB response limit and the
  * browser's localStorage quota — while shells are ~2–3 MB.
  */
-export async function getLessonShells(role: string): Promise<Record<string, unknown>[]> {
+export async function getLessonShells(role: string, app: AppId): Promise<Record<string, unknown>[]> {
   const strip = LESSON_CONTENT_FIELDS.map((f) => `'$.${f}'`).join(", ");
-  const where = (role === "teacher" || role === "admin") ? "" : " WHERE published = 1";
-  return (await query(`SELECT json_set(json_remove(data_json, ${strip}), '$.updatedAt', updated_at) AS j FROM lessons${where} ORDER BY rowid`))
+  const where = (role === "teacher" || role === "admin") ? "" : " AND published = 1";
+  return (await query(`SELECT json_set(json_remove(data_json, ${strip}), '$.updatedAt', updated_at) AS j FROM lessons WHERE app = ?${where} ORDER BY rowid`, [app]))
     .map(r => safeJson<Record<string, unknown> | null>(String(r.j), null))
     .filter((l): l is Record<string, unknown> => Boolean(l));
-}
-
-export async function getLessons(role: string): Promise<unknown[]> {
-  const sql = (role === "teacher" || role === "admin")
-    ? "SELECT data_json FROM lessons ORDER BY rowid"
-    : "SELECT data_json FROM lessons WHERE published = 1 ORDER BY rowid";
-  return (await query(sql)).map(r => safeJson(String(r.data_json), null)).filter(Boolean);
 }

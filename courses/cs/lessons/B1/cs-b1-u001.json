@@ -1,0 +1,1342 @@
+{
+  "id": "cs-b1-u001",
+  "lessons": [
+    {
+      "title": "Де я народився",
+      "goal": "Розповісти, де народився, виріс і живеш.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Bydlím tady",
+        "Odkud jsi"
+      ],
+      "words": [
+        {
+          "cs": "Narodil jsem se",
+          "uk": "я народився",
+          "say": "народіл єсем се",
+          "exCs": "Ahoj, narodil jsem se tady.",
+          "exUk": "Привіт, я народився тут."
+        },
+        {
+          "cs": "Vyrostl jsem",
+          "uk": "я виріс",
+          "say": "виростл єсем",
+          "exCs": "Dobrý den, vyrostl jsem ve městě.",
+          "exUk": "Добрий день, я виріс у місті."
+        },
+        {
+          "cs": "Přestěhoval jsem se",
+          "uk": "я переїхав",
+          "say": "пржестєговал єсем се",
+          "exCs": "Promiňte, přestěhoval jsem se.",
+          "exUk": "Вибачте, я переїхав."
+        },
+        {
+          "cs": "Bydlím tady od",
+          "uk": "живу тут з",
+          "say": "бидлім тади од",
+          "exCs": "Děkuju, bydlím tady od léta.",
+          "exUk": "Дякую, живу тут з літа."
+        },
+        {
+          "cs": "Chodil jsem do školy",
+          "uk": "я ходив до школи",
+          "say": "ходіл єсем до школи",
+          "exCs": "Ahoj, chodil jsem do školy blízko.",
+          "exUk": "Привіт, я ходив до школи поруч."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Тебе питають, звідки ти. Що кажеш?",
+          "right": "Narodil jsem se tady.",
+          "wrong": [
+            "Přestěhoval jsem se.",
+            "Bydlím tady od."
+          ],
+          "why": "Narodil jsem se — я народився."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "я народився",
+              "Narodil jsem se"
+            ],
+            [
+              "я виріс",
+              "Vyrostl jsem"
+            ],
+            [
+              "я переїхав",
+              "Přestěhoval jsem se"
+            ],
+            [
+              "живу тут з",
+              "Bydlím tady od"
+            ],
+            [
+              "я ходив до школи",
+              "Chodil jsem do školy"
+            ]
+          ],
+          "why": "Це фрази про життя."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vyrostl jsem. Chodil jsem do školy. Káva je tady.",
+          "statement": "Це про дитинство.",
+          "answer": true,
+          "why": "Vyrostl jsem — я виріс."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На знайомстві.",
+          "dialogue": [
+            [
+              "Сусід",
+              "Odkud jsi?"
+            ],
+            [
+              "Ти",
+              "Přestěhoval jsem se. Bydlím tady od léta."
+            ]
+          ],
+          "right": "Ти нещодавно переїхав.",
+          "wrong": [
+            "Ти тут народився.",
+            "Ти йдеш геть."
+          ],
+          "why": "Přestěhoval jsem se — я переїхав."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «народився» без діакритики.",
+          "sentence": "Ahoj, ___ jsem se.",
+          "answers": [
+            "narodil"
+          ],
+          "hint": "Сім літер, починається на n.",
+          "why": "Narodil jsem se — я народився."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я народився.",
+          "sentence": "Dobrý den, [narodil jsem se|vyrostl jsem].",
+          "why": "Narodil jsem se — я народився."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я ходив до школи.",
+          "right": "Promiňte, chodil jsem do školy.",
+          "wrong": [
+            "Promiňte, do školy jsem chodil je.",
+            "Je promiňte chodil jsem do školy."
+          ],
+          "why": "Chodil jsem do školy — я ходив до школи."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я народився тут». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, narodil jsem se tady, v městě.",
+          "why": "Narodil jsem se — я народився."
+        }
+      ]
+    },
+    {
+      "title": "Школа, робота, родина",
+      "goal": "Розповісти про навчання, роботу й сім’ю.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Jsem tady",
+        "prodavač"
+      ],
+      "words": [
+        {
+          "cs": "Studoval jsem",
+          "uk": "я навчався",
+          "say": "студовал єсем",
+          "exCs": "Dobrý den, studoval jsem tady.",
+          "exUk": "Добрий день, я навчався тут."
+        },
+        {
+          "cs": "Pracoval jsem jako",
+          "uk": "я працював ким",
+          "say": "працовал єсем яко",
+          "exCs": "Ahoj, pracoval jsem jako prodavač.",
+          "exUk": "Привіт, я працював продавцем."
+        },
+        {
+          "cs": "Potkal jsem",
+          "uk": "я зустрів",
+          "say": "поткал єсем",
+          "exCs": "Promiňte, potkal jsem kamaráda.",
+          "exUk": "Вибачте, я зустрів друга."
+        },
+        {
+          "cs": "Oženil jsem se",
+          "uk": "я одружився",
+          "say": "оженіл єсем се",
+          "exCs": "Děkuju, oženil jsem se.",
+          "exUk": "Дякую, я одружився."
+        },
+        {
+          "cs": "Vdala jsem se",
+          "uk": "я вийшла заміж",
+          "say": "вдала єсем се",
+          "exCs": "Ahoj, vdala jsem se.",
+          "exUk": "Привіт, я вийшла заміж."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Тебе питають про роботу. Що кажеш?",
+          "right": "Pracoval jsem jako prodavač.",
+          "wrong": [
+            "Studoval jsem.",
+            "Oženil jsem se."
+          ],
+          "why": "Pracoval jsem jako — я працював ким."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Studoval jsem. Potkal jsem kamaráda. Káva je tady.",
+          "statement": "Це про минуле.",
+          "answer": true,
+          "why": "Potkal jsem — я зустрів."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На святі.",
+          "dialogue": [
+            [
+              "Друг",
+              "Máš manželku?"
+            ],
+            [
+              "Ти",
+              "Ano. Oženil jsem se."
+            ]
+          ],
+          "right": "Ти кажеш, що одружився.",
+          "wrong": [
+            "Ти ще не одружений.",
+            "Ти йдеш додому."
+          ],
+          "why": "Oženil jsem se — я одружився."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «навчався» без діакритики.",
+          "sentence": "Ahoj, ___ jsem.",
+          "answers": [
+            "studoval"
+          ],
+          "hint": "Вісім літер, починається на s.",
+          "why": "Studoval jsem — я навчався."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я вийшла заміж.",
+          "sentence": "Dobrý den, [vdala jsem se|oženil jsem se].",
+          "why": "Vdala jsem se — я вийшла заміж."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я працював ким.",
+          "right": "Promiňte, pracoval jsem jako prodavač.",
+          "wrong": [
+            "Promiňte, jako prodavač jsem pracoval je.",
+            "Je promiňte pracoval jsem jako prodavač."
+          ],
+          "why": "Pracoval jsem jako — я працював ким."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я навчався». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, studoval jsem tady dva roky.",
+          "why": "Studoval jsem — я навчався."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "я навчався",
+              "Studoval jsem"
+            ],
+            [
+              "я працював ким",
+              "Pracoval jsem jako"
+            ],
+            [
+              "я зустрів",
+              "Potkal jsem"
+            ],
+            [
+              "я одружився",
+              "Oženil jsem se"
+            ],
+            [
+              "я вийшла заміж",
+              "Vdala jsem se"
+            ]
+          ],
+          "why": "Це фрази про життя."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: моє життя",
+      "goal": "Повторити фрази про дитинство, школу й роботу.",
+      "repeat": [
+        "Narodil jsem se",
+        "Vyrostl jsem",
+        "Přestěhoval jsem se",
+        "Chodil jsem do školy",
+        "Studoval jsem",
+        "Pracoval jsem jako",
+        "Oženil jsem se",
+        "Potkal jsem"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "я народився",
+              "Narodil jsem se"
+            ],
+            [
+              "я переїхав",
+              "Přestěhoval jsem se"
+            ],
+            [
+              "я навчався",
+              "Studoval jsem"
+            ],
+            [
+              "я одружився",
+              "Oženil jsem se"
+            ],
+            [
+              "я зустрів",
+              "Potkal jsem"
+            ]
+          ],
+          "why": "Це фрази про життя."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj. Narodil jsem se tady a vyrostl jsem.",
+            "Soused: Chodil jsem do školy blízko.",
+            "Ty: Pracoval jsem jako prodavač. Potkal jsem kamaráda.",
+            "Soused: Oženil jsem se. Studoval jsem."
+          ],
+          "why": "Спершу ти, потім сусід."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я виріс»?",
+          "right": "Vyrostl jsem",
+          "wrong": [
+            "Narodil jsem se",
+            "Studoval jsem"
+          ],
+          "why": "Vyrostl jsem — я виріс."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, narodil jsem se tady. Pracoval jsem jako prodavač.",
+          "statement": "Це про життя.",
+          "answer": true,
+          "why": "Narodil jsem se — я народився."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Dobrý den, [chodil jsem do školy|vdala jsem se].",
+          "why": "Chodil jsem do školy — я ходив до школи."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «виріс» без діакритики.",
+          "sentence": "Ahoj, ___ jsem.",
+          "answers": [
+            "vyrostl"
+          ],
+          "hint": "Сім літер, починається на v.",
+          "why": "Vyrostl jsem — я виріс."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я переїхав.",
+          "right": "Dobrý den, přestěhoval jsem se.",
+          "wrong": [
+            "Dobrý den, přestěhoval se jsem je.",
+            "Je dobrý den přestěhoval jsem se."
+          ],
+          "why": "Přestěhoval jsem se — я переїхав."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, я працював». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, pracoval jsem jako prodavač.",
+          "why": "Pracoval jsem jako — я працював ким."
+        }
+      ]
+    },
+    {
+      "title": "Час у розповіді",
+      "goal": "Сказати, коли це було.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Bydlím tady",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Před deseti lety",
+          "uk": "десять років тому",
+          "say": "пржед десеті леті",
+          "exCs": "Ahoj, před deseti lety jsem se přestěhoval.",
+          "exUk": "Привіт, десять років тому я переїхав."
+        },
+        {
+          "cs": "Od té doby",
+          "uk": "відтоді",
+          "say": "од тє добі",
+          "exCs": "Dobrý den, od té doby bydlím tady.",
+          "exUk": "Добрий день, відтоді живу тут."
+        },
+        {
+          "cs": "Dřív",
+          "uk": "раніше",
+          "say": "држіф",
+          "exCs": "Promiňte, dřív jsem studoval.",
+          "exUk": "Вибачте, раніше я навчався."
+        },
+        {
+          "cs": "Jednou",
+          "uk": "одного разу",
+          "say": "єдноу",
+          "exCs": "Děkuju, jednou jsem studoval.",
+          "exUk": "Дякую, одного разу я навчався."
+        },
+        {
+          "cs": "Kdysi",
+          "uk": "колись",
+          "say": "кдисі",
+          "exCs": "Ahoj, kdysi jsem pracoval jako prodavač.",
+          "exUk": "Привіт, колись я працював продавцем."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "З того часу минуло багато років. Що кажеш?",
+          "right": "Od té doby.",
+          "wrong": [
+            "Jednou.",
+            "Dřív."
+          ],
+          "why": "Od té doby — відтоді."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "За кавою.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kdy jsi se přestěhoval?"
+            ],
+            [
+              "Ти",
+              "Před deseti lety. Od té doby bydlím tady."
+            ]
+          ],
+          "right": "Ти переїхав десять років тому й живеш тут відтоді.",
+          "wrong": [
+            "Ти переїхав вчора.",
+            "Ти ніколи не жив тут."
+          ],
+          "why": "Před deseti lety — десять років тому."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «колись» без діакритики.",
+          "sentence": "Ahoj, ___.",
+          "answers": [
+            "kdysi"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Kdysi — колись."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Одного разу.",
+          "sentence": "Dobrý den, [jednou|dřív].",
+          "why": "Jednou — одного разу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Відтоді.",
+          "right": "Promiňte, od té doby.",
+          "wrong": [
+            "Promiňte, doby od té je.",
+            "Je promiňte od té doby."
+          ],
+          "why": "Od té doby — відтоді."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, раніше». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, dřív jsem studoval a pracoval.",
+          "why": "Dřív — раніше."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "десять років тому",
+              "Před deseti lety"
+            ],
+            [
+              "відтоді",
+              "Od té doby"
+            ],
+            [
+              "раніше",
+              "Dřív"
+            ],
+            [
+              "одного разу",
+              "Jednou"
+            ],
+            [
+              "колись",
+              "Kdysi"
+            ]
+          ],
+          "why": "Це слова про час."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dřív. Kdysi. Káva je tady.",
+          "statement": "Це про час.",
+          "answer": true,
+          "why": "Kdysi — колись."
+        }
+      ]
+    },
+    {
+      "title": "Що я пережив",
+      "goal": "Розповісти про досвід і зміни.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "rychle"
+      ],
+      "words": [
+        {
+          "cs": "Zažil jsem",
+          "uk": "я пережив",
+          "say": "зажіл єсем",
+          "exCs": "Ahoj, zažil jsem hodně.",
+          "exUk": "Привіт, я багато пережив."
+        },
+        {
+          "cs": "Naučil jsem se",
+          "uk": "я навчився",
+          "say": "научіл єсем се",
+          "exCs": "Dobrý den, naučil jsem se česky.",
+          "exUk": "Добрий день, я навчився чеської."
+        },
+        {
+          "cs": "Změnil jsem",
+          "uk": "я змінив",
+          "say": "змнєніл єсем",
+          "exCs": "Promiňte, změnil jsem všechno.",
+          "exUk": "Вибачте, я змінив усе."
+        },
+        {
+          "cs": "Rozhodl jsem se",
+          "uk": "я вирішив",
+          "say": "розходл єсем се",
+          "exCs": "Děkuju, rozhodl jsem se rychle.",
+          "exUk": "Дякую, я вирішив швидко."
+        },
+        {
+          "cs": "Vrátil jsem se",
+          "uk": "я повернувся",
+          "say": "вратіл єсем се",
+          "exCs": "Ahoj, vrátil jsem se domů.",
+          "exUk": "Привіт, я повернувся додому."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти розповідаєш, що вивчив чеську. Що кажеш?",
+          "right": "Naučil jsem se česky.",
+          "wrong": [
+            "Změnil jsem všechno.",
+            "Vrátil jsem se domů."
+          ],
+          "why": "Naučil jsem se — я навчився."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «пережив» без діакритики.",
+          "sentence": "Ahoj, ___ jsem hodně.",
+          "answers": [
+            "zazil"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Zažil jsem — я пережив."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я вирішив.",
+          "sentence": "Dobrý den, [rozhodl jsem se|změnil jsem].",
+          "why": "Rozhodl jsem se — я вирішив."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я змінив.",
+          "right": "Promiňte, změnil jsem všechno.",
+          "wrong": [
+            "Promiňte, všechno jsem změnil je.",
+            "Je promiňte změnil jsem všechno."
+          ],
+          "why": "Změnil jsem — я змінив."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я навчився». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, naučil jsem se česky rychle.",
+          "why": "Naučil jsem se — я навчився."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "я пережив",
+              "Zažil jsem"
+            ],
+            [
+              "я навчився",
+              "Naučil jsem se"
+            ],
+            [
+              "я змінив",
+              "Změnil jsem"
+            ],
+            [
+              "я вирішив",
+              "Rozhodl jsem se"
+            ],
+            [
+              "я повернувся",
+              "Vrátil jsem se"
+            ]
+          ],
+          "why": "Це фрази про досвід."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zažil jsem. Rozhodl jsem se. Káva je tady.",
+          "statement": "Це про досвід.",
+          "answer": true,
+          "why": "Zažil jsem — я пережив."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "За кавою.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kde jsi byl?"
+            ],
+            [
+              "Ти",
+              "Vrátil jsem se domů."
+            ]
+          ],
+          "right": "Ти кажеш, що повернувся додому.",
+          "wrong": [
+            "Ти кажеш, що поїхав.",
+            "Ти ще не вдома."
+          ],
+          "why": "Vrátil jsem se — я повернувся."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про минуле",
+      "goal": "Розповісти сусідові про своє життя.",
+      "repeat": [
+        "Narodil jsem se",
+        "Přestěhoval jsem se",
+        "Před deseti lety",
+        "Od té doby",
+        "Dřív",
+        "Zažil jsem",
+        "Naučil jsem se",
+        "Vrátil jsem se"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Narodil jsem se tady.",
+            "Soused: Dřív jsem studoval.",
+            "Soused: Přestěhoval jsem se před deseti lety.",
+            "Ty: Od té doby jsem hodně zažil. Naučil jsem se česky."
+          ],
+          "why": "Спершу ти, потім сусід."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Після поїздки.",
+          "dialogue": [
+            [
+              "Сусід",
+              "Kde jsi byl?"
+            ],
+            [
+              "Ти",
+              "Vrátil jsem se domů."
+            ]
+          ],
+          "right": "Ти кажеш, що повернувся додому.",
+          "wrong": [
+            "Ти кажеш, що ще їдеш.",
+            "Ти не знаєш."
+          ],
+          "why": "Vrátil jsem se — я повернувся."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, десять років тому». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, před deseti lety jsem se přestěhoval.",
+          "why": "Před deseti lety — десять років тому."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Я народився",
+              "Narodil jsem se."
+            ],
+            [
+              "Я переїхав",
+              "Přestěhoval jsem se."
+            ],
+            [
+              "Я навчився",
+              "Naučil jsem se."
+            ],
+            [
+              "Відтоді",
+              "Od té doby."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я пережив.",
+          "right": "Dobrý den, zažil jsem.",
+          "wrong": [
+            "Dobrý den, zažil je jsem.",
+            "Je dobrý den zažil jsem."
+          ],
+          "why": "Zažil jsem — я пережив."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, dřív. Zažil jsem.",
+          "statement": "Це про минуле.",
+          "answer": true,
+          "why": "Zažil jsem — я пережив."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «я повернувся»?",
+          "right": "Vrátil jsem se",
+          "wrong": [
+            "Zažil jsem",
+            "Dřív"
+          ],
+          "why": "Vrátil jsem se — я повернувся."
+        }
+      ]
+    },
+    {
+      "title": "Спогади",
+      "goal": "Згадати дитинство й юність.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Bydlím tady",
+        "Jsem tady"
+      ],
+      "words": [
+        {
+          "cs": "Vzpomínám si",
+          "uk": "я пригадую",
+          "say": "взпомінам сі",
+          "exCs": "Ahoj, vzpomínám si na to.",
+          "exUk": "Привіт, я пригадую це."
+        },
+        {
+          "cs": "Když jsem byl malý",
+          "uk": "коли я був малим",
+          "say": "кдіж єсем бил малі",
+          "exCs": "Dobrý den, když jsem byl malý, chodil jsem do školy.",
+          "exUk": "Добрий день, коли я був малим, я ходив до школи."
+        },
+        {
+          "cs": "V mládí",
+          "uk": "в юності",
+          "say": "в младі",
+          "exCs": "Promiňte, v mládí jsem pracoval.",
+          "exUk": "Вибачте, в юності я працював."
+        },
+        {
+          "cs": "Od dětství",
+          "uk": "з дитинства",
+          "say": "од дєтстві",
+          "exCs": "Děkuju, od dětství bydlím tady.",
+          "exUk": "Дякую, з дитинства живу тут."
+        },
+        {
+          "cs": "Už dávno",
+          "uk": "давно вже",
+          "say": "уж давно",
+          "exCs": "Ahoj, už dávno jsem se přestěhoval.",
+          "exUk": "Привіт, давно вже я переїхав."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти згадуєш дитинство. Що кажеш?",
+          "right": "Když jsem byl malý.",
+          "wrong": [
+            "V mládí.",
+            "Už dávno."
+          ],
+          "why": "Když jsem byl malý — коли я був малим."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "В юності.",
+          "sentence": "Dobrý den, [v mládí|od dětství].",
+          "why": "V mládí — в юності."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я пригадую.",
+          "right": "Promiňte, vzpomínám si.",
+          "wrong": [
+            "Promiňte, si vzpomínám je.",
+            "Je promiňte vzpomínám si."
+          ],
+          "why": "Vzpomínám si — я пригадую."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, з дитинства». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, od dětství bydlím tady.",
+          "why": "Od dětství — з дитинства."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "я пригадую",
+              "Vzpomínám si"
+            ],
+            [
+              "коли я був малим",
+              "Když jsem byl malý"
+            ],
+            [
+              "в юності",
+              "V mládí"
+            ],
+            [
+              "з дитинства",
+              "Od dětství"
+            ],
+            [
+              "давно вже",
+              "Už dávno"
+            ]
+          ],
+          "why": "Це фрази про спогади."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Od dětství. V mládí. Káva je tady.",
+          "statement": "Це про життя.",
+          "answer": true,
+          "why": "V mládí — в юності."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З бабусею.",
+          "dialogue": [
+            [
+              "Бабуся",
+              "Jak to bylo dřív?"
+            ],
+            [
+              "Ти",
+              "Vzpomínám si. Když jsem byl malý, chodil jsem tady do školy."
+            ]
+          ],
+          "right": "Ти згадуєш, що ходив тут до школи.",
+          "wrong": [
+            "Ти нічого не пам’ятаєш.",
+            "Ти ніколи тут не був."
+          ],
+          "why": "Vzpomínám si — я пригадую."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «давно» без діакритики.",
+          "sentence": "Ahoj, už ___.",
+          "answers": [
+            "davno"
+          ],
+          "hint": "П’ять літер, починається на d.",
+          "why": "Už dávno — давно вже."
+        }
+      ]
+    },
+    {
+      "title": "Про мене",
+      "goal": "Сказати, чим пишаєшся, і розповісти про життя.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Bydlím tady",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Jsem hrdý na",
+          "uk": "я пишаюся",
+          "say": "єсем грді на",
+          "exCs": "Ahoj, jsem hrdý na děti.",
+          "exUk": "Привіт, я пишаюся дітьми."
+        },
+        {
+          "cs": "Celý život",
+          "uk": "все життя",
+          "say": "целі живот",
+          "exCs": "Dobrý den, celý život pracuju.",
+          "exUk": "Добрий день, все життя працюю."
+        },
+        {
+          "cs": "Jak to bylo",
+          "uk": "як це було",
+          "say": "як то біло",
+          "exCs": "Promiňte, jak to bylo?",
+          "exUk": "Вибачте, як це було?"
+        },
+        {
+          "cs": "Odjel jsem",
+          "uk": "я поїхав",
+          "say": "одєл єсем",
+          "exCs": "Děkuju, odjel jsem včera.",
+          "exUk": "Дякую, я поїхав учора."
+        },
+        {
+          "cs": "Žil jsem",
+          "uk": "я жив",
+          "say": "жіл єсем",
+          "exCs": "Ahoj, žil jsem tady dlouho.",
+          "exUk": "Привіт, я жив тут довго."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, як це було. Що кажеш?",
+          "right": "Jak to bylo?",
+          "wrong": [
+            "Odjel jsem.",
+            "Žil jsem."
+          ],
+          "why": "Jak to bylo — як це було."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я поїхав.",
+          "right": "Promiňte, odjel jsem.",
+          "wrong": [
+            "Promiňte, jsem odjel je.",
+            "Je promiňte odjel jsem."
+          ],
+          "why": "Odjel jsem — я поїхав."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, все життя». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, celý život bydlím tady.",
+          "why": "Celý život — все життя."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай фразу з перекладом.",
+          "pairs": [
+            [
+              "я пишаюся",
+              "Jsem hrdý na"
+            ],
+            [
+              "все життя",
+              "Celý život"
+            ],
+            [
+              "як це було",
+              "Jak to bylo"
+            ],
+            [
+              "я поїхав",
+              "Odjel jsem"
+            ],
+            [
+              "я жив",
+              "Žil jsem"
+            ]
+          ],
+          "why": "Це фрази про життя."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Celý život. Žil jsem. Káva je tady.",
+          "statement": "Це про життя.",
+          "answer": true,
+          "why": "Žil jsem — я жив."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kde jsi žil?"
+            ],
+            [
+              "Ти",
+              "Žil jsem tam. Odjel jsem včera."
+            ]
+          ],
+          "right": "Ти жив там і поїхав.",
+          "wrong": [
+            "Ти ще живеш там.",
+            "Ти ніколи там не був."
+          ],
+          "why": "Odjel jsem — я поїхав."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «життя» без діакритики.",
+          "sentence": "Dobrý den, celý ___.",
+          "answers": [
+            "zivot"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Celý život — все життя."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я пишаюся.",
+          "sentence": "Ahoj, [jsem hrdý na|žil jsem] děti.",
+          "why": "Jsem hrdý na — я пишаюся."
+        }
+      ]
+    },
+    {
+      "title": "З життя: мій короткий життєпис",
+      "goal": "Прочитати коротку розповідь про життя.",
+      "repeat": [
+        "Narodil jsem se",
+        "Studoval jsem",
+        "Pracoval jsem jako",
+        "Od té doby",
+        "Zažil jsem",
+        "Vzpomínám si",
+        "Celý život",
+        "Jsem hrdý na"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай анкету знайомства.",
+          "title": "O mně",
+          "fields": [
+            [
+              "Narodil jsem se",
+              "tady"
+            ],
+            [
+              "Studoval jsem",
+              "dva roky"
+            ],
+            [
+              "Pracoval jsem jako",
+              "prodavač"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "коротка розповідь про життя",
+          "wrong": [
+            "розклад потягів на вихідні у місті",
+            "список покупок на вечерю в магазині"
+          ],
+          "why": "Narodil jsem se, studoval jsem: коротка розповідь про життя."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Soused (zpráva)",
+          "body": "Dobrý den! Narodil jsem se tady. Před deseti lety jsem se přestěhoval do města. Od té doby pracuju jako prodavač. Jsem hrdý na děti.",
+          "question": "Що пише сусід?",
+          "right": "що переїхав і пишається дітьми",
+          "wrong": [
+            "що ніколи не жив у цьому місті довго",
+            "що його діти давно виїхали за кордон"
+          ],
+          "why": "Přestěhoval jsem se, jsem hrdý na děti: він переїхав."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Od té doby»?",
+          "right": "відтоді",
+          "wrong": [
+            "колись давно",
+            "десь далеко"
+          ],
+          "why": "Od té doby — відтоді."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "колись",
+              "Kdysi"
+            ],
+            [
+              "з дитинства",
+              "Od dětství"
+            ],
+            [
+              "я пережив",
+              "Zažil jsem"
+            ],
+            [
+              "все життя",
+              "Celý život"
+            ]
+          ],
+          "why": "Це фрази про життя."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я пишаюся.",
+          "right": "Promiňte, jsem hrdý na děti.",
+          "wrong": [
+            "Promiňte, jsem děti hrdý na.",
+            "Je promiňte jsem hrdý na děti."
+          ],
+          "why": "Jsem hrdý na — я пишаюся."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Ahoj! Vzpomínám si, když jsem byl malý. Žil jsem tady celý život. Odjel jsem jen jednou.",
+          "question": "Що відповідаєш ти?",
+          "right": "що жив тут і майже не їздив",
+          "wrong": [
+            "що завжди жив далеко від цього міста",
+            "що ніколи не повертався сюди додому"
+          ],
+          "why": "Žil jsem tady celý život: ти жив тут і майже не їздив."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zažil jsem. Už dávno. Káva je tady.",
+          "statement": "Це про спогади.",
+          "answer": true,
+          "why": "Zažil jsem — я пережив."
+        }
+      ]
+    },
+    {
+      "title": "Гра: мій життєвий шлях",
+      "goal": "Закріпити фрази про життя у грі.",
+      "repeat": [
+        "Narodil jsem se",
+        "Přestěhoval jsem se",
+        "Pracoval jsem jako",
+        "Před deseti lety",
+        "Naučil jsem se",
+        "Vrátil jsem se",
+        "Jsem hrdý na",
+        "Celý život"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай рядки життя.",
+          "pairs": [
+            [
+              "я народився",
+              "Narodil jsem se"
+            ],
+            [
+              "я переїхав",
+              "Přestěhoval jsem se"
+            ],
+            [
+              "я навчився",
+              "Naučil jsem se"
+            ],
+            [
+              "я повернувся",
+              "Vrátil jsem se"
+            ],
+            [
+              "я пишаюся",
+              "Jsem hrdý na"
+            ]
+          ],
+          "why": "Це фрази про життя."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Narodil jsem se tady.",
+            "Ty: Před deseti lety jsem se přestěhoval.",
+            "Kamarád: Pracoval jsem jako prodavač.",
+            "Ty: Celý život pracuju."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «все життя»?",
+          "right": "Celý život",
+          "wrong": [
+            "Od dětství",
+            "Už dávno"
+          ],
+          "why": "Celý život — все життя."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, jsem hrdý na děti. Naučil jsem se.",
+          "statement": "Це про життя.",
+          "answer": true,
+          "why": "Jsem hrdý na — я пишаюся."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я поїхав.",
+          "right": "Dobrý den, odjel jsem.",
+          "wrong": [
+            "Dobrý den, jsem odjel je.",
+            "Je dobrý den odjel jsem."
+          ],
+          "why": "Odjel jsem — я поїхав."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Narodil} jsem se tady.",
+            "{Vrátil} jsem se domů.",
+            "{Pracoval} jsem jako prodavač."
+          ],
+          "extra": [
+            "zažil"
+          ],
+          "why": "Це фрази про життя."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, я повернувся». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, vrátil jsem se domů.",
+          "why": "Vrátil jsem se — я повернувся."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «жив» без діакритики.",
+          "sentence": "Ahoj, ___ jsem tady.",
+          "answers": [
+            "zil"
+          ],
+          "hint": "Три літери, починається на z.",
+          "why": "Žil jsem — я жив."
+        }
+      ]
+    }
+  ]
+}

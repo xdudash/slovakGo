@@ -1,0 +1,198 @@
+{
+  "id": "cs-a0-u003",
+  "lessons": [
+    {
+      "title": "Як тебе звати?",
+      "goal": "Назвати своє ім’я й спитати ім’я в друга.",
+      "repeat": ["Ahoj", "Dobré ráno"],
+      "words": [
+        {"cs": "Jmenuju se", "uk": "мене звати", "say": "єнуйу се", "exCs": "Jmenuju se Petr.", "exUk": "Мене звати Петр."},
+        {"cs": "Jak se jmenuješ", "uk": "як тебе звати", "say": "як се єнуєш", "exCs": "Ahoj, jak se jmenuješ?", "exUk": "Привіт, як тебе звати?"},
+        {"cs": "jméno", "uk": "ім’я", "say": "жмє:но", "exCs": "Jméno: Anna.", "exUk": "Ім’я: Анна."},
+        {"cs": "Moje jméno je", "uk": "моє ім’я", "say": "мойє жмє:но єє", "exCs": "Moje jméno je Anna.", "exUk": "Моє ім’я Анна."},
+        {"cs": "příjmení", "uk": "прізвище", "say": "пршіймєні", "exCs": "Moje příjmení je Ivanenko.", "exUk": "Моє прізвище Іваненко."}
+      ],
+      "tasks": [
+        {"type": "single_choice", "instruction": "Новий сусід каже: «Ahoj! Jak se jmenuješ?» Ти Петро. Що скажеш?", "right": "Jmenuju se Petr.", "wrong": ["Jak se jmenuju.", "Nevím, jméno."], "why": "Jmenuju se — мене звати. Jak se jmenuješ — як тебе звати."},
+        {"type": "matching", "instruction": "З’єднай по змісту.", "pairs": [["мене звати", "Jmenuju se"], ["як тебе звати", "Jak se jmenuješ"], ["ім’я", "jméno"], ["прізвище", "příjmení"], ["моє ім’я", "Moje jméno je"]], "why": "Jmenuju se — мене звати, jméno — ім’я, příjmení — прізвище."},
+        {"type": "dialogue_choose_reply", "instruction": "Дівчина на сходах питає, як тебе звати. Ти Анна. Що відповіси?", "dialogue": [["Dívka", "Ahoj! Jak se jmenuješ?"]], "right": "Ahoj! Moje jméno je Anna.", "wrong": ["Ahoj! Jmenuju Anna.", "Ahoj! Já jméno Anna."], "why": "Moje jméno je Anna — моє ім’я Анна. Jmenuju se Anna теж підійде."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Ahoj, jmenuju se Petr. Moje příjmení je Ivanenko.", "statement": "Прізвище Петра Іваненко.", "answer": true, "why": "Příjmení — прізвище. Moje příjmení je Ivanenko."},
+        {"type": "dropdown_blank", "instruction": "Заповнюєш анкету. Обери слово.", "sentence": "Jméno: Petr. [Příjmení|Jmenuju]: Ivanenko.", "why": "Příjmení — прізвище, його пишуть після імені."},
+        {"type": "fill_blank", "instruction": "Напиши чеською слово «звати» у фразі.", "sentence": "Ahoj, ___ se Petr.", "answers": ["jmenuju"], "hint": "Починається на j, сім літер.", "why": "Jmenuju se — мене звати."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Колега вранці каже «Dobré ráno» і питає, як тебе звати. Ти Анна.", "right": "Dobré ráno. Jmenuju se Anna.", "wrong": ["Dobré ráno. Příjmení Anna.", "Dobré ráno. Jak se jmenuješ, Anna."], "why": "Спершу вітаєшся, потім: Jmenuju se Anna."}
+      ]
+    },
+    {
+      "title": "Приємно познайомитися",
+      "goal": "Познайомитися ввічливо: спитати ім’я на «ви» й відповісти «мені теж».",
+      "tip": {"title": "Ти чи ви", "text": "Другові кажи Jak se jmenuješ? Старшій людині чи шефові кажи Jak se jmenujete?", "examples": [{"cs": "Jak se jmenuješ?", "uk": "Як тебе звати?"}, {"cs": "Jak se jmenujete?", "uk": "Як вас звати?"}], "rule": "Не знаєш людину? Кажи вам: jmenujete."},
+      "repeat": ["Dobrý den", "Jmenuju se"],
+      "words": [
+        {"cs": "Jak se jmenujete", "uk": "як вас звати", "say": "як се єнуєте", "exCs": "Dobrý den, jak se jmenujete?", "exUk": "Добрий день, як вас звати?"},
+        {"cs": "Těší mě", "uk": "приємно познайомитися", "say": "тьєші: мнє", "exCs": "Těší mě, jmenuju se Anna.", "exUk": "Приємно, мене звати Анна."},
+        {"cs": "Mě také", "uk": "мені теж", "say": "мнє такє", "exCs": "Těší mě. — Mě také.", "exUk": "Приємно. — Мені теж."},
+        {"cs": "Jmenuje se", "uk": "його звати", "say": "єнує се", "exCs": "Jmenuje se Karel.", "exUk": "Його звати Карел."},
+        {"cs": "Seznamte se", "uk": "знайомтеся", "say": "сезнамте се", "exCs": "Seznamte se, to je Eva.", "exUk": "Знайомтеся, це Єва."}
+      ],
+      "tasks": [
+        {"type": "single_choice", "instruction": "Шеф каже: «Dobrý den, jak se jmenujete?» Ти Анна. Що скажеш?", "right": "Jmenuju se Anna.", "wrong": ["Jmenujete se Anna.", "Jmenuje se Anna."], "why": "Jak se jmenujete — як вас звати. Відповідаєш: Jmenuju se Anna."},
+        {"type": "matching", "instruction": "З’єднай по змісту.", "pairs": [["як вас звати", "Jak se jmenujete"], ["приємно познайомитися", "Těší mě"], ["мені теж", "Mě také"], ["його звати", "Jmenuje se"], ["знайомтеся", "Seznamte se"]], "why": "Těší mě — приємно, mě také — мені теж, seznamte se — знайомтеся."},
+        {"type": "dialogue_choose_reply", "instruction": "Пан у коридорі вітається й називає себе. Що відповіси?", "dialogue": [["Pán", "Dobrý den. Jmenuju se Karel. Těší mě."]], "right": "Mě také. Jmenuju se Anna.", "wrong": ["Mě také. Jak se jmenuješ, Karel.", "Těší mě. Nevím."], "why": "Těší mě — приємно. Відповідь: Mě také — мені теж."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Seznamte se: to je Eva. Jmenuje se Eva Kovalenko.", "statement": "Єву звати Єва Коваленко.", "answer": true, "why": "Jmenuje se — її звати. Seznamte se — знайомтеся."},
+        {"type": "single_choice", "instruction": "Показуєш на нову колегу: «Tohle je Eva.» Що додаси?", "right": "Jmenuje se Eva.", "wrong": ["Jmenuju se Eva.", "Jmenuješ se Eva."], "why": "Про когось третього кажемо jmenuje se — її звати."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Добрий день, приємно познайомитися». Почни зі слова «Dobrý».", "sentence": "Dobrý den, těší mě.", "why": "Привітання, потім těší mě."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Тебе познайомили з новим колегою. Він каже: «Těší mě.»", "right": "Mě také.", "wrong": ["Mě také ne.", "Těší mě, nevím."], "why": "Mě také — мені теж. Це звичайна відповідь."},
+        {"type": "fill_blank", "instruction": "Напиши чеською слово «знайомтеся».", "sentence": "Dobrý den. ___ se, to je Eva.", "answers": ["seznamte"], "hint": "Починається на s, вісім літер.", "why": "Seznamte se — знайомтеся."}
+      ]
+    },
+    {
+      "title": "Закріплюємо: імена й знайомство",
+      "goal": "Повторити, як назвати себе й познайомитися.",
+      "repeat": ["Jmenuju se", "Jak se jmenuješ", "Jak se jmenujete", "Těší mě", "Mě také", "Dobrý den", "Ahoj", "Moje jméno je", "příjmení"],
+      "words": [],
+      "tasks": [
+        {"type": "dialogue_order", "instruction": "Віднови порядок реплік.", "lines": ["Anna: Dobrý den. Jmenuju se Anna.", "Karel: Těší mě. Jmenuju se Karel.", "Anna: Mě také.", "Karel: Tak zatím, Anno."], "why": "Спершу привітання, потім обидва називають імена, а наприкінці прощання."},
+        {"type": "matching", "instruction": "Що скажеш? З’єднай.", "pairs": [["Пані на роботі питає твоє ім’я", "Jak se jmenujete?"], ["Друг питає твоє ім’я", "Jak se jmenuješ?"], ["Називаєш своє прізвище", "Moje příjmení je Ivanenko."], ["Тобі кажуть «Těší mě»", "Mě také."]], "why": "Пані кажемо вам: jmenujete. Другові: jmenuješ."},
+        {"type": "single_choice", "instruction": "Дитина на майданчику питає: «Ahoj! Jak se jmenuješ?» Що відповіси?", "right": "Ahoj! Jmenuju se Petr.", "wrong": ["Ahoj! Dobrou noc, Petr.", "Ahoj! Jak se jmenujete, Petr?"], "why": "Jmenuju se Petr — мене звати Петр."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Dobrý den, jmenuju se Eva. Moje jméno je Eva.", "statement": "Єва двічі називає своє ім’я.", "answer": true, "why": "Jmenuju se Eva і Moje jméno je Eva — обидва про ім’я."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Новий сусід каже «Dobrý den, těší mě». Ти відповідаєш.", "right": "Dobrý den, mě také.", "wrong": ["Dobrý den, jmenuju se mě.", "Ahoj, těší mě nevím."], "why": "Mě také — мені теж."},
+        {"type": "drag_to_category", "instruction": "Це тобі чи вам? Розклади.", "groups": {"На ти": ["Jak se jmenuješ?", "Ahoj!", "Čau!"], "На ви": ["Jak se jmenujete?", "Dobrý den.", "Mějte se!"]}, "why": "Другові: ahoj, jak se jmenuješ. Пані й шефу: dobrý den, jak se jmenujete."},
+        {"type": "fill_blank", "instruction": "Напиши чеською слово «звати».", "sentence": "Ahoj, ___ se Anna.", "answers": ["jmenuju"], "hint": "Починається на j, сім літер.", "why": "Jmenuju se — мене звати."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Добрий день, мене звати Анна». Почни зі слова «Dobrý».", "sentence": "Dobrý den, jmenuju se Anna.", "why": "Привітання, потім jmenuju se і ім’я."}
+      ]
+    },
+    {
+      "title": "Звідки ти?",
+      "goal": "Спитати й сказати, звідки ти.",
+      "repeat": ["Dobrý den", "Ahoj", "Těší mě"],
+      "words": [
+        {"cs": "Odkud jsi", "uk": "звідки ти", "say": "откут сі", "exCs": "Ahoj, odkud jsi?", "exUk": "Привіт, звідки ти?"},
+        {"cs": "Odkud jste", "uk": "звідки ви", "say": "откут сте", "exCs": "Dobrý den, odkud jste?", "exUk": "Добрий день, звідки ви?"},
+        {"cs": "Jsem z Ukrajiny", "uk": "я з України", "say": "сем з украйіни", "exCs": "Jsem z Ukrajiny.", "exUk": "Я з України."},
+        {"cs": "Jsem z Polska", "uk": "я з Польщі", "say": "сем з польска", "exCs": "Jsem z Polska.", "exUk": "Я з Польщі."},
+        {"cs": "A ty odkud", "uk": "а ти звідки", "say": "а ти откут", "exCs": "Jsem z Ukrajiny. A ty odkud?", "exUk": "Я з України. А ти звідки?"}
+      ],
+      "tasks": [
+        {"type": "single_choice", "instruction": "Колега каже: «Ahoj! Odkud jsi?» Ти з України. Що скажеш?", "right": "Jsem z Ukrajiny.", "wrong": ["Jsem Ukrajina.", "Odkud z Ukrajiny."], "why": "Odkud jsi — звідки ти. Jsem z Ukrajiny — я з України."},
+        {"type": "matching", "instruction": "З’єднай по змісту.", "pairs": [["звідки ти", "Odkud jsi"], ["звідки ви", "Odkud jste"], ["я з України", "Jsem z Ukrajiny"], ["я з Польщі", "Jsem z Polska"], ["а ти звідки", "A ty odkud"]], "why": "Odkud jsi — другові, odkud jste — пані чи шефові."},
+        {"type": "dialogue_choose_reply", "instruction": "Шеф вітається й питає, звідки ти. Ти з Польщі.", "dialogue": [["Šéf", "Dobrý den. Těší mě. Odkud jste?"]], "right": "Jsem z Polska.", "wrong": ["Odkud jsi z Polska.", "Jsem Polsko."], "why": "Šéf питає odkud jste — звідки ви. Відповідь: Jsem z Polska."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Anna: Odkud jsi? — Petr: Jsem z Ukrajiny. A ty odkud? — Anna: Jsem z Polska.", "statement": "Анна з України.", "answer": false, "why": "Анна каже: Jsem z Polska — я з Польщі."},
+        {"type": "dropdown_blank", "instruction": "Питаєш старшого пана. Обери фразу.", "sentence": "Dobrý den. [Odkud jste|Odkud jsi]?", "why": "Незнайомому й старшому кажемо вам: odkud jste."},
+        {"type": "fill_blank", "instruction": "Напиши чеською «України».", "sentence": "Jsem z ___.", "answers": ["ukrajiny"], "hint": "Починається на u, вісім літер.", "why": "Jsem z Ukrajiny — я з України."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Нова колега питає, звідки ти. Ти з України й питаєш її у відповідь.", "right": "Jsem z Ukrajiny. A ty odkud?", "wrong": ["Jsem z Ukrajiny. Odkud jste ty?", "Odkud jsi z Ukrajiny?"], "why": "A ty odkud — а ти звідки."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Я з Польщі». Почни зі слова «Jsem».", "sentence": "Jsem z Polska.", "why": "Jsem z Polska — я з Польщі."}
+      ]
+    },
+    {
+      "title": "Країни й де я живу",
+      "goal": "Назвати країну й сказати, що живеш у Чехії.",
+      "repeat": ["Ahoj", "Dobrý den", "Odkud jsi"],
+      "words": [
+        {"cs": "Ukrajina", "uk": "Україна", "say": "украйіна", "exCs": "Ukrajina je daleko.", "exUk": "Україна далеко."},
+        {"cs": "Polsko", "uk": "Польща", "say": "польско", "exCs": "Polsko je blízko.", "exUk": "Польща близько."},
+        {"cs": "Vietnam", "uk": "В’єтнам", "say": "в’єтнам", "exCs": "Vietnam je daleko.", "exUk": "В’єтнам далеко."},
+        {"cs": "Jsem ze Slovenska", "uk": "я зі Словаччини", "say": "сем зе словеска", "exCs": "Ahoj, jsem ze Slovenska.", "exUk": "Привіт, я зі Словаччини."},
+        {"cs": "Bydlím v Česku", "uk": "я живу в Чехії", "say": "бидлі:м ф ческу", "exCs": "Bydlím v Česku.", "exUk": "Я живу в Чехії."}
+      ],
+      "tasks": [
+        {"type": "single_choice", "instruction": "Тебе питають, де ти живеш. Ти живеш у Чехії. Що скажеш?", "right": "Bydlím v Česku.", "wrong": ["Jsem z Česku.", "Bydlím Česko."], "why": "Bydlím v Česku — я живу в Чехії."},
+        {"type": "matching", "instruction": "З’єднай по змісту.", "pairs": [["Україна", "Ukrajina"], ["Польща", "Polsko"], ["В’єтнам", "Vietnam"], ["я зі Словаччини", "Jsem ze Slovenska"], ["я живу в Чехії", "Bydlím v Česku"]], "why": "Ukrajina, Polsko, Vietnam — країни. Jsem ze Slovenska — я зі Словаччини."},
+        {"type": "dialogue_choose_reply", "instruction": "Єва питає тебе. Ти з України, живеш у Чехії. Що відповіси?", "dialogue": [["Eva", "Ahoj! Odkud jsi?"]], "right": "Jsem z Ukrajiny. Bydlím v Česku.", "wrong": ["Jsem Ukrajina. Bydlím Česko.", "Bydlím z Ukrajiny."], "why": "Jsem z Ukrajiny — звідки, bydlím v Česku — де живеш."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Tomáš: Dobrý den. Jsem ze Slovenska. Bydlím v Česku.", "statement": "Томаш живе в Словаччині.", "answer": false, "why": "Томаш зі Словаччини, але живе в Чехії: Bydlím v Česku."},
+        {"type": "drag_to_category", "instruction": "Розклади: країна чи фраза про себе.", "groups": {"Країни": ["Ukrajina", "Polsko", "Vietnam"], "Фрази про себе": ["Jsem ze Slovenska", "Bydlím v Česku", "Jmenuju se Petr"]}, "why": "Ukrajina, Polsko, Vietnam — країни. Решта — фрази про себе."},
+        {"type": "fill_blank", "instruction": "Напиши чеською слово «Польща».", "sentence": "Jsem z Polska. Země: ___.", "answers": ["polsko"], "hint": "Починається на p, шість літер.", "why": "Polsko — Польща."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Ти зі Словаччини, але вже живеш у Чехії. Поясни це.", "right": "Jsem ze Slovenska. Bydlím v Česku.", "wrong": ["Bydlím ze Slovenska. Jsem v Česku.", "Jsem z Slovenska. Bydlím Česko."], "why": "Jsem ze Slovenska — звідки, bydlím v Česku — де живеш."}
+      ]
+    },
+    {
+      "title": "Розмова в коридорі",
+      "goal": "Познайомитися з новим колегою: ім’я, країна, де живеш.",
+      "repeat": ["Dobrý den", "Jmenuju se", "Těší mě", "Mě také", "Odkud jste", "Jsem z Ukrajiny", "Bydlím v Česku", "Jak se jmenujete"],
+      "words": [],
+      "tasks": [
+        {"type": "dialogue_order", "instruction": "Віднови порядок реплік.", "lines": ["Šéf: Dobrý den. Jak se jmenujete?", "Anna: Dobrý den. Jmenuju se Anna.", "Šéf: Těší mě. Odkud jste?", "Anna: Mě také. Jsem z Ukrajiny."], "why": "Спершу привітання й імена, потім шеф питає, звідки вона."},
+        {"type": "dialogue_choose_reply", "instruction": "Шеф питає, звідки ти й де живеш. Ти з України, живеш у Чехії.", "dialogue": [["Šéf", "Odkud jste?"]], "right": "Jsem z Ukrajiny. Bydlím v Česku.", "wrong": ["Jmenuju se Ukrajina.", "Těší mě z Ukrajiny."], "why": "Odkud jste — звідки ви. Відповідаєш: Jsem z Ukrajiny."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Керівник каже тобі «Těší mě». Ти відповідаєш.", "right": "Mě také.", "wrong": ["Mě také jmenuju.", "Těší mě ne."], "why": "Mě také — мені теж."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Dobrý den. Jmenuju se Tomáš. Jsem ze Slovenska. Bydlím v Česku.", "statement": "Томаш живе в Чехії.", "answer": true, "why": "Bydlím v Česku — я живу в Чехії."},
+        {"type": "matching", "instruction": "Що скажеш? З’єднай.", "pairs": [["Хочеш знати ім’я пані", "Jak se jmenujete?"], ["Кажеш своє ім’я", "Jmenuju se Petr."], ["Кажеш, що ти з України", "Jsem z Ukrajiny."], ["Кажеш, що живеш у Чехії", "Bydlím v Česku."]], "why": "Кожна ситуація має свою фразу."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Приємно, я з України». Почни зі слова «Těší».", "sentence": "Těší mě, jsem z Ukrajiny.", "why": "Těší mě — приємно, jsem z Ukrajiny — я з України."},
+        {"type": "drag_to_category", "instruction": "Це питання чи відповідь?", "groups": {"Питаю": ["Jak se jmenujete?", "Odkud jste?"], "Відповідаю": ["Jmenuju se Petr.", "Jsem z Ukrajiny.", "Bydlím v Česku."]}, "why": "Питання починаються з jak і odkud, відповіді — з я."}
+      ]
+    },
+    {
+      "title": "Які мови ти знаєш?",
+      "goal": "Сказати, якими мовами ти говориш.",
+      "repeat": ["Ahoj", "Mluvím trochu česky"],
+      "words": [
+        {"cs": "Mluvím ukrajinsky", "uk": "я говорю українською", "say": "млуві:м украйінскі", "exCs": "Mluvím ukrajinsky.", "exUk": "Я говорю українською."},
+        {"cs": "rusky", "uk": "російською", "say": "русскі", "exCs": "Mluvíte rusky?", "exUk": "Ви говорите російською?"},
+        {"cs": "vietnamsky", "uk": "в’єтнамською", "say": "в’єтнамскі", "exCs": "Mluvím vietnamsky.", "exUk": "Я говорю в’єтнамською."},
+        {"cs": "jazyk", "uk": "мова", "say": "язик", "exCs": "To je těžký jazyk.", "exUk": "Це складна мова."},
+        {"cs": "Mluvím také anglicky", "uk": "я також говорю англійською", "say": "млуві:м такє англіцкі", "exCs": "Mluvím také anglicky.", "exUk": "Я також говорю англійською."}
+      ],
+      "tasks": [
+        {"type": "single_choice", "instruction": "Скажи, що ти говориш українською.", "right": "Mluvím ukrajinsky.", "wrong": ["Mluvíte ukrajinsky.", "Mluvím ukrajinský."], "why": "Mluvím — я говорю, ukrajinsky — українською."},
+        {"type": "matching", "instruction": "З’єднай по змісту.", "pairs": [["я говорю українською", "Mluvím ukrajinsky"], ["російською", "rusky"], ["в’єтнамською", "vietnamsky"], ["мова", "jazyk"], ["я також говорю англійською", "Mluvím také anglicky"]], "why": "Rusky, vietnamsky, anglicky — як говорити. Jazyk — мова."},
+        {"type": "dialogue_choose_reply", "instruction": "Колега питає про російську. Ти говориш українською.", "dialogue": [["Kolegyně", "Ahoj! Mluvíte rusky?"]], "right": "Ne, mluvím ukrajinsky.", "wrong": ["Ne, mluvíte ukrajinsky.", "Ano, nerozumím rusky."], "why": "Mluvím ukrajinsky — я говорю українською."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Linh: Ahoj! Mluvím vietnamsky. Mluvím trochu česky. Mluvím také anglicky.", "statement": "Linh говорить англійською.", "answer": true, "why": "Mluvím také anglicky — я також говорю англійською."},
+        {"type": "dropdown_blank", "instruction": "Ти говориш українською і ще англійською. Обери слово.", "sentence": "Mluvím ukrajinsky. Mluvím [také|rusky] anglicky.", "why": "Také — також. Rusky було б про іншу мову."},
+        {"type": "single_choice", "instruction": "Як чеською «мова»?", "right": "jazyk", "wrong": ["jméno", "příjmení"], "why": "Jazyk — мова. Jméno — ім’я, příjmení — прізвище."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Я говорю українською і трохи чеською». Почни зі слова «Mluvím».", "sentence": "Mluvím ukrajinsky a trochu česky.", "why": "Mluvím ukrajinsky a trochu česky — я говорю українською і трохи чеською."}
+      ]
+    },
+    {
+      "title": "Українець чи українка?",
+      "goal": "Сказати, хто ти за національністю, і спитати, як це пишеться.",
+      "tip": {"title": "Він і вона", "text": "Чоловік каже Jsem Ukrajinec. Жінка каже Jsem Ukrajinka. Так само Vietnamec і Vietnamka.", "examples": [{"cs": "Jsem Ukrajinec.", "uk": "Я українець."}, {"cs": "Jsem Ukrajinka.", "uk": "Я українка."}], "rule": "Чоловік: кінець -ec. Жінка: кінець -ka."},
+      "repeat": ["Ahoj", "Dobrý den", "Bydlím v Česku"],
+      "words": [
+        {"cs": "Jsem Ukrajinec", "uk": "я українець", "say": "сем украйінец", "exCs": "Dobrý den, jsem Ukrajinec.", "exUk": "Добрий день, я українець."},
+        {"cs": "Jsem Ukrajinka", "uk": "я українка", "say": "сем украйінка", "exCs": "Dobrý den, jsem Ukrajinka.", "exUk": "Добрий день, я українка."},
+        {"cs": "Jsem Vietnamec", "uk": "я в’єтнамець", "say": "сем в’єтнамец", "exCs": "Ahoj, jsem Vietnamec.", "exUk": "Привіт, я в’єтнамець."},
+        {"cs": "Jsem Vietnamka", "uk": "я в’єтнамка", "say": "сем в’єтнамка", "exCs": "Ahoj, jsem Vietnamka.", "exUk": "Привіт, я в’єтнамка."},
+        {"cs": "Jak se to píše", "uk": "як це пишеться", "say": "як се то пі:ше", "exCs": "Jak se to píše?", "exUk": "Як це пишеться?"}
+      ],
+      "tasks": [
+        {"type": "single_choice", "instruction": "Ти чоловік з України. Що скажеш?", "right": "Jsem Ukrajinec.", "wrong": ["Jsem Ukrajinka.", "Jsem z Ukrajinec."], "why": "Чоловік каже Jsem Ukrajinec."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Ти жінка з України й знайомишся з новою колегою.", "right": "Jsem Ukrajinka.", "wrong": ["Jsem Ukrajinec.", "Jsem Ukrajina."], "why": "Жінка каже Jsem Ukrajinka."},
+        {"type": "matching", "instruction": "З’єднай по змісту.", "pairs": [["я українець", "Jsem Ukrajinec"], ["я українка", "Jsem Ukrajinka"], ["я в’єтнамець", "Jsem Vietnamec"], ["я в’єтнамка", "Jsem Vietnamka"], ["як це пишеться", "Jak se to píše"]], "why": "-ec для чоловіка, -ka для жінки."},
+        {"type": "dialogue_choose_reply", "instruction": "Шеф називає складне прізвище. Тобі треба його записати.", "dialogue": [["Šéf", "Moje příjmení je Wojciechowski."]], "right": "Jak se to píše?", "wrong": ["Jak se to jmenuje?", "Co to píše?"], "why": "Jak se to píše — як це пишеться."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Linh: Jsem Vietnamka. Bydlím v Česku. Jak se to píše? — Petr: L-I-N-H.", "statement": "Linh — в’єтнамка.", "answer": true, "why": "Jsem Vietnamka — я в’єтнамка."},
+        {"type": "dropdown_blank", "instruction": "Ти жінка з В’єтнаму. Обери фразу.", "sentence": "Ahoj. [Jsem Vietnamka|Jsem Vietnamec].", "why": "Жінка каже Jsem Vietnamka."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Добрий день, я українка». Почни зі слова «Dobrý».", "sentence": "Dobrý den, jsem Ukrajinka.", "why": "Привітання, потім jsem Ukrajinka."},
+        {"type": "fill_blank", "instruction": "Напиши чеською слово «пишеться».", "sentence": "Jak se to ___?", "answers": ["pise"], "hint": "Чотири літери, починається на p.", "why": "Jak se to píše — як це пишеться."}
+      ]
+    },
+    {
+      "title": "З життя: анкета й чат",
+      "goal": "Прочитати анкету й повідомлення, де люди називають себе.",
+      "repeat": ["Jmenuju se", "příjmení", "jméno", "Jsem z Ukrajiny", "Bydlím v Česku", "Mluvím ukrajinsky", "Jak se to píše", "Těší mě"],
+      "words": [],
+      "tasks": [
+        {"type": "real_document", "instruction": "Прочитай анкету.", "title": "Formulář: nový kolega", "fields": [["Jméno", "Anna"], ["Příjmení", "Ivanenko"], ["Země", "Ukrajina"], ["Jazyk", "ukrajinsky"]], "question": "Яке прізвище в анкеті?", "right": "Ivanenko", "wrong": ["Anna", "Ukrajina"], "why": "Příjmení — прізвище: Ivanenko."},
+        {"type": "real_message", "instruction": "Прочитай повідомлення від шефа.", "sender": "Šéf (SMS)", "body": "Dobrý den. Jak se to píše: Ivanenko? Těší mě.", "question": "Що питає шеф?", "right": "як пишеться прізвище", "wrong": ["звідки ти", "як тебе звати"], "why": "Jak se to píše — як це пишеться."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Jmenuju se Anna. Jsem z Ukrajiny. Bydlím v Česku. Mluvím ukrajinsky a trochu česky.", "statement": "Анна живе в Україні.", "answer": false, "why": "Bydlím v Česku — я живу в Чехії."},
+        {"type": "real_message", "instruction": "Прочитай повідомлення в чаті.", "sender": "Anna (chat)", "body": "Ahoj, jmenuju se Anna. Jsem z Ukrajiny. Bydlím v Česku. Těší mě!", "question": "Де живе Анна?", "right": "у Чехії", "wrong": ["в Україні", "у Польщі"], "why": "Bydlím v Česku — я живу в Чехії."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "Пишеш у чаті новому колезі. Привітайся, назвися й скажи, звідки ти.", "right": "Dobrý den, jmenuju se Anna. Jsem z Ukrajiny.", "wrong": ["Dobrý den, jsem jmenuju Anna z Ukrajiny.", "Jmenuju se, Dobrý den. Z Ukrajiny jsem."], "why": "Спершу привітання, потім ім’я й країна."},
+        {"type": "matching", "instruction": "Що куди? З’єднай поле анкети й відповідь.", "pairs": [["Jméno", "Anna"], ["Příjmení", "Ivanenko"], ["Země", "Ukrajina"], ["Jazyk", "ukrajinsky"]], "why": "Jméno — ім’я, příjmení — прізвище, země — країна, jazyk — мова."},
+        {"type": "single_choice", "instruction": "В анкеті питання «Jazyk?». Що напишеш, якщо говориш українською?", "right": "ukrajinsky", "wrong": ["Ivanenko", "Anna"], "why": "Jazyk — мова. Пишеш: ukrajinsky."}
+      ]
+    },
+    {
+      "title": "Гра: хто ти?",
+      "goal": "Закріпити знайомство: ім’я, країна, мова, прохання.",
+      "repeat": ["Jmenuju se", "Jak se jmenuješ", "Odkud jste", "Odkud jsi", "Jsem z Ukrajiny", "Mluvím ukrajinsky", "Těší mě", "Jak se to píše", "Pomalu, prosím", "Dobrý den", "Jsem Ukrajinka"],
+      "words": [],
+      "tasks": [
+        {"type": "matching", "instruction": "Кіт сусіда переплутав таблички. Що хто каже?", "pairs": [["Новий колега питає ім’я", "Jak se jmenuješ?"], ["Пані шеф питає, звідки ти", "Odkud jste?"], ["Ти кажеш, що ти українка", "Jsem Ukrajinka."], ["Просиш написати прізвище", "Jak se to píše?"]], "why": "Кожна фраза має свою ситуацію."},
+        {"type": "dialogue_order", "instruction": "Віднови порядок реплік.", "lines": ["Petr: Ahoj. Jmenuju se Petr.", "Anna: Těší mě. Jmenuju se Anna.", "Petr: Mě také. Odkud jsi?", "Anna: Jsem z Polska. A ty odkud?"], "why": "Спершу імена, потім питання «звідки»."},
+        {"type": "natural_phrase", "instruction": "Яка фраза найприродніша?", "situation": "У коридорі знайомишся з шефом і одразу кажеш, що ти з України.", "right": "Dobrý den, jsem z Ukrajiny.", "wrong": ["Dobrý den, Ukrajina jsem z.", "Dobrý den, jmenuju se z Ukrajiny."], "why": "Привітання, потім jsem z Ukrajiny."},
+        {"type": "true_false", "instruction": "Прочитай і виріши: правда чи неправда.", "text": "Dobrý den. Jsem Vietnamec. Mluvím vietnamsky a anglicky. Bydlím v Česku.", "statement": "Він говорить в’єтнамською й англійською.", "answer": true, "why": "Mluvím vietnamsky a anglicky — в’єтнамською й англійською."},
+        {"type": "single_choice", "instruction": "Яка фраза не про знайомство?", "right": "Pomalu, prosím.", "wrong": ["Těší mě.", "Jmenuju se Anna."], "why": "Pomalu, prosím — прохання говорити повільніше."},
+        {"type": "dropdown_blank", "instruction": "Друг питає тебе на «ти». Обери фразу.", "sentence": "Ahoj! [Odkud jsi|Odkud jste]? — Jsem z Polska.", "why": "Другові кажемо ty: odkud jsi."},
+        {"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи: «Добрий день, мене звати Петр, я з України». Почни зі слова «Dobrý».", "sentence": "Dobrý den, jmenuju se Petr, jsem z Ukrajiny.", "why": "Привітання, ім’я, країна."},
+        {"type": "word_bank", "instruction": "Встав слова з банку. Одне слово зайве.", "sentences": ["{Jmenuju} se Petr.", "Jsem z {Ukrajiny}.", "{Mluvím} ukrajinsky."], "extra": ["Dobrou noc"], "why": "Jmenuju se — мене звати, jsem z Ukrajiny — я з України, mluvím — я говорю."}
+      ]
+    }
+  ]
+}

@@ -12,7 +12,7 @@ html.native-app {
   --border: #e3e0ef;
   --accent: #6246d5;
   --accent-soft: #eee9ff;
-  --hero: #5a45d6; --hero-ink: #fff; --hero-muted: rgba(255, 255, 255, .78);
+  --hero: var(--brand-hero); --hero-ink: #fff; --hero-muted: rgba(255, 255, 255, .78);
   --native-tab-height: 52px;
   --action: #ffd21f; --action-ink: #211946;
   --success: #1f8a5c; --success-soft: #e3f5ec;
@@ -435,7 +435,7 @@ html.native-app {
 .native-app .tag.yellow { background: var(--orange-soft); color: var(--orange); }
 @media (prefers-color-scheme: dark) {
   /* Lighter accent reads on dark, so pair white text with the deeper brand purple. */
-  .native-app :is(.referral-copy-btn, .share-progress-btn, .shop-price-tag) { background: #5a45d6; }
+  .native-app :is(.referral-copy-btn, .share-progress-btn, .shop-price-tag) { background: var(--brand-hero); }
 }
 
 /* Plus offer (onboarding + free-lessons card) */

@@ -1,0 +1,1342 @@
+{
+  "id": "cs-a2-u074",
+  "lessons": [
+    {
+      "title": "Wifi й інтернет",
+      "goal": "Попросити пароль і підключитися.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "číšník",
+        "heslo"
+      ],
+      "words": [
+        {
+          "cs": "Heslo k wifi",
+          "uk": "пароль до wifi",
+          "say": "гесло к вайфай",
+          "exCs": "Dobrý den, heslo k wifi.",
+          "exUk": "Добрий день, пароль до wifi."
+        },
+        {
+          "cs": "Připojit se",
+          "uk": "підключитися",
+          "say": "пршиполіт се",
+          "exCs": "Ahoj, připojit se.",
+          "exUk": "Привіт, підключитися."
+        },
+        {
+          "cs": "Internet nejde",
+          "uk": "інтернет не працює",
+          "say": "інтернет нейде",
+          "exCs": "Promiňte, internet nejde.",
+          "exUk": "Вибачте, інтернет не працює."
+        },
+        {
+          "cs": "Pomalý internet",
+          "uk": "повільний інтернет",
+          "say": "помалі інтернет",
+          "exCs": "Děkuju, pomalý internet.",
+          "exUk": "Дякую, повільний інтернет."
+        },
+        {
+          "cs": "Rychlý internet",
+          "uk": "швидкий інтернет",
+          "say": "рихлі інтернет",
+          "exCs": "Ahoj, rychlý internet.",
+          "exUk": "Привіт, швидкий інтернет."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "У кафе не вантажиться сторінка. Що кажеш?",
+          "right": "Internet nejde.",
+          "wrong": [
+            "Rychlý internet.",
+            "Heslo k wifi."
+          ],
+          "why": "Internet nejde — інтернет не працює."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пароль до wifi",
+              "Heslo k wifi"
+            ],
+            [
+              "підключитися",
+              "Připojit se"
+            ],
+            [
+              "інтернет не працює",
+              "Internet nejde"
+            ],
+            [
+              "повільний інтернет",
+              "Pomalý internet"
+            ],
+            [
+              "швидкий інтернет",
+              "Rychlý internet"
+            ]
+          ],
+          "why": "Це слова про інтернет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pomalý internet. Rychlý internet. Káva je tady.",
+          "statement": "Це про інтернет.",
+          "answer": true,
+          "why": "Pomalý internet — повільний інтернет."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ти",
+              "Dobrý den, heslo k wifi?"
+            ],
+            [
+              "Číšník",
+              "Je na účtence."
+            ]
+          ],
+          "right": "Ти питаєш пароль до wifi.",
+          "wrong": [
+            "Ти замовляєш каву.",
+            "Ти просиш рахунок."
+          ],
+          "why": "Heslo k wifi — пароль до wifi."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «wifi» латиницею.",
+          "sentence": "Dobrý den, heslo k ___.",
+          "answers": [
+            "wifi"
+          ],
+          "hint": "Чотири літери, починається на w.",
+          "why": "Wifi — бездротовий інтернет."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Підключитися.",
+          "sentence": "Ahoj, [připojit se|pomalý internet].",
+          "why": "Připojit se — підключитися."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Швидкий інтернет.",
+          "right": "Dobrý den, rychlý internet.",
+          "wrong": [
+            "Dobrý den, internet rychlý je.",
+            "Je dobrý den rychlý internet."
+          ],
+          "why": "Rychlý internet — швидкий інтернет."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, підключитися». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, musím se připojit k wifi.",
+          "why": "Připojit se — підключитися."
+        }
+      ]
+    },
+    {
+      "title": "Мій телефон",
+      "goal": "Розповісти, що з телефоном.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Co se stalo",
+        "obrazovka"
+      ],
+      "words": [
+        {
+          "cs": "Nabít telefon",
+          "uk": "зарядити телефон",
+          "say": "набіт телефон",
+          "exCs": "Dobrý den, nabít telefon.",
+          "exUk": "Добрий день, зарядити телефон."
+        },
+        {
+          "cs": "Vybitá baterie",
+          "uk": "розряджена батарея",
+          "say": "вибіта батерє",
+          "exCs": "Ahoj, vybitá baterie.",
+          "exUk": "Привіт, розряджена батарея."
+        },
+        {
+          "cs": "Rozbitá obrazovka",
+          "uk": "розбитий екран",
+          "say": "розбіта образовка",
+          "exCs": "Promiňte, rozbitá obrazovka.",
+          "exUk": "Вибачте, розбитий екран."
+        },
+        {
+          "cs": "Restartovat",
+          "uk": "перезапустити",
+          "say": "рестартоват",
+          "exCs": "Děkuju, restartovat.",
+          "exUk": "Дякую, перезапустити."
+        },
+        {
+          "cs": "Aktualizace",
+          "uk": "оновлення",
+          "say": "актуалізаце",
+          "exCs": "Ahoj, aktualizace.",
+          "exUk": "Привіт, оновлення."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Телефон вимкнувся. Що кажеш?",
+          "right": "Vybitá baterie.",
+          "wrong": [
+            "Aktualizace.",
+            "Restartovat."
+          ],
+          "why": "Vybitá baterie — розряджена батарея."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Rozbitá obrazovka. Nabít telefon. Káva je tady.",
+          "statement": "Це про телефон.",
+          "answer": true,
+          "why": "Rozbitá obrazovka — розбитий екран."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У майстерні.",
+          "dialogue": [
+            [
+              "Майстер",
+              "Co se stalo?"
+            ],
+            [
+              "Ти",
+              "Restartovat nejde. Aktualizace trvá moc dlouho."
+            ]
+          ],
+          "right": "Ти кажеш, що перезапуск і оновлення не допомагають.",
+          "wrong": [
+            "Ти просиш піцу.",
+            "Ти купуєш новий чохол."
+          ],
+          "why": "Restartovat — перезапустити."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «екран» без діакритики.",
+          "sentence": "Ahoj, rozbitá ___.",
+          "answers": [
+            "obrazovka"
+          ],
+          "hint": "Дев’ять літер, починається на o.",
+          "why": "Obrazovka — екран."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Зарядити телефон.",
+          "sentence": "Dobrý den, [nabít telefon|aktualizace].",
+          "why": "Nabít telefon — зарядити телефон."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Розряджена батарея.",
+          "right": "Promiňte, vybitá baterie.",
+          "wrong": [
+            "Promiňte, baterie vybitá je.",
+            "Je promiňte vybitá baterie."
+          ],
+          "why": "Vybitá baterie — розряджена батарея."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, перезапустити». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, musím restartovat telefon hned.",
+          "why": "Restartovat — перезапустити."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "зарядити телефон",
+              "Nabít telefon"
+            ],
+            [
+              "розряджена батарея",
+              "Vybitá baterie"
+            ],
+            [
+              "розбитий екран",
+              "Rozbitá obrazovka"
+            ],
+            [
+              "перезапустити",
+              "Restartovat"
+            ],
+            [
+              "оновлення",
+              "Aktualizace"
+            ]
+          ],
+          "why": "Це слова про телефон."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: мережа",
+      "goal": "Повторити слова про wifi й телефон.",
+      "repeat": [
+        "Heslo k wifi",
+        "Internet nejde",
+        "Připojit se",
+        "Nabít telefon",
+        "Vybitá baterie",
+        "Restartovat",
+        "Aktualizace",
+        "Rychlý internet"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пароль до wifi",
+              "Heslo k wifi"
+            ],
+            [
+              "підключитися",
+              "Připojit se"
+            ],
+            [
+              "інтернет не працює",
+              "Internet nejde"
+            ],
+            [
+              "зарядити телефон",
+              "Nabít telefon"
+            ],
+            [
+              "перезапустити",
+              "Restartovat"
+            ]
+          ],
+          "why": "Це слова про телефон і мережу."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Internet nejde.",
+            "Kamarád: Heslo k wifi?",
+            "Ty: Připojit se. Vybitá baterie.",
+            "Kamarád: Nabít telefon."
+          ],
+          "why": "Спершу проблема, потім рішення."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «швидкий інтернет»?",
+          "right": "Rychlý internet",
+          "wrong": [
+            "Internet nejde hned",
+            "Aktualizace dnes"
+          ],
+          "why": "Rychlý internet — швидкий інтернет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, vybitá baterie. Aktualizace.",
+          "statement": "Це про телефон.",
+          "answer": true,
+          "why": "Vybitá baterie — розряджена батарея."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, [restartovat|internet nejde].",
+          "why": "Restartovat — перезапустити."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «інтернет» без діакритики.",
+          "sentence": "Ahoj, rychlý ___.",
+          "answers": [
+            "internet"
+          ],
+          "hint": "Вісім літер, починається на i.",
+          "why": "Internet — мережа."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Підключитися.",
+          "right": "Ahoj, připojit se.",
+          "wrong": [
+            "Ahoj, se připojit je.",
+            "Je ahoj připojit se."
+          ],
+          "why": "Připojit se — підключитися."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, оновлення». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, aktualizace je hotová dnes.",
+          "why": "Aktualizace — оновлення."
+        }
+      ]
+    },
+    {
+      "title": "Програми",
+      "goal": "Завантажити, встановити, увійти.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Co se stalo",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Stáhnout aplikaci",
+          "uk": "завантажити програму",
+          "say": "стагнаут аплікаці",
+          "exCs": "Dobrý den, stáhnout aplikaci.",
+          "exUk": "Добрий день, завантажити програму."
+        },
+        {
+          "cs": "Nainstalovat",
+          "uk": "встановити",
+          "say": "наїнсталоват",
+          "exCs": "Ahoj, nainstalovat.",
+          "exUk": "Привіт, встановити."
+        },
+        {
+          "cs": "Odinstalovat",
+          "uk": "видалити програму",
+          "say": "одінсталоват",
+          "exCs": "Promiňte, odinstalovat.",
+          "exUk": "Вибачте, видалити програму."
+        },
+        {
+          "cs": "Přihlásit se",
+          "uk": "увійти в акаунт",
+          "say": "пршигласіт се",
+          "exCs": "Děkuju, přihlásit se.",
+          "exUk": "Дякую, увійти в акаунт."
+        },
+        {
+          "cs": "Zapomněl jsem heslo",
+          "uk": "я забув пароль",
+          "say": "запомнєл ємс гесло",
+          "exCs": "Ahoj, zapomněl jsem heslo.",
+          "exUk": "Привіт, я забув пароль."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш нову програму. Що кажеш?",
+          "right": "Stáhnout aplikaci.",
+          "wrong": [
+            "Odinstalovat.",
+            "Přihlásit se."
+          ],
+          "why": "Stáhnout aplikaci — завантажити програму."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Co se stalo?"
+            ],
+            [
+              "Ти",
+              "Zapomněl jsem heslo. Přihlásit se nejde."
+            ]
+          ],
+          "right": "Ти кажеш, що забув пароль.",
+          "wrong": [
+            "Ти просиш каву.",
+            "Ти купуєш квиток."
+          ],
+          "why": "Zapomněl jsem heslo — я забув пароль."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «програму» без діакритики.",
+          "sentence": "Dobrý den, stáhnout ___.",
+          "answers": [
+            "aplikaci"
+          ],
+          "hint": "Вісім літер, починається на a.",
+          "why": "Aplikaci — програму."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Видалити програму.",
+          "sentence": "Dobrý den, [odinstalovat|nainstalovat].",
+          "why": "Odinstalovat — видалити програму."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Увійти в акаунт.",
+          "right": "Promiňte, přihlásit se.",
+          "wrong": [
+            "Promiňte, se přihlásit je.",
+            "Je promiňte přihlásit se."
+          ],
+          "why": "Přihlásit se — увійти в акаунт."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я забув пароль». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, zapomněl jsem heslo včera.",
+          "why": "Zapomněl jsem heslo — я забув пароль."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "завантажити програму",
+              "Stáhnout aplikaci"
+            ],
+            [
+              "встановити",
+              "Nainstalovat"
+            ],
+            [
+              "видалити програму",
+              "Odinstalovat"
+            ],
+            [
+              "увійти в акаунт",
+              "Přihlásit se"
+            ],
+            [
+              "я забув пароль",
+              "Zapomněl jsem heslo"
+            ]
+          ],
+          "why": "Це про програми."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nainstalovat. Odinstalovat. Káva je tady.",
+          "statement": "Це про програми.",
+          "answer": true,
+          "why": "Nainstalovat — встановити."
+        }
+      ]
+    },
+    {
+      "title": "Повідомлення й дзвінки",
+      "goal": "Написати, зателефонувати, зберегти номер.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "schránka"
+      ],
+      "words": [
+        {
+          "cs": "Poslat zprávu",
+          "uk": "надіслати повідомлення",
+          "say": "послат зправу",
+          "exCs": "Dobrý den, poslat zprávu.",
+          "exUk": "Добрий день, надіслати повідомлення."
+        },
+        {
+          "cs": "Videohovor",
+          "uk": "відеодзвінок",
+          "say": "відеоговор",
+          "exCs": "Ahoj, videohovor.",
+          "exUk": "Привіт, відеодзвінок."
+        },
+        {
+          "cs": "Hlasová schránka",
+          "uk": "голосова скринька",
+          "say": "гласова схранка",
+          "exCs": "Promiňte, hlasová schránka.",
+          "exUk": "Вибачте, голосова скринька."
+        },
+        {
+          "cs": "Uložit číslo",
+          "uk": "зберегти номер",
+          "say": "уложіт чісло",
+          "exCs": "Děkuju, uložit číslo.",
+          "exUk": "Дякую, зберегти номер."
+        },
+        {
+          "cs": "Ztlumit",
+          "uk": "приглушити",
+          "say": "стлумит",
+          "exCs": "Ahoj, ztlumit.",
+          "exUk": "Привіт, приглушити."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти пишеш повідомлення. Що кажеш?",
+          "right": "Poslat zprávu.",
+          "wrong": [
+            "Videohovor.",
+            "Ztlumit."
+          ],
+          "why": "Poslat zprávu — надіслати повідомлення."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «приглушити» без діакритики.",
+          "sentence": "Ahoj, ___.",
+          "answers": [
+            "ztlumit"
+          ],
+          "hint": "Сім літер, починається на z.",
+          "why": "Ztlumit — приглушити."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Відеодзвінок.",
+          "sentence": "Dobrý den, [videohovor|poslat zprávu].",
+          "why": "Videohovor — відеодзвінок."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Голосова скринька.",
+          "right": "Promiňte, hlasová schránka.",
+          "wrong": [
+            "Promiňte, schránka hlasová je.",
+            "Je promiňte hlasová schránka."
+          ],
+          "why": "Hlasová schránka — голосова скринька."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, зберегти номер». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, uložit číslo do telefonu.",
+          "why": "Uložit číslo — зберегти номер."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "надіслати повідомлення",
+              "Poslat zprávu"
+            ],
+            [
+              "відеодзвінок",
+              "Videohovor"
+            ],
+            [
+              "голосова скринька",
+              "Hlasová schránka"
+            ],
+            [
+              "зберегти номер",
+              "Uložit číslo"
+            ],
+            [
+              "приглушити",
+              "Ztlumit"
+            ]
+          ],
+          "why": "Це про дзвінки й повідомлення."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Videohovor. Hlasová schránka. Káva je tady.",
+          "statement": "Це про дзвінки.",
+          "answer": true,
+          "why": "Videohovor — відеодзвінок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Друг",
+              "Mám nové číslo."
+            ],
+            [
+              "Ти",
+              "Dobře, uložit číslo."
+            ]
+          ],
+          "right": "Ти зберігаєш новий номер друга.",
+          "wrong": [
+            "Ти стираєш номер.",
+            "Ти просиш рахунок."
+          ],
+          "why": "Uložit číslo — зберегти номер."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про телефон",
+      "goal": "Домовитися про допомогу з телефоном.",
+      "repeat": [
+        "Heslo k wifi",
+        "Internet nejde",
+        "Nabít telefon",
+        "Vybitá baterie",
+        "Restartovat",
+        "Stáhnout aplikaci",
+        "Přihlásit se",
+        "Zapomněl jsem heslo"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Internet nejde. Heslo k wifi?",
+            "Kamarád: Restartovat. Vybitá baterie?",
+            "Ty: Ano, nabít telefon.",
+            "Kamarád: Stáhnout aplikaci. Přihlásit se."
+          ],
+          "why": "Спершу проблема, потім що робити."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У друга.",
+          "dialogue": [
+            [
+              "Друг",
+              "Přihlásit se?"
+            ],
+            [
+              "Ти",
+              "Zapomněl jsem heslo."
+            ]
+          ],
+          "right": "Ти кажеш, що забув пароль.",
+          "wrong": [
+            "Ти кажеш, що все добре.",
+            "Ти просиш каву."
+          ],
+          "why": "Zapomněl jsem heslo — я забув пароль."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, зарядити телефон». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde můžu nabít telefon?",
+          "why": "Nabít telefon — зарядити телефон."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Розряджена батарея",
+              "Vybitá baterie."
+            ],
+            [
+              "Перезапуск",
+              "Restartovat."
+            ],
+            [
+              "Зарядка",
+              "Nabít telefon."
+            ],
+            [
+              "Пароль до wifi",
+              "Heslo k wifi."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Інтернет не працює.",
+          "right": "Dobrý den, internet nejde.",
+          "wrong": [
+            "Dobrý den, nejde internet je.",
+            "Je dobrý den internet nejde."
+          ],
+          "why": "Internet nejde — інтернет не працює."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, heslo k wifi. Přihlásit se.",
+          "statement": "Це про мережу.",
+          "answer": true,
+          "why": "Přihlásit se — увійти в акаунт."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «завантажити програму»?",
+          "right": "Stáhnout aplikaci",
+          "wrong": [
+            "Vybitá baterie dnes",
+            "Restartovat hned"
+          ],
+          "why": "Stáhnout aplikaci — завантажити програму."
+        }
+      ]
+    },
+    {
+      "title": "Тариф і сигнал",
+      "goal": "Поговорити про зв’язок.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Co potřebujete",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Mobilní data",
+          "uk": "мобільні дані",
+          "say": "мобільні дата",
+          "exCs": "Dobrý den, mobilní data.",
+          "exUk": "Добрий день, мобільні дані."
+        },
+        {
+          "cs": "Dobít kredit",
+          "uk": "поповнити рахунок",
+          "say": "добіт кредіт",
+          "exCs": "Ahoj, dobít kredit.",
+          "exUk": "Привіт, поповнити рахунок."
+        },
+        {
+          "cs": "SIM karta",
+          "uk": "сім-картка",
+          "say": "сім карта",
+          "exCs": "Promiňte, SIM karta.",
+          "exUk": "Вибачте, сім-картка."
+        },
+        {
+          "cs": "Slabý signál",
+          "uk": "слабкий сигнал",
+          "say": "слабі сігнал",
+          "exCs": "Děkuju, slabý signál.",
+          "exUk": "Дякую, слабкий сигнал."
+        },
+        {
+          "cs": "Roaming",
+          "uk": "роумінг",
+          "say": "роумінг",
+          "exCs": "Ahoj, roaming.",
+          "exUk": "Привіт, роумінг."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "У тебе немає зв’язку. Що кажеш?",
+          "right": "Slabý signál.",
+          "wrong": [
+            "Roaming.",
+            "SIM karta."
+          ],
+          "why": "Slabý signál — слабкий сигнал."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Роумінг.",
+          "sentence": "Dobrý den, [roaming|slabý signál].",
+          "why": "Roaming — роумінг."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Сім-картка.",
+          "right": "Promiňte, SIM karta.",
+          "wrong": [
+            "Promiňte, karta SIM je.",
+            "Je promiňte SIM karta."
+          ],
+          "why": "SIM karta — сім-картка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мобільні дані». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, mobilní data jsou zapnuté.",
+          "why": "Mobilní data — мобільні дані."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мобільні дані",
+              "Mobilní data"
+            ],
+            [
+              "поповнити рахунок",
+              "Dobít kredit"
+            ],
+            [
+              "сім-картка",
+              "SIM karta"
+            ],
+            [
+              "слабкий сигнал",
+              "Slabý signál"
+            ],
+            [
+              "роумінг",
+              "Roaming"
+            ]
+          ],
+          "why": "Це про зв’язок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mobilní data. Dobít kredit. Káva je tady.",
+          "statement": "Це про зв’язок.",
+          "answer": true,
+          "why": "Mobilní data — мобільні дані."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Продавець",
+              "Co potřebujete?"
+            ],
+            [
+              "Ти",
+              "Dobít kredit. SIM karta."
+            ]
+          ],
+          "right": "Ти поповнюєш рахунок на сім-картці.",
+          "wrong": [
+            "Ти купуєш хліб.",
+            "Ти просиш рахунок."
+          ],
+          "why": "Dobít kredit — поповнити рахунок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «дані» латиницею.",
+          "sentence": "Ahoj, mobilní ___.",
+          "answers": [
+            "data"
+          ],
+          "hint": "Чотири літери, починається на d.",
+          "why": "Data — дані."
+        }
+      ]
+    },
+    {
+      "title": "Пошук в інтернеті",
+      "goal": "Знайти, відкрити, надіслати.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "recept",
+        "Kde je"
+      ],
+      "words": [
+        {
+          "cs": "Vyhledávač",
+          "uk": "пошуковик",
+          "say": "вигледавач",
+          "exCs": "Dobrý den, vyhledávač.",
+          "exUk": "Добрий день, пошуковик."
+        },
+        {
+          "cs": "Vyhledat v internetu",
+          "uk": "знайти в інтернеті",
+          "say": "вигледат в інтернету",
+          "exCs": "Ahoj, vyhledat v internetu.",
+          "exUk": "Привіт, знайти в інтернеті."
+        },
+        {
+          "cs": "Odkaz",
+          "uk": "посилання",
+          "say": "одказ",
+          "exCs": "Promiňte, odkaz.",
+          "exUk": "Вибачте, посилання."
+        },
+        {
+          "cs": "Kliknout",
+          "uk": "клікнути",
+          "say": "клікнаут",
+          "exCs": "Děkuju, kliknout.",
+          "exUk": "Дякую, клікнути."
+        },
+        {
+          "cs": "Odeslat",
+          "uk": "надіслати",
+          "say": "одеслат",
+          "exCs": "Ahoj, odeslat.",
+          "exUk": "Привіт, надіслати."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти шукаєш рецепт. Що кажеш?",
+          "right": "Vyhledat v internetu.",
+          "wrong": [
+            "Odeslat.",
+            "Kliknout."
+          ],
+          "why": "Vyhledat v internetu — знайти в інтернеті."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Клікнути.",
+          "right": "Dobrý den, kliknout.",
+          "wrong": [
+            "Dobrý den, kliknout je je.",
+            "Je dobrý den kliknout."
+          ],
+          "why": "Kliknout — клікнути."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, знайти в інтернеті». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, vyhledat v internetu recept dnes.",
+          "why": "Vyhledat v internetu — знайти в інтернеті."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пошуковик",
+              "Vyhledávač"
+            ],
+            [
+              "знайти в інтернеті",
+              "Vyhledat v internetu"
+            ],
+            [
+              "посилання",
+              "Odkaz"
+            ],
+            [
+              "клікнути",
+              "Kliknout"
+            ],
+            [
+              "надіслати",
+              "Odeslat"
+            ]
+          ],
+          "why": "Це про інтернет."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vyhledávač. Odkaz. Káva je tady.",
+          "statement": "Це про інтернет.",
+          "answer": true,
+          "why": "Odkaz — посилання."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kde je ten článek?"
+            ],
+            [
+              "Ти",
+              "Odkaz. Kliknout tady."
+            ]
+          ],
+          "right": "Ти кажеш клікнути на посилання.",
+          "wrong": [
+            "Ти кажеш видалити програму.",
+            "Ти просиш чай."
+          ],
+          "why": "Kliknout — клікнути."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «надіслати» без діакритики.",
+          "sentence": "Dobrý den, ___.",
+          "answers": [
+            "odeslat"
+          ],
+          "hint": "Сім літер, починається на o.",
+          "why": "Odeslat — надіслати."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пошуковик.",
+          "sentence": "Ahoj, [vyhledávač|odkaz].",
+          "why": "Vyhledávač — пошуковик."
+        }
+      ]
+    },
+    {
+      "title": "З життя: wifi в кафе",
+      "goal": "Прочитати оголошення й повідомлення.",
+      "repeat": [
+        "Heslo k wifi",
+        "Internet nejde",
+        "Vybitá baterie",
+        "Aktualizace",
+        "Stáhnout aplikaci",
+        "Poslat zprávu",
+        "Mobilní data",
+        "Slabý signál"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення в кафе.",
+          "title": "Wifi zdarma",
+          "fields": [
+            [
+              "Heslo k wifi",
+              "na účtence"
+            ],
+            [
+              "Rychlý internet",
+              "zdarma"
+            ],
+            [
+              "Slabý signál",
+              "u dveří"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "оголошення про wifi в кафе",
+          "wrong": [
+            "розклад потягів на вихідні по всій країні",
+            "список цін на квитки до театру на вечір"
+          ],
+          "why": "Heslo k wifi, rychlý internet: оголошення про wifi."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kamarád (zpráva)",
+          "body": "Ahoj! Internet nejde a mám slabý signál. Vybitá baterie. Mobilní data nemám. Napíšu později.",
+          "question": "Що в повідомленні?",
+          "right": "у друга поганий зв’язок",
+          "wrong": [
+            "друг запрошує тебе на вечірку у ресторані",
+            "друг питає, як дістатися до вокзалу у місті"
+          ],
+          "why": "Internet nejde, slabý signál: поганий зв’язок."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Internet nejde»?",
+          "right": "інтернет не працює",
+          "wrong": [
+            "пароль до wifi",
+            "розряджена батарея телефону"
+          ],
+          "why": "Internet nejde — інтернет не працює."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "пароль до wifi",
+              "Heslo k wifi"
+            ],
+            [
+              "слабкий сигнал",
+              "Slabý signál"
+            ],
+            [
+              "мобільні дані",
+              "Mobilní data"
+            ],
+            [
+              "оновлення",
+              "Aktualizace"
+            ]
+          ],
+          "why": "Це слова про зв’язок."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Надіслати повідомлення.",
+          "right": "Dobrý den, poslat zprávu.",
+          "wrong": [
+            "Dobrý den, zprávu poslat je.",
+            "Je dobrý den poslat zprávu."
+          ],
+          "why": "Poslat zprávu — надіслати повідомлення."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Ahoj! Stáhnout aplikaci je zdarma. Aktualizace trvá chvíli. Díky za tip a mějte se.",
+          "question": "Що в повідомленні?",
+          "right": "друг радить безкоштовну програму",
+          "wrong": [
+            "друг просить позичити гроші на новий телефон",
+            "друг скаржиться на гучну музику в будинку"
+          ],
+          "why": "Stáhnout aplikaci — завантажити програму."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Poslat zprávu. Aktualizace. Káva je tady.",
+          "statement": "Це про телефон.",
+          "answer": true,
+          "why": "Poslat zprávu — надіслати повідомлення."
+        }
+      ]
+    },
+    {
+      "title": "Гра: телефон і мережа",
+      "goal": "Закріпити слова про телефон у грі.",
+      "repeat": [
+        "Heslo k wifi",
+        "Internet nejde",
+        "Připojit se",
+        "Vybitá baterie",
+        "Restartovat",
+        "Poslat zprávu",
+        "Mobilní data",
+        "Stáhnout aplikaci"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сидить на клавіатурі. З’єднай.",
+          "pairs": [
+            [
+              "пароль до wifi",
+              "Heslo k wifi"
+            ],
+            [
+              "інтернет не працює",
+              "Internet nejde"
+            ],
+            [
+              "підключитися",
+              "Připojit se"
+            ],
+            [
+              "розряджена батарея",
+              "Vybitá baterie"
+            ],
+            [
+              "перезапустити",
+              "Restartovat"
+            ]
+          ],
+          "why": "Це фрази про телефон."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Internet nejde!",
+            "Ty: Restartovat. Mobilní data.",
+            "Kamarád: Poslat zprávu.",
+            "Ty: Stáhnout aplikaci. Heslo k wifi."
+          ],
+          "why": "Спершу проблема, потім рішення."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «надіслати повідомлення»?",
+          "right": "Poslat zprávu",
+          "wrong": [
+            "Vybitá baterie dnes",
+            "Připojit se hned"
+          ],
+          "why": "Poslat zprávu — надіслати повідомлення."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, mobilní data? Stáhnout aplikaci.",
+          "statement": "Це про телефон.",
+          "answer": true,
+          "why": "Mobilní data — мобільні дані."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Перезапустити.",
+          "right": "Dobrý den, restartovat.",
+          "wrong": [
+            "Dobrý den, restartovat je je.",
+            "Je dobrý den restartovat."
+          ],
+          "why": "Restartovat — перезапустити."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Heslo} k wifi.",
+            "{Připojit} se.",
+            "{Poslat} zprávu."
+          ],
+          "extra": [
+            "telefon"
+          ],
+          "why": "Це фрази про телефон."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, інтернет не працює». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, internet nejde už hodinu.",
+          "why": "Internet nejde — інтернет не працює."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «пароль» без діакритики.",
+          "sentence": "Dobrý den, ___ k wifi.",
+          "answers": [
+            "heslo"
+          ],
+          "hint": "П’ять літер, починається на h.",
+          "why": "Heslo — пароль."
+        }
+      ]
+    }
+  ]
+}

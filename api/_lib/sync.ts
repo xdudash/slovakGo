@@ -1,6 +1,8 @@
 import { shiftLearningDay } from "../../shared/learningCalendar";
-import { completedCount, FREE_LESSON_LIMIT } from "../../shared/access";
-import { accessibleLessons, assertLessonAccess, AccessDeniedError } from "./access";
+import { completedCount } from "../../shared/access";
+import { APPS, adminApp, appOf, isAppId, type AppId } from "./apps";
+import { forgetCatalog, isLean } from "./catalog";
+import { accessibleLessons, assertLessonAccess, AccessDeniedError, requestLang } from "./access";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import type { Arg } from "./core";
 import { normalizeLessonPayload } from "./lessonValidation";
@@ -13,7 +15,7 @@ import {
   XP_PER_PRACTICE,
   exec, queryOne, nowIso, todayKey, currentWeekId, safeJson, getDb, ensureCol,
   requireUid, respond, fail, rowToUser, ensureProgress,
-  getUserWords, checkRole, getLessonIndex
+  getUserWords, checkRole, getLessonIndex, userApp
 } from "./core";
 
 export async function handleSyncPull(req: VercelRequest, res: VercelResponse): Promise<void> {
@@ -45,7 +47,7 @@ export async function handleSyncPull(req: VercelRequest, res: VercelResponse): P
   const url = new URL(req.url ?? "/sync/pull", "http://localhost");
   const includeLessonsParam = typeof req.query.includeLessons === "string" ? req.query.includeLessons : url.searchParams.get("includeLessons");
   const includeLessons = includeLessonsParam !== "0";
-  const lessonVersion = `${await getLessonVersion(String(row.role))}:${String(rowToUser(row).subscriptionStatus)}:${row.level}:${row.ob_done}:${String(prog.completed_j)}`;
+  const lessonVersion = `${await getLessonVersion(String(row.role), appOf(row.app))}:${String(rowToUser(row).subscriptionStatus)}:${row.level}:${row.ob_done}:${String(prog.completed_j)}`;
   const lessons = includeLessons ? await accessibleLessons(uid) : undefined;
 
   respond(res, {
@@ -89,7 +91,10 @@ export async function handleLessonsPull(req: VercelRequest, res: VercelResponse)
 
   const role = String(row.role);
   const prog = await ensureProgress(uid);
-  const version = `${await getLessonVersion(role)}:${String(rowToUser(row).subscriptionStatus)}:${row.level}:${row.ob_done}:${String(prog.completed_j)}`;
+  const requested = role === "teacher" || role === "admin" ? adminApp(req, undefined, appOf(row.app)) : undefined;
+  const app = requested ?? appOf(row.app);
+  const lang = requestLang(req) ?? "uk";
+  const version = `${await getLessonVersion(role, app)}:${String(rowToUser(row).subscriptionStatus)}:${row.level}:${row.ob_done}:${String(prog.completed_j)}${isLean(app) ? `:${lang}` : ""}`;
   const url = new URL(req.url ?? "/lessons", "http://localhost");
   const currentVersion = typeof req.query.version === "string" ? req.query.version : url.searchParams.get("version");
 
@@ -97,14 +102,16 @@ export async function handleLessonsPull(req: VercelRequest, res: VercelResponse)
     return respond(res, { ok: true, unchanged: true, version });
   }
 
-  respond(res, { ok: true, unchanged: false, version, lessons: await accessibleLessons(uid) });
+  respond(res, { ok: true, unchanged: false, version, lessons: await accessibleLessons(uid, app, lang) });
 }
 
-async function getLessonVersion(role: string): Promise<string> {
+async function getLessonVersion(role: string, app: AppId): Promise<string> {
   const privileged = role === "teacher" || role === "admin";
-  const where = privileged ? "" : " WHERE published = 1";
-  const row = await queryOne(`SELECT COUNT(*) AS count, MAX(updated_at) AS updated_at FROM lessons${where}`);
-  return `${privileged ? "all" : "published"}:${Number(row?.count ?? 0)}:${String(row?.updated_at ?? "empty")}`;
+  const where = privileged ? "" : " AND published = 1";
+  const row = await queryOne(`SELECT COUNT(*) AS count, MAX(updated_at) AS updated_at FROM lessons WHERE app = ?${where}`, [app]);
+  // Clients read the scope and count from the front, so the app goes last (and stays out of
+  // the Slovak version: installed apps keep their cached catalog).
+  return `${privileged ? "all" : "published"}:${Number(row?.count ?? 0)}:${String(row?.updated_at ?? "empty")}${app === "sk" ? "" : `:${app}`}`;
 }
 
 class ConcurrentMutationError extends Error { name = "ConcurrentMutationError"; }
@@ -183,6 +190,7 @@ async function processMutation(uid: string, mut: Record<string, unknown>): Promi
     case "lesson.delete":
       if (!(await checkRole(uid, "teacher", "admin"))) throw new Error("Insufficient role");
       if (p.lessonId) await exec("DELETE FROM lessons WHERE id = ?", [String(p.lessonId)]);
+      forgetCatalog();
       break;
     case "admin.user.update":
       if (!(await checkRole(uid, "admin"))) throw new Error("Insufficient role");
@@ -383,8 +391,10 @@ async function mutProfileUpdate(uid: string, p: Record<string, unknown>): Promis
 
 async function mutLessonComplete(uid: string, p: Record<string, unknown>): Promise<void> {
   const lessonId = String(p.lessonId ?? "");
-  const lessonRow = lessonId ? await queryOne("SELECT data_json FROM lessons WHERE id = ? AND published = 1 LIMIT 1", [lessonId]) : null;
+  const lessonRow = lessonId ? await queryOne("SELECT data_json, app FROM lessons WHERE id = ? AND published = 1 LIMIT 1", [lessonId]) : null;
   if (!lessonRow) throw new StaleMutationError("Unknown or unpublished lesson");
+  const app = await userApp(uid);
+  if (appOf(lessonRow.app) !== app) throw new StaleMutationError("Lesson belongs to another app");
 
   await assertLessonAccess(uid, lessonId);
   const lesson = safeJson<Record<string, unknown>>(String(lessonRow.data_json), {});
@@ -414,7 +424,7 @@ async function mutLessonComplete(uid: string, p: Record<string, unknown>): Promi
   const baseXp = alreadyCompleted ? Math.max(3, Math.round(reward * 0.25)) : reward;
   const status = String(rowToUser(userRow).subscriptionStatus ?? "");
   if (status === "free" && !alreadyCompleted && String(userRow.role) === "student"
-    && completedCount(completed, await getLessonIndex("student")) >= FREE_LESSON_LIMIT) throw new AccessDeniedError("Безкоштовні уроки завершено");
+    && completedCount(completed, await getLessonIndex("student", app)) >= APPS[app].freeLessons) throw new AccessDeniedError("Безкоштовні уроки завершено");
   const xpEarned = status === "plus" || status === "trial" || status === "past_due" ? Math.round(baseXp * 1.5) : baseXp;
 
   const today = todayKey();
@@ -533,7 +543,7 @@ const LESSON_META_FIELDS = ["isPublished", "title", "topic", "level", "order", "
 
 async function mutLessonUpsert(uid: string, p: Record<string, unknown>): Promise<void> {
   const rawLesson = ((typeof p.lesson === "object" && p.lesson) ? p.lesson : p) as Record<string, unknown>;
-  const existingRow = rawLesson?.id ? await queryOne("SELECT data_json FROM lessons WHERE id = ? LIMIT 1", [String(rawLesson.id)]) : null;
+  const existingRow = rawLesson?.id ? await queryOne("SELECT data_json, app FROM lessons WHERE id = ? LIMIT 1", [String(rawLesson.id)]) : null;
   const existing = existingRow ? safeJson<Record<string, unknown>>(String(existingRow.data_json), {}) : null;
   const incomingEmpty = !(Array.isArray(rawLesson?.exercises) && rawLesson.exercises.length) && !(Array.isArray(rawLesson?.theoryScreens) && rawLesson.theoryScreens.length);
   const existingHasContent = Boolean(existing && Array.isArray(existing.exercises) && existing.exercises.length);
@@ -543,11 +553,14 @@ async function mutLessonUpsert(uid: string, p: Record<string, unknown>): Promise
     ? { ...existing, ...Object.fromEntries(LESSON_META_FIELDS.filter((k) => k in rawLesson).map((k) => [k, rawLesson[k]])) }
     : rawLesson;
   const lesson = normalizeLessonPayload(source);
+  // An edit never moves a lesson to another app.
+  const app = existingRow ? appOf(existingRow.app) : isAppId(p.app) ? p.app : await userApp(uid);
   await exec(
-    `INSERT INTO lessons (id, data_json, published, created_by, updated_at) VALUES (?, ?, ?, ?, ?)
+    `INSERT INTO lessons (id, data_json, published, created_by, updated_at, app) VALUES (?, ?, ?, ?, ?, ?)
      ON CONFLICT(id) DO UPDATE SET data_json = excluded.data_json, published = excluded.published, updated_at = excluded.updated_at`,
-    [lesson.id, JSON.stringify(lesson), lesson.isPublished ? 1 : 0, uid, nowIso()]
+    [lesson.id, JSON.stringify(lesson), lesson.isPublished ? 1 : 0, uid, nowIso(), app]
   );
+  forgetCatalog();
 }
 
 async function mutAdminUserUpdate(p: Record<string, unknown>): Promise<void> {

@@ -31,6 +31,16 @@ jobs:
       - run: npm ci
       - run: npx tsc -p api/tsconfig.json --noEmit
 
+  courses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Format errors, or lessons edited without rebuilding courses/*/dist, fail here.
+      - run: python3 courses/tools/pack.py --check
+
   landing:
     runs-on: ubuntu-latest
     defaults:

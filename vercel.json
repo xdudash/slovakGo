@@ -36,7 +36,7 @@
   ],
   "functions": {
     "api/course.ts": {
-      "includeFiles": "lessons/**",
+      "includeFiles": "{lessons/**,courses/*/dist/**}",
       "maxDuration": 60
     }
   },
@@ -60,7 +60,15 @@
       "destination": "/api/index"
     },
     {
-      "source": "/((?!api/|assets/).*)",
+      "source": "/test",
+      "destination": "/test/index.html"
+    },
+    {
+      "source": "/test/:app(cs|pl|de)/:path*",
+      "destination": "/test/:app/index.html"
+    },
+    {
+      "source": "/((?!api/|assets/|test/).*)",
       "destination": "/index.html"
     }
   ]

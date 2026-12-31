@@ -1,0 +1,1339 @@
+{
+  "id": "cs-a2-u064",
+  "lessons": [
+    {
+      "title": "Лягаю спати",
+      "goal": "Сказати, що лягаєш спати.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Jdu spát brzy",
+          "uk": "лягаю спати рано",
+          "say": "йду спат брзи",
+          "exCs": "Ahoj, jdu spát brzy.",
+          "exUk": "Привіт, лягаю спати рано."
+        },
+        {
+          "cs": "Dobře se vyspi",
+          "uk": "добре виспися",
+          "say": "добрже се виспі",
+          "exCs": "Dobrý den, dobře se vyspi.",
+          "exUk": "Добрий день, добре виспися."
+        },
+        {
+          "cs": "Usnu brzy",
+          "uk": "засну скоро",
+          "say": "усну брзи",
+          "exCs": "Promiňte, usnu brzy.",
+          "exUk": "Вибачте, засну скоро."
+        },
+        {
+          "cs": "Usnul jsem",
+          "uk": "я заснув",
+          "say": "уснул йсем",
+          "exCs": "Děkuju, usnul jsem.",
+          "exUk": "Дякую, я заснув."
+        },
+        {
+          "cs": "Nemůžu usnout",
+          "uk": "не можу заснути",
+          "say": "немужу усноут",
+          "exCs": "Ahoj, nemůžu usnout.",
+          "exUk": "Привіт, не можу заснути."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти йдеш спати. Що кажеш?",
+          "right": "Jdu spát brzy.",
+          "wrong": [
+            "Usnul jsem.",
+            "Nemůžu usnout."
+          ],
+          "why": "Jdu spát brzy — лягаю спати рано."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "лягаю спати рано",
+              "Jdu spát brzy"
+            ],
+            [
+              "добре виспися",
+              "Dobře se vyspi"
+            ],
+            [
+              "засну скоро",
+              "Usnu brzy"
+            ],
+            [
+              "я заснув",
+              "Usnul jsem"
+            ],
+            [
+              "не можу заснути",
+              "Nemůžu usnout"
+            ]
+          ],
+          "why": "Це фрази про сон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jdu spát brzy. Usnul jsem. Káva je tady.",
+          "statement": "Це про сон.",
+          "answer": true,
+          "why": "Usnul jsem — я заснув."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Увечері.",
+          "dialogue": [
+            [
+              "Мама",
+              "Dobrou noc. Dobře se vyspi."
+            ],
+            [
+              "Ти",
+              "Děkuju. Usnu brzy."
+            ]
+          ],
+          "right": "Ти скоро заснеш.",
+          "wrong": [
+            "Ти не хочеш спати.",
+            "Ти йдеш гуляти."
+          ],
+          "why": "Dobře se vyspi — добре виспися."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рано» без діакритики.",
+          "sentence": "Ahoj, jdu spát ___.",
+          "answers": [
+            "brzy"
+          ],
+          "hint": "Чотири літери, починається на b.",
+          "why": "Brzy — рано."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Не можу заснути.",
+          "sentence": "Dobrý den, [nemůžu usnout|usnul jsem].",
+          "why": "Nemůžu usnout — не можу заснути."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Засну скоро.",
+          "right": "Promiňte, usnu brzy.",
+          "wrong": [
+            "Promiňte, brzy usnu je.",
+            "Je promiňte usnu brzy."
+          ],
+          "why": "Usnu brzy — засну скоро."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, я заснув». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, usnul jsem hned.",
+          "why": "Usnul jsem — я заснув."
+        }
+      ]
+    },
+    {
+      "title": "Сни",
+      "goal": "Розповісти про сон.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "špatný"
+      ],
+      "words": [
+        {
+          "cs": "Mám sen",
+          "uk": "у мене є мрія",
+          "say": "мам сен",
+          "exCs": "Dobrý den, mám sen.",
+          "exUk": "Добрий день, у мене є мрія."
+        },
+        {
+          "cs": "Zdá se mi sen",
+          "uk": "мені сниться сон",
+          "say": "зда се мі сен",
+          "exCs": "Ahoj, zdá se mi sen.",
+          "exUk": "Привіт, мені сниться сон."
+        },
+        {
+          "cs": "Špatný sen",
+          "uk": "поганий сон",
+          "say": "шпатні сен",
+          "exCs": "Promiňte, špatný sen.",
+          "exUk": "Вибачте, поганий сон."
+        },
+        {
+          "cs": "Noční můra",
+          "uk": "кошмар",
+          "say": "ночні мура",
+          "exCs": "Děkuju, noční můra.",
+          "exUk": "Дякую, кошмар."
+        },
+        {
+          "cs": "Mluvím ze spaní",
+          "uk": "говорю уві сні",
+          "say": "млувім зе спані",
+          "exCs": "Ahoj, mluvím ze spaní.",
+          "exUk": "Привіт, говорю уві сні."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Тобі наснився кошмар. Що кажеш?",
+          "right": "Noční můra.",
+          "wrong": [
+            "Mám sen.",
+            "Mluvím ze spaní."
+          ],
+          "why": "Noční můra — кошмар."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zdá se mi sen. Špatný sen. Káva je tady.",
+          "statement": "Це про сни.",
+          "answer": true,
+          "why": "Špatný sen — поганий сон."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вранці.",
+          "dialogue": [
+            [
+              "Мама",
+              "Spal jsi dobře?"
+            ],
+            [
+              "Ти",
+              "Špatný sen. Mluvím ze spaní."
+            ]
+          ],
+          "right": "Ти бачив поганий сон і говориш уві сні.",
+          "wrong": [
+            "Ти спав чудово.",
+            "Ти не спав."
+          ],
+          "why": "Mluvím ze spaní — говорю уві сні."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «сон» без діакритики.",
+          "sentence": "Ahoj, zdá se mi ___.",
+          "answers": [
+            "sen"
+          ],
+          "hint": "Три літери, починається на s.",
+          "why": "Sen — сон."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Кошмар.",
+          "sentence": "Dobrý den, [noční můra|mám sen].",
+          "why": "Noční můra — кошмар."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мені сниться сон.",
+          "right": "Promiňte, zdá se mi sen.",
+          "wrong": [
+            "Promiňte, sen se mi zdá je.",
+            "Je promiňte zdá se mi sen."
+          ],
+          "why": "Zdá se mi sen — мені сниться сон."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у мене є мрія». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, mám sen o moři.",
+          "why": "Mám sen — у мене є мрія."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "у мене є мрія",
+              "Mám sen"
+            ],
+            [
+              "мені сниться сон",
+              "Zdá se mi sen"
+            ],
+            [
+              "поганий сон",
+              "Špatný sen"
+            ],
+            [
+              "кошмар",
+              "Noční můra"
+            ],
+            [
+              "говорю уві сні",
+              "Mluvím ze spaní"
+            ]
+          ],
+          "why": "Це фрази про сни."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: сон",
+      "goal": "Повторити фрази про сон.",
+      "repeat": [
+        "Jdu spát brzy",
+        "Dobře se vyspi",
+        "Usnu brzy",
+        "Usnul jsem",
+        "Nemůžu usnout",
+        "Mám sen",
+        "Zdá se mi sen",
+        "Špatný sen"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "лягаю спати рано",
+              "Jdu spát brzy"
+            ],
+            [
+              "засну скоро",
+              "Usnu brzy"
+            ],
+            [
+              "не можу заснути",
+              "Nemůžu usnout"
+            ],
+            [
+              "мені сниться сон",
+              "Zdá se mi sen"
+            ],
+            [
+              "поганий сон",
+              "Špatný sen"
+            ]
+          ],
+          "why": "Це фрази про сон."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj. Jdu spát brzy.",
+            "Mama: Dobře se vyspi.",
+            "Ty: Nemůžu usnout.",
+            "Mama: Zavři oči."
+          ],
+          "why": "Спершу ніч, потім сон."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «добре виспися»?",
+          "right": "Dobře se vyspi",
+          "wrong": [
+            "Špatný sen dnes",
+            "Usnul jsem hned"
+          ],
+          "why": "Dobře se vyspi — добре виспися."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, usnu brzy. Mám sen.",
+          "statement": "Це про сон.",
+          "answer": true,
+          "why": "Mám sen — у мене є мрія."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, [usnul jsem|špatný sen].",
+          "why": "Usnul jsem — я заснув."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «заснути» без діакритики.",
+          "sentence": "Dobrý den, nemůžu ___.",
+          "answers": [
+            "usnout"
+          ],
+          "hint": "Шість літер, починається на u.",
+          "why": "Usnout — заснути."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не можу заснути.",
+          "right": "Ahoj, nemůžu usnout.",
+          "wrong": [
+            "Ahoj, usnout nemůžu je.",
+            "Je ahoj nemůžu usnout."
+          ],
+          "why": "Nemůžu usnout — не можу заснути."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, добре виспися». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, dobře se vyspi i ty.",
+          "why": "Dobře se vyspi — добре виспися."
+        }
+      ]
+    },
+    {
+      "title": "Як я сплю",
+      "goal": "Сказати, як ти спиш.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "Špatně"
+      ],
+      "words": [
+        {
+          "cs": "Chrápu",
+          "uk": "хропу",
+          "say": "хрепу",
+          "exCs": "Ahoj, chrápu.",
+          "exUk": "Привіт, хропу."
+        },
+        {
+          "cs": "Spím dobře",
+          "uk": "сплю добре",
+          "say": "спім добрже",
+          "exCs": "Dobrý den, spím dobře.",
+          "exUk": "Добрий день, сплю добре."
+        },
+        {
+          "cs": "Spím špatně",
+          "uk": "сплю погано",
+          "say": "спім шпатн’є",
+          "exCs": "Promiňte, spím špatně.",
+          "exUk": "Вибачте, сплю погано."
+        },
+        {
+          "cs": "Mám dost spánku",
+          "uk": "мені вистачає сну",
+          "say": "мам дост спанку",
+          "exCs": "Děkuju, mám dost spánku.",
+          "exUk": "Дякую, мені вистачає сну."
+        },
+        {
+          "cs": "Probudil jsem se",
+          "uk": "я прокинувся",
+          "say": "пробуділ йсем се",
+          "exCs": "Ahoj, probudil jsem se.",
+          "exUk": "Привіт, я прокинувся."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти погано спиш уночі. Що кажеш?",
+          "right": "Spím špatně.",
+          "wrong": [
+            "Spím dobře.",
+            "Chrápu."
+          ],
+          "why": "Spím špatně — сплю погано."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вранці.",
+          "dialogue": [
+            [
+              "Мама",
+              "Jak ses vyspal?"
+            ],
+            [
+              "Ти",
+              "Spím dobře. Mám dost spánku."
+            ]
+          ],
+          "right": "Ти спиш добре й висипаєшся.",
+          "wrong": [
+            "Ти спиш погано.",
+            "Ти не спав."
+          ],
+          "why": "Mám dost spánku — мені вистачає сну."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «добре» без діакритики.",
+          "sentence": "Ahoj, spím ___.",
+          "answers": [
+            "dobre"
+          ],
+          "hint": "П’ять літер, починається на d.",
+          "why": "Dobře — добре."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Я прокинувся.",
+          "sentence": "Dobrý den, [probudil jsem se|chrápu].",
+          "why": "Probudil jsem se — я прокинувся."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Сплю погано.",
+          "right": "Promiňte, spím špatně.",
+          "wrong": [
+            "Promiňte, špatně spím je.",
+            "Je promiňte spím špatně."
+          ],
+          "why": "Spím špatně — сплю погано."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хропу». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chrápu každou noc.",
+          "why": "Chrápu — хропу."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "хропу",
+              "Chrápu"
+            ],
+            [
+              "сплю добре",
+              "Spím dobře"
+            ],
+            [
+              "сплю погано",
+              "Spím špatně"
+            ],
+            [
+              "мені вистачає сну",
+              "Mám dost spánku"
+            ],
+            [
+              "я прокинувся",
+              "Probudil jsem se"
+            ]
+          ],
+          "why": "Це фрази про сон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Chrápu. Spím dobře. Káva je tady.",
+          "statement": "Це про сон.",
+          "answer": true,
+          "why": "Chrápu — хропу."
+        }
+      ]
+    },
+    {
+      "title": "Будильник",
+      "goal": "Поставити будильник.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Zapnu budík",
+          "uk": "увімкну будильник",
+          "say": "запну будік",
+          "exCs": "Dobrý den, zapnu budík.",
+          "exUk": "Добрий день, увімкну будильник."
+        },
+        {
+          "cs": "Nařídím budík",
+          "uk": "заведу будильник",
+          "say": "наржідім будік",
+          "exCs": "Ahoj, nařídím budík.",
+          "exUk": "Привіт, заведу будильник."
+        },
+        {
+          "cs": "Budík na sedm",
+          "uk": "будильник на сьому",
+          "say": "будік на седм",
+          "exCs": "Promiňte, budík na sedm.",
+          "exUk": "Вибачте, будильник на сьому."
+        },
+        {
+          "cs": "Budík zvoní",
+          "uk": "будильник дзвонить",
+          "say": "будік звоні",
+          "exCs": "Děkuju, budík zvoní.",
+          "exUk": "Дякую, будильник дзвонить."
+        },
+        {
+          "cs": "Nechci vstávat",
+          "uk": "не хочу вставати",
+          "say": "нехці встават",
+          "exCs": "Ahoj, nechci vstávat.",
+          "exUk": "Привіт, не хочу вставати."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти заводиш будильник. Що кажеш?",
+          "right": "Nařídím budík.",
+          "wrong": [
+            "Budík zvoní.",
+            "Nechci vstávat."
+          ],
+          "why": "Nařídím budík — заведу будильник."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «будильник» без діакритики.",
+          "sentence": "Dobrý den, zapnu ___.",
+          "answers": [
+            "budik"
+          ],
+          "hint": "П’ять літер, починається на b.",
+          "why": "Budík — будильник."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Будильник дзвонить.",
+          "sentence": "Ahoj, [budík zvoní|nechci vstávat].",
+          "why": "Budík zvoní — будильник дзвонить."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не хочу вставати.",
+          "right": "Promiňte, nechci vstávat.",
+          "wrong": [
+            "Promiňte, vstávat nechci je.",
+            "Je promiňte nechci vstávat."
+          ],
+          "why": "Nechci vstávat — не хочу вставати."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, будильник дзвонить». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, budík zvoní už teď.",
+          "why": "Budík zvoní — будильник дзвонить."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "увімкну будильник",
+              "Zapnu budík"
+            ],
+            [
+              "заведу будильник",
+              "Nařídím budík"
+            ],
+            [
+              "будильник на сьому",
+              "Budík na sedm"
+            ],
+            [
+              "будильник дзвонить",
+              "Budík zvoní"
+            ],
+            [
+              "не хочу вставати",
+              "Nechci vstávat"
+            ]
+          ],
+          "why": "Це фрази про будильник."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zapnu budík. Budík na sedm. Káva je tady.",
+          "statement": "Це про будильник.",
+          "answer": true,
+          "why": "Budík na sedm — будильник на сьому."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Увечері.",
+          "dialogue": [
+            [
+              "Тато",
+              "Kdy vstáváš?"
+            ],
+            [
+              "Ти",
+              "Budík na sedm. Zapnu budík."
+            ]
+          ],
+          "right": "Будильник на сьому.",
+          "wrong": [
+            "Будильника немає.",
+            "Ти не вставатимеш."
+          ],
+          "why": "Zapnu budík — увімкну будильник."
+        }
+      ]
+    },
+    {
+      "title": "Розмова на ніч",
+      "goal": "Закріпити розмову перед сном.",
+      "repeat": [
+        "Jdu spát brzy",
+        "Nemůžu usnout",
+        "Špatný sen",
+        "Spím dobře",
+        "Spím špatně",
+        "Zapnu budík",
+        "Budík zvoní",
+        "Nechci vstávat"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Jdu spát brzy.",
+            "Mama: Zapni budík.",
+            "Ty: Zapnu budík. Nemůžu usnout.",
+            "Mama: Spím dobře, když čtu."
+          ],
+          "why": "Спершу будильник, потім сон."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вранці.",
+          "dialogue": [
+            [
+              "Мама",
+              "Budík zvoní!"
+            ],
+            [
+              "Ty",
+              "Nechci vstávat. Spím špatně."
+            ]
+          ],
+          "right": "Ти не хочеш вставати й погано спав.",
+          "wrong": [
+            "Ти вже прокинувся бадьорим.",
+            "Будильник мовчить."
+          ],
+          "why": "Nechci vstávat — не хочу вставати."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, сплю погано». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, spím špatně od týdne.",
+          "why": "Spím špatně — сплю погано."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Пора спати",
+              "Jdu spát brzy."
+            ],
+            [
+              "Не засинаю",
+              "Nemůžu usnout."
+            ],
+            [
+              "Ранок",
+              "Budík zvoní."
+            ],
+            [
+              "Не хочу",
+              "Nechci vstávat."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Поганий сон.",
+          "right": "Dobrý den, špatný sen.",
+          "wrong": [
+            "Dobrý den, sen špatný je.",
+            "Je dobrý den špatný sen."
+          ],
+          "why": "Špatný sen — поганий сон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, jdu spát brzy. Zapnu budík.",
+          "statement": "Це про вечір.",
+          "answer": true,
+          "why": "Zapnu budík — увімкну будильник."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «сплю добре»?",
+          "right": "Spím dobře",
+          "wrong": [
+            "Špatný sen dnes",
+            "Budík zvoní hned"
+          ],
+          "why": "Spím dobře — сплю добре."
+        }
+      ]
+    },
+    {
+      "title": "Ранок",
+      "goal": "Розповісти про ранок.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Vstávám brzy",
+          "uk": "встаю рано",
+          "say": "встават брзи",
+          "exCs": "Ahoj, vstávám brzy.",
+          "exUk": "Привіт, встаю рано."
+        },
+        {
+          "cs": "Vstávám pozdě",
+          "uk": "встаю пізно",
+          "say": "встават позд’є",
+          "exCs": "Dobrý den, vstávám pozdě.",
+          "exUk": "Добрий день, встаю пізно."
+        },
+        {
+          "cs": "Ráno jsem rozespalý",
+          "uk": "вранці я сонний",
+          "say": "рано йсем розеспалі",
+          "exCs": "Promiňte, ráno jsem rozespalý.",
+          "exUk": "Вибачте, вранці я сонний."
+        },
+        {
+          "cs": "Ranní rutina",
+          "uk": "ранкова рутина",
+          "say": "ранні рутіна",
+          "exCs": "Děkuju, ranní rutina.",
+          "exUk": "Дякую, ранкова рутина."
+        },
+        {
+          "cs": "Umyju se",
+          "uk": "вмиюся",
+          "say": "умійу се",
+          "exCs": "Ahoj, umyju se.",
+          "exUk": "Привіт, вмиюся."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "У будні ти встаєш о п’ятій. Що кажеш?",
+          "right": "Vstávám brzy.",
+          "wrong": [
+            "Vstávám pozdě.",
+            "Umyju se."
+          ],
+          "why": "Vstávám brzy — встаю рано."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ранкова рутина.",
+          "sentence": "Dobrý den, [ranní rutina|umyju se].",
+          "why": "Ranní rutina — ранкова рутина."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Встаю пізно.",
+          "right": "Promiňte, vstávám pozdě.",
+          "wrong": [
+            "Promiňte, pozdě vstávám je.",
+            "Je promiňte vstávám pozdě."
+          ],
+          "why": "Vstávám pozdě — встаю пізно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, вмиюся». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, umyju se a půjdu.",
+          "why": "Umyju se — вмиюся."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "встаю рано",
+              "Vstávám brzy"
+            ],
+            [
+              "встаю пізно",
+              "Vstávám pozdě"
+            ],
+            [
+              "вранці я сонний",
+              "Ráno jsem rozespalý"
+            ],
+            [
+              "ранкова рутина",
+              "Ranní rutina"
+            ],
+            [
+              "вмиюся",
+              "Umyju se"
+            ]
+          ],
+          "why": "Це фрази про ранок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vstávám brzy. Umyju se. Káva je tady.",
+          "statement": "Це про ранок.",
+          "answer": true,
+          "why": "Umyju se — вмиюся."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вранці.",
+          "dialogue": [
+            [
+              "Мама",
+              "Kdy vstáváš?"
+            ],
+            [
+              "Ти",
+              "Vstávám pozdě. Ráno jsem rozespalý."
+            ]
+          ],
+          "right": "Ти встаєш пізно й сонний.",
+          "wrong": [
+            "Ти встаєш рано.",
+            "Ти не спиш."
+          ],
+          "why": "Ráno jsem rozespalý — вранці я сонний."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пізно» без діакритики.",
+          "sentence": "Ahoj, vstávám ___.",
+          "answers": [
+            "pozde"
+          ],
+          "hint": "П’ять літер, починається на p.",
+          "why": "Pozdě — пізно."
+        }
+      ]
+    },
+    {
+      "title": "Вечірні справи",
+      "goal": "Розповісти про вечір.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Čtu knihu",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Nasnídám se",
+          "uk": "поснідаю",
+          "say": "наснідам се",
+          "exCs": "Dobrý den, nasnídám se.",
+          "exUk": "Добрий день, поснідаю."
+        },
+        {
+          "cs": "Zdřímnu si",
+          "uk": "подрімаю",
+          "say": "здржімну сі",
+          "exCs": "Ahoj, zdřímnu si.",
+          "exUk": "Привіт, подрімаю."
+        },
+        {
+          "cs": "Večer čtu knihu",
+          "uk": "увечері читаю книжку",
+          "say": "вечер чту кнігу",
+          "exCs": "Promiňte, večer čtu knihu.",
+          "exUk": "Вибачте, увечері читаю книжку."
+        },
+        {
+          "cs": "Pustím hudbu",
+          "uk": "увімкну музику",
+          "say": "пустім гудбу",
+          "exCs": "Děkuju, pustím hudbu.",
+          "exUk": "Дякую, увімкну музику."
+        },
+        {
+          "cs": "Vypnu telefon",
+          "uk": "вимкну телефон",
+          "say": "випну телефон",
+          "exCs": "Ahoj, vypnu telefon.",
+          "exUk": "Привіт, вимкну телефон."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Перед сном ти вимикаєш телефон. Що кажеш?",
+          "right": "Vypnu telefon.",
+          "wrong": [
+            "Pustím hudbu.",
+            "Zdřímnu si."
+          ],
+          "why": "Vypnu telefon — вимкну телефон."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Подрімаю.",
+          "right": "Promiňte, zdřímnu si.",
+          "wrong": [
+            "Promiňte, si zdřímnu je.",
+            "Je promiňte zdřímnu si."
+          ],
+          "why": "Zdřímnu si — подрімаю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, увімкну музику». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, pustím hudbu v kuchyni.",
+          "why": "Pustím hudbu — увімкну музику."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "поснідаю",
+              "Nasnídám se"
+            ],
+            [
+              "подрімаю",
+              "Zdřímnu si"
+            ],
+            [
+              "увечері читаю книжку",
+              "Večer čtu knihu"
+            ],
+            [
+              "увімкну музику",
+              "Pustím hudbu"
+            ],
+            [
+              "вимкну телефон",
+              "Vypnu telefon"
+            ]
+          ],
+          "why": "Це фрази про день."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Nasnídám se. Zdřímnu si. Káva je tady.",
+          "statement": "Це про день.",
+          "answer": true,
+          "why": "Zdřímnu si — подрімаю."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Увечері.",
+          "dialogue": [
+            [
+              "Тато",
+              "Co děláš večer?"
+            ],
+            [
+              "Ти",
+              "Večer čtu knihu. Vypnu telefon."
+            ]
+          ],
+          "right": "Ти читаєш і вимикаєш телефон.",
+          "wrong": [
+            "Ти дивишся фільм.",
+            "Ти йдеш гуляти."
+          ],
+          "why": "Večer čtu knihu — увечері читаю книжку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «телефон» без діакритики.",
+          "sentence": "Dobrý den, vypnu ___.",
+          "answers": [
+            "telefon"
+          ],
+          "hint": "Сім літер, починається на t.",
+          "why": "Telefon — телефон."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Увімкну музику.",
+          "sentence": "Ahoj, [pustím hudbu|nasnídám se].",
+          "why": "Pustím hudbu — увімкну музику."
+        }
+      ]
+    },
+    {
+      "title": "З життя: SMS перед сном",
+      "goal": "Прочитати повідомлення про режим дня.",
+      "repeat": [
+        "Jdu spát brzy",
+        "Zapnu budík",
+        "Vstávám brzy",
+        "Ranní rutina",
+        "Umyju se",
+        "Vypnu telefon",
+        "Děkuju",
+        "Ahoj"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай тихий час у будинку.",
+          "title": "Domovní řád",
+          "fields": [
+            [
+              "Večerka",
+              "od deseti hodin"
+            ],
+            [
+              "Tichý režim",
+              "nehlučte"
+            ],
+            [
+              "Ráno",
+              "po šesté hodině"
+            ]
+          ],
+          "question": "Що це означає?",
+          "right": "після десятої вечора треба бути тихо",
+          "wrong": [
+            "після десятої вечора можна голосно слухати музику",
+            "будинок зачиняється до самого ранку для всіх"
+          ],
+          "why": "Večerka, nehlučte: після десятої вечора треба бути тихо."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Maminka (SMS)",
+          "body": "Ahoj! Jdu spát brzy. Zapnu budík a vstávám brzy. Ranní rutina je těžká. Dobrou noc.",
+          "question": "Що в SMS?",
+          "right": "мама лягає рано й заводить будильник",
+          "wrong": [
+            "мама просить не вставати рано",
+            "мама пише, що не може заснути"
+          ],
+          "why": "Zapnu budík — увімкну будильник."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Probudil jsem se»?",
+          "right": "я прокинувся",
+          "wrong": [
+            "вмиюся",
+            "хропу"
+          ],
+          "why": "Probudil jsem se — я прокинувся."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вмиюся",
+              "Umyju se"
+            ],
+            [
+              "лягаю спати рано",
+              "Jdu spát brzy"
+            ],
+            [
+              "кошмар",
+              "Noční můra"
+            ],
+            [
+              "хропу",
+              "Chrápu"
+            ]
+          ],
+          "why": "Це слова про сон і день."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Встаю рано.",
+          "right": "Ahoj, vstávám brzy.",
+          "wrong": [
+            "Ahoj, brzy vstávám je.",
+            "Je ahoj vstávám brzy."
+          ],
+          "why": "Vstávám brzy — встаю рано."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (SMS)",
+          "body": "Ahoj! Děkuju. Vypnu telefon a jdu spát brzy. Vstávám brzy a umyju se. Dobrou noc.",
+          "question": "Що в SMS?",
+          "right": "ти вимикаєш телефон і лягаєш спати",
+          "wrong": [
+            "ти просиш дзвонити вночі",
+            "ти скаржишся на кошмар"
+          ],
+          "why": "Vypnu telefon — вимкну телефон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, umyju se. Ranní rutina.",
+          "statement": "Це про ранок.",
+          "answer": true,
+          "why": "Ranní rutina — ранкова рутина."
+        }
+      ]
+    },
+    {
+      "title": "Гра: день і ніч",
+      "goal": "Закріпити фрази про день і сон у грі.",
+      "repeat": [
+        "Jdu spát brzy",
+        "Zapnu budík",
+        "Vstávám brzy",
+        "Ranní rutina",
+        "Umyju se",
+        "Nasnídám se",
+        "Pustím hudbu",
+        "Vypnu telefon"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт спить. З’єднай.",
+          "pairs": [
+            [
+              "лягаю спати рано",
+              "Jdu spát brzy"
+            ],
+            [
+              "увімкну будильник",
+              "Zapnu budík"
+            ],
+            [
+              "встаю рано",
+              "Vstávám brzy"
+            ],
+            [
+              "вмиюся",
+              "Umyju se"
+            ],
+            [
+              "поснідаю",
+              "Nasnídám se"
+            ]
+          ],
+          "why": "Це фрази про день."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Jdu spát brzy.",
+            "Ty: Zapnu budík.",
+            "Kočka: Mňau. Vstávám brzy.",
+            "Ty: Umyju se. Nasnídám se."
+          ],
+          "why": "Спершу сон, потім ранок."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «вимкну телефон»?",
+          "right": "Vypnu telefon",
+          "wrong": [
+            "Zapnu budík dnes",
+            "Umyju se hned"
+          ],
+          "why": "Vypnu telefon — вимкну телефон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, nasnídám se. Pustím hudbu.",
+          "statement": "Це про ранок.",
+          "answer": true,
+          "why": "Pustím hudbu — увімкну музику."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ранкова рутина.",
+          "right": "Děkuju, ranní rutina.",
+          "wrong": [
+            "Děkuju, rutina ranní je.",
+            "Je děkuju ranní rutina."
+          ],
+          "why": "Ranní rutina — ранкова рутина."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Jdu} spát brzy.",
+            "{Zapnu} budík.",
+            "{Umyju} se."
+          ],
+          "extra": [
+            "vypnu"
+          ],
+          "why": "Це фрази про день."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, вимкну телефон». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, vypnu telefon a jdu spát.",
+          "why": "Vypnu telefon — вимкну телефон."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Закінчи фразу словом «музику».",
+          "sentence": "Dobrý den, pustím ___.",
+          "answers": [
+            "hudbu"
+          ],
+          "hint": "П’ять літер, починається на h.",
+          "why": "Hudbu — музика."
+        }
+      ]
+    }
+  ]
+}

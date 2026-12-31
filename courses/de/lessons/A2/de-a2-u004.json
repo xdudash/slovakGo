@@ -1,0 +1,1341 @@
+{
+ "id": "de-a2-u004",
+ "lessons": [
+  {
+   "title": "Молоко, сир, шинка, яйця",
+   "goal": "Сказати, що є в холодильнику.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Im Kühlschrank ist Milch",
+     "uk": "у холодильнику є молоко",
+     "say": "ім кюльшранк іст мільх",
+     "exCs": "Guten Tag, im Kühlschrank ist Milch.",
+     "exUk": "Добрий день, у холодильнику є молоко."
+    },
+    {
+     "cs": "Da ist Käse",
+     "uk": "там є сир",
+     "say": "да іст кезе",
+     "exCs": "Danke, da ist Käse.",
+     "exUk": "Дякую, там є сир."
+    },
+    {
+     "cs": "Da ist Schinken",
+     "uk": "там є шинка",
+     "say": "да іст шінкен",
+     "exCs": "Danke, da ist Schinken.",
+     "exUk": "Дякую, там є шинка."
+    },
+    {
+     "cs": "Da sind Eier",
+     "uk": "там є яйця",
+     "say": "да зінт айер",
+     "exCs": "Danke, da sind Eier.",
+     "exUk": "Дякую, там є яйця."
+    },
+    {
+     "cs": "Wir haben Butter",
+     "uk": "у нас є масло",
+     "say": "вір габен бутер",
+     "exCs": "Guten Tag, wir haben Butter.",
+     "exUk": "Добрий день, у нас є масло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Дивишся в холодильник. Що кажеш?",
+     "right": "Im Kühlschrank ist Milch.",
+     "wrong": [
+      "Da ist Schinken.",
+      "Wir haben Butter."
+     ],
+     "why": "Im Kühlschrank ist Milch — у холодильнику є молоко."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у холодильнику є молоко",
+       "Im Kühlschrank ist Milch"
+      ],
+      [
+       "там є сир",
+       "Da ist Käse"
+      ],
+      [
+       "там є шинка",
+       "Da ist Schinken"
+      ],
+      [
+       "там є яйця",
+       "Da sind Eier"
+      ],
+      [
+       "у нас є масло",
+       "Wir haben Butter"
+      ]
+     ],
+     "why": "Це фрази про холодильник."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Im Kühlschrank ist Milch. Da ist Käse. Der Kaffee ist hier.",
+     "statement": "Це про холодильник.",
+     "answer": true,
+     "why": "Da ist Käse — там є сир."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was ist im Kühlschrank?"
+      ],
+      [
+       "Du",
+       "Da ist Käse und da ist Schinken."
+      ]
+     ],
+     "right": "Ти кажеш, що там сир і шинка.",
+     "wrong": [
+      "Ти кажеш, що там нічого немає.",
+      "Ти кажеш, що там лише вода."
+     ],
+     "why": "Da ist Schinken — там є шинка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «яйця».",
+     "sentence": "Danke, da ist ___.",
+     "answers": [
+      "Eier"
+     ],
+     "hint": "Починається на E, чотири літери.",
+     "why": "Eier — яйця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що є масло.",
+     "sentence": "Guten Tag, [wir haben Butter|da sind Eier].",
+     "why": "Wir haben Butter — у нас є масло."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що там є шинка.",
+     "right": "Danke, da ist Schinken.",
+     "wrong": [
+      "Danke, dort Schinken ist ist.",
+      "Ist danke da ist Schinken."
+     ],
+     "why": "Da ist Schinken — там є шинка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, там є яйця». Почни зі слова «Danke».",
+     "sentence": "Danke, da sind heute Eier.",
+     "why": "Da sind Eier — там є яйця."
+    }
+   ]
+  },
+  {
+   "title": "Йогурт, овочі, борошно, цукор, сіль",
+   "goal": "Сказати, чого бракує.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Joghurt"
+   ],
+   "words": [
+    {
+     "cs": "Wir haben Joghurt",
+     "uk": "у нас є йогурт",
+     "say": "вір габен йоґурт",
+     "exCs": "Guten Tag, wir haben Joghurt.",
+     "exUk": "Добрий день, у нас є йогурт."
+    },
+    {
+     "cs": "Wir haben Gemüse",
+     "uk": "у нас є овочі",
+     "say": "вір габен ґемюзе",
+     "exCs": "Guten Tag, wir haben Gemüse.",
+     "exUk": "Добрий день, у нас є овочі."
+    },
+    {
+     "cs": "Uns fehlt Mehl",
+     "uk": "нам бракує борошна",
+     "say": "унс фельт мель",
+     "exCs": "Entschuldigung, uns fehlt Mehl.",
+     "exUk": "Вибачте, нам бракує борошна."
+    },
+    {
+     "cs": "Uns fehlt Zucker",
+     "uk": "нам бракує цукру",
+     "say": "унс фельт цукер",
+     "exCs": "Entschuldigung, uns fehlt Zucker.",
+     "exUk": "Вибачте, нам бракує цукру."
+    },
+    {
+     "cs": "Uns fehlt Salz",
+     "uk": "нам бракує солі",
+     "say": "унс фельт зальц",
+     "exCs": "Entschuldigung, uns fehlt Salz.",
+     "exUk": "Вибачте, нам бракує солі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Закінчився цукор. Що кажеш?",
+     "right": "Uns fehlt Zucker.",
+     "wrong": [
+      "Wir haben Joghurt.",
+      "Wir haben Gemüse."
+     ],
+     "why": "Uns fehlt Zucker — нам бракує цукру."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wir haben Joghurt. Uns fehlt Salz. Der Kaffee ist hier.",
+     "statement": "Це про продукти.",
+     "answer": true,
+     "why": "Uns fehlt Salz — нам бракує солі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was fehlt?"
+      ],
+      [
+       "Du",
+       "Uns fehlt Mehl."
+      ]
+     ],
+     "right": "Ти кажеш, що бракує борошна.",
+     "wrong": [
+      "Ти кажеш, що борошна забагато.",
+      "Ти кажеш, що борошно нове."
+     ],
+     "why": "Uns fehlt Mehl — нам бракує борошна."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «овочі». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Wir haben einen ___.",
+     "answers": [
+      "Gemuese"
+     ],
+     "hint": "Починається на G, сім літер.",
+     "why": "Gemüse — овочі. Форма після «haben»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що є йогурт.",
+     "sentence": "Guten Tag, [wir haben Joghurt|uns fehlt Salz].",
+     "why": "Wir haben Joghurt — у нас є йогурт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що бракує солі.",
+     "right": "Entschuldigung, uns fehlt Salz.",
+     "wrong": [
+      "Entschuldigung, uns fehlt ist Salz.",
+      "Ist Entschuldigung uns fehlt Salz."
+     ],
+     "why": "Uns fehlt Salz — нам бракує солі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, нам бракує цукру». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, uns fehlt heute Zucker.",
+     "why": "Uns fehlt Zucker — нам бракує цукру."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у нас є йогурт",
+       "Wir haben Joghurt"
+      ],
+      [
+       "у нас є овочі",
+       "Wir haben Gemüse"
+      ],
+      [
+       "нам бракує борошна",
+       "Uns fehlt Mehl"
+      ],
+      [
+       "нам бракує цукру",
+       "Uns fehlt Zucker"
+      ],
+      [
+       "нам бракує солі",
+       "Uns fehlt Salz"
+      ]
+     ],
+     "why": "Це фрази про продукти."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: що вдома є",
+   "goal": "Повторити фрази про продукти.",
+   "repeat": [
+    "Im Kühlschrank ist Milch",
+    "Da ist Käse",
+    "Da ist Schinken",
+    "Wir haben Butter",
+    "Wir haben Joghurt",
+    "Uns fehlt Mehl",
+    "Uns fehlt Zucker",
+    "Uns fehlt Salz"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у нас є масло",
+       "Wir haben Butter"
+      ],
+      [
+       "там є сир",
+       "Da ist Käse"
+      ],
+      [
+       "нам бракує цукру",
+       "Uns fehlt Zucker"
+      ],
+      [
+       "нам бракує солі",
+       "Uns fehlt Salz"
+      ],
+      [
+       "у нас є йогурт",
+       "Wir haben Joghurt"
+      ]
+     ],
+     "why": "Це фрази про продукти."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was haben wir?",
+      "Du: Im Kühlschrank ist Milch. Da ist Käse.",
+      "Nachbar: Und der Schinken?",
+      "Du: Da ist Schinken. Uns fehlt Salz."
+     ],
+     "why": "Спершу молоко, потім сіль."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «нам бракує борошна»?",
+     "right": "Uns fehlt Mehl",
+     "wrong": [
+      "Wir haben heute Joghurt",
+      "Da ist sofort Käse"
+     ],
+     "why": "Uns fehlt Mehl — нам бракує борошна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wir haben Butter. Da ist Schinken.",
+     "statement": "У нас є масло.",
+     "answer": true,
+     "why": "Wir haben Butter — у нас є масло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [uns fehlt Zucker|wir haben Joghurt].",
+     "why": "Uns fehlt Zucker — нам бракує цукру."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сир».",
+     "sentence": "Entschuldigung, da ist ___.",
+     "answers": [
+      "Kaese"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Käse — сир. Без діакритики Kaese."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що є йогурт.",
+     "right": "Entschuldigung, wir haben Joghurt.",
+     "wrong": [
+      "Entschuldigung, Joghurt haben wir ist.",
+      "Ist Entschuldigung wir haben Joghurt."
+     ],
+     "why": "Wir haben Joghurt — у нас є йогурт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, там є шинка». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, da ist heute Schinken.",
+     "why": "Da ist Schinken — там є шинка."
+    }
+   ]
+  },
+  {
+   "title": "Покласти в холодильник, морозилка",
+   "goal": "Попросити покласти чи дістати продукти.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Stell es in den Kühlschrank",
+     "uk": "поклади це в холодильник",
+     "say": "штель ес ін ден кюльшранк",
+     "exCs": "Bitte, stell es in den Kühlschrank.",
+     "exUk": "Будь ласка, поклади це в холодильник."
+    },
+    {
+     "cs": "Nimm es aus dem Kühlschrank",
+     "uk": "дістань це з холодильника",
+     "say": "нім ес аус дем кюльшранк",
+     "exCs": "Bitte, nimm es aus dem Kühlschrank.",
+     "exUk": "Будь ласка, дістань це з холодильника."
+    },
+    {
+     "cs": "Mach den Kühlschrank zu",
+     "uk": "зачини холодильник",
+     "say": "мах ден кюльшранк цу",
+     "exCs": "Bitte, mach den Kühlschrank zu.",
+     "exUk": "Будь ласка, зачини холодильник."
+    },
+    {
+     "cs": "Das Gefrierfach ist voll",
+     "uk": "морозилка повна",
+     "say": "дас ґефрірфах іст фоль",
+     "exCs": "Entschuldigung, das Gefrierfach ist voll.",
+     "exUk": "Вибачте, морозилка повна."
+    },
+    {
+     "cs": "Das ist tiefgefroren",
+     "uk": "це заморожене",
+     "say": "дас іст тіфґефроррен",
+     "exCs": "Danke, das ist tiefgefroren.",
+     "exUk": "Дякую, це заморожене."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш закрити дверцята. Що кажеш?",
+     "right": "Mach den Kühlschrank zu.",
+     "wrong": [
+      "Stell es in den Kühlschrank.",
+      "Das ist tiefgefroren."
+     ],
+     "why": "Mach den Kühlschrank zu — зачини холодильник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Nimm es aus dem Kühlschrank."
+      ],
+      [
+       "Nachbar",
+       "Gut. Und das Gefrierfach?"
+      ],
+      [
+       "Du",
+       "Das Gefrierfach ist voll."
+      ]
+     ],
+     "right": "Ти кажеш, що морозилка повна.",
+     "wrong": [
+      "Ти кажеш, що морозилка зламана.",
+      "Ти кажеш, що морозилка порожня."
+     ],
+     "why": "Das Gefrierfach ist voll — морозилка повна."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «холодильник». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Mach den ___ zu.",
+     "answers": [
+      "Kuehlschrank"
+     ],
+     "hint": "Починається на K, 12 літер.",
+     "why": "Kühlschrank — холодильник. Форма після «Mach»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Просиш дістати з холодильника.",
+     "sentence": "Bitte, [nimm es aus dem Kühlschrank|stell es in den Kühlschrank].",
+     "why": "Nimm es aus dem Kühlschrank — дістань це з холодильника."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це заморожене.",
+     "right": "Danke, das ist tiefgefroren.",
+     "wrong": [
+      "Danke, das tiefgefroren ist ist.",
+      "Ist danke das ist tiefgefroren."
+     ],
+     "why": "Das ist tiefgefroren — це заморожене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Будь ласка, зачини холодильник». Почни зі слова «Bitte».",
+     "sentence": "Bitte, mach den Kühlschrank sofort zu.",
+     "why": "Mach den Kühlschrank zu — зачини холодильник."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "поклади це в холодильник",
+       "Stell es in den Kühlschrank"
+      ],
+      [
+       "дістань це з холодильника",
+       "Nimm es aus dem Kühlschrank"
+      ],
+      [
+       "зачини холодильник",
+       "Mach den Kühlschrank zu"
+      ],
+      [
+       "морозилка повна",
+       "Das Gefrierfach ist voll"
+      ],
+      [
+       "це заморожене",
+       "Das ist tiefgefroren"
+      ]
+     ],
+     "why": "Це фрази про холодильник."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Stell es in den Kühlschrank. Das Gefrierfach ist voll. Der Kaffee ist hier.",
+     "statement": "Це про холодильник.",
+     "answer": true,
+     "why": "Das Gefrierfach ist voll — морозилка повна."
+    }
+   ]
+  },
+  {
+   "title": "Розморозити, що залишилось",
+   "goal": "Сказати, що залишилось з їжі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich taue das Fleisch auf",
+     "uk": "розморожу м’ясо",
+     "say": "іх тауе дас флайш ауф",
+     "exCs": "Guten Tag, ich taue das Fleisch auf.",
+     "exUk": "Добрий день, розморожу м’ясо."
+    },
+    {
+     "cs": "Es ist noch Essen übrig",
+     "uk": "ще залишилась їжа",
+     "say": "ес іст нох ессен юбріх",
+     "exCs": "Danke, es ist noch Essen übrig.",
+     "exUk": "Дякую, ще залишилась їжа."
+    },
+    {
+     "cs": "Es ist nichts übrig",
+     "uk": "нічого не залишилось",
+     "say": "ес іст ніхтс юбріх",
+     "exCs": "Entschuldigung, es ist nichts übrig.",
+     "exUk": "Вибачте, нічого не залишилось."
+    },
+    {
+     "cs": "Da ist die Hälfte",
+     "uk": "там половина",
+     "say": "да іст ді гельфте",
+     "exCs": "Danke, da ist die Hälfte.",
+     "exUk": "Дякую, там половина."
+    },
+    {
+     "cs": "Da ist ein Stück Käse",
+     "uk": "там шматок сиру",
+     "say": "да іст айн штюк кезе",
+     "exCs": "Danke, da ist ein Stück Käse.",
+     "exUk": "Дякую, там шматок сиру."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Нічого не залишилось. Що кажеш?",
+     "right": "Es ist nichts übrig.",
+     "wrong": [
+      "Es ist noch Essen übrig.",
+      "Da ist die Hälfte."
+     ],
+     "why": "Es ist nichts übrig — нічого не залишилось."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «м’ясо».",
+     "sentence": "Ich taue das ___ auf.",
+     "answers": [
+      "Fleisch"
+     ],
+     "hint": "Починається на F, сім літер.",
+     "why": "Fleisch — м’ясо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що там половина.",
+     "sentence": "Danke, [da ist die Hälfte|es ist nichts übrig].",
+     "why": "Da ist die Hälfte — там половина."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що розморозиш м’ясо.",
+     "right": "Guten Tag, ich taue das Fleisch auf.",
+     "wrong": [
+      "Guten Tag, Fleisch taue ich auf ist.",
+      "Ist guten Tag ich taue das Fleisch auf."
+     ],
+     "why": "Ich taue das Fleisch auf — розморожу м’ясо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, нічого не залишилось». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, heute ist nichts übrig.",
+     "why": "Es ist nichts übrig — нічого не залишилось."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розморожу м’ясо",
+       "Ich taue das Fleisch auf"
+      ],
+      [
+       "ще залишилась їжа",
+       "Es ist noch Essen übrig"
+      ],
+      [
+       "нічого не залишилось",
+       "Es ist nichts übrig"
+      ],
+      [
+       "там половина",
+       "Da ist die Hälfte"
+      ],
+      [
+       "там шматок сиру",
+       "Da ist ein Stück Käse"
+      ]
+     ],
+     "why": "Це фрази про їжу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich taue das Fleisch auf. Da ist ein Stück Käse. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Da ist ein Stück Käse — там шматок сиру."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Ist etwas übrig?"
+      ],
+      [
+       "Du",
+       "Es ist noch Essen übrig."
+      ]
+     ],
+     "right": "Ти кажеш, що їжа ще залишилась.",
+     "wrong": [
+      "Ти кажеш, що їжі немає.",
+      "Ти кажеш, що їжа зіпсувалась."
+     ],
+     "why": "Es ist noch Essen übrig — ще залишилась їжа."
+    }
+   ]
+  },
+  {
+   "title": "Розмова біля холодильника",
+   "goal": "Закріпити розмову про холодильник.",
+   "repeat": [
+    "Mach den Kühlschrank zu",
+    "Stell es in den Kühlschrank",
+    "Das Gefrierfach ist voll",
+    "Ich taue das Fleisch auf",
+    "Es ist nichts übrig",
+    "Kaffee",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was ist im Kühlschrank?",
+      "Du: Da ist Käse. Mach den Kühlschrank zu.",
+      "Nachbar: Und das Fleisch?",
+      "Du: Ich taue das Fleisch auf. Danke."
+     ],
+     "why": "Спершу сир, потім м’ясо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Wohin damit?"
+      ],
+      [
+       "Du",
+       "Stell es in den Kühlschrank. Der Kaffee ist hier."
+      ]
+     ],
+     "right": "Ти просиш покласти в холодильник, кава поруч.",
+     "wrong": [
+      "Ти просиш викинути все.",
+      "Ти просиш піти в магазин."
+     ],
+     "why": "Stell es in den Kühlschrank — поклади це в холодильник."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, поклади це в холодильник». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, stell es bitte in den Kühlschrank.",
+     "why": "Stell es in den Kühlschrank — поклади це в холодильник."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Просиш зачинити",
+       "Mach den Kühlschrank zu."
+      ],
+      [
+       "Морозилка повна",
+       "Das Gefrierfach ist voll."
+      ],
+      [
+       "Розморожуєш",
+       "Ich taue das Fleisch auf."
+      ],
+      [
+       "Нічого немає",
+       "Es ist nichts übrig."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що нічого не залишилось.",
+     "right": "Entschuldigung, es ist nichts übrig.",
+     "wrong": [
+      "Entschuldigung, übrig ist nichts ist.",
+      "Ist Entschuldigung es ist nichts übrig."
+     ],
+     "why": "Es ist nichts übrig — нічого не залишилось."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, mach den Kühlschrank zu. Der Kaffee ist hier.",
+     "statement": "Зачини холодильник.",
+     "answer": true,
+     "why": "Mach den Kühlschrank zu — зачини холодильник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «морозилка повна»?",
+     "right": "Das Gefrierfach ist voll",
+     "wrong": [
+      "Heute ist nichts übrig",
+      "Mach den Kühlschrank sofort zu"
+     ],
+     "why": "Das Gefrierfach ist voll — морозилка повна."
+    }
+   ]
+  },
+  {
+   "title": "Банка, джем, мед, консерва",
+   "goal": "Попросити відкрити банку.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Da ist ein Glas",
+     "uk": "там банка",
+     "say": "да іст айн ґлас",
+     "exCs": "Danke, da ist ein Glas.",
+     "exUk": "Дякую, там банка."
+    },
+    {
+     "cs": "Mach das Glas auf",
+     "uk": "відкрий банку",
+     "say": "мах дас ґлас ауф",
+     "exCs": "Bitte, mach das Glas auf.",
+     "exUk": "Будь ласка, відкрий банку."
+    },
+    {
+     "cs": "Mach die Dose auf",
+     "uk": "відкрий консерву",
+     "say": "мах ді дозе ауф",
+     "exCs": "Bitte, mach die Dose auf.",
+     "exUk": "Будь ласка, відкрий консерву."
+    },
+    {
+     "cs": "Da ist Marmelade",
+     "uk": "там є джем",
+     "say": "да іст мармеладе",
+     "exCs": "Danke, da ist Marmelade.",
+     "exUk": "Дякую, там є джем."
+    },
+    {
+     "cs": "Da ist Honig",
+     "uk": "там є мед",
+     "say": "да іст гоніх",
+     "exCs": "Danke, da ist Honig.",
+     "exUk": "Дякую, там є мед."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш відкрити банку. Що кажеш?",
+     "right": "Mach das Glas auf.",
+     "wrong": [
+      "Mach die Dose auf.",
+      "Da ist Marmelade."
+     ],
+     "why": "Mach das Glas auf — відкрий банку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що там джем.",
+     "sentence": "Danke, [da ist Marmelade|da ist Honig].",
+     "why": "Da ist Marmelade — там є джем."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що там банка.",
+     "right": "Danke, da ist ein Glas.",
+     "wrong": [
+      "Danke, dort ein Glas ist ist.",
+      "Ist danke da ist ein Glas."
+     ],
+     "why": "Da ist ein Glas — там банка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Будь ласка, відкрий банку». Почни зі слова «Bitte».",
+     "sentence": "Bitte, mach das Glas sofort auf.",
+     "why": "Mach das Glas auf — відкрий банку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "там банка",
+       "Da ist ein Glas"
+      ],
+      [
+       "відкрий банку",
+       "Mach das Glas auf"
+      ],
+      [
+       "відкрий консерву",
+       "Mach die Dose auf"
+      ],
+      [
+       "там є джем",
+       "Da ist Marmelade"
+      ],
+      [
+       "там є мед",
+       "Da ist Honig"
+      ]
+     ],
+     "why": "Це фрази про їжу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Da ist Marmelade. Da ist Honig. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Da ist Honig — там є мед."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was möchtest du?"
+      ],
+      [
+       "Du",
+       "Mach die Dose auf, bitte."
+      ]
+     ],
+     "right": "Ти просиш відкрити консерву.",
+     "wrong": [
+      "Ти просиш купити консерву.",
+      "Ти просиш викинути консерву."
+     ],
+     "why": "Mach die Dose auf — відкрий консерву."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «мед».",
+     "sentence": "Danke, da ist ___.",
+     "answers": [
+      "Honig"
+     ],
+     "hint": "Починається на H, п’ять літер.",
+     "why": "Honig — мед."
+    }
+   ]
+  },
+  {
+   "title": "Вода, сік, лимонад, картопля",
+   "goal": "Сказати, які напої й продукти є.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Sack",
+    "Flasche"
+   ],
+   "words": [
+    {
+     "cs": "Wir haben eine Flasche Wasser",
+     "uk": "у нас є пляшка води",
+     "say": "вір габен айне фляше вассер",
+     "exCs": "Guten Tag, wir haben eine Flasche Wasser.",
+     "exUk": "Добрий день, у нас є пляшка води."
+    },
+    {
+     "cs": "Wir haben Saft",
+     "uk": "у нас є сік",
+     "say": "вір габен зафт",
+     "exCs": "Guten Tag, wir haben Saft.",
+     "exUk": "Добрий день, у нас є сік."
+    },
+    {
+     "cs": "Wir haben Limonade",
+     "uk": "у нас є лимонад",
+     "say": "вір габен лімонаде",
+     "exCs": "Guten Tag, wir haben Limonade.",
+     "exUk": "Добрий день, у нас є лимонад."
+    },
+    {
+     "cs": "Wir haben Bier",
+     "uk": "у нас є пиво",
+     "say": "вір габен бір",
+     "exCs": "Guten Tag, wir haben Bier.",
+     "exUk": "Добрий день, у нас є пиво."
+    },
+    {
+     "cs": "Wir haben einen Sack Kartoffeln",
+     "uk": "у нас мішок картоплі",
+     "say": "вір габен айнен зак картоффельн",
+     "exCs": "Guten Tag, wir haben einen Sack Kartoffeln.",
+     "exUk": "Добрий день, у нас мішок картоплі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пропонуєш сік. Що кажеш?",
+     "right": "Wir haben Saft.",
+     "wrong": [
+      "Wir haben Bier.",
+      "Wir haben Limonade."
+     ],
+     "why": "Wir haben Saft — у нас є сік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що є мішок картоплі.",
+     "right": "Guten Tag, wir haben einen Sack Kartoffeln.",
+     "wrong": [
+      "Guten Tag, kartoffeln haben wir ist Sack.",
+      "Ist guten Tag wir haben einen Sack Kartoffeln."
+     ],
+     "why": "Wir haben einen Sack Kartoffeln — у нас мішок картоплі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, у нас є лимонад». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, wir haben heute Limonade.",
+     "why": "Wir haben Limonade — у нас є лимонад."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у нас є пляшка води",
+       "Wir haben eine Flasche Wasser"
+      ],
+      [
+       "у нас є сік",
+       "Wir haben Saft"
+      ],
+      [
+       "у нас є лимонад",
+       "Wir haben Limonade"
+      ],
+      [
+       "у нас є пиво",
+       "Wir haben Bier"
+      ],
+      [
+       "у нас мішок картоплі",
+       "Wir haben einen Sack Kartoffeln"
+      ]
+     ],
+     "why": "Це фрази про напої й продукти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wir haben Saft. Wir haben Limonade. Der Kaffee ist hier.",
+     "statement": "Це про напої.",
+     "answer": true,
+     "why": "Wir haben Limonade — у нас є лимонад."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was haben Sie zu trinken?"
+      ],
+      [
+       "Du",
+       "Wir haben Saft und wir haben Limonade."
+      ]
+     ],
+     "right": "Ти кажеш, що є сік і лимонад.",
+     "wrong": [
+      "Ти кажеш, що напоїв немає.",
+      "Ти кажеш, що є лише пиво."
+     ],
+     "why": "Wir haben Saft — у нас є сік."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пляшка».",
+     "sentence": "Wir haben eine Flasche ___.",
+     "answers": [
+      "Flasche"
+     ],
+     "hint": "Починається на F, сім літер.",
+     "why": "Flasche — пляшка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що є пиво.",
+     "sentence": "Guten Tag, [wir haben Bier|wir haben Saft].",
+     "why": "Wir haben Bier — у нас є пиво."
+    }
+   ]
+  },
+  {
+   "title": "З життя: список, SMS, наліпка",
+   "goal": "Прочитати список покупок і SMS про холодильник.",
+   "repeat": [
+    "Im Kühlschrank ist Milch",
+    "Uns fehlt Zucker",
+    "Uns fehlt Salz",
+    "Wir haben Saft",
+    "Da ist Käse",
+    "Danke",
+    "Entschuldigung",
+    "Es ist nichts übrig"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай список.",
+     "title": "Einkauf",
+     "fields": [
+      [
+       "Fehlt",
+       "Mehl"
+      ],
+      [
+       "Fehlt",
+       "Zucker"
+      ],
+      [
+       "Wir haben",
+       "Saft"
+      ]
+     ],
+     "question": "Що треба купити?",
+     "right": "борошно й цукор",
+     "wrong": [
+      "лише сік і пиво",
+      "нічого купувати не треба"
+     ],
+     "why": "Uns fehlt Mehl — нам бракує борошна."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Im Kühlschrank ist Milch. Uns fehlt Salz. Danke!",
+     "question": "Що в SMS?",
+     "right": "молоко є, солі бракує",
+     "wrong": [
+      "молока немає, сіль є",
+      "все є, нічого не треба"
+     ],
+     "why": "Uns fehlt Salz — нам бракує солі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У повідомленні «Da ist die Hälfte». Що це?",
+     "right": "там половина",
+     "wrong": [
+      "там цілий мішок",
+      "там нічого немає"
+     ],
+     "why": "Da ist die Hälfte — там половина."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у нас є сік",
+       "Wir haben Saft"
+      ],
+      [
+       "там є сир",
+       "Da ist Käse"
+      ],
+      [
+       "нам бракує цукру",
+       "Uns fehlt Zucker"
+      ],
+      [
+       "відкрий банку",
+       "Mach das Glas auf"
+      ]
+     ],
+     "why": "Це фрази про продукти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що ще залишилась їжа.",
+     "right": "Entschuldigung, es ist noch Essen übrig.",
+     "wrong": [
+      "Entschuldigung, Essen übrig ist noch ist.",
+      "Ist Entschuldigung es ist noch Essen übrig."
+     ],
+     "why": "Es ist noch Essen übrig — ще залишилась їжа."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай наліпку.",
+     "sender": "Der Kühlschrank (Fahrschein)",
+     "body": "Das ist tiefgefroren. Das Gefrierfach ist voll. Mach den Kühlschrank zu.",
+     "question": "Що це означає?",
+     "right": "заморожене, морозилка повна, зачини",
+     "wrong": [
+      "це свіже, морозилка порожня, залиш відчиненою",
+      "це прострочене, викинь усе"
+     ],
+     "why": "Das Gefrierfach ist voll — морозилка повна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, es ist nichts übrig. Der Kaffee ist hier.",
+     "statement": "Нічого не залишилось.",
+     "answer": true,
+     "why": "Es ist nichts übrig — нічого не залишилось."
+    }
+   ]
+  },
+  {
+   "title": "Гра: холодильник",
+   "goal": "Закріпити фрази про продукти в грі.",
+   "repeat": [
+    "Da ist Käse",
+    "Wir haben Saft",
+    "Uns fehlt Salz",
+    "Mach den Kühlschrank zu",
+    "Mach das Glas auf",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт відчинив холодильник. З’єднай.",
+     "pairs": [
+      [
+       "там є сир",
+       "Da ist Käse"
+      ],
+      [
+       "у нас є сік",
+       "Wir haben Saft"
+      ],
+      [
+       "нам бракує солі",
+       "Uns fehlt Salz"
+      ],
+      [
+       "зачини холодильник",
+       "Mach den Kühlschrank zu"
+      ],
+      [
+       "відкрий банку",
+       "Mach das Glas auf"
+      ]
+     ],
+     "why": "Це фрази про холодильник."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was fehlt?",
+      "Du: Uns fehlt Salz. Wir haben Saft.",
+      "Nachbar: Ich mache den Kühlschrank zu?",
+      "Du: Ja. Danke."
+     ],
+     "why": "Спершу сіль, потім холодильник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «відкрий банку»?",
+     "right": "Mach das Glas auf",
+     "wrong": [
+      "Mach heute den Kühlschrank zu",
+      "Wir haben sofort Saft"
+     ],
+     "why": "Mach das Glas auf — відкрий банку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, da ist Käse. Wir haben Saft.",
+     "statement": "Там є сир.",
+     "answer": true,
+     "why": "Da ist Käse — там є сир."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що бракує солі.",
+     "right": "Entschuldigung, uns fehlt Salz.",
+     "wrong": [
+      "Entschuldigung, Salz fehlt uns ist.",
+      "Ist Entschuldigung uns fehlt Salz."
+     ],
+     "why": "Uns fehlt Salz — нам бракує солі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Mach} Kühlschrank.",
+      "{Wir haben} Saft.",
+      "{Stell} in den Kühlschrank."
+     ],
+     "extra": [
+      "Bier"
+     ],
+     "why": "Це фрази про холодильник."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, там є сир». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, da ist heute Käse.",
+     "why": "Da ist Käse — там є сир."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сік».",
+     "sentence": "Entschuldigung, wir haben ___.",
+     "answers": [
+      "Saft"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Saft — сік. Без діакритики Saft."
+    }
+   ]
+  }
+ ]
+}

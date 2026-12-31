@@ -1,3 +1,6 @@
+import { misc } from "../locales/misc";
+import type { AppId } from "../../shared/apps";
+import { getAdminLessonApp } from "../services/adminScope";
 import { create } from "zustand";
 import { accessService } from "../services/accessService";
 import { leaderboardService } from "../services/leaderboardService";
@@ -7,8 +10,10 @@ import { storageService } from "../services/storage";
 import { syncService } from "../services/syncService";
 import { apiClient } from "../services/apiClient";
 import { initialLocale } from '../services/localePreference';
+import { getGuestLanguage } from "../services/guestLanguage";
+import { CURRENT_APP } from "../services/currentApp";
 import { isNativeApp } from '../services/platform';
-import type { AnswerRecord, AppData, Lesson, User, UserLevel, UserRole, UserWord } from "../types";
+import type { AnswerRecord, AppData, Lesson, Locale, User, UserLevel, UserRole, UserWord } from "../types";
 
 interface AppStore {
   data: AppData;
@@ -83,6 +88,22 @@ function isAdminPreview(): boolean {
   return Boolean(localStorage.getItem("slovakgo.admin-return"));
 }
 
+/**
+ * Whose lessons to load. Admins see the app picked in the panel, and the learner's
+ * own app while previewing them; everyone else gets their app from the server.
+ */
+function catalogApp(data: AppData, userId: string): AppId | undefined {
+  const user = data.users.find((u) => u.id === userId);
+  if (isAdminPreview()) return user?.app;
+  return user?.role === "admin" ? getAdminLessonApp() : undefined;
+}
+
+/** Language the lessons are explained in: the same one useT() shows the interface in. */
+function lessonLanguage(data: AppData, userId: string | undefined): Locale {
+  const saved = data.users.find((u) => u.id === userId)?.settings?.language;
+  return isNativeApp ? getGuestLanguage() : saved ?? getGuestLanguage();
+}
+
 function nextLessonId(lessons: Lesson[], completed: string[], level: UserLevel): string | undefined {
   return lessonService.byLevel(lessons, level).find((lesson) => !completed.includes(lesson.id))?.id;
 }
@@ -126,7 +147,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
 
   async login(email, password) {
     if (!email.trim()) {
-      set({ authError: "Введіть email" });
+      set({ authError: misc().enterEmail });
       return null;
     }
     set({ authError: undefined });
@@ -138,9 +159,9 @@ export const useAppStore = create<AppStore>((set, get) => ({
     } catch (err: unknown) {
       const e = err as { status?: number };
       if (e.status === 401 || e.status === 422 || e.status === 404) {
-        set({ authError: "Невірний email або пароль" });
+        set({ authError: misc().wrongLogin });
       } else {
-        set({ authError: "Сервер недоступний. Перевір з'єднання." });
+        set({ authError: misc().serverDown });
       }
       return null;
     }
@@ -158,7 +179,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
       // loading state and risks overwriting server progress with empty local data.
       if (!data.progress[userId]) {
         await apiClient.logout().catch(() => undefined);
-        set({ authError: "Не вдалося завантажити прогрес. Спробуй увійти ще раз." });
+        set({ authError: misc().progressFailed });
         return null;
       }
       const users = data.users.filter(u => u.id !== userId);
@@ -200,20 +221,20 @@ export const useAppStore = create<AppStore>((set, get) => ({
 
   async register(payload) {
     if (!payload.name.trim()) {
-      set({ authError: "Введіть ім'я" });
+      set({ authError: misc().enterName });
       return null;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
-      set({ authError: "Введіть коректний email" });
+      set({ authError: misc().badEmail });
       return null;
     }
     if (
       payload.password.length < 8 ||
-      !/[A-ZА-ЯІЇЄҐ]/.test(payload.password) ||
-      !/[a-zа-яіїєґ]/.test(payload.password) ||
+      !/\p{Lu}/u.test(payload.password) ||
+      !/\p{Ll}/u.test(payload.password) ||
       !/\d/.test(payload.password)
     ) {
-      set({ authError: "Пароль має містити мінімум 8 символів, велику та малу літеру і цифру" });
+      set({ authError: misc().weakPassword });
       return null;
     }
     set({ authError: undefined });
@@ -270,11 +291,11 @@ export const useAppStore = create<AppStore>((set, get) => ({
     } catch (err: unknown) {
       const e = err as { status?: number; message?: string };
       if (e.status === 409) {
-        set({ authError: "Email вже зареєстрований" });
+        set({ authError: misc().emailTaken });
       } else if (e.status === 422) {
-        set({ authError: e.message || "Перевір введені дані" });
+        set({ authError: (getGuestLanguage() === "uk" && e.message) || misc().checkData });
       } else {
-        set({ authError: "Не вдалося зареєструватися. Перевір з'єднання." });
+        set({ authError: misc().registerFailed });
       }
       return null;
     }
@@ -306,13 +327,19 @@ export const useAppStore = create<AppStore>((set, get) => ({
       const currentVersion = isCachedLessonCatalogComplete(storedVersion, currentData, role)
         ? storedVersion
         : undefined;
-      const response = await apiClient.lessonsPull(currentVersion);
+      const app = catalogApp(currentData, currentUserId);
+      const lang = lessonLanguage(currentData, currentUserId);
+      const response = await apiClient.lessonsPull(lang, currentVersion, app);
+      // The admin switched apps (or left the preview) while this request was in flight.
+      if (get().currentUserId !== currentUserId || catalogApp(get().data, currentUserId) !== app) return;
+      if (lessonLanguage(get().data, currentUserId) !== lang) return void get().refreshLessons();
       if (response.unchanged) return;
       const incoming = response.lessons as Lesson[] | undefined;
       if (incoming === undefined) return;
       // Keep content already loaded on demand (e.g. the lesson open right now)
       // when the server sends the same lesson version as a shell again.
-      const loaded = new Map(get().data.lessons.filter((l) => l.contentLoaded).map((l) => [l.id, l]));
+      // Not after a language change: that content is in the previous language.
+      const loaded = new Map(get().data.lessons.filter((l) => l.contentLoaded && l.contentLang === lang).map((l) => [l.id, l]));
       const lessons = incoming.map((l) => {
         const kept = l.contentDeferred ? loaded.get(l.id) : undefined;
         return kept && kept.updatedAt === l.updatedAt ? { ...kept, isPublished: l.isPublished } : l;
@@ -332,10 +359,11 @@ export const useAppStore = create<AppStore>((set, get) => ({
     // shares the same request instead of starting a second one.
     const inFlight = lessonContentRequests.get(lessonId);
     if (inFlight) return inFlight;
+    const lang = lessonLanguage(get().data, get().currentUserId);
     const request = (async () => {
       try {
-        const response = await apiClient.getLesson(lessonId);
-        const lesson = { ...(response.lesson as Lesson), contentDeferred: false, contentLoaded: true };
+        const response = await apiClient.getLesson(lessonId, lang);
+        const lesson = { ...(response.lesson as Lesson), contentDeferred: false, contentLoaded: true, contentLang: lang };
         const lessons = get().data.lessons.some((l) => l.id === lessonId)
           ? get().data.lessons.map((l) => (l.id === lessonId ? lesson : l))
           : [...get().data.lessons, lesson];
@@ -364,6 +392,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
     if (isAdminPreview()) return;
     const currentUserId = get().currentUserId;
     if (!currentUserId) return;
+    const language = lessonLanguage(get().data, currentUserId);
     let data: AppData = {
       ...get().data,
       users: get().data.users.map((user) => (user.id === currentUserId ? { ...user, ...patch, lastActiveAt: new Date().toISOString() } : user))
@@ -371,6 +400,8 @@ export const useAppStore = create<AppStore>((set, get) => ({
     data = withSync(data, currentUserId, "profile.update", patch as Record<string, unknown>);
     save(data);
     set({ data });
+    // Lessons of the newer courses are explained in the interface language.
+    if (CURRENT_APP !== "sk" && patch.settings && (isNativeApp || lessonLanguage(data, currentUserId) !== language)) void get().refreshLessons();
     get().drainSync().catch(() => undefined);
   },
 
@@ -553,7 +584,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
     let lessons = get().data.lessons;
     lessons = lessons.some((item) => item.id === lesson.id) ? lessons.map((item) => (item.id === lesson.id ? lesson : item)) : [...lessons, lesson];
     let data = { ...get().data, lessons };
-    data = withSync(data, currentUserId, "lesson.upsert", { lesson });
+    data = withSync(data, currentUserId, "lesson.upsert", { lesson, app: catalogApp(data, currentUserId) });
     save(data);
     set({ data });
     get().drainSync().catch(() => undefined);
@@ -605,6 +636,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
       localStorage.setItem(adminReturnKey, current);
       localStorage.setItem(sessionKey, userId);
       set({ data, currentUserId: userId });
+      void get().refreshLessons();
       return true;
     } catch {
       return false;
@@ -618,6 +650,7 @@ export const useAppStore = create<AppStore>((set, get) => ({
     localStorage.setItem(sessionKey, adminId);
     localStorage.removeItem(adminReturnKey);
     set({ currentUserId: adminId });
+    void get().refreshLessons();
   },
 
   async drainSync() {

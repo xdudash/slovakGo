@@ -1,0 +1,1341 @@
+{
+ "id": "de-a2-u076",
+ "lessons": [
+  {
+   "title": "Газета",
+   "goal": "Купити й почитати газету.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Was machst du"
+   ],
+   "words": [
+    {
+     "cs": "Zeitung",
+     "uk": "газета",
+     "say": "цайтунґ",
+     "exCs": "Guten Tag, Zeitung.",
+     "exUk": "Добрий день, газета."
+    },
+    {
+     "cs": "Die Tageszeitung lesen",
+     "uk": "читати газету",
+     "say": "ді тазескцайтунґ лезен",
+     "exCs": "Hallo, die Tageszeitung lesen.",
+     "exUk": "Привіт, читати газету."
+    },
+    {
+     "cs": "Zeitungsartikel",
+     "uk": "стаття",
+     "say": "цайтунґсартікель",
+     "exCs": "Entschuldigung, Zeitungsartikel.",
+     "exUk": "Вибачте, стаття."
+    },
+    {
+     "cs": "Titelseite",
+     "uk": "перша шпальта",
+     "say": "тітельзайте",
+     "exCs": "Danke, Titelseite.",
+     "exUk": "Дякую, перша шпальта."
+    },
+    {
+     "cs": "Kreuzworträtsel",
+     "uk": "кросворд",
+     "say": "кройцвортрецель",
+     "exCs": "Hallo, Kreuzworträtsel.",
+     "exUk": "Привіт, кросворд."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш прочитати газету. Що кажеш?",
+     "right": "Die Tageszeitung lesen.",
+     "wrong": [
+      "Kreuzworträtsel.",
+      "Zeitungsartikel."
+     ],
+     "why": "Die Tageszeitung lesen — читати газету."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "газета",
+       "Zeitung"
+      ],
+      [
+       "читати газету",
+       "Die Tageszeitung lesen"
+      ],
+      [
+       "стаття",
+       "Zeitungsartikel"
+      ],
+      [
+       "перша шпальта",
+       "Titelseite"
+      ],
+      [
+       "кросворд",
+       "Kreuzworträtsel"
+      ]
+     ],
+     "why": "Це слова про газету."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zeitung. Titelseite. Der Kaffee ist hier.",
+     "statement": "Це про газету.",
+     "answer": true,
+     "why": "Titelseite — перша шпальта."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Was machst du?"
+      ],
+      [
+       "Ти",
+       "Kreuzworträtsel. Die Tageszeitung lesen."
+      ]
+     ],
+     "right": "Ти розгадуєш кросворд і читаєш газету.",
+     "wrong": [
+      "Ти йдеш у кіно.",
+      "Ти варіш каву."
+     ],
+     "why": "Kreuzworträtsel — кросворд."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «газета» без діакритики.",
+     "sentence": "Hallo, heute lese ich die ___.",
+     "answers": [
+      "Zeitung"
+     ],
+     "hint": "Починається на Z, сім літер.",
+     "why": "Zeitung — газета."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Стаття.",
+     "sentence": "Guten Tag, [Zeitungsartikel|Zeitung].",
+     "why": "Zeitungsartikel — стаття."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перша шпальта.",
+     "right": "Entschuldigung, Titelseite.",
+     "wrong": [
+      "Entschuldigung, Seite Titel ist.",
+      "Ist Entschuldigung Titelseite."
+     ],
+     "why": "Titelseite — перша шпальта."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, кросворд». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das Kreuzworträtsel ist heute schwer.",
+     "why": "Kreuzworträtsel — кросворд."
+    }
+   ]
+  },
+  {
+   "title": "Радіо вдома",
+   "goal": "Увімкнути радіо й змінити гучність.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Bitte"
+   ],
+   "words": [
+    {
+     "cs": "Das Radio anmachen",
+     "uk": "увімкнути радіо",
+     "say": "дас радіо анмахен",
+     "exCs": "Guten Tag, das Radio anmachen.",
+     "exUk": "Добрий день, увімкнути радіо."
+    },
+    {
+     "cs": "Den Sender wechseln",
+     "uk": "змінити станцію",
+     "say": "ден зендер векселн",
+     "exCs": "Hallo, den Sender wechseln.",
+     "exUk": "Привіт, змінити станцію."
+    },
+    {
+     "cs": "Lauter stellen",
+     "uk": "зробити гучніше",
+     "say": "лаутер штеллен",
+     "exCs": "Entschuldigung, lauter stellen.",
+     "exUk": "Вибачте, зробити гучніше."
+    },
+    {
+     "cs": "Leiser, bitte",
+     "uk": "тихіше",
+     "say": "лайзер бітте",
+     "exCs": "Danke, leiser bitte.",
+     "exUk": "Дякую, тихіше."
+    },
+    {
+     "cs": "Das Radio leiser stellen",
+     "uk": "зменшити звук радіо",
+     "say": "дас радіо лайзер штеллен",
+     "exCs": "Hallo, das Radio leiser stellen.",
+     "exUk": "Привіт, зменшити звук радіо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш послухати радіо. Що кажеш?",
+     "right": "Das Radio anmachen.",
+     "wrong": [
+      "Den Sender wechseln.",
+      "Lauter stellen."
+     ],
+     "why": "Das Radio anmachen — увімкнути радіо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Leiser, bitte. Das Radio leiser stellen. Der Kaffee ist hier.",
+     "statement": "Це про радіо.",
+     "answer": true,
+     "why": "Leiser, bitte — тихіше."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Das ist zu laut."
+      ],
+      [
+       "Ти",
+       "Das Radio leiser stellen. Leiser, bitte."
+      ]
+     ],
+     "right": "Ти просиш зменшити звук радіо.",
+     "wrong": [
+      "Ти просиш гучніше.",
+      "Ти йдеш на вечерю."
+     ],
+     "why": "Das Radio leiser stellen — зменшити звук радіо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «радіо» без діакритики.",
+     "sentence": "Guten Tag, das ___ anmachen.",
+     "answers": [
+      "Autoradio"
+     ],
+     "hint": "Починається на A, дев’ять літер.",
+     "why": "Autoradio — радіо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Змінити станцію.",
+     "sentence": "Hallo, [den Sender wechseln|lauter stellen].",
+     "why": "Den Sender wechseln — змінити станцію."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зробити гучніше.",
+     "right": "Entschuldigung, lauter stellen.",
+     "wrong": [
+      "Entschuldigung, lauter stellen ist ist.",
+      "Ist Entschuldigung lauter stellen."
+     ],
+     "why": "Lauter stellen — зробити гучніше."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тихіше». Почни зі слова «Hallo».",
+     "sentence": "Hallo, leiser bitte, das Kind schläft.",
+     "why": "Leiser, bitte — тихіше."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "увімкнути радіо",
+       "Das Radio anmachen"
+      ],
+      [
+       "змінити станцію",
+       "Den Sender wechseln"
+      ],
+      [
+       "зробити гучніше",
+       "Lauter stellen"
+      ],
+      [
+       "тихіше",
+       "Leiser, bitte"
+      ],
+      [
+       "зменшити звук радіо",
+       "Das Radio leiser stellen"
+      ]
+     ],
+     "why": "Це слова про радіо."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: газета й радіо",
+   "goal": "Повторити слова про газету й радіо.",
+   "repeat": [
+    "Zeitung",
+    "Die Tageszeitung lesen",
+    "Zeitungsartikel",
+    "Titelseite",
+    "Das Radio anmachen",
+    "Den Sender wechseln",
+    "Lauter stellen",
+    "Das Radio leiser stellen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "газета",
+       "Zeitung"
+      ],
+      [
+       "читати газету",
+       "Die Tageszeitung lesen"
+      ],
+      [
+       "стаття",
+       "Zeitungsartikel"
+      ],
+      [
+       "увімкнути радіо",
+       "Das Radio anmachen"
+      ],
+      [
+       "змінити станцію",
+       "Den Sender wechseln"
+      ]
+     ],
+     "why": "Це слова про газету й радіо."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo. Die Titelseite ist interessant.",
+      "Nachbar: Die Tageszeitung lesen, ja.",
+      "Du: Lauter stellen?",
+      "Nachbar: Das Radio leiser stellen, bitte."
+     ],
+     "why": "Спершу газета, потім радіо."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «перша шпальта»?",
+     "right": "Titelseite",
+     "wrong": [
+      "Heute lauter stellen",
+      "Zeitung sofort"
+     ],
+     "why": "Titelseite — перша шпальта."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zeitungsartikel. Das Radio anmachen.",
+     "statement": "Це про газету й радіо.",
+     "answer": true,
+     "why": "Zeitungsartikel — стаття."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [den Sender wechseln|Zeitungsartikel].",
+     "why": "Den Sender wechseln — змінити станцію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «стаття» без діакритики.",
+     "sentence": "Guten Tag, neuer ___.",
+     "answers": [
+      "Zeitungsartikel"
+     ],
+     "hint": "Починається на Z, 15 літер.",
+     "why": "Zeitungsartikel — стаття."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Увімкнути радіо.",
+     "right": "Hallo, das Radio anmachen.",
+     "wrong": [
+      "Hallo, Radio anmachen ist.",
+      "Ist hallo das Radio anmachen."
+     ],
+     "why": "Das Radio anmachen — увімкнути радіо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, газета». Почни зі слова «Danke».",
+     "sentence": "Danke, die Zeitung liegt auf dem Tisch.",
+     "why": "Zeitung — газета."
+    }
+   ]
+  },
+  {
+   "title": "Телевізор",
+   "goal": "Увімкнути телевізор і вибрати передачу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "einschalten"
+   ],
+   "words": [
+    {
+     "cs": "Den Fernseher einschalten",
+     "uk": "увімкнути телевізор",
+     "say": "ден фернзеєр айншальтен",
+     "exCs": "Guten Tag, den Fernseher einschalten.",
+     "exUk": "Добрий день, увімкнути телевізор."
+    },
+    {
+     "cs": "Den Fernseher ausschalten",
+     "uk": "вимкнути телевізор",
+     "say": "ден фернзеєр аусшальтен",
+     "exCs": "Hallo, den Fernseher ausschalten.",
+     "exUk": "Привіт, вимкнути телевізор."
+    },
+    {
+     "cs": "Den Kanal umschalten",
+     "uk": "переключити канал",
+     "say": "ден канал умшальтен",
+     "exCs": "Entschuldigung, den Kanal umschalten.",
+     "exUk": "Вибачте, переключити канал."
+    },
+    {
+     "cs": "Sendung",
+     "uk": "передача",
+     "say": "зендунґ",
+     "exCs": "Danke, Sendung.",
+     "exUk": "Дякую, передача."
+    },
+    {
+     "cs": "Heute im Fernsehen",
+     "uk": "сьогодні по телевізору",
+     "say": "гойте ім фернзеєн",
+     "exCs": "Hallo, heute im Fernsehen.",
+     "exUk": "Привіт, сьогодні по телевізору."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш увімкнути телевізор. Що кажеш?",
+     "right": "Den Fernseher einschalten.",
+     "wrong": [
+      "Den Fernseher ausschalten.",
+      "Sendung."
+     ],
+     "why": "Den Fernseher einschalten — увімкнути телевізор."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Дитина",
+       "Was läuft heute im Fernsehen?"
+      ],
+      [
+       "Ти",
+       "Sendung für Kinder. Den Fernseher einschalten."
+      ]
+     ],
+     "right": "Ти вмикаєш дитячу передачу.",
+     "wrong": [
+      "Ти вимикаєш світло.",
+      "Ти йдеш гуляти."
+     ],
+     "why": "Sendung — передача."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «телевізор» без діакритики.",
+     "sentence": "Guten Tag, den ___ ausschalten.",
+     "answers": [
+      "Fernseher"
+     ],
+     "hint": "Починається на F, дев’ять літер.",
+     "why": "Fernseher — телевізор."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Переключити канал.",
+     "sentence": "Hallo, [den Kanal umschalten|Sendung].",
+     "why": "Den Kanal umschalten — переключити канал."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Передача.",
+     "right": "Entschuldigung, Sendung.",
+     "wrong": [
+      "Entschuldigung, Sendung ist ist.",
+      "Ist Entschuldigung Sendung."
+     ],
+     "why": "Sendung — передача."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, сьогодні по телевізору». Почни зі слова «Hallo».",
+     "sentence": "Hallo, heute im Fernsehen läuft ein Film.",
+     "why": "Heute im Fernsehen — сьогодні по телевізору."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "увімкнути телевізор",
+       "Den Fernseher einschalten"
+      ],
+      [
+       "вимкнути телевізор",
+       "Den Fernseher ausschalten"
+      ],
+      [
+       "переключити канал",
+       "Den Kanal umschalten"
+      ],
+      [
+       "передача",
+       "Sendung"
+      ],
+      [
+       "сьогодні по телевізору",
+       "Heute im Fernsehen"
+      ]
+     ],
+     "why": "Це слова про телевізор."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Den Kanal umschalten. Heute im Fernsehen. Der Kaffee ist hier.",
+     "statement": "Це про телевізор.",
+     "answer": true,
+     "why": "Den Kanal umschalten — переключити канал."
+    }
+   ]
+  },
+  {
+   "title": "Новини",
+   "goal": "Слухати новини й репортажі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Hier"
+   ],
+   "words": [
+    {
+     "cs": "Nachrichten",
+     "uk": "новини",
+     "say": "нахріхтен",
+     "exCs": "Guten Tag, Nachrichten.",
+     "exUk": "Добрий день, новини."
+    },
+    {
+     "cs": "Eilmeldung",
+     "uk": "термінове повідомлення",
+     "say": "айльмельдунґ",
+     "exCs": "Hallo, Eilmeldung.",
+     "exUk": "Привіт, термінове повідомлення."
+    },
+    {
+     "cs": "Nachrichtensendung",
+     "uk": "випуск новин",
+     "say": "нахріхтензендунґ",
+     "exCs": "Entschuldigung, Nachrichtensendung.",
+     "exUk": "Вибачте, випуск новин."
+    },
+    {
+     "cs": "Ein Fernsehbericht",
+     "uk": "репортаж",
+     "say": "айн фернзеєберіхт",
+     "exCs": "Danke, ein Fernsehbericht.",
+     "exUk": "Дякую, репортаж."
+    },
+    {
+     "cs": "Interview",
+     "uk": "інтерв’ю",
+     "say": "інтерфів",
+     "exCs": "Hallo, Interview.",
+     "exUk": "Привіт, інтерв’ю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Починаються новини. Що кажеш?",
+     "right": "Nachrichten.",
+     "wrong": [
+      "Interview.",
+      "Ein Fernsehbericht."
+     ],
+     "why": "Nachrichten — новини."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «інтерв’ю» без діакритики.",
+     "sentence": "Guten Tag, ___.",
+     "answers": [
+      "Interview"
+     ],
+     "hint": "Починається на I, дев’ять літер.",
+     "why": "Interview — інтерв’ю."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Репортаж.",
+     "sentence": "Hallo, [ein Fernsehbericht|Nachrichten].",
+     "why": "Ein Fernsehbericht — репортаж."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Випуск новин.",
+     "right": "Entschuldigung, Nachrichtensendung.",
+     "wrong": [
+      "Entschuldigung, Nachrichtensendung ist ist.",
+      "Ist Entschuldigung Nachrichtensendung."
+     ],
+     "why": "Nachrichtensendung — випуск новин."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, термінове повідомлення». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Eilmeldung kommt im Radio.",
+     "why": "Eilmeldung — термінове повідомлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "новини",
+       "Nachrichten"
+      ],
+      [
+       "термінове повідомлення",
+       "Eilmeldung"
+      ],
+      [
+       "випуск новин",
+       "Nachrichtensendung"
+      ],
+      [
+       "репортаж",
+       "Ein Fernsehbericht"
+      ],
+      [
+       "інтерв’ю",
+       "Interview"
+      ]
+     ],
+     "why": "Це слова про новини."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eilmeldung. Nachrichtensendung. Der Kaffee ist hier.",
+     "statement": "Це про новини.",
+     "answer": true,
+     "why": "Nachrichtensendung — випуск новин."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У радіо.",
+     "dialogue": [
+      [
+       "Диктор",
+       "Eilmeldung."
+      ],
+      [
+       "Ти",
+       "Ja. Nachrichten und Interview."
+      ]
+     ],
+     "right": "Ти слухаєш термінове повідомлення.",
+     "wrong": [
+      "Ти вимикаєш радіо.",
+      "Ти замовляєш каву."
+     ],
+     "why": "Eilmeldung — термінове повідомлення."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про передачу",
+   "goal": "Домовитися, що слухати й дивитися.",
+   "repeat": [
+    "Zeitung",
+    "Die Tageszeitung lesen",
+    "Das Radio anmachen",
+    "Leiser, bitte",
+    "Den Fernseher einschalten",
+    "Den Fernseher ausschalten",
+    "Den Kanal umschalten",
+    "Sendung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Das Radio anmachen?",
+      "Nachbar: Ja. Die Zeitung ist nicht hier.",
+      "Du: Die Tageszeitung lesen. Leiser bitte.",
+      "Nachbar: Den Fernseher einschalten. Die Sendung beginnt."
+     ],
+     "why": "Спершу радіо, потім телевізор."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У сусіда.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Was jetzt?"
+      ],
+      [
+       "Ти",
+       "Den Kanal umschalten. Dann den Fernseher ausschalten."
+      ]
+     ],
+     "right": "Ти міняєш канал, а потім вимикаєш телевізор.",
+     "wrong": [
+      "Ти йдеш по газету.",
+      "Ти просиш чай."
+     ],
+     "why": "Den Kanal umschalten — переключити канал."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, тихіше». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, können Sie leiser sein, bitte?",
+     "why": "Leiser, bitte — тихіше."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Газета",
+       "Zeitung."
+      ],
+      [
+       "Передача",
+       "Sendung."
+      ],
+      [
+       "Увімкнути телевізор",
+       "Den Fernseher einschalten."
+      ],
+      [
+       "Тихіше",
+       "Leiser, bitte."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тихіше.",
+     "right": "Guten Tag, leiser.",
+     "wrong": [
+      "Guten Tag, leiser ist ist.",
+      "Ist guten Tag leiser."
+     ],
+     "why": "Leiser, bitte — тихіше."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, das Radio anmachen. Die Tageszeitung lesen.",
+     "statement": "Це про радіо й газету.",
+     "answer": true,
+     "why": "Die Tageszeitung lesen — читати газету."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «передача»?",
+     "right": "Sendung",
+     "wrong": [
+      "Zeitung heute",
+      "Das Radio sofort anmachen"
+     ],
+     "why": "Sendung — передача."
+    }
+   ]
+  },
+  {
+   "title": "Спорт і ефір",
+   "goal": "Дізнатися рахунок матчу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Aufzeichnung"
+   ],
+   "words": [
+    {
+     "cs": "Sportnachrichten",
+     "uk": "спорт",
+     "say": "шпортнахріхтен",
+     "exCs": "Guten Tag, Sportnachrichten.",
+     "exUk": "Добрий день, спорт."
+    },
+    {
+     "cs": "Das Spielergebnis",
+     "uk": "результат матчу",
+     "say": "дас шпільерґебніс",
+     "exCs": "Hallo, das Spielergebnis.",
+     "exUk": "Привіт, результат матчу."
+    },
+    {
+     "cs": "Live-Übertragung",
+     "uk": "прямий ефір",
+     "say": "лайф-юбертраґунґ",
+     "exCs": "Entschuldigung, Live-Übertragung.",
+     "exUk": "Вибачте, прямий ефір."
+    },
+    {
+     "cs": "Aufzeichnung zum Nachsehen",
+     "uk": "запис",
+     "say": "ауфцайхнунґ цум нахзеєн",
+     "exCs": "Danke, Aufzeichnung zum Nachsehen.",
+     "exUk": "Дякую, запис."
+    },
+    {
+     "cs": "Aktuell",
+     "uk": "актуальне",
+     "say": "актуелль",
+     "exCs": "Hallo, aktuell.",
+     "exUk": "Привіт, актуальне."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш знати рахунок. Що кажеш?",
+     "right": "Das Spielergebnis.",
+     "wrong": [
+      "Sportnachrichten.",
+      "Aufzeichnung zum Nachsehen."
+     ],
+     "why": "Das Spielergebnis — результат матчу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Запис.",
+     "sentence": "Guten Tag, [Aufzeichnung zum Nachsehen|Sportnachrichten].",
+     "why": "Aufzeichnung zum Nachsehen — запис."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Актуальне.",
+     "right": "Entschuldigung, aktuell.",
+     "wrong": [
+      "Entschuldigung, aktuell ist ist.",
+      "Ist Entschuldigung aktuell."
+     ],
+     "why": "Aktuell — актуальне."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, прямий ефір». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Live-Übertragung beginnt um acht.",
+     "why": "Live-Übertragung — прямий ефір."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "спорт",
+       "Sportnachrichten"
+      ],
+      [
+       "результат матчу",
+       "Das Spielergebnis"
+      ],
+      [
+       "прямий ефір",
+       "Live-Übertragung"
+      ],
+      [
+       "запис",
+       "Aufzeichnung zum Nachsehen"
+      ],
+      [
+       "актуальне",
+       "Aktuell"
+      ]
+     ],
+     "why": "Це про спорт і ефір."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Live-Übertragung. Aktuell. Der Kaffee ist hier.",
+     "statement": "Це про ефір.",
+     "answer": true,
+     "why": "Live-Übertragung — прямий ефір."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wie ist es ausgegangen?"
+      ],
+      [
+       "Ти",
+       "Das Spielergebnis? Die Live-Übertragung ist am Abend."
+      ]
+     ],
+     "right": "Ти питаєш про результат і ефір.",
+     "wrong": [
+      "Ти замовляєш піцу.",
+      "Ти йдеш спати."
+     ],
+     "why": "Das Spielergebnis — результат матчу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «спорт» без діакритики.",
+     "sentence": "Hallo, heute ist ___.",
+     "answers": [
+      "Sportnachrichten"
+     ],
+     "hint": "Починається на S, 16 літер.",
+     "why": "Sportnachrichten — спорт."
+    }
+   ]
+  },
+  {
+   "title": "Правда чи фейк",
+   "goal": "Перевірити новину.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "sicher"
+   ],
+   "words": [
+    {
+     "cs": "Stimmt das",
+     "uk": "це правда",
+     "say": "штіммт дас",
+     "exCs": "Guten Tag, stimmt das.",
+     "exUk": "Добрий день, це правда."
+    },
+    {
+     "cs": "Falschmeldung",
+     "uk": "фейкова новина",
+     "say": "фальшмельдунґ",
+     "exCs": "Hallo, Falschmeldung.",
+     "exUk": "Привіт, фейкова новина."
+    },
+    {
+     "cs": "Falschinformation",
+     "uk": "дезінформація",
+     "say": "фальшінформаціон",
+     "exCs": "Entschuldigung, Falschinformation.",
+     "exUk": "Вибачте, дезінформація."
+    },
+    {
+     "cs": "Überprüfen",
+     "uk": "перевірити",
+     "say": "юберпрюфен",
+     "exCs": "Danke, überprüfen.",
+     "exUk": "Дякую, перевірити."
+    },
+    {
+     "cs": "Quelle",
+     "uk": "джерело",
+     "say": "квелле",
+     "exCs": "Hallo, Quelle.",
+     "exUk": "Привіт, джерело."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти сумніваєшся в новині. Що кажеш?",
+     "right": "Stimmt das.",
+     "wrong": [
+      "Quelle.",
+      "Überprüfen."
+     ],
+     "why": "Stimmt das — це правда."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перевірити.",
+     "right": "Entschuldigung, überprüfen.",
+     "wrong": [
+      "Entschuldigung, überprüfen ist ist.",
+      "Ist Entschuldigung überprüfen."
+     ],
+     "why": "Überprüfen — перевірити."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, дезінформація». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Falschinformation ist im Netz.",
+     "why": "Falschinformation — дезінформація."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це правда",
+       "Stimmt das"
+      ],
+      [
+       "фейкова новина",
+       "Falschmeldung"
+      ],
+      [
+       "дезінформація",
+       "Falschinformation"
+      ],
+      [
+       "перевірити",
+       "Überprüfen"
+      ],
+      [
+       "джерело",
+       "Quelle"
+      ]
+     ],
+     "why": "Це про правду й фейки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Falschmeldung. Falschinformation. Der Kaffee ist hier.",
+     "statement": "Це про фейки.",
+     "answer": true,
+     "why": "Falschinformation — дезінформація."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Liest du das? Es ist nicht sicher."
+      ],
+      [
+       "Ти",
+       "Überprüfen. Quelle? Stimmt das?"
+      ]
+     ],
+     "right": "Ти хочеш перевірити джерело новини.",
+     "wrong": [
+      "Ти віриш усьому.",
+      "Ти йдеш по каву."
+     ],
+     "why": "Überprüfen — перевірити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «джерело» без діакритики.",
+     "sentence": "Hallo, was ist die ___?",
+     "answers": [
+      "Quelle"
+     ],
+     "hint": "Починається на Q, шість літер.",
+     "why": "Quelle — джерело."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Фейкова новина.",
+     "sentence": "Guten Tag, [Falschmeldung|Falschinformation].",
+     "why": "Falschmeldung — фейкова новина."
+    }
+   ]
+  },
+  {
+   "title": "З життя: програма на вечір",
+   "goal": "Прочитати програму й повідомлення.",
+   "repeat": [
+    "Zeitung",
+    "Nachrichten",
+    "Eilmeldung",
+    "Das Spielergebnis",
+    "Live-Übertragung",
+    "Falschmeldung",
+    "Quelle"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай програму на вечір.",
+     "title": "Abendprogramm",
+     "fields": [
+      [
+       "Nachrichten",
+       "18:00"
+      ],
+      [
+       "Sportnachrichten",
+       "19:00"
+      ],
+      [
+       "Live-Übertragung",
+       "20:00"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "програма передач на вечір",
+     "wrong": [
+      "розклад автобусів на вихідні по місту",
+      "меню ресторану з цінами на вечерю"
+     ],
+     "why": "Nachrichten, Sportnachrichten, Live-Übertragung: програма передач."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прослухай оголошення.",
+     "sender": "Autoradio (Durchsage)",
+     "body": "Guten Abend. Eilmeldung: heute gibt es die Live-Übertragung des Spiels. Das Spielergebnis nach Mitternacht.",
+     "question": "Про що повідомляє радіо?",
+     "right": "про прямий ефір матчу",
+     "wrong": [
+      "про закриття всіх магазинів у місті",
+      "про нову станцію метро в центрі"
+     ],
+     "why": "Eilmeldung, Live-Übertragung: радіо про матч."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Eilmeldung»?",
+     "right": "термінове повідомлення",
+     "wrong": [
+      "передача для дітей увечері",
+      "результат матчу після гри"
+     ],
+     "why": "Eilmeldung — термінове повідомлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "новини",
+       "Nachrichten"
+      ],
+      [
+       "результат матчу",
+       "Das Spielergebnis"
+      ],
+      [
+       "фейкова новина",
+       "Falschmeldung"
+      ],
+      [
+       "джерело",
+       "Quelle"
+      ]
+     ],
+     "why": "Це слова про новини."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прямий ефір.",
+     "right": "Guten Tag, Live-Übertragung.",
+     "wrong": [
+      "Guten Tag, Übertragung live ist.",
+      "Ist guten Tag Live-Übertragung."
+     ],
+     "why": "Live-Übertragung — прямий ефір."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай записку.",
+     "sender": "Nachbarin (Zettel)",
+     "body": "Hallo! Die Zeitung auf der Titelseite: Falschmeldung. Die Quelle ist unklar. Ich glaube das nicht.",
+     "question": "Що пише сусідка?",
+     "right": "що новина може бути фейком",
+     "wrong": [
+      "що газета не прийшла сьогодні вранці",
+      "що шукає кросворд для дітей у домі"
+     ],
+     "why": "Falschmeldung, Quelle: новина може бути фейком."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Nachrichten. Quelle. Der Kaffee ist hier.",
+     "statement": "Це про новини.",
+     "answer": true,
+     "why": "Quelle — джерело."
+    }
+   ]
+  },
+  {
+   "title": "Гра: новини й радіо",
+   "goal": "Закріпити слова про новини у грі.",
+   "repeat": [
+    "Zeitung",
+    "Das Radio anmachen",
+    "Den Fernseher einschalten",
+    "Nachrichten",
+    "Sportnachrichten",
+    "Live-Übertragung",
+    "Stimmt das",
+    "Überprüfen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт тисне на пульт. З’єднай.",
+     "pairs": [
+      [
+       "газета",
+       "Zeitung"
+      ],
+      [
+       "увімкнути радіо",
+       "Das Radio anmachen"
+      ],
+      [
+       "увімкнути телевізор",
+       "Den Fernseher einschalten"
+      ],
+      [
+       "новини",
+       "Nachrichten"
+      ],
+      [
+       "спорт",
+       "Sportnachrichten"
+      ]
+     ],
+     "why": "Це фрази про новини."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Achtung!",
+      "Du: Den Fernseher einschalten. Sportnachrichten.",
+      "Freund: Live-Übertragung. Stimmt das?",
+      "Du: Überprüfen. Nachrichten."
+     ],
+     "why": "Спершу телевізор, потім перевірка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «перевірити»?",
+     "right": "Überprüfen",
+     "wrong": [
+      "Sportnachrichten heute",
+      "Zeitung sofort"
+     ],
+     "why": "Überprüfen — перевірити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, das Radio anmachen. Nachrichten.",
+     "statement": "Це про радіо.",
+     "answer": true,
+     "why": "Nachrichten — новини."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Це правда?",
+     "right": "Guten Tag, stimmt das.",
+     "wrong": [
+      "Guten Tag, wahr es ist ist.",
+      "Ist guten Tag stimmt das."
+     ],
+     "why": "Stimmt das — це правда."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Anmachen} Autoradio.",
+      "{Einschalten} Fernseher.",
+      "{Überprüfen} Nachricht."
+     ],
+     "extra": [
+      "Zeitung"
+     ],
+     "why": "Це фрази про новини."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, новини». Почни зі слова «Danke».",
+     "sentence": "Danke, die Nachrichten sind um acht.",
+     "why": "Nachrichten — новини."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «новини» без діакритики.",
+     "sentence": "Guten Tag, ___.",
+     "answers": [
+      "Nachrichten"
+     ],
+     "hint": "Починається на N, 11 літер.",
+     "why": "Nachrichten — новини."
+    }
+   ]
+  }
+ ]
+}

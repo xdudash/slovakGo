@@ -1,0 +1,1340 @@
+{
+ "id": "de-a1-u041",
+ "lessons": [
+  {
+   "title": "Квиточок, пасажир, маршрут, лінія",
+   "goal": "Спитати, куди їде автобус.",
+   "repeat": [
+    "Bus",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Fahrschein",
+     "uk": "квиточок",
+     "say": "фаршайн",
+     "exCs": "Der Fahrschein ist in der Tasche.",
+     "exUk": "Квиточок у кишені."
+    },
+    {
+     "cs": "Fahrgast",
+     "uk": "пасажир",
+     "say": "фарґаст",
+     "exCs": "Der Fahrgast wartet.",
+     "exUk": "Пасажир чекає."
+    },
+    {
+     "cs": "Strecke",
+     "uk": "маршрут",
+     "say": "штрекке",
+     "exCs": "Die Strecke ist lang.",
+     "exUk": "Маршрут довгий."
+    },
+    {
+     "cs": "Buslinie",
+     "uk": "лінія",
+     "say": "буслініє",
+     "exCs": "Die Buslinie ist neu.",
+     "exUk": "Лінія нова."
+    },
+    {
+     "cs": "Wohin fährt",
+     "uk": "куди їде",
+     "say": "вогін фер",
+     "exCs": "Guten Tag, wohin fährt dieser Bus?",
+     "exUk": "Добрий день, куди їде той автобус?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про автобус. Що кажеш?",
+     "right": "Wohin fährt dieser Bus?",
+     "wrong": [
+      "Der Fahrschein ist in der Tasche.",
+      "Die Strecke ist lang."
+     ],
+     "why": "Wohin fährt — куди їде."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "квиточок",
+       "Fahrschein"
+      ],
+      [
+       "пасажир",
+       "Fahrgast"
+      ],
+      [
+       "маршрут",
+       "Strecke"
+      ],
+      [
+       "лінія",
+       "Buslinie"
+      ],
+      [
+       "куди їде",
+       "Wohin fährt"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fahrschein, Fahrgast, Strecke, Buslinie. Das ist Verkehr.",
+     "statement": "Це транспорт.",
+     "answer": true,
+     "why": "Strecke — маршрут."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Wohin fährt dieser Bus?"
+      ],
+      [
+       "Fahrer",
+       "Danke. In die Innenstadt."
+      ]
+     ],
+     "right": "Автобус їде в центр.",
+     "wrong": [
+      "Автобус їде додому.",
+      "Автобус не їде."
+     ],
+     "why": "Wohin fährt — куди їде."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пасажир».",
+     "sentence": "Der ___ wartet.",
+     "answers": [
+      "Fahrgast"
+     ],
+     "hint": "Починається на F, вісім літер.",
+     "why": "Fahrgast — пасажир. Без діакритики Fahrgast."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що маршрут довгий.",
+     "sentence": "[Die Strecke|Die Buslinie] ist lang.",
+     "why": "Strecke — маршрут."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, куди їде автобус.",
+     "right": "Wohin fährt dieser Bus?",
+     "wrong": [
+      "Fährt wohin dieser Bus?",
+      "Ist wohin fährt Bus?"
+     ],
+     "why": "Wohin fährt — куди їде."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Квиточок у кишені». Почни зі слова «Der».",
+     "sentence": "Der Fahrschein ist in meiner Tasche.",
+     "why": "Fahrschein — квиточок."
+    }
+   ]
+  },
+  {
+   "title": "Рейс, станція, посадка, сидіння",
+   "goal": "Сказати, що їде в центр.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "nah",
+    "Fahrer"
+   ],
+   "words": [
+    {
+     "cs": "Verbindung",
+     "uk": "рейс",
+     "say": "фербіндунґ",
+     "exCs": "Die Verbindung ist um acht.",
+     "exUk": "Рейс о восьмій."
+    },
+    {
+     "cs": "Bushaltestelle",
+     "uk": "станція",
+     "say": "бусгальтештелле",
+     "exCs": "Die Bushaltestelle ist nah.",
+     "exUk": "Станція близько."
+    },
+    {
+     "cs": "Einstieg",
+     "uk": "посадка",
+     "say": "айнштіг",
+     "exCs": "Der Einstieg ist vorne.",
+     "exUk": "Посадка спереду."
+    },
+    {
+     "cs": "Sitzplatz",
+     "uk": "сидіння",
+     "say": "зіцплац",
+     "exCs": "Der Sitzplatz ist frei.",
+     "exUk": "Сидіння вільне."
+    },
+    {
+     "cs": "Fährt das in die Innenstadt",
+     "uk": "це їде в центр",
+     "say": "ферт дас ін ді іннештадт",
+     "exCs": "Guten Tag, fährt das in die Innenstadt?",
+     "exUk": "Добрий день, це їде в центр?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи їде в центр. Що кажеш?",
+     "right": "Fährt das in die Innenstadt?",
+     "wrong": [
+      "Die Verbindung ist um acht.",
+      "Die Bushaltestelle ist nah."
+     ],
+     "why": "Fährt das in die Innenstadt — це їде в центр."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Verbindung, Bushaltestelle, Einstieg, Sitzplatz. Das ist Verkehr.",
+     "statement": "Це транспорт.",
+     "answer": true,
+     "why": "Bushaltestelle — станція."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Fährt das in die Innenstadt?"
+      ],
+      [
+       "Fahrer",
+       "Danke. Ja."
+      ]
+     ],
+     "right": "Автобус їде в центр.",
+     "wrong": [
+      "Автобус не їде.",
+      "Автобус їде геть."
+     ],
+     "why": "Fährt das in die Innenstadt — це їде в центр."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «станція».",
+     "sentence": "___ ist nah.",
+     "answers": [
+      "Bushaltestelle"
+     ],
+     "hint": "Починається на B, 14 літер.",
+     "why": "Bushaltestelle — станція."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що сидіння вільне.",
+     "sentence": "[Der Sitzplatz|Der Einstieg] ist frei.",
+     "why": "Sitzplatz — сидіння."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про центр.",
+     "right": "Fährt das in die Innenstadt?",
+     "wrong": [
+      "In Innenstadt fährt das ist?",
+      "Ist fährt das in die Innenstadt?"
+     ],
+     "why": "Fährt das in die Innenstadt — це їде в центр."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Рейс о восьмій». Почни зі слова «Die».",
+     "sentence": "Die Verbindung ist erst um acht.",
+     "why": "Verbindung — рейс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "рейс",
+       "Verbindung"
+      ],
+      [
+       "станція",
+       "Bushaltestelle"
+      ],
+      [
+       "посадка",
+       "Einstieg"
+      ],
+      [
+       "сидіння",
+       "Sitzplatz"
+      ],
+      [
+       "це їде в центр",
+       "Fährt das in die Innenstadt"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: автобус і трамвай",
+   "goal": "Повторити слова про міський транспорт.",
+   "repeat": [
+    "Fahrschein",
+    "Fahrgast",
+    "Strecke",
+    "Buslinie",
+    "Verbindung",
+    "Bushaltestelle",
+    "Wohin fährt",
+    "Fährt das in die Innenstadt"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "квиточок",
+       "Fahrschein"
+      ],
+      [
+       "маршрут",
+       "Strecke"
+      ],
+      [
+       "рейс",
+       "Verbindung"
+      ],
+      [
+       "куди їде",
+       "Wohin fährt"
+      ],
+      [
+       "це їде в центр",
+       "Fährt das in die Innenstadt"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Wohin fährt dieser Bus?",
+      "Fahrer: In die Innenstadt.",
+      "Du: Fährt das in die Innenstadt?",
+      "Fahrer: Ja."
+     ],
+     "why": "Спершу куди, потім центр."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «пасажир»?",
+     "right": "Fahrgast",
+     "wrong": [
+      "Buslinie",
+      "Bushaltestelle"
+     ],
+     "why": "Fahrgast — пасажир."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Verbindung ist um acht. Die Buslinie ist neu.",
+     "statement": "Лінія нова.",
+     "answer": true,
+     "why": "Buslinie — лінія."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Der Fahrschein|Die Strecke] ist in der Tasche.",
+     "why": "Fahrschein — квиточок."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рейс».",
+     "sentence": "Die ___ ist um acht.",
+     "answers": [
+      "Verbindung"
+     ],
+     "hint": "Починається на V, 10 літер.",
+     "why": "Verbindung — рейс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, куди їде.",
+     "right": "Wohin fährt?",
+     "wrong": [
+      "Ist wohin fährt?",
+      "Fährt ist wohin?"
+     ],
+     "why": "Wohin fährt — куди їде."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де станція?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist die Bushaltestelle?",
+     "why": "Bushaltestelle — станція."
+    }
+   ]
+  },
+  {
+   "title": "Поручень, кінцева, контролер, контроль",
+   "goal": "Попросити зупинити.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Bitte",
+    "feucht"
+   ],
+   "words": [
+    {
+     "cs": "Haltegriff",
+     "uk": "поручень",
+     "say": "гальтеґріфф",
+     "exCs": "Der Haltegriff ist feucht.",
+     "exUk": "Поручень вологий."
+    },
+    {
+     "cs": "Endstation",
+     "uk": "кінцева",
+     "say": "ендштаціон",
+     "exCs": "Die Endstation ist weit.",
+     "exUk": "Кінцева далеко."
+    },
+    {
+     "cs": "Kontrolleur",
+     "uk": "контролер",
+     "say": "контролер",
+     "exCs": "Der Kontrolleur steht vorne.",
+     "exUk": "Контролер стоїть спереду."
+    },
+    {
+     "cs": "Fahrscheinkontrolle",
+     "uk": "перевірка",
+     "say": "фаршайнконтроле",
+     "exCs": "Die Fahrscheinkontrolle ist jetzt.",
+     "exUk": "Перевірка зараз."
+    },
+    {
+     "cs": "Halten Sie bitte an",
+     "uk": "зупиніть будь ласка",
+     "say": "гальтен зі біте ан",
+     "exCs": "Guten Tag, halten Sie bitte an.",
+     "exUk": "Добрий день, зупиніть будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти виходиш. Що кажеш?",
+     "right": "Halten Sie bitte an.",
+     "wrong": [
+      "Der Haltegriff ist feucht.",
+      "Die Endstation ist weit."
+     ],
+     "why": "Halten Sie bitte an — зупиніть будь ласка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Halten Sie bitte an."
+      ],
+      [
+       "Fahrer",
+       "Danke. Ich halte an."
+      ]
+     ],
+     "right": "Водій зупиняє.",
+     "wrong": [
+      "Водій їде далі.",
+      "Водій спить."
+     ],
+     "why": "Halten Sie bitte an — зупиніть будь ласка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кінцева».",
+     "sentence": "Die ___ ist weit.",
+     "answers": [
+      "Endstation"
+     ],
+     "hint": "Починається на E, 10 літер.",
+     "why": "Endstation — кінцева. Без діакритики Endstation."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що поручень вологий.",
+     "sentence": "[Der Haltegriff|Der Kontrolleur] ist feucht.",
+     "why": "Haltegriff — поручень."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш зупинити.",
+     "right": "Halten Sie bitte an.",
+     "wrong": [
+      "Bitte halten Sie an ist.",
+      "Ist halten Sie bitte an."
+     ],
+     "why": "Halten Sie bitte an — зупиніть будь ласка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Контролер стоїть спереду». Почни зі слова «Der».",
+     "sentence": "Der Kontrolleur steht vorne an der Tür.",
+     "why": "Kontrolleur — контролер."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "поручень",
+       "Haltegriff"
+      ],
+      [
+       "кінцева",
+       "Endstation"
+      ],
+      [
+       "контролер",
+       "Kontrolleur"
+      ],
+      [
+       "перевірка",
+       "Fahrscheinkontrolle"
+      ],
+      [
+       "зупиніть будь ласка",
+       "Halten Sie bitte an"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Haltegriff, Endstation, Kontrolleur, Fahrscheinkontrolle. Das ist Verkehr.",
+     "statement": "Це транспорт.",
+     "answer": true,
+     "why": "Kontrolleur — контролер."
+    }
+   ]
+  },
+  {
+   "title": "Візок, багаж, план, навігація",
+   "goal": "Сказати, що пересідаєш.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Fahrer",
+    "Wand"
+   ],
+   "words": [
+    {
+     "cs": "Kinderwagen",
+     "uk": "візок",
+     "say": "кіндерваґен",
+     "exCs": "Der Kinderwagen ist im Bus.",
+     "exUk": "Візок в автобусі."
+    },
+    {
+     "cs": "Gepäckstück",
+     "uk": "багаж",
+     "say": "ґепекштюк",
+     "exCs": "Das Gepäckstück ist schwer.",
+     "exUk": "Багаж важкий."
+    },
+    {
+     "cs": "Netzplan",
+     "uk": "схема",
+     "say": "нетцплан",
+     "exCs": "Der Netzplan ist an der Wand.",
+     "exUk": "Схема на стіні."
+    },
+    {
+     "cs": "Navi",
+     "uk": "навігація",
+     "say": "наві",
+     "exCs": "Das Navi zeigt die Strecke.",
+     "exUk": "Навігація показує маршрут."
+    },
+    {
+     "cs": "Ich steige hier um",
+     "uk": "я пересідаю тут",
+     "say": "іх штайґе гір ум",
+     "exCs": "Guten Tag, ich steige um.",
+     "exUk": "Добрий день, я пересідаю тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти пересідаєш. Що кажеш?",
+     "right": "Ich steige hier um.",
+     "wrong": [
+      "Der Kinderwagen ist im Bus.",
+      "Der Netzplan ist an der Wand."
+     ],
+     "why": "Ich steige hier um — я пересідаю тут."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «багаж». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Das ___ ist schwer.",
+     "answers": [
+      "Gepaeckstueck"
+     ],
+     "hint": "Починається на G, 13 літер.",
+     "why": "Gepäckstück — багаж."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що схема на стіні.",
+     "sentence": "[Der Netzplan|Der Kinderwagen] ist an der Wand.",
+     "why": "Netzplan — схема."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти пересідаєш.",
+     "right": "Ich steige hier um.",
+     "wrong": [
+      "Ist steige um ich.",
+      "Steige um hier ist."
+     ],
+     "why": "Ich steige hier um — я пересідаю тут."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Багаж важкий». Почни зі слова «Das».",
+     "sentence": "Das Gepäckstück ist ziemlich schwer.",
+     "why": "Gepäckstück — багаж."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "візок",
+       "Kinderwagen"
+      ],
+      [
+       "багаж",
+       "Gepäckstück"
+      ],
+      [
+       "схема",
+       "Netzplan"
+      ],
+      [
+       "навігація",
+       "Navi"
+      ],
+      [
+       "я пересідаю тут",
+       "Ich steige hier um"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kinderwagen, Gepäckstück, Netzplan, Navi. Das ist die Fahrt.",
+     "statement": "Це в дорозі.",
+     "answer": true,
+     "why": "Gepäckstück — багаж."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Fahrer",
+       "Guten Tag. Wohin fahren Sie?"
+      ],
+      [
+       "Du",
+       "Danke. Ich steige hier um."
+      ]
+     ],
+     "right": "Ти пересідаєш.",
+     "wrong": [
+      "Ти їдеш додому.",
+      "Ти виходиш."
+     ],
+     "why": "Ich steige hier um — я пересідаю тут."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в автобусі",
+   "goal": "Закріпити фрази про транспорт у розмові.",
+   "repeat": [
+    "Wohin fährt",
+    "Fährt das in die Innenstadt",
+    "Halten Sie bitte an",
+    "Ich steige hier um",
+    "Kontrolleur",
+    "Endstation",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Wohin fährt dieser Bus?",
+      "Fahrer: In die Innenstadt.",
+      "Du: Ich steige hier um. Halten Sie bitte an.",
+      "Fahrer: Danke."
+     ],
+     "why": "Спершу куди, потім зупинка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Водій питає.",
+     "dialogue": [
+      [
+       "Fahrer",
+       "Wohin fahren Sie?"
+      ],
+      [
+       "Du",
+       "Fährt das in die Innenstadt?"
+      ]
+     ],
+     "right": "Ти питаєш про центр.",
+     "wrong": [
+      "Ти питаєш про дім.",
+      "Ти просиш воду."
+     ],
+     "why": "Fährt das in die Innenstadt — це їде в центр."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це все». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich steige schon aus.",
+     "why": "Wohin fährt — куди їде."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Питаєш, куди",
+       "Wohin fährt?"
+      ],
+      [
+       "Питаєш про центр",
+       "Fährt das in die Innenstadt?"
+      ],
+      [
+       "Просиш зупинити",
+       "Halten Sie bitte an."
+      ],
+      [
+       "Пересідаєш",
+       "Ich steige hier um."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш зупинити.",
+     "right": "Halten Sie bitte an.",
+     "wrong": [
+      "Ist halten Sie bitte an.",
+      "Halten ist Sie bitte an."
+     ],
+     "why": "Halten Sie bitte an — зупиніть будь ласка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Kontrolleur ist vorne. Die Endstation ist weit.",
+     "statement": "Кінцева далеко.",
+     "answer": true,
+     "why": "Endstation — кінцева."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я пересідаю тут»?",
+     "right": "Ich steige hier um",
+     "wrong": [
+      "Wohin fährt",
+      "Halten Sie bitte an"
+     ],
+     "why": "Ich steige hier um — я пересідаю тут."
+    }
+   ]
+  },
+  {
+   "title": "Ескалатор, турнікет, проїзний, купон",
+   "goal": "Спитати, як дістатися.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "U-Bahn",
+    "wie"
+   ],
+   "words": [
+    {
+     "cs": "Rolltreppe",
+     "uk": "ескалатор",
+     "say": "ролльтреппе",
+     "exCs": "Die Rolltreppe ist langsam.",
+     "exUk": "Ескалатор повільний."
+    },
+    {
+     "cs": "Drehkreuz",
+     "uk": "турнікет",
+     "say": "дрекройц",
+     "exCs": "Das Drehkreuz ist gesperrt.",
+     "exUk": "Турнікет закритий."
+    },
+    {
+     "cs": "Fahrpreis",
+     "uk": "вартість проїзду",
+     "say": "фарпрайс",
+     "exCs": "Der Fahrpreis ist hier.",
+     "exUk": "Вартість проїзду тут."
+    },
+    {
+     "cs": "Zeitkarte",
+     "uk": "талон",
+     "say": "цайткарте",
+     "exCs": "Die Zeitkarte ist im Portemonnaie.",
+     "exUk": "Талон у гаманці."
+    },
+    {
+     "cs": "Wie komme ich",
+     "uk": "як мені дістатися",
+     "say": "ві комме іх",
+     "exCs": "Guten Tag, wie komme ich in die Innenstadt?",
+     "exUk": "Добрий день, як мені дістатися центру?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш дорогу. Що кажеш?",
+     "right": "Wie komme ich in die Innenstadt?",
+     "wrong": [
+      "Die Rolltreppe ist langsam.",
+      "Das Drehkreuz ist gesperrt."
+     ],
+     "why": "Wie komme ich — як мені дістатися."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що ескалатор повільний.",
+     "sentence": "[Die Rolltreppe|Das Drehkreuz] ist langsam.",
+     "why": "Rolltreppe — ескалатор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш дорогу.",
+     "right": "Wie komme ich in die Innenstadt?",
+     "wrong": [
+      "Sich wie komme ich in Innenstadt?",
+      "Ist wie komme ich?"
+     ],
+     "why": "Wie komme ich — як мені дістатися."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Турнікет закритий». Почни зі слова «Das».",
+     "sentence": "Das Drehkreuz ist jetzt gesperrt.",
+     "why": "Drehkreuz — турнікет."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ескалатор",
+       "Rolltreppe"
+      ],
+      [
+       "турнікет",
+       "Drehkreuz"
+      ],
+      [
+       "вартість проїзду",
+       "Fahrpreis"
+      ],
+      [
+       "талон",
+       "Zeitkarte"
+      ],
+      [
+       "як мені дістатися",
+       "Wie komme ich"
+      ]
+     ],
+     "why": "Це слова про метро."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rolltreppe, Drehkreuz, Fahrpreis, Zeitkarte. Das ist die U-Bahn.",
+     "statement": "Це метро.",
+     "answer": true,
+     "why": "Drehkreuz — турнікет."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У метро.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Wie komme ich in die Innenstadt?"
+      ],
+      [
+       "Herr",
+       "Danke. Mit der Rolltreppe nach unten."
+      ]
+     ],
+     "right": "Спуститися ескалатором.",
+     "wrong": [
+      "Піти пішки.",
+      "Поїхати таксі."
+     ],
+     "why": "Wie komme ich — як мені дістатися."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «талон».",
+     "sentence": "Das ___ ist im Portemonnaie.",
+     "answers": [
+      "Zeitkarte"
+     ],
+     "hint": "Починається на Z, дев’ять літер.",
+     "why": "Zeitkarte — талон. Без діакритики Zeitkarte."
+    }
+   ]
+  },
+  {
+   "title": "Затор, об’їзд, пік, ремонт колії",
+   "goal": "Попросити звільнити місце.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Fahrgast",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Stau",
+     "uk": "затор",
+     "say": "штау",
+     "exCs": "Der Stau ist an der Brücke.",
+     "exUk": "Затор біля мосту."
+    },
+    {
+     "cs": "Umleitung",
+     "uk": "об’їзд",
+     "say": "умляйтунґ",
+     "exCs": "Die Umleitung ist länger.",
+     "exUk": "Об’їзд довший."
+    },
+    {
+     "cs": "Stoßzeit",
+     "uk": "година пік",
+     "say": "штосцайт",
+     "exCs": "Die Stoßzeit ist um fünf.",
+     "exUk": "Година пік о п’ятій."
+    },
+    {
+     "cs": "Streckensperrung",
+     "uk": "ремонт колії",
+     "say": "штреккензперунґ",
+     "exCs": "Die Streckensperrung ist in der Nacht.",
+     "exUk": "Ремонт колії вночі."
+    },
+    {
+     "cs": "Machen Sie bitte Platz",
+     "uk": "звільніть місце",
+     "say": "махен зі біте плац",
+     "exCs": "Guten Tag, machen Sie bitte Platz.",
+     "exUk": "Добрий день, звільніть місце."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш звільнити місце. Що кажеш?",
+     "right": "Machen Sie bitte Platz.",
+     "wrong": [
+      "Der Stau ist an der Brücke.",
+      "Die Stoßzeit ist um fünf."
+     ],
+     "why": "Machen Sie bitte Platz — звільніть місце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш звільнити місце.",
+     "right": "Machen Sie bitte Platz.",
+     "wrong": [
+      "Platz machen Sie ist.",
+      "Ist machen Sie Platz."
+     ],
+     "why": "Machen Sie bitte Platz — звільніть місце."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Година пік о п’ятій». Почни зі слова «Die».",
+     "sentence": "Die Stoßzeit ist jeden Tag um fünf.",
+     "why": "Stoßzeit — година пік."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "затор",
+       "Stau"
+      ],
+      [
+       "об’їзд",
+       "Umleitung"
+      ],
+      [
+       "година пік",
+       "Stoßzeit"
+      ],
+      [
+       "ремонт колії",
+       "Streckensperrung"
+      ],
+      [
+       "звільніть місце",
+       "Machen Sie bitte Platz"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Stau, Umleitung, Stoßzeit, Streckensperrung. Das ist Verkehr.",
+     "statement": "Це транспорт.",
+     "answer": true,
+     "why": "Stau — затор."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Machen Sie bitte Platz."
+      ],
+      [
+       "Fahrgast",
+       "Danke. Entschuldigung."
+      ]
+     ],
+     "right": "Пасажир звільняє місце.",
+     "wrong": [
+      "Пасажир сердиться.",
+      "Пасажир виходить."
+     ],
+     "why": "Machen Sie bitte Platz — звільніть місце."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «затор».",
+     "sentence": "Der ___ ist an der Brücke.",
+     "answers": [
+      "Stau"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Stau — затор. Без діакритики Stau."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що об’їзд довший.",
+     "sentence": "[Die Umleitung|Die Stoßzeit] ist länger.",
+     "why": "Umleitung — об’їзд."
+    }
+   ]
+  },
+  {
+   "title": "З життя: розклад, SMS і табличка",
+   "goal": "Прочитати розклад, SMS і табличку.",
+   "repeat": [
+    "Danke",
+    "Entschuldigung",
+    "Gepäckstück",
+    "Guten Tag",
+    "Drehkreuz",
+    "Haltestelle",
+    "Umleitung",
+    "Tafel"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай розклад.",
+     "title": "Abfahrten",
+     "fields": [
+      [
+       "Linie zwölf",
+       "um acht"
+      ],
+      [
+       "Linie fünf",
+       "um neun"
+      ],
+      [
+       "Linie sieben",
+       "um zehn"
+      ]
+     ],
+     "question": "Що їде найраніше?",
+     "right": "дванадцята лінія",
+     "wrong": [
+      "п’ята лінія о дев’ятій",
+      "сьома лінія о десятій"
+     ],
+     "why": "Buslinie — лінія."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від друга.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Ich bin an der Bushaltestelle. Die Verbindung fährt um acht. Ich steige hier an der Brücke um. Ich warte am Drehkreuz. Danke.",
+     "question": "Де друг чекає?",
+     "right": "біля турнікета",
+     "wrong": [
+      "біля мосту й зупинки",
+      "на кінцевій станції"
+     ],
+     "why": "Drehkreuz — турнікет."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На картці «Fahrpreis». Що це?",
+     "right": "вартість проїзду",
+     "wrong": [
+      "важкий багаж у візку",
+      "поручень у трамваї"
+     ],
+     "why": "Fahrpreis — вартість проїзду."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "затор",
+       "Stau"
+      ],
+      [
+       "об’їзд",
+       "Umleitung"
+      ],
+      [
+       "година пік",
+       "Stoßzeit"
+      ],
+      [
+       "талон",
+       "Zeitkarte"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про станцію.",
+     "right": "Wo ist die Bushaltestelle?",
+     "wrong": [
+      "Ist wo Bushaltestelle?",
+      "Bushaltestelle wo ist?"
+     ],
+     "why": "Bushaltestelle — станція."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай табличку на зупинці.",
+     "sender": "Haltestelle (Tafel)",
+     "body": "Achtung! Streckensperrung der Straßenbahn. Die Umleitung ist länger. Es fährt ein Ersatzbus. Vielen Dank.",
+     "question": "Що замість трамвая?",
+     "right": "автобус",
+     "wrong": [
+      "метро",
+      "таксі"
+     ],
+     "why": "Umleitung — об’їзд."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Kinderwagen ist im Bus. Das Gepäckstück ist schwer.",
+     "statement": "Багаж важкий.",
+     "answer": true,
+     "why": "Gepäckstück — багаж."
+    }
+   ]
+  },
+  {
+   "title": "Гра: автобус і трамвай",
+   "goal": "Закріпити фрази про транспорт у грі.",
+   "repeat": [
+    "Wohin fährt",
+    "Fährt das in die Innenstadt",
+    "Halten Sie bitte an",
+    "Ich steige hier um",
+    "Wie komme ich",
+    "Machen Sie bitte Platz",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт їде в трамваї без квитка. З’єднай.",
+     "pairs": [
+      [
+       "куди їде",
+       "Wohin fährt"
+      ],
+      [
+       "це їде в центр",
+       "Fährt das in die Innenstadt"
+      ],
+      [
+       "зупиніть будь ласка",
+       "Halten Sie bitte an"
+      ],
+      [
+       "я пересідаю тут",
+       "Ich steige hier um"
+      ],
+      [
+       "звільніть місце",
+       "Machen Sie bitte Platz"
+      ]
+     ],
+     "why": "Це фрази про транспорт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Wie komme ich in die Innenstadt?",
+      "Herr: Das fährt mit dem Bus.",
+      "Du: Wohin fährt dieser Bus?",
+      "Herr: In die Innenstadt."
+     ],
+     "why": "Спершу дорога, потім автобус."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «як мені дістатися»?",
+     "right": "Wie komme ich",
+     "wrong": [
+      "Ich steige hier um",
+      "Wohin fährt"
+     ],
+     "why": "Wie komme ich — як мені дістатися."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Rolltreppe ist langsam. Der Stau ist an der Brücke.",
+     "statement": "Затор біля мосту.",
+     "answer": true,
+     "why": "Stau — затор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш сісти.",
+     "right": "Machen Sie bitte Platz.",
+     "wrong": [
+      "Machen ist Sie Platz.",
+      "Platz ist machen Sie."
+     ],
+     "why": "Machen Sie bitte Platz — звільніть місце."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Wohin {fährt} dieser Bus?",
+      "Halten Sie an {bitte}.",
+      "Fährt das {in} Zentrum?"
+     ],
+     "extra": [
+      "Buslinie"
+     ],
+     "why": "Wohin fährt — куди їде."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де кінцева?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist die Endstation?",
+     "why": "Endstation — кінцева."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «квиточок».",
+     "sentence": "Der ___ ist in der Tasche.",
+     "answers": [
+      "Fahrschein"
+     ],
+     "hint": "Починається на F, 10 літер.",
+     "why": "Fahrschein — квиточок. Без діакритики Fahrschein."
+    }
+   ]
+  }
+ ]
+}

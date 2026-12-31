@@ -7,7 +7,7 @@ import { notificationPermission, requestNotificationPermission } from "../servic
 import { markReminderPrime, reminderPrimeState } from "../services/reminderPrime";
 import { selectCurrentUser, useAppStore } from "../store/useAppStore";
 
-type Lang = "uk" | "ru" | "sk" | "en";
+type Lang = "uk" | "ru" | "sk" | "en" | "vi";
 const TIMES = ["08:00", "12:30", "19:00", "21:00"] as const;
 
 const copy: Record<Lang, { title: string; text: string; when: string; yes: string; no: string; note: string }> = {
@@ -26,6 +26,10 @@ const copy: Record<Lang, { title: string; text: string; when: string; yes: strin
   en: {
     title: "Remind you tomorrow?", text: "One short reminder a day keeps your streak alive. No spam.",
     when: "What time suits you?", yes: "Yes, remind me", no: "Not now", note: "You can change the time or turn reminders off in Settings.",
+  },
+  vi: {
+    title: "Ngày mai nhắc bạn nhé?", text: "Mỗi ngày một lời nhắc ngắn để giữ chuỗi. Không làm phiền.",
+    when: "Mấy giờ thì tiện cho bạn?", yes: "Có, nhắc tôi", no: "Để sau", note: "Bạn có thể đổi giờ hoặc tắt lời nhắc trong Cài đặt.",
   },
 };
 

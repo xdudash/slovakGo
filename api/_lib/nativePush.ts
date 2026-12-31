@@ -1,6 +1,7 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
 import { connect } from 'node:http2';
 import { importPKCS8, SignJWT } from 'jose';
+import { APPS, DEFAULT_APP, appOf, appSql, type AppId, type AppScope } from './apps';
 import { exec, query, requireUid, respond, fail, nowIso, safeJson, effectiveSubSql, ensureSubscriptionColumns, type Arg } from './core';
 
 export async function ensureNativePushTable(): Promise<void> {
@@ -48,8 +49,13 @@ async function providerToken(): Promise<string> {
   return value;
 }
 
+/** APNs topic is the bundle id. APNS_TOPIC stays the SlovakGO one; the key covers the whole team. */
+function apnsTopic(app: AppId): string {
+  return app === DEFAULT_APP ? process.env.APNS_TOPIC! : APPS[app].apple.bundleId;
+}
+
 type PushResult = { ok: boolean; reason?: string };
-function send(token: string, environment: string, authorization: string, payload: string): Promise<PushResult> {
+function send(token: string, environment: string, authorization: string, payload: string, topic: string): Promise<PushResult> {
   return new Promise(resolve => {
     const host = environment === 'sandbox' ? 'https://api.sandbox.push.apple.com' : 'https://api.push.apple.com';
     const client = connect(host);
@@ -64,7 +70,7 @@ function send(token: string, environment: string, authorization: string, payload
     client.on('error', () => finish({ ok: false, reason: 'ConnectionError' }));
     const request = client.request({
       ':method': 'POST', ':path': `/3/device/${token}`,
-      authorization: `bearer ${authorization}`, 'apns-topic': process.env.APNS_TOPIC!,
+      authorization: `bearer ${authorization}`, 'apns-topic': topic,
       'apns-push-type': 'alert', 'apns-priority': '5',
       'apns-expiration': String(Math.floor(Date.now() / 1000) + 86400),
     });
@@ -80,10 +86,10 @@ function send(token: string, environment: string, authorization: string, payload
 }
 
 /** Existing admin broadcasts can reach APNs devices as well as web FCM tokens. */
-export async function sendNativeBroadcast(title: string, body: string, target: string): Promise<{ sent: number; warning?: string }> {
+export async function sendNativeBroadcast(title: string, body: string, target: string, scope: AppScope = DEFAULT_APP): Promise<{ sent: number; warning?: string }> {
   if (!apnsConfigured()) return { sent: 0 };
   await ensureNativePushTable();
-  let sql = 'SELECT nt.*, u.settings_j FROM native_push_tokens nt JOIN users u ON u.id = nt.user_id WHERE u.is_blocked = 0';
+  let sql = `SELECT nt.*, u.settings_j, u.app FROM native_push_tokens nt JOIN users u ON u.id = nt.user_id WHERE u.is_blocked = 0 AND ${appSql(scope)}`;
   const args: Arg[] = [];
   if (target === 'students') sql += " AND u.role = 'student'";
   else if (target === 'plus') { await ensureSubscriptionColumns(); sql += ` AND ${effectiveSubSql('u')} IN ('plus', 'trial', 'past_due')`; }
@@ -98,7 +104,7 @@ export async function sendNativeBroadcast(title: string, body: string, target: s
   // Bounded concurrency prevents a broadcast from opening thousands of sockets.
   for (let offset = 0; offset < rows.length; offset += 10) {
     await Promise.all(rows.slice(offset, offset + 10).map(async row => {
-      const result = await send(String(row.token), String(row.environment), authorization, payload);
+      const result = await send(String(row.token), String(row.environment), authorization, payload, apnsTopic(appOf(row.app)));
       if (result.ok) sent++;
       else if (result.reason === 'Unregistered' || result.reason === 'BadDeviceToken') {
         // Do not delete a newer registration that arrived while sending.

@@ -2,8 +2,9 @@ import type { VercelRequest, VercelResponse } from "@vercel/node";
 import Stripe from "stripe";
 import {
   exec, queryOne, nowIso, logEvent,
-  requireUid, respond, fail, ensureCol
+  requireUid, userApp, respond, fail, ensureCol
 } from "./core";
+import { APPS } from "../../shared/apps";
 import { appUrl, renderEmail, sendEmail } from "./mail";
 
 let _stripe: Stripe | null = null;
@@ -55,6 +56,7 @@ export async function cancelBillingForDeletedUser(uid: string): Promise<void> {
 export async function handleBillingCheckout(req: VercelRequest, res: VercelResponse, body: any): Promise<void> {
   const uid = await requireUid(req, res); if (!uid) return;
   if (body?.acceptTerms !== true) return fail(res, "Підтвердьте умови підписки", 422);
+  if (!APPS[await userApp(uid)].web) return fail(res, "Підписку можна оформити лише в застосунку", 422);
   const planType = body?.planType === "yearly" ? "yearly" : "monthly";
   const priceId = planType === "yearly" ? process.env.STRIPE_PRICE_ID_YEARLY : process.env.STRIPE_PRICE_ID;
   if (!priceId) return fail(res, `Stripe price ID for ${planType} not configured`, 503);

@@ -1,0 +1,1330 @@
+{
+  "id": "cs-a0-u013",
+  "lessons": [
+    {
+      "title": "Кімнати",
+      "goal": "Назвати кімнати у квартирі й показати, де що.",
+      "repeat": [
+        "Promiňte",
+        "vlevo",
+        "Kde je",
+        "vpravo"
+      ],
+      "words": [
+        {
+          "cs": "kuchyně",
+          "uk": "кухня",
+          "say": "кухине",
+          "exCs": "Kuchyně je vlevo.",
+          "exUk": "Кухня ліворуч."
+        },
+        {
+          "cs": "pokoj",
+          "uk": "кімната",
+          "say": "покой",
+          "exCs": "Pokoj je nahoře.",
+          "exUk": "Кімната нагорі."
+        },
+        {
+          "cs": "koupelna",
+          "uk": "ванна",
+          "say": "коупелна",
+          "exCs": "Koupelna je dole.",
+          "exUk": "Ванна внизу."
+        },
+        {
+          "cs": "ložnice",
+          "uk": "спальня",
+          "say": "ложнице",
+          "exCs": "Ložnice je vedle.",
+          "exUk": "Спальня поруч."
+        },
+        {
+          "cs": "To je kuchyně",
+          "uk": "це кухня",
+          "say": "то е кухине",
+          "exCs": "Aha, to je kuchyně.",
+          "exUk": "Ага, це кухня."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти заходиш туди, де плита й холодильник. Що це?",
+          "right": "To je kuchyně.",
+          "wrong": [
+            "To je koupelna.",
+            "To je ložnice."
+          ],
+          "why": "To je kuchyně — це кухня."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кухня",
+              "kuchyně"
+            ],
+            [
+              "кімната",
+              "pokoj"
+            ],
+            [
+              "ванна",
+              "koupelna"
+            ],
+            [
+              "спальня",
+              "ložnice"
+            ],
+            [
+              "це кухня",
+              "To je kuchyně"
+            ]
+          ],
+          "why": "Це слова про кімнати."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj! Tohle je pokoj. Koupelna je vlevo.",
+          "statement": "Ванна ліворуч.",
+          "answer": true,
+          "why": "Koupelna — ванна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш, де ванна.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kde je koupelna?"
+            ],
+            [
+              "Soused",
+              "Dveře vpravo."
+            ]
+          ],
+          "right": "Ванна праворуч.",
+          "wrong": [
+            "Ванна нагорі.",
+            "Ванни немає."
+          ],
+          "why": "Dveře vpravo — двері праворуч."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «кухня» без діакритики.",
+          "sentence": "To je ___.",
+          "answers": [
+            "kuchyne"
+          ],
+          "hint": "Сім літер, починається на k.",
+          "why": "Kuchyně — кухня. Без діакритики kuchyne."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш про спальню.",
+          "sentence": "[Ložnice|Kuchyně] je vedle.",
+          "why": "Ložnice — спальня."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти показуєш кухню.",
+          "right": "To je kuchyně.",
+          "wrong": [
+            "Kuchyně je to to.",
+            "To kuchyně je je."
+          ],
+          "why": "To je kuchyně — це кухня."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Ванна ліворуч». Почни зі слова «Koupelna».",
+          "sentence": "Koupelna je vlevo.",
+          "why": "Koupelna je vlevo — ванна ліворуч."
+        }
+      ]
+    },
+    {
+      "title": "Меблі",
+      "goal": "Назвати ліжко, стіл, стілець, шафу й вікно.",
+      "repeat": [
+        "pokoj",
+        "vpravo",
+        "tady"
+      ],
+      "words": [
+        {
+          "cs": "postel",
+          "uk": "ліжко",
+          "say": "постел",
+          "exCs": "Postel je v ložnici.",
+          "exUk": "Ліжко в спальні."
+        },
+        {
+          "cs": "stůl",
+          "uk": "стіл",
+          "say": "стулл",
+          "exCs": "Stůl je tady.",
+          "exUk": "Стіл тут."
+        },
+        {
+          "cs": "židle",
+          "uk": "стілець",
+          "say": "жидле",
+          "exCs": "Židle je tady.",
+          "exUk": "Стілець тут."
+        },
+        {
+          "cs": "skříň",
+          "uk": "шафа",
+          "say": "скржиннь",
+          "exCs": "Skříň je v pokoji.",
+          "exUk": "Шафа в кімнаті."
+        },
+        {
+          "cs": "Otevřete okno",
+          "uk": "відчиніть вікно",
+          "say": "отевржете окно",
+          "exCs": "Otevřete okno, prosím.",
+          "exUk": "Відчиніть вікно, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "ліжко",
+              "postel"
+            ],
+            [
+              "стіл",
+              "stůl"
+            ],
+            [
+              "стілець",
+              "židle"
+            ],
+            [
+              "шафа",
+              "skříň"
+            ],
+            [
+              "відчиніть вікно",
+              "Otevřete okno"
+            ]
+          ],
+          "why": "Це слова про меблі."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Ти шукаєш, де спати. Що це?",
+          "right": "postel",
+          "wrong": [
+            "stůl",
+            "okno"
+          ],
+          "why": "Postel — ліжко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "V ložnici je postel a skříň.",
+          "statement": "У спальні є ліжко й шафа.",
+          "answer": true,
+          "why": "Postel — ліжко, skříň — шафа."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід питає, що в кімнаті.",
+          "dialogue": [
+            [
+              "Soused",
+              "Co je v pokoji?"
+            ],
+            [
+              "Ty",
+              "Postel, stůl a židle."
+            ]
+          ],
+          "right": "Ти назвав меблі.",
+          "wrong": [
+            "Ти назвав місто.",
+            "Ти назвав ціну."
+          ],
+          "why": "Postel, stůl, židle — ліжко, стіл, стілець."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «стіл» без діакритики.",
+          "sentence": "___ je tady.",
+          "answers": [
+            "stul"
+          ],
+          "hint": "Чотири літери, починається на s.",
+          "why": "Stůl — стіл. Без діакритики stul."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що спиш у спальні.",
+          "sentence": "[Postel|Okno] je v ložnici.",
+          "why": "Postel — ліжко."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти показуєш вікно.",
+          "right": "Okno je vpravo.",
+          "wrong": [
+            "Vpravo okno je je.",
+            "Je vpravo okno je."
+          ],
+          "why": "Okno je vpravo — вікно праворуч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Стіл і стілець тут». Почни зі слова «Stůl».",
+          "sentence": "Stůl a židle jsou tady.",
+          "why": "Stůl a židle jsou tady — стіл і стілець тут."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: кімнати й меблі",
+      "goal": "Повторити кімнати й меблі.",
+      "repeat": [
+        "kuchyně",
+        "koupelna",
+        "ložnice",
+        "postel",
+        "stůl",
+        "byt",
+        "vedle"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кухня",
+              "kuchyně"
+            ],
+            [
+              "спальня",
+              "ložnice"
+            ],
+            [
+              "ліжко",
+              "postel"
+            ],
+            [
+              "стіл",
+              "stůl"
+            ],
+            [
+              "відчиніть вікно",
+              "Otevřete okno"
+            ]
+          ],
+          "why": "Це кімнати й меблі."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Host: Promiňte, kde je koupelna?",
+            "Ty: Koupelna je vlevo.",
+            "Host: A kde je ložnice?",
+            "Ty: Ložnice je vedle."
+          ],
+          "why": "Спершу питання, потім відповіді."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «це кухня»?",
+          "right": "To je kuchyně",
+          "wrong": [
+            "Koupelna je vlevo",
+            "Postel je tady"
+          ],
+          "why": "To je kuchyně — це кухня."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Můj byt je nahoře. Ložnice je vedle koupelny.",
+          "statement": "Спальня поруч із ванною.",
+          "answer": true,
+          "why": "Vedle — поруч."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Postel je v [ložnici|kuchyni].",
+          "why": "Ložnice — спальня."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «вікно» без діакритики.",
+          "sentence": "___ je vpravo.",
+          "answers": [
+            "okno"
+          ],
+          "hint": "Чотири літери, починається на o.",
+          "why": "Okno — вікно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, де кухня.",
+          "right": "Kuchyně je vlevo.",
+          "wrong": [
+            "Vlevo je kuchyně je.",
+            "Je kuchyně vlevo je."
+          ],
+          "why": "Kuchyně je vlevo — кухня ліворуч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Спальня поруч із кухнею». Почни зі слова «Ložnice».",
+          "sentence": "Ložnice je vedle kuchyně.",
+          "why": "Ložnice je vedle kuchyně — спальня поруч із кухнею."
+        }
+      ]
+    },
+    {
+      "title": "Двері й замок",
+      "goal": "Сказати, що замкнено чи відімкнено, й попросити закрити або відчинити двері.",
+      "repeat": [
+        "dveře",
+        "prosím",
+        "Prosím",
+        "tady"
+      ],
+      "words": [
+        {
+          "cs": "zámek",
+          "uk": "замок",
+          "say": "замек",
+          "exCs": "Zámek je tady.",
+          "exUk": "Замок тут."
+        },
+        {
+          "cs": "zamčeno",
+          "uk": "замкнено",
+          "say": "замчено",
+          "exCs": "Je zamčeno.",
+          "exUk": "Замкнено."
+        },
+        {
+          "cs": "odemčeno",
+          "uk": "відімкнено",
+          "say": "одемчено",
+          "exCs": "Je odemčeno.",
+          "exUk": "Відімкнено."
+        },
+        {
+          "cs": "Zavřete dveře",
+          "uk": "закрийте двері",
+          "say": "заврже те дверже",
+          "exCs": "Zavřete dveře, prosím.",
+          "exUk": "Закрийте двері, будь ласка."
+        },
+        {
+          "cs": "Otevřete dveře",
+          "uk": "відчиніть двері",
+          "say": "отевржете дверже",
+          "exCs": "Otevřete dveře, prosím.",
+          "exUk": "Відчиніть двері, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Двері не відчиняються. На замку «Zamčeno». Що це?",
+          "right": "замкнено",
+          "wrong": [
+            "відчинено",
+            "безкоштовно"
+          ],
+          "why": "Zamčeno — замкнено."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zámek je tady. Je odemčeno. Otevřete dveře, prosím.",
+          "statement": "Двері не замкнені.",
+          "answer": true,
+          "why": "Odemčeno — відімкнено."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Сусід біля дверей.",
+          "dialogue": [
+            [
+              "Soused",
+              "Je zamčeno?"
+            ],
+            [
+              "Ty",
+              "Ne, je odemčeno. Otevřete dveře."
+            ]
+          ],
+          "right": "Двері не замкнені.",
+          "wrong": [
+            "Двері замкнені.",
+            "Замка немає."
+          ],
+          "why": "Odemčeno — відімкнено."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «замок» без діакритики.",
+          "sentence": "___ je tady.",
+          "answers": [
+            "zamek"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Zámek — замок. Без діакритики zamek."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти просиш закрити двері.",
+          "sentence": "[Zavřete|Otevřete] dveře, prosím.",
+          "why": "Zavřete dveře — закрийте двері."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш відчинити двері.",
+          "right": "Otevřete dveře, prosím.",
+          "wrong": [
+            "Dveře otevřete je prosím.",
+            "Prosím je dveře otevřete."
+          ],
+          "why": "Otevřete dveře — відчиніть двері."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Закрийте двері, будь ласка». Почни зі слова «Zavřete».",
+          "sentence": "Zavřete dveře, prosím.",
+          "why": "Zavřete dveře — закрийте двері."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "замок",
+              "zámek"
+            ],
+            [
+              "замкнено",
+              "zamčeno"
+            ],
+            [
+              "відімкнено",
+              "odemčeno"
+            ],
+            [
+              "закрийте двері",
+              "Zavřete dveře"
+            ],
+            [
+              "відчиніть двері",
+              "Otevřete dveře"
+            ]
+          ],
+          "why": "Це слова про двері."
+        }
+      ]
+    },
+    {
+      "title": "Техніка вдома",
+      "goal": "Назвати холодильник, плиту, пральну машину, душ і світло.",
+      "repeat": [
+        "Kde je",
+        "vedle",
+        "vlevo",
+        "tady"
+      ],
+      "words": [
+        {
+          "cs": "lednička",
+          "uk": "холодильник",
+          "say": "ледничка",
+          "exCs": "Lednička je v kuchyni.",
+          "exUk": "Холодильник на кухні."
+        },
+        {
+          "cs": "sporák",
+          "uk": "плита",
+          "say": "спорак",
+          "exCs": "Sporák je vedle okna.",
+          "exUk": "Плита біля вікна."
+        },
+        {
+          "cs": "pračka",
+          "uk": "пральна машина",
+          "say": "прачка",
+          "exCs": "Pračka je v koupelně.",
+          "exUk": "Пральна машина у ванній."
+        },
+        {
+          "cs": "sprcha",
+          "uk": "душ",
+          "say": "спрха",
+          "exCs": "Sprcha je vlevo.",
+          "exUk": "Душ ліворуч."
+        },
+        {
+          "cs": "Zapněte světlo",
+          "uk": "увімкніть світло",
+          "say": "запнете светло",
+          "exCs": "Zapněte světlo, prosím.",
+          "exUk": "Увімкніть світло, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "холодильник",
+              "lednička"
+            ],
+            [
+              "плита",
+              "sporák"
+            ],
+            [
+              "пральна машина",
+              "pračka"
+            ],
+            [
+              "душ",
+              "sprcha"
+            ],
+            [
+              "увімкніть світло",
+              "Zapněte světlo"
+            ]
+          ],
+          "why": "Це слова про техніку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sporák je v kuchyni. Pračka je v koupelně.",
+          "statement": "Пральна машина у ванній.",
+          "answer": true,
+          "why": "Pračka — пральна машина."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти показуєш кухню гостю.",
+          "dialogue": [
+            [
+              "Host",
+              "Kde je lednička?"
+            ],
+            [
+              "Ty",
+              "Lednička je vedle okna."
+            ]
+          ],
+          "right": "Холодильник біля вікна.",
+          "wrong": [
+            "Холодильник у ванній.",
+            "Холодильника немає."
+          ],
+          "why": "Lednička je vedle okna — холодильник біля вікна."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «світло» без діакритики.",
+          "sentence": "___ je tady.",
+          "answers": [
+            "svetlo"
+          ],
+          "hint": "Шість літер, починається на s.",
+          "why": "Světlo — світло. Без діакритики svetlo."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш приготувати їжу.",
+          "sentence": "[Sporák|Pračka] je v kuchyni.",
+          "why": "Sporák — плита."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти показуєш душ.",
+          "right": "Sprcha je vlevo.",
+          "wrong": [
+            "Vlevo sprcha je je.",
+            "Je sprcha vlevo je."
+          ],
+          "why": "Sprcha je vlevo — душ ліворуч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Пральна машина у ванній». Почни зі слова «Pračka».",
+          "sentence": "Pračka je v koupelně.",
+          "why": "Pračka je v koupelně — пральна машина у ванній."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Ти шукаєш, де зберігати молоко.",
+          "right": "lednička",
+          "wrong": [
+            "pračka",
+            "sprcha"
+          ],
+          "why": "Lednička — холодильник."
+        }
+      ]
+    },
+    {
+      "title": "Показуємо квартиру",
+      "goal": "Показати гостю квартиру й попросити закрити двері.",
+      "repeat": [
+        "kuchyně",
+        "koupelna",
+        "Pojďte dál",
+        "Děkuju",
+        "dveře",
+        "vedle"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Pojďte dál.",
+            "Host: Děkuju. Kde je koupelna?",
+            "Ty: Koupelna je vlevo.",
+            "Host: A kuchyně?",
+            "Ty: Kuchyně je vedle."
+          ],
+          "why": "Спершу запрошуєш, потім показуєш кімнати."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Гість питає про світло.",
+          "dialogue": [
+            [
+              "Host",
+              "Kde je světlo?"
+            ]
+          ],
+          "right": "Světlo je vpravo.",
+          "wrong": [
+            "Postel je tady.",
+            "Je zamčeno."
+          ],
+          "why": "Světlo — світло."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Заходьте, ванна ліворуч». Почни зі слова «Pojďte».",
+          "sentence": "Pojďte dál, koupelna je vlevo.",
+          "why": "Pojďte dál — заходьте, koupelna je vlevo — ванна ліворуч."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Показуєш кухню",
+              "To je kuchyně."
+            ],
+            [
+              "Показуєш ванну",
+              "Koupelna je vlevo."
+            ],
+            [
+              "Просиш закрити двері",
+              "Zavřete dveře, prosím."
+            ],
+            [
+              "Дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти запрошуєш гостя.",
+          "right": "Pojďte dál.",
+          "wrong": [
+            "Dál pojďte je.",
+            "Je dál pojďte."
+          ],
+          "why": "Pojďte dál — заходьте."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lednička je v kuchyni. Pračka je v koupelně.",
+          "statement": "Пральна машина на кухні.",
+          "answer": false,
+          "why": "Pračka je v koupelně — пральна машина у ванній."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «закрийте двері»?",
+          "right": "Zavřete dveře",
+          "wrong": [
+            "Otevřete dveře",
+            "Je odemčeno"
+          ],
+          "why": "Zavřete dveře — закрийте двері."
+        }
+      ]
+    },
+    {
+      "title": "Власник і оренда",
+      "goal": "Спитати про оренду й попросити подивитися квартиру.",
+      "repeat": [
+        "byt",
+        "Promiňte",
+        "dopis"
+      ],
+      "words": [
+        {
+          "cs": "majitel",
+          "uk": "власник",
+          "say": "майітель",
+          "exCs": "Majitel bydlí nahoře.",
+          "exUk": "Власник живе нагорі."
+        },
+        {
+          "cs": "nájem",
+          "uk": "оренда",
+          "say": "найем",
+          "exCs": "Nájem je v dopise.",
+          "exUk": "Орендна плата в листі."
+        },
+        {
+          "cs": "Kolik je nájem",
+          "uk": "скільки орендна плата",
+          "say": "колік е найем",
+          "exCs": "Promiňte, kolik je nájem?",
+          "exUk": "Вибачте, скільки орендна плата?"
+        },
+        {
+          "cs": "Můžu se podívat",
+          "uk": "можна подивитися",
+          "say": "мужу се подіват",
+          "exCs": "Dobrý den, můžu se podívat?",
+          "exUk": "Добрий день, можна подивитися?"
+        },
+        {
+          "cs": "Je to volné",
+          "uk": "воно вільне",
+          "say": "е то вольне",
+          "exCs": "Promiňte, je to volné?",
+          "exUk": "Вибачте, воно вільне?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш подивитися квартиру. Що кажеш?",
+          "right": "Můžu se podívat?",
+          "wrong": [
+            "Je zamčeno.",
+            "Kde je koupelna?"
+          ],
+          "why": "Můžu se podívat — можна подивитися."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти говориш із власником.",
+          "dialogue": [
+            [
+              "Ty",
+              "Kolik je nájem?"
+            ],
+            [
+              "Majitel",
+              "Nájem je v dopise."
+            ]
+          ],
+          "right": "Орендна плата в листі.",
+          "wrong": [
+            "Ціни немає.",
+            "Власник не знає."
+          ],
+          "why": "Nájem je v dopise — орендна плата в листі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «оренда» без діакритики.",
+          "sentence": "Kolik je ___?",
+          "answers": [
+            "najem"
+          ],
+          "hint": "П’ять літер, починається на n.",
+          "why": "Nájem — оренда. Без діакритики najem."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про власника.",
+          "sentence": "[Majitel|Pračka] bydlí nahoře.",
+          "why": "Majitel — власник."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи воно вільне.",
+          "right": "Promiňte, je to volné?",
+          "wrong": [
+            "Je volné to promiňte?",
+            "Volné je to je promiňte?"
+          ],
+          "why": "Je to volné — воно вільне."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, скільки орендна плата?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kolik je nájem?",
+          "why": "Kolik je nájem — скільки орендна плата."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "власник",
+              "majitel"
+            ],
+            [
+              "оренда",
+              "nájem"
+            ],
+            [
+              "скільки орендна плата",
+              "Kolik je nájem"
+            ],
+            [
+              "можна подивитися",
+              "Můžu se podívat"
+            ],
+            [
+              "воно вільне",
+              "Je to volné"
+            ]
+          ],
+          "why": "Це слова про оренду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den, byt je volný? Můžu se podívat?",
+          "statement": "Людина хоче подивитися квартиру.",
+          "answer": true,
+          "why": "Můžu se podívat — можна подивитися."
+        }
+      ]
+    },
+    {
+      "title": "Щось зламалося",
+      "goal": "Сказати, що немає води чи світла й що щось не працює.",
+      "repeat": [
+        "majitel",
+        "Zavolám vám",
+        "Promiňte",
+        "zamčeno"
+      ],
+      "words": [
+        {
+          "cs": "rozbité",
+          "uk": "розбите",
+          "say": "розбите",
+          "exCs": "Okno je rozbité.",
+          "exUk": "Вікно розбите."
+        },
+        {
+          "cs": "Nefunguje to",
+          "uk": "це не працює",
+          "say": "нефункує то",
+          "exCs": "Promiňte, nefunguje to.",
+          "exUk": "Вибачте, це не працює."
+        },
+        {
+          "cs": "Nejde voda",
+          "uk": "немає води",
+          "say": "нейде вода",
+          "exCs": "Promiňte, nejde voda.",
+          "exUk": "Вибачте, води немає."
+        },
+        {
+          "cs": "Nejde světlo",
+          "uk": "немає світла",
+          "say": "нейде светло",
+          "exCs": "V koupelně nejde světlo.",
+          "exUk": "У ванній немає світла."
+        },
+        {
+          "cs": "Kdo to opraví",
+          "uk": "хто це полагодить",
+          "say": "кдо то оправі",
+          "exCs": "Majitel? Kdo to opraví?",
+          "exUk": "Власник? Хто це полагодить?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "У ванній немає води. Що скажеш?",
+          "right": "Nejde voda.",
+          "wrong": [
+            "Nejde světlo.",
+            "Je zamčeno."
+          ],
+          "why": "Nejde voda — води немає."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «розбите» без діакритики.",
+          "sentence": "Okno je ___.",
+          "answers": [
+            "rozbite"
+          ],
+          "hint": "Сім літер, починається на r.",
+          "why": "Rozbité — розбите. Без діакритики rozbite."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що немає води.",
+          "sentence": "Promiňte, [nejde voda|nejde světlo].",
+          "why": "Nejde voda — води немає."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що щось не працює.",
+          "right": "Promiňte, nefunguje to.",
+          "wrong": [
+            "Nefunguje promiňte to je.",
+            "To promiňte je nefunguje."
+          ],
+          "why": "Nefunguje to — це не працює."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «У ванній немає світла». Почни зі слова «V».",
+          "sentence": "V koupelně nejde světlo.",
+          "why": "V koupelně nejde světlo — у ванній немає світла."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "розбите",
+              "rozbité"
+            ],
+            [
+              "це не працює",
+              "Nefunguje to"
+            ],
+            [
+              "немає води",
+              "Nejde voda"
+            ],
+            [
+              "немає світла",
+              "Nejde světlo"
+            ],
+            [
+              "хто це полагодить",
+              "Kdo to opraví"
+            ]
+          ],
+          "why": "Це слова про проблеми."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, v koupelně nejde světlo. Nefunguje to.",
+          "statement": "У ванній немає світла.",
+          "answer": true,
+          "why": "Nejde světlo — немає світла."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти пишеш власнику.",
+          "dialogue": [
+            [
+              "Ty",
+              "Okno je rozbité. Kdo to opraví?"
+            ],
+            [
+              "Majitel",
+              "Zavolám vám zítra."
+            ]
+          ],
+          "right": "Він зателефонує завтра.",
+          "wrong": [
+            "Він не зателефонує.",
+            "Він питає ціну."
+          ],
+          "why": "Zavolám vám — я вам зателефоную."
+        }
+      ]
+    },
+    {
+      "title": "З життя: оголошення, SMS, чат",
+      "goal": "Прочитати оголошення про оренду, SMS від власника й чат.",
+      "repeat": [
+        "byt",
+        "kuchyně",
+        "koupelna",
+        "majitel",
+        "nájem",
+        "Zavolám vám"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення про оренду.",
+          "title": "Pronájem",
+          "fields": [
+            [
+              "Byt",
+              "dva pokoje, kuchyně, koupelna"
+            ],
+            [
+              "Patro",
+              "druhé"
+            ],
+            [
+              "Nájem",
+              "v dopise"
+            ]
+          ],
+          "question": "Скільки кімнат у квартирі?",
+          "right": "дві",
+          "wrong": [
+            "одна",
+            "п’ять"
+          ],
+          "why": "Dva pokoje — дві кімнати."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від власника.",
+          "sender": "Majitel (SMS)",
+          "body": "Dobrý den. Zítra v deset zavolám vám. Byt je volný.",
+          "question": "Що пише власник?",
+          "right": "зателефонує завтра",
+          "wrong": [
+            "не зателефонує",
+            "квартира зайнята"
+          ],
+          "why": "Zavolám vám — я вам зателефоную."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На дверях «Odemčeno». Що це?",
+          "right": "відімкнено",
+          "wrong": [
+            "замкнено",
+            "безкоштовно"
+          ],
+          "why": "Odemčeno — відімкнено."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "власник",
+              "majitel"
+            ],
+            [
+              "оренда",
+              "nájem"
+            ],
+            [
+              "замок",
+              "zámek"
+            ],
+            [
+              "душ",
+              "sprcha"
+            ]
+          ],
+          "why": "Це слова про житло."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Друг питає, де ванна.",
+          "right": "Koupelna je vlevo.",
+          "wrong": [
+            "Vlevo je koupelna je.",
+            "Je koupelna vlevo je."
+          ],
+          "why": "Koupelna je vlevo — ванна ліворуч."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із сусідом.",
+          "sender": "Soused (chat)",
+          "body": "Ahoj! Nejde voda. Máš vodu? Koupelna je vlevo.",
+          "question": "Що в сусіда?",
+          "right": "немає води",
+          "wrong": [
+            "немає світла",
+            "замкнено"
+          ],
+          "why": "Nejde voda — води немає."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pračka nefunguje. Majitel zavolá zítra.",
+          "statement": "Пральна машина не працює.",
+          "answer": true,
+          "why": "Nefunguje — не працює."
+        }
+      ]
+    },
+    {
+      "title": "Гра: що де в квартирі?",
+      "goal": "Закріпити квартиру й техніку в грі.",
+      "repeat": [
+        "kuchyně",
+        "koupelna",
+        "postel",
+        "stůl",
+        "lednička",
+        "pračka"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда пересунув меблі. З’єднай.",
+          "pairs": [
+            [
+              "кухня",
+              "kuchyně"
+            ],
+            [
+              "ліжко",
+              "postel"
+            ],
+            [
+              "холодильник",
+              "lednička"
+            ],
+            [
+              "пральна машина",
+              "pračka"
+            ],
+            [
+              "увімкніть світло",
+              "Zapněte světlo"
+            ]
+          ],
+          "why": "Це слова про квартиру."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Promiňte, kde je lednička?",
+            "Majitel: Lednička je v kuchyni.",
+            "Ty: A pračka?",
+            "Majitel: Pračka je v koupelně."
+          ],
+          "why": "Спершу питання, потім відповіді."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «немає світла»?",
+          "right": "Nejde světlo",
+          "wrong": [
+            "Nejde voda",
+            "Je odemčeno"
+          ],
+          "why": "Nejde světlo — немає світла."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Postel je v ložnici. Stůl je v kuchyni.",
+          "statement": "Стіл на кухні.",
+          "answer": true,
+          "why": "Stůl — стіл."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де ванна.",
+          "right": "Promiňte, kde je koupelna?",
+          "wrong": [
+            "Kde promiňte je koupelna?",
+            "Koupelna kde je promiňte?"
+          ],
+          "why": "Kde je koupelna — де ванна."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Postel} je v ložnici.",
+            "Okno je {rozbité}.",
+            "{Majitel} bydlí nahoře."
+          ],
+          "extra": [
+            "sprcha"
+          ],
+          "why": "Postel — ліжко, rozbité — розбите, majitel — власник."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, це не працює». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, nefunguje to.",
+          "why": "Promiňte — вибачте, nefunguje to — це не працює."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «холодильник» без діакритики.",
+          "sentence": "___ je v kuchyni.",
+          "answers": [
+            "lednicka"
+          ],
+          "hint": "Вісім літер, починається на l.",
+          "why": "Lednička — холодильник. Без діакритики lednicka."
+        }
+      ]
+    }
+  ]
+}

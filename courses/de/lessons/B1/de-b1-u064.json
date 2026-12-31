@@ -1,0 +1,1338 @@
+{
+ "id": "de-b1-u064",
+ "lessons": [
+  {
+   "title": "Погано чути",
+   "goal": "Сказати, що зв’язок поганий.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Hören Sie mich",
+    "Verbindung"
+   ],
+   "words": [
+    {
+     "cs": "Ich höre Sie schlecht",
+     "uk": "погано вас чую",
+     "say": "іх хоре зі шлехт",
+     "exCs": "Entschuldigung, ich höre Sie schlecht.",
+     "exUk": "Вибачте, погано вас чую."
+    },
+    {
+     "cs": "Es bricht ab",
+     "uk": "розмова уривається",
+     "say": "ес бріхт аб",
+     "exCs": "Hallo, es bricht ab.",
+     "exUk": "Привіт, розмова уривається."
+    },
+    {
+     "cs": "Ich verstehe Sie nicht",
+     "uk": "я вас не розумію",
+     "say": "іх ферштее зі ніхт",
+     "exCs": "Guten Tag, ich verstehe Sie nicht.",
+     "exUk": "Добрий день, я вас не розумію."
+    },
+    {
+     "cs": "Die Verbindung ist schlecht",
+     "uk": "зв’язок поганий",
+     "say": "ді фербіндунг іст шлехт",
+     "exCs": "Entschuldigung, die Verbindung ist schlecht.",
+     "exUk": "Вибачте, зв’язок поганий."
+    },
+    {
+     "cs": "Das Signal ist weg",
+     "uk": "зник сигнал",
+     "say": "дас зіґналь іст век",
+     "exCs": "Hallo, das Signal ist weg.",
+     "exUk": "Привіт, зник сигнал."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що погано чуєш. Що кажеш?",
+     "right": "Ich höre Sie schlecht.",
+     "wrong": [
+      "Es bricht ab.",
+      "Das Signal ist weg."
+     ],
+     "why": "Ich höre Sie schlecht — погано вас чую."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "погано вас чую",
+       "Ich höre Sie schlecht"
+      ],
+      [
+       "розмова уривається",
+       "Es bricht ab"
+      ],
+      [
+       "я вас не розумію",
+       "Ich verstehe Sie nicht"
+      ],
+      [
+       "зв’язок поганий",
+       "Die Verbindung ist schlecht"
+      ],
+      [
+       "зник сигнал",
+       "Das Signal ist weg"
+      ]
+     ],
+     "why": "Це про поганий зв’язок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Es bricht ab. Ich höre Sie schlecht. Der Kaffee ist hier.",
+     "statement": "Це про поганий зв’язок.",
+     "answer": true,
+     "why": "Es bricht ab — розмова уривається."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Колега",
+       "Guten Tag, hören Sie mich?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich verstehe Sie nicht."
+      ]
+     ],
+     "right": "Ти кажеш, що не розумієш співрозмовника.",
+     "wrong": [
+      "Ти кажеш, що колега — це гарна зелена гора.",
+      "Ти кажеш, що колеги нема."
+     ],
+     "why": "Ich verstehe Sie nicht — я вас не розумію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «поганий» без діакритики.",
+     "sentence": "Entschuldigung, die Verbindung ist ___.",
+     "answers": [
+      "schlecht"
+     ],
+     "hint": "Починається на s, вісім літер.",
+     "why": "Die Verbindung ist schlecht — зв’язок поганий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зник сигнал.",
+     "sentence": "Hallo, [das Signal ist weg|ich verstehe Sie nicht].",
+     "why": "Das Signal ist weg — зник сигнал."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зник сигнал.",
+     "right": "Hallo, das Signal ist weg.",
+     "wrong": [
+      "Hallo, Signal das weg ist ist.",
+      "Ist Hallo das Signal ist weg."
+     ],
+     "why": "Das Signal ist weg — зник сигнал."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, погано вас чую». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich höre Sie schlecht.",
+     "why": "Ich höre Sie schlecht — погано вас чую."
+    }
+   ]
+  },
+  {
+   "title": "Передзвоню",
+   "goal": "Домовитися про новий дзвінок.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Sich melden",
+    "Melden"
+   ],
+   "words": [
+    {
+     "cs": "Ich rufe Sie zurück",
+     "uk": "я вам передзвоню",
+     "say": "іх руфе зі цурюк",
+     "exCs": "Guten Tag, ich rufe Sie zurück.",
+     "exUk": "Добрий день, я вам передзвоню."
+    },
+    {
+     "cs": "Rufen Sie mich später an",
+     "uk": "зателефонуйте мені пізніше",
+     "say": "руфен зі міх шпетер ан",
+     "exCs": "Entschuldigung, rufen Sie mich später an.",
+     "exUk": "Вибачте, зателефонуйте мені пізніше."
+    },
+    {
+     "cs": "Ich rufe gleich an",
+     "uk": "зателефоную за хвилину",
+     "say": "іх руфе ґлайх ан",
+     "exCs": "Hallo, ich rufe gleich an.",
+     "exUk": "Привіт, зателефоную за хвилину."
+    },
+    {
+     "cs": "Ich rufe am Abend an",
+     "uk": "зателефоную ввечері",
+     "say": "іх руфе ам абенд ан",
+     "exCs": "Hallo, ich rufe am Abend an.",
+     "exUk": "Привіт, зателефоную ввечері."
+    },
+    {
+     "cs": "Melden Sie sich bei mir",
+     "uk": "озвіться до мене",
+     "say": "мельден зі зіх бай мір",
+     "exCs": "Guten Tag, melden Sie sich bei mir.",
+     "exUk": "Добрий день, озвіться до мене."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що передзвониш. Що кажеш?",
+     "right": "Ich rufe Sie zurück.",
+     "wrong": [
+      "Ich rufe am Abend an.",
+      "Melden Sie sich bei mir."
+     ],
+     "why": "Ich rufe Sie zurück — я вам передзвоню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rufen Sie mich später an. Ich rufe Sie zurück. Der Kaffee ist hier.",
+     "statement": "Це про новий дзвінок.",
+     "answer": true,
+     "why": "Rufen Sie mich später an — зателефонуйте мені пізніше."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На роботі.",
+     "dialogue": [
+      [
+       "Колега",
+       "Guten Tag, können Sie sprechen?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich rufe gleich an."
+      ]
+     ],
+     "right": "Ти кажеш, що зателефонуєш за хвилину.",
+     "wrong": [
+      "Ти кажеш, що хвилина — це велика жовта риба.",
+      "Ти кажеш, що колеги нема."
+     ],
+     "why": "Ich rufe gleich an — зателефоную за хвилину."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ввечері» без діакритики.",
+     "sentence": "Hallo, ich rufe am ___ an.",
+     "answers": [
+      "Abend"
+     ],
+     "hint": "Починається на A, п’ять літер.",
+     "why": "Ich rufe am Abend an — зателефоную ввечері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Озвіться до мене.",
+     "sentence": "Guten Tag, [melden Sie sich bei mir|ich rufe gleich an].",
+     "why": "Melden Sie sich bei mir — озвіться до мене."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Озвіться до мене.",
+     "right": "Guten Tag, melden Sie sich bei mir.",
+     "wrong": [
+      "Guten Tag, sich melden Sie mir ist.",
+      "Ist Guten Tag melden Sie sich bei mir."
+     ],
+     "why": "Melden Sie sich bei mir — озвіться до мене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, я вам передзвоню». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich rufe Sie zurück.",
+     "why": "Ich rufe Sie zurück — я вам передзвоню."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я вам передзвоню",
+       "Ich rufe Sie zurück"
+      ],
+      [
+       "зателефонуйте мені пізніше",
+       "Rufen Sie mich später an"
+      ],
+      [
+       "зателефоную за хвилину",
+       "Ich rufe gleich an"
+      ],
+      [
+       "зателефоную ввечері",
+       "Ich rufe am Abend an"
+      ],
+      [
+       "озвіться до мене",
+       "Melden Sie sich bei mir"
+      ]
+     ],
+     "why": "Це про новий дзвінок."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: поганий зв’язок",
+   "goal": "Повторити слова про зв’язок і передзвін.",
+   "repeat": [
+    "Ich höre Sie schlecht",
+    "Es bricht ab",
+    "Ich verstehe Sie nicht",
+    "Die Verbindung ist schlecht",
+    "Ich rufe Sie zurück",
+    "Rufen Sie mich später an",
+    "Ich rufe am Abend an",
+    "Melden Sie sich bei mir"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "погано вас чую",
+       "Ich höre Sie schlecht"
+      ],
+      [
+       "зв’язок поганий",
+       "Die Verbindung ist schlecht"
+      ],
+      [
+       "я вам передзвоню",
+       "Ich rufe Sie zurück"
+      ],
+      [
+       "зателефоную ввечері",
+       "Ich rufe am Abend an"
+      ],
+      [
+       "озвіться до мене",
+       "Melden Sie sich bei mir"
+      ]
+     ],
+     "why": "Це слова про зв’язок і передзвін."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, es bricht ab. Ich verstehe Sie nicht.",
+      "Freund: Rufen Sie mich später an.",
+      "Du: Gut, ich rufe am Abend an.",
+      "Freund: Melden Sie sich bei mir."
+     ],
+     "why": "Спершу ти, потім колега."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «розмова уривається»?",
+     "right": "Es bricht ab",
+     "wrong": [
+      "Ich rufe am Abend an",
+      "Melden Sie sich bei mir"
+     ],
+     "why": "Es bricht ab — розмова уривається."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, die Verbindung ist schlecht. Ich rufe Sie zurück.",
+     "statement": "Це про зв’язок.",
+     "answer": true,
+     "why": "Die Verbindung ist schlecht — зв’язок поганий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я вас не розумію.",
+     "sentence": "Entschuldigung, [ich verstehe Sie nicht|ich rufe am Abend an].",
+     "why": "Ich verstehe Sie nicht — я вас не розумію."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вам» без діакритики.",
+     "sentence": "Entschuldigung, ich verstehe Sie ___.",
+     "answers": [
+      "nicht"
+     ],
+     "hint": "Починається на n, п’ять літер.",
+     "why": "Ich verstehe Sie nicht — я вас не розумію."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зателефонуйте мені пізніше.",
+     "right": "Guten Tag, rufen Sie mich später an.",
+     "wrong": [
+      "Guten Tag, mich rufen Sie später an ist.",
+      "Ist Guten Tag rufen Sie mich später an."
+     ],
+     "why": "Rufen Sie mich später an — зателефонуйте мені пізніше."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, погано вас чую». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich höre Sie schlecht.",
+     "why": "Ich höre Sie schlecht — погано вас чую."
+    }
+   ]
+  },
+  {
+   "title": "Навіщо дзвоню",
+   "goal": "Пояснити причину дзвінка.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "helfen"
+   ],
+   "words": [
+    {
+     "cs": "Ich rufe wegen der Bestellung an",
+     "uk": "дзвоню щодо замовлення",
+     "say": "іх руфе веґен дер бештеллунг ан",
+     "exCs": "Guten Tag, ich rufe wegen der Bestellung an.",
+     "exUk": "Добрий день, дзвоню щодо замовлення."
+    },
+    {
+     "cs": "Ich rufe wegen des Treffens an",
+     "uk": "дзвоню щодо зустрічі",
+     "say": "іх руфе веґен дес треффенс ан",
+     "exCs": "Hallo, ich rufe wegen des Treffens an.",
+     "exUk": "Привіт, дзвоню щодо зустрічі."
+    },
+    {
+     "cs": "Ich will den Termin ändern",
+     "uk": "хочу змінити термін",
+     "say": "іх віль ден термін ендерн",
+     "exCs": "Guten Tag, ich will den Termin ändern.",
+     "exUk": "Добрий день, хочу змінити термін."
+    },
+    {
+     "cs": "Ich will die Reservierung absagen",
+     "uk": "хочу скасувати резервацію",
+     "say": "іх віль ді резервірунг абзаґен",
+     "exCs": "Guten Tag, ich will die Reservierung absagen.",
+     "exUk": "Добрий день, хочу скасувати резервацію."
+    },
+    {
+     "cs": "Ich habe mich verwählt",
+     "uk": "я набрав не той номер",
+     "say": "іх габе міх фервелт",
+     "exCs": "Entschuldigung, ich habe mich verwählt.",
+     "exUk": "Вибачте, я набрав не той номер."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дзвониш щодо замовлення. Що кажеш?",
+     "right": "Ich rufe wegen der Bestellung an.",
+     "wrong": [
+      "Ich rufe wegen des Treffens an.",
+      "Ich habe mich verwählt."
+     ],
+     "why": "Ich rufe wegen der Bestellung an — дзвоню щодо замовлення."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У салоні.",
+     "dialogue": [
+      [
+       "Адміністратор",
+       "Guten Tag, wie kann ich Ihnen helfen?"
+      ],
+      [
+       "Du",
+       "Guten Tag, ich will den Termin ändern."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш змінити термін.",
+     "wrong": [
+      "Ти кажеш, що термін — це маленька червона гора.",
+      "Ти кажеш, що адміністратора нема."
+     ],
+     "why": "Ich will den Termin ändern — хочу змінити термін."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «резервацію» без діакритики.",
+     "sentence": "Guten Tag, ich will die Reservierung ___.",
+     "answers": [
+      "Reservierung"
+     ],
+     "hint": "Починається на R, 12 літер.",
+     "why": "Ich will die Reservierung absagen — хочу скасувати резервацію."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я набрав не той номер.",
+     "sentence": "Entschuldigung, [ich habe mich verwählt|ich will den Termin ändern].",
+     "why": "Ich habe mich verwählt — я набрав не той номер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я набрав не той номер.",
+     "right": "Entschuldigung, ich habe mich verwählt.",
+     "wrong": [
+      "Entschuldigung, Nummer habe ich verwählt ist.",
+      "Ist Entschuldigung ich habe mich verwählt."
+     ],
+     "why": "Ich habe mich verwählt — я набрав не той номер."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дзвоню щодо замовлення». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich rufe wegen der Bestellung an.",
+     "why": "Ich rufe wegen der Bestellung an — дзвоню щодо замовлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дзвоню щодо замовлення",
+       "Ich rufe wegen der Bestellung an"
+      ],
+      [
+       "дзвоню щодо зустрічі",
+       "Ich rufe wegen des Treffens an"
+      ],
+      [
+       "хочу змінити термін",
+       "Ich will den Termin ändern"
+      ],
+      [
+       "хочу скасувати резервацію",
+       "Ich will die Reservierung absagen"
+      ],
+      [
+       "я набрав не той номер",
+       "Ich habe mich verwählt"
+      ]
+     ],
+     "why": "Це про причину дзвінка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich rufe wegen des Treffens an. Ich rufe wegen der Bestellung an. Der Kaffee ist hier.",
+     "statement": "Це про причину дзвінка.",
+     "answer": true,
+     "why": "Ich rufe wegen des Treffens an — дзвоню щодо зустрічі."
+    }
+   ]
+  },
+  {
+   "title": "Переключити розмову",
+   "goal": "Попросити потрібну людину.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Kann ich mit dem Chef sprechen",
+     "uk": "можу поговорити з керівником",
+     "say": "кан іх міт дем шеф шпрехен",
+     "exCs": "Guten Tag, kann ich mit dem Chef sprechen?",
+     "exUk": "Добрий день, чи можу поговорити з керівником?"
+    },
+    {
+     "cs": "Er ist am Apparat",
+     "uk": "він біля телефону",
+     "say": "ер іст ам аппарат",
+     "exCs": "Hallo, er ist am Apparat.",
+     "exUk": "Привіт, він біля телефону."
+    },
+    {
+     "cs": "Einen Moment bitte",
+     "uk": "хвилинку прошу",
+     "say": "айнен момент бітте",
+     "exCs": "Guten Tag, einen Moment bitte.",
+     "exUk": "Добрий день, хвилинку прошу."
+    },
+    {
+     "cs": "Das Gespräch weiterleiten",
+     "uk": "переключити розмову",
+     "say": "дас ґешпрех вайтерлайтен",
+     "exCs": "Entschuldigung, ich will das Gespräch weiterleiten.",
+     "exUk": "Вибачте, хочу переключити розмову."
+    },
+    {
+     "cs": "Es ist besetzt",
+     "uk": "зайнято",
+     "say": "ес іст бецецт",
+     "exCs": "Hallo, es ist besetzt.",
+     "exUk": "Привіт, зайнято."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи можна поговорити з керівником. Що кажеш?",
+     "right": "Kann ich mit dem Chef sprechen?",
+     "wrong": [
+      "Einen Moment bitte.",
+      "Es ist besetzt."
+     ],
+     "why": "Kann ich mit dem Chef sprechen — можу поговорити з керівником."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «розмову» без діакритики.",
+     "sentence": "Entschuldigung, ich will das ___ weiterleiten.",
+     "answers": [
+      "Telefonat"
+     ],
+     "hint": "Починається на T, дев’ять літер.",
+     "why": "Das Gespräch weiterleiten — переключити розмову."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зайнято.",
+     "sentence": "Hallo, [es ist besetzt|er ist am Apparat].",
+     "why": "Es ist besetzt — зайнято."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зайнято.",
+     "right": "Hallo, es ist besetzt.",
+     "wrong": [
+      "Hallo, besetzt es ist ist.",
+      "Ist Hallo es ist besetzt."
+     ],
+     "why": "Es ist besetzt — зайнято."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хвилинку прошу». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, einen Moment bitte.",
+     "why": "Einen Moment bitte — хвилинку прошу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "можу поговорити з керівником",
+       "Kann ich mit dem Chef sprechen"
+      ],
+      [
+       "він біля телефону",
+       "Er ist am Apparat"
+      ],
+      [
+       "хвилинку прошу",
+       "Einen Moment bitte"
+      ],
+      [
+       "переключити розмову",
+       "Das Gespräch weiterleiten"
+      ],
+      [
+       "зайнято",
+       "Es ist besetzt"
+      ]
+     ],
+     "why": "Це про те, як знайти потрібну людину."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Er ist am Apparat. Kann ich mit dem Chef sprechen. Der Kaffee ist hier.",
+     "statement": "Це про розмову по телефону.",
+     "answer": true,
+     "why": "Er ist am Apparat — він біля телефону."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В офісі.",
+     "dialogue": [
+      [
+       "Секретар",
+       "Guten Tag, einen Moment bitte."
+      ],
+      [
+       "Du",
+       "Danke, er ist am Apparat?"
+      ]
+     ],
+     "right": "Ти кажеш, що просиш хвилинку.",
+     "wrong": [
+      "Ти кажеш, що секретар — це дуже смачний торт.",
+      "Ти кажеш, що секретаря нема."
+     ],
+     "why": "Einen Moment bitte — хвилинку прошу."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з оператором",
+   "goal": "Домовитися по телефону про зміну.",
+   "repeat": [
+    "Ich rufe wegen der Bestellung an",
+    "Ich will den Termin ändern",
+    "Ich höre Sie schlecht",
+    "Ich rufe Sie zurück",
+    "Einen Moment bitte",
+    "Er ist am Apparat",
+    "Ich verstehe Sie nicht"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, ich rufe wegen der Bestellung an.",
+      "Telefonist: Ich höre Sie schlecht. Einen Moment bitte.",
+      "Du: Ich verstehe Sie nicht. Ich will den Termin ändern.",
+      "Telefonist: Ich rufe Sie zurück."
+     ],
+     "why": "Спершу ти, потім оператор."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Оператор",
+       "Guten Tag, wie kann ich Ihnen helfen?"
+      ],
+      [
+       "Du",
+       "Ich rufe wegen der Bestellung an."
+      ]
+     ],
+     "right": "Ти кажеш, що дзвониш щодо замовлення.",
+     "wrong": [
+      "Ти кажеш, що оператор — це великі білі хмари.",
+      "Ти кажеш, що оператора нема."
+     ],
+     "why": "Ich rufe wegen der Bestellung an — дзвоню щодо замовлення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я вас не розумію». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich verstehe Sie nicht.",
+     "why": "Ich verstehe Sie nicht — я вас не розумію."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Погано вас чую",
+       "Ich höre Sie schlecht."
+      ],
+      [
+       "Я вас не розумію",
+       "Ich verstehe Sie nicht."
+      ],
+      [
+       "Хвилинку прошу",
+       "Einen Moment bitte."
+      ],
+      [
+       "Я вам передзвоню",
+       "Ich rufe Sie zurück."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Хочу змінити термін.",
+     "right": "Guten Tag, ich will den Termin ändern.",
+     "wrong": [
+      "Guten Tag, Termin ich will ändern ist.",
+      "Ist Guten Tag ich will den Termin ändern."
+     ],
+     "why": "Ich will den Termin ändern — хочу змінити термін."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Einen Moment bitte. Er ist am Apparat. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Einen Moment bitte — хвилинку прошу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «хочу змінити термін»?",
+     "right": "Ich will den Termin ändern",
+     "wrong": [
+      "Er ist am Apparat",
+      "Ich rufe Sie zurück"
+     ],
+     "why": "Ich will den Termin ändern — хочу змінити термін."
+    }
+   ]
+  },
+  {
+   "title": "Записуємо й залишаємо",
+   "goal": "Продиктувати дані й залишити повідомлення.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Buchstabieren Sie das bitte",
+     "uk": "прошу продиктувати по літерах",
+     "say": "бухштабірен зі дас бітте",
+     "exCs": "Guten Tag, buchstabieren Sie das bitte.",
+     "exUk": "Добрий день, прошу продиктувати по літерах."
+    },
+    {
+     "cs": "Ich schreibe es mir auf",
+     "uk": "запишу собі це",
+     "say": "іх шрайбе ес мір ауф",
+     "exCs": "Hallo, ich schreibe es mir auf.",
+     "exUk": "Привіт, запишу собі це."
+    },
+    {
+     "cs": "Schicken Sie es mir per Mail",
+     "uk": "надішліть мені це поштою",
+     "say": "шікен зі ес мір пер мейл",
+     "exCs": "Entschuldigung, schicken Sie es mir per Mail.",
+     "exUk": "Вибачте, надішліть мені це поштою."
+    },
+    {
+     "cs": "Etwas ausrichten lassen",
+     "uk": "залишити повідомлення",
+     "say": "еттвас аусріхтен лассен",
+     "exCs": "Guten Tag, ich will etwas ausrichten lassen.",
+     "exUk": "Добрий день, хочу залишити повідомлення."
+    },
+    {
+     "cs": "Haben Sie einen Moment Zeit",
+     "uk": "маєте хвилинку",
+     "say": "габен зі айнен момент цайт",
+     "exCs": "Guten Tag, haben Sie einen Moment Zeit?",
+     "exUk": "Добрий день, маєте хвилинку?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш продиктувати по літерах. Що кажеш?",
+     "right": "Buchstabieren Sie das bitte.",
+     "wrong": [
+      "Ich schreibe es mir auf.",
+      "Haben Sie einen Moment Zeit."
+     ],
+     "why": "Buchstabieren Sie das bitte — прошу продиктувати по літерах."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Маєте хвилинку?",
+     "sentence": "Guten Tag, [haben Sie einen Moment Zeit|ich schreibe es mir auf]?",
+     "why": "Haben Sie einen Moment Zeit — маєте хвилинку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Запишу собі це.",
+     "right": "Hallo, ich schreibe es mir auf.",
+     "wrong": [
+      "Hallo, mir es schreibe ich auf ist.",
+      "Ist Hallo ich schreibe es mir auf."
+     ],
+     "why": "Ich schreibe es mir auf — запишу собі це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, прошу продиктувати по літерах». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, buchstabieren Sie das bitte.",
+     "why": "Buchstabieren Sie das bitte — прошу продиктувати по літерах."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "прошу продиктувати по літерах",
+       "Buchstabieren Sie das bitte"
+      ],
+      [
+       "запишу собі це",
+       "Ich schreibe es mir auf"
+      ],
+      [
+       "надішліть мені це поштою",
+       "Schicken Sie es mir per Mail"
+      ],
+      [
+       "залишити повідомлення",
+       "Etwas ausrichten lassen"
+      ],
+      [
+       "маєте хвилинку",
+       "Haben Sie einen Moment Zeit"
+      ]
+     ],
+     "why": "Це про дані та повідомлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich schreibe es mir auf. Buchstabieren Sie das bitte. Der Kaffee ist hier.",
+     "statement": "Це про запис даних.",
+     "answer": true,
+     "why": "Ich schreibe es mir auf — запишу собі це."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Колега",
+       "Guten Tag, hier ist die Adresse."
+      ],
+      [
+       "Du",
+       "Danke, schicken Sie es mir per Mail."
+      ]
+     ],
+     "right": "Ти кажеш, що просиш надіслати поштою.",
+     "wrong": [
+      "Ти кажеш, що адреса — це гарна зелена гора.",
+      "Ти кажеш, що колеги нема."
+     ],
+     "why": "Schicken Sie es mir per Mail — надішліть мені це поштою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «повідомлення» без діакритики.",
+     "sentence": "Guten Tag, ich will etwas ausrichten ___.",
+     "answers": [
+      "Nachricht"
+     ],
+     "hint": "Починається на N, дев’ять літер.",
+     "why": "Etwas ausrichten lassen — залишити повідомлення."
+    }
+   ]
+  },
+  {
+   "title": "Ввічливо й терміново",
+   "goal": "Вибачитися за дзвінок і попрощатися.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich entschuldige mich für die Störung",
+     "uk": "перепрошую за турботу",
+     "say": "іх ентшульдіґе міх фюр ді штьорунг",
+     "exCs": "Entschuldigung, ich entschuldige mich für die Störung.",
+     "exUk": "Вибачте, перепрошую за турботу."
+    },
+    {
+     "cs": "Danke für die Geduld",
+     "uk": "дякую за терпіння",
+     "say": "данке фюр ді ґедульд",
+     "exCs": "Guten Tag, danke für die Geduld.",
+     "exUk": "Добрий день, дякую за терпіння."
+    },
+    {
+     "cs": "Es ist dringend",
+     "uk": "це терміново",
+     "say": "ес іст дрінґенд",
+     "exCs": "Hallo, es ist dringend.",
+     "exUk": "Привіт, це терміново."
+    },
+    {
+     "cs": "Mein Akku ist am Ende",
+     "uk": "сіла батарея",
+     "say": "майн акку іст ам енде",
+     "exCs": "Entschuldigung, der Akku ist leer.",
+     "exUk": "Вибачте, сіла батарея."
+    },
+    {
+     "cs": "Auf Wiederhören",
+     "uk": "до зв’язку",
+     "say": "ауф відерхорен",
+     "exCs": "Hallo, auf Wiederhören.",
+     "exUk": "Привіт, до зв’язку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти перепрошуєш за турботу. Що кажеш?",
+     "right": "Ich entschuldige mich für die Störung.",
+     "wrong": [
+      "Danke für die Geduld.",
+      "Auf Wiederhören."
+     ],
+     "why": "Ich entschuldige mich für die Störung — перепрошую за турботу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "До зв’язку.",
+     "right": "Hallo, auf Wiederhören.",
+     "wrong": [
+      "Hallo, Wiederhören auf ist.",
+      "Ist Hallo auf Wiederhören."
+     ],
+     "why": "Auf Wiederhören — до зв’язку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, перепрошую за турботу». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich entschuldige mich für die Störung.",
+     "why": "Ich entschuldige mich für die Störung — перепрошую за турботу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "перепрошую за турботу",
+       "Ich entschuldige mich für die Störung"
+      ],
+      [
+       "дякую за терпіння",
+       "Danke für die Geduld"
+      ],
+      [
+       "це терміново",
+       "Es ist dringend"
+      ],
+      [
+       "сіла батарея",
+       "Mein Akku ist am Ende"
+      ],
+      [
+       "до зв’язку",
+       "Auf Wiederhören"
+      ]
+     ],
+     "why": "Це про ввічливу розмову."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Danke für die Geduld. Ich entschuldige mich für die Störung. Der Kaffee ist hier.",
+     "statement": "Це про ввічливу розмову.",
+     "answer": true,
+     "why": "Danke für die Geduld — дякую за терпіння."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Колега",
+       "Guten Tag, was ist passiert?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, es ist dringend."
+      ]
+     ],
+     "right": "Ти кажеш, що це терміново.",
+     "wrong": [
+      "Ти кажеш, що колега — це смачна солодка груша.",
+      "Ти кажеш, що колеги нема."
+     ],
+     "why": "Es ist dringend — це терміново."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «батарея» без діакритики.",
+     "sentence": "Entschuldigung, mein Akku ist am ___.",
+     "answers": [
+      "Akku"
+     ],
+     "hint": "Починається на A, чотири літери.",
+     "why": "Mein Akku ist am Ende — сіла батарея."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "До зв’язку.",
+     "sentence": "Hallo, [auf Wiederhören|es ist dringend].",
+     "why": "Auf Wiederhören — до зв’язку."
+    }
+   ]
+  },
+  {
+   "title": "З життя: розмова по телефону",
+   "goal": "Прочитати телефонні повідомлення.",
+   "repeat": [
+    "Die Verbindung ist schlecht",
+    "Ich rufe Sie zurück",
+    "Ich rufe wegen der Bestellung an",
+    "Ich will den Termin ändern",
+    "Er ist am Apparat",
+    "Buchstabieren Sie das bitte",
+    "Ich schreibe es mir auf",
+    "Ich entschuldige mich für die Störung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай розмову.",
+     "title": "Дзвінок у сервіс",
+     "fields": [
+      [
+       "Ich",
+       "Guten Tag, ich rufe wegen der Bestellung an. Ich will den Termin ändern."
+      ],
+      [
+       "Telefonist",
+       "Die Verbindung ist schlecht. Der Freund ist am Apparat."
+      ],
+      [
+       "Ich",
+       "Buchstabieren Sie das bitte. Ich schreibe es mir auf."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "дзвінок щодо замовлення",
+     "wrong": [
+      "рецепт борщу для великої родини",
+      "розклад поїздів на ранок у столиці"
+     ],
+     "why": "Ich rufe wegen der Bestellung an: це дзвінок щодо замовлення."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Telefonist (Nachricht)",
+     "body": "Guten Tag! Ich entschuldige mich für die Störung. Ich rufe Sie zurück.",
+     "question": "Що пише оператор?",
+     "right": "що передзвонить",
+     "wrong": [
+      "що купив новий диван і два крісла вчора",
+      "що їде в гори з усією родиною"
+     ],
+     "why": "Ich rufe Sie zurück: я вам передзвоню."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Die Verbindung ist schlecht»?",
+     "right": "зв’язок поганий",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Die Verbindung ist schlecht — зв’язок поганий."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "перепрошую за турботу",
+       "Ich entschuldige mich für die Störung"
+      ],
+      [
+       "зв’язок поганий",
+       "Die Verbindung ist schlecht"
+      ],
+      [
+       "він біля телефону",
+       "Er ist am Apparat"
+      ],
+      [
+       "я вам передзвоню",
+       "Ich rufe Sie zurück"
+      ]
+     ],
+     "why": "Це слова про телефонну розмову."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прошу продиктувати по літерах.",
+     "right": "Guten Tag, buchstabieren Sie das bitte.",
+     "wrong": [
+      "Guten Tag, das buchstabieren Sie bitte ist.",
+      "Ist Guten Tag buchstabieren Sie das bitte."
+     ],
+     "why": "Buchstabieren Sie das bitte — прошу продиктувати по літерах."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ich (Nachricht)",
+     "body": "Danke! Ist der Freund am Apparat? Ich schreibe es mir auf.",
+     "question": "Що відповідаєш ти?",
+     "right": "що запишеш",
+     "wrong": [
+      "що вже купив нову машину в місті",
+      "що зараз їдеш на концерт з друзями"
+     ],
+     "why": "Ich schreibe es mir auf: запишу собі це."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Verbindung ist schlecht. Ich will den Termin ändern. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Ich will den Termin ändern — хочу змінити термін."
+    }
+   ]
+  },
+  {
+   "title": "Гра: телефонна розмова",
+   "goal": "Закріпити слова у грі.",
+   "repeat": [
+    "Ich höre Sie schlecht",
+    "Ich rufe am Abend an",
+    "Ich will die Reservierung absagen",
+    "Einen Moment bitte",
+    "Das Gespräch weiterleiten",
+    "Ich schreibe es mir auf",
+    "Mein Akku ist am Ende",
+    "Auf Wiederhören"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "погано вас чую",
+       "Ich höre Sie schlecht"
+      ],
+      [
+       "зателефоную ввечері",
+       "Ich rufe am Abend an"
+      ],
+      [
+       "хочу скасувати резервацію",
+       "Ich will die Reservierung absagen"
+      ],
+      [
+       "хвилинку прошу",
+       "Einen Moment bitte"
+      ],
+      [
+       "переключити розмову",
+       "Das Gespräch weiterleiten"
+      ]
+     ],
+     "why": "Це слова про телефонну розмову."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, ich höre Sie schlecht. Mein Akku ist am Ende.",
+      "Freund: Ich rufe am Abend an. Auf Wiederhören.",
+      "Du: Ich schreibe es mir auf. Einen Moment bitte.",
+      "Freund: Gut."
+     ],
+     "why": "Спершу ти, потім колега."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «сіла батарея»?",
+     "right": "Mein Akku ist am Ende",
+     "wrong": [
+      "Ich schreibe es mir auf",
+      "Auf Wiederhören"
+     ],
+     "why": "Mein Akku ist am Ende — сіла батарея."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich schreibe es mir auf. Ich rufe am Abend an.",
+     "statement": "Це про розмову по телефону.",
+     "answer": true,
+     "why": "Ich schreibe es mir auf — запишу собі це."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сіла батарея.",
+     "right": "Entschuldigung, der Akku ist leer.",
+     "wrong": [
+      "Entschuldigung, Akku mein am Ende ist ist.",
+      "Ist Entschuldigung der Akku ist leer."
+     ],
+     "why": "Mein Akku ist am Ende — сіла батарея."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich schreibe} es mir auf.",
+      "{Moment} bitte.",
+      "{Ende} Akku."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про телефонну розмову."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, зателефоную ввечері». Почни зі слова «Danke».",
+     "sentence": "Danke, ich rufe am Abend an.",
+     "why": "Ich rufe am Abend an — зателефоную ввечері."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «прошу» без діакритики.",
+     "sentence": "Guten Tag, einen ___ bitte.",
+     "answers": [
+      "bitte"
+     ],
+     "hint": "Починається на b, п’ять літер.",
+     "why": "Einen Moment bitte — хвилинку прошу."
+    }
+   ]
+  }
+ ]
+}

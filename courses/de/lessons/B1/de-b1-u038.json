@@ -1,0 +1,1336 @@
+{
+ "id": "de-b1-u038",
+ "lessons": [
+  {
+   "title": "Телефон і зв’язок",
+   "goal": "Говорити про батарею, сигнал і WLAN.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Schwacher Akku",
+     "uk": "слабка батарея",
+     "say": "швахер акку",
+     "exCs": "Hallo, das ist ein schwacher Akku.",
+     "exUk": "Привіт, у мене слабка батарея."
+    },
+    {
+     "cs": "Schlaues Handy",
+     "uk": "смартфон",
+     "say": "шлауес генді",
+     "exCs": "Guten Tag, das ist ein schlaues Handy.",
+     "exUk": "Добрий день, це смартфон."
+    },
+    {
+     "cs": "Neue App",
+     "uk": "новий застосунок",
+     "say": "нойе епп",
+     "exCs": "Entschuldigung, das ist eine neue App.",
+     "exUk": "Вибачте, це новий застосунок."
+    },
+    {
+     "cs": "WLAN einschalten",
+     "uk": "увімкнути вайфай",
+     "say": "вілан айншальтен",
+     "exCs": "Danke, ich muss WLAN einschalten.",
+     "exUk": "Дякую, мушу увімкнути вайфай."
+    },
+    {
+     "cs": "Starkes Signal",
+     "uk": "сильний сигнал",
+     "say": "штаркес зіґнал",
+     "exCs": "Hallo, hier ist ein starkes Signal.",
+     "exUk": "Привіт, тут сильний сигнал."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це смартфон. Що кажеш?",
+     "right": "Das ist ein schlaues Handy.",
+     "wrong": [
+      "Das ist eine neue App.",
+      "Hier ist ein starkes Signal."
+     ],
+     "why": "Schlaues Handy — смартфон."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "слабка батарея",
+       "Schwacher Akku"
+      ],
+      [
+       "смартфон",
+       "Schlaues Handy"
+      ],
+      [
+       "новий застосунок",
+       "Neue App"
+      ],
+      [
+       "увімкнути вайфай",
+       "WLAN einschalten"
+      ],
+      [
+       "сильний сигнал",
+       "Starkes Signal"
+      ]
+     ],
+     "why": "Це про телефон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "schlaues Handy. Neue App. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Neue App — новий застосунок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was brauchst du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine neue App."
+      ]
+     ],
+     "right": "Ти кажеш, що це новий застосунок.",
+     "wrong": [
+      "Ти кажеш, що телефон вміє варити каву.",
+      "Ти кажеш, що застосунків немає."
+     ],
+     "why": "Neue App — новий застосунок."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вайфай» без діакритики.",
+     "sentence": "Danke, ich muss ___ einschalten.",
+     "answers": [
+      "WLAN"
+     ],
+     "hint": "Починається на W, чотири літери.",
+     "why": "WLAN einschalten — увімкнути вайфай."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Сильний сигнал.",
+     "sentence": "Hallo, hier ist [ein starkes Signal|ein schwacher Akku].",
+     "why": "Starkes Signal — сильний сигнал."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Слабка батарея.",
+     "right": "Guten Tag, schwacher Akku.",
+     "wrong": [
+      "Guten Tag, Akku schwacher ist.",
+      "Ist Guten Tag schwacher Akku."
+     ],
+     "why": "Schwacher Akku — слабка батарея."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, це смартфон». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, das ist ein schlaues Handy.",
+     "why": "Schlaues Handy — смартфон."
+    }
+   ]
+  },
+  {
+   "title": "Фото й лайки",
+   "goal": "Ділитися фото й дзвонити відео.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Videoanruf mit Oma",
+     "uk": "відеодзвінок з бабусею",
+     "say": "відеоанруф міт опа",
+     "exCs": "Hallo, das ist ein Videoanruf mit Oma.",
+     "exUk": "Привіт, у мене відеодзвінок з бабусею."
+    },
+    {
+     "cs": "Foto für die Story",
+     "uk": "фото в історію",
+     "say": "фото фюр ді штори",
+     "exCs": "Guten Tag, das ist ein Foto für die Story.",
+     "exUk": "Добрий день, це фото в історію."
+    },
+    {
+     "cs": "Foto teilen",
+     "uk": "поділитися фото",
+     "say": "фото тайлен",
+     "exCs": "Entschuldigung, ich will Foto teilen.",
+     "exUk": "Вибачте, хочу поділитися фото."
+    },
+    {
+     "cs": "Ein Like geben",
+     "uk": "поставити лайк",
+     "say": "айн лайк ґебен",
+     "exCs": "Danke, ich will ein Like geben.",
+     "exUk": "Дякую, хочу поставити лайк."
+    },
+    {
+     "cs": "Einem Freund folgen",
+     "uk": "стежити за другом",
+     "say": "айнем фройнд фольґен",
+     "exCs": "Hallo, ich will einem Freund folgen.",
+     "exUk": "Привіт, хочу стежити за другом."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе відеодзвінок з бабусею. Що кажеш?",
+     "right": "Das ist ein Videoanruf mit Oma.",
+     "wrong": [
+      "Das ist ein Foto für die Story.",
+      "Ich will ein Like geben."
+     ],
+     "why": "Videoanruf mit Oma — відеодзвінок з бабусею."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Foto für die Story. Foto teilen. Der Kaffee ist hier.",
+     "statement": "Це про соцмережі.",
+     "answer": true,
+     "why": "Foto für die Story — фото в історію."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На дивані.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was machst du?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich will Foto teilen."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш поділитися фото.",
+     "wrong": [
+      "Ти кажеш, що фото вміє співати.",
+      "Ти кажеш, що фотографій не буває."
+     ],
+     "why": "Foto teilen — поділитися фото."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «лайк» без діакритики.",
+     "sentence": "Danke, ich will ein ___ geben.",
+     "answers": [
+      "Like"
+     ],
+     "hint": "Починається на L, чотири літери.",
+     "why": "Ein Like geben — поставити лайк."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Стежити за другом.",
+     "sentence": "Hallo, ich will [einem Freund folgen|ein Like geben].",
+     "why": "Einem Freund folgen — стежити за другом."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відеодзвінок з бабусею.",
+     "right": "Guten Tag, Videoanruf mit Oma.",
+     "wrong": [
+      "Guten Tag, mit Oma Videoanruf ist.",
+      "Ist Guten Tag Videoanruf mit Oma."
+     ],
+     "why": "Videoanruf mit Oma — відеодзвінок з бабусею."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, у мене відеодзвінок з бабусею». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist ein Videoanruf mit Oma.",
+     "why": "Videoanruf mit Oma — відеодзвінок з бабусею."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відеодзвінок з бабусею",
+       "Videoanruf mit Oma"
+      ],
+      [
+       "фото в історію",
+       "Foto für die Story"
+      ],
+      [
+       "поділитися фото",
+       "Foto teilen"
+      ],
+      [
+       "поставити лайк",
+       "Ein Like geben"
+      ],
+      [
+       "стежити за другом",
+       "Einem Freund folgen"
+      ]
+     ],
+     "why": "Це про соцмережі."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: телефон",
+   "goal": "Повторити слова про телефон.",
+   "repeat": [
+    "Schwacher Akku",
+    "Schlaues Handy",
+    "Neue App",
+    "WLAN einschalten",
+    "Videoanruf mit Oma",
+    "Foto für die Story",
+    "Foto teilen",
+    "Ein Like geben"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "слабка батарея",
+       "Schwacher Akku"
+      ],
+      [
+       "новий застосунок",
+       "Neue App"
+      ],
+      [
+       "відеодзвінок з бабусею",
+       "Videoanruf mit Oma"
+      ],
+      [
+       "поділитися фото",
+       "Foto teilen"
+      ],
+      [
+       "поставити лайк",
+       "Ein Like geben"
+      ]
+     ],
+     "why": "Це слова про телефон."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, das ist ein schwacher Akku.",
+      "Freund: schlaues Handy? WLAN einschalten!",
+      "Du: Das ist ein Videoanruf mit Oma.",
+      "Freund: Dann kannst du Foto teilen."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «поставити лайк»?",
+     "right": "Ein Like geben",
+     "wrong": [
+      "Neue App",
+      "Schwacher Akku"
+     ],
+     "why": "Ein Like geben — поставити лайк."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Foto teilen. Ein Like geben.",
+     "statement": "Це про соцмережі.",
+     "answer": true,
+     "why": "Foto teilen — поділитися фото."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, das ist [eine neue App|ein schwacher Akku].",
+     "why": "Neue App — новий застосунок."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «батарея» без діакритики.",
+     "sentence": "Guten Tag, das ist ein schwacher ___.",
+     "answers": [
+      "Akku"
+     ],
+     "hint": "Починається на A, чотири літери.",
+     "why": "Schwacher Akku — слабка батарея."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Фото в історію.",
+     "right": "Danke, Foto für die Story.",
+     "wrong": [
+      "Danke, für die Story Foto ist.",
+      "Ist Danke Foto für die Story."
+     ],
+     "why": "Foto für die Story — фото в історію."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, хочу поставити лайк». Почни зі слова «Danke».",
+     "sentence": "Danke, ich will ein Like geben.",
+     "why": "Ein Like geben — поставити лайк."
+    }
+   ]
+  },
+  {
+   "title": "Безпека й час",
+   "goal": "Захищати дані й менше сидіти в телефоні.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Kommentar unter dem Foto",
+     "uk": "коментар під фото",
+     "say": "коментар унтер дем фото",
+     "exCs": "Hallo, das ist ein Kommentar unter dem Foto.",
+     "exUk": "Привіт, це коментар під фото."
+    },
+    {
+     "cs": "Passwort fürs Konto",
+     "uk": "пароль до акаунта",
+     "say": "пасворт фюрс конто",
+     "exCs": "Guten Tag, das ist das Passwort fürs Konto.",
+     "exUk": "Добрий день, це пароль до акаунта."
+    },
+    {
+     "cs": "Daten schützen",
+     "uk": "захищати дані",
+     "say": "датен шюцен",
+     "exCs": "Entschuldigung, ich muss Daten schützen.",
+     "exUk": "Вибачте, мушу захищати дані."
+    },
+    {
+     "cs": "Zu viel Zeit am Handy",
+     "uk": "забагато часу в телефоні",
+     "say": "цу філь цайт ам генді",
+     "exCs": "Danke, ich verbringe zu viel Zeit am Handy.",
+     "exUk": "Дякую, витрачаю забагато часу в телефоні."
+    },
+    {
+     "cs": "Benachrichtigungen ausschalten",
+     "uk": "вимкнути сповіщення",
+     "say": "бенахріхтіґунґен аусшальтен",
+     "exCs": "Hallo, ich will Benachrichtigungen ausschalten.",
+     "exUk": "Привіт, хочу вимкнути сповіщення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це коментар під фото. Що кажеш?",
+     "right": "Das ist ein Kommentar unter dem Foto.",
+     "wrong": [
+      "Das ist das Passwort fürs Konto.",
+      "Ich muss Daten schützen."
+     ],
+     "why": "Kommentar unter dem Foto — коментар під фото."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was ist mit dem Handy?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich muss Daten schützen."
+      ]
+     ],
+     "right": "Ти кажеш, що мусиш захищати дані.",
+     "wrong": [
+      "Ти кажеш, що дані самі пішли гуляти.",
+      "Ти кажеш, що паролів не існує."
+     ],
+     "why": "Daten schützen — захищати дані."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «телефоні» без діакритики.",
+     "sentence": "Danke, ich verbringe zu viel Zeit am ___.",
+     "answers": [
+      "Handy"
+     ],
+     "hint": "Починається на H, п’ять літер.",
+     "why": "Zu viel Zeit am Handy — забагато часу в телефоні."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вимкнути сповіщення.",
+     "sentence": "Hallo, ich will [Benachrichtigungen ausschalten|Daten schützen].",
+     "why": "Benachrichtigungen ausschalten — вимкнути сповіщення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пароль до акаунта.",
+     "right": "Guten Tag, Passwort fürs Konto.",
+     "wrong": [
+      "Guten Tag, fürs Konto Passwort ist.",
+      "Ist Guten Tag Passwort fürs Konto."
+     ],
+     "why": "Passwort fürs Konto — пароль до акаунта."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це коментар під фото». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist ein Kommentar unter dem Foto.",
+     "why": "Kommentar unter dem Foto — коментар під фото."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "коментар під фото",
+       "Kommentar unter dem Foto"
+      ],
+      [
+       "пароль до акаунта",
+       "Passwort fürs Konto"
+      ],
+      [
+       "захищати дані",
+       "Daten schützen"
+      ],
+      [
+       "забагато часу в телефоні",
+       "Zu viel Zeit am Handy"
+      ],
+      [
+       "вимкнути сповіщення",
+       "Benachrichtigungen ausschalten"
+      ]
+     ],
+     "why": "Це про безпеку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Passwort fürs Konto. Daten schützen. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Daten schützen — захищати дані."
+    }
+   ]
+  },
+  {
+   "title": "Захист телефону",
+   "goal": "Берегти телефон і вимикати звук.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Lautlos-Modus",
+     "uk": "тихий режим",
+     "say": "лаутлос модус",
+     "exCs": "Hallo, ich habe den Lautlos-Modus.",
+     "exUk": "Привіт, у мене тихий режим."
+    },
+    {
+     "cs": "Handy in der Tasche",
+     "uk": "телефон у кишені",
+     "say": "генді ін дер таше",
+     "exCs": "Guten Tag, das ist ein Handy in der Tasche.",
+     "exUk": "Добрий день, телефон у мене в кишені."
+    },
+    {
+     "cs": "Kaputtes Display",
+     "uk": "розбитий екран",
+     "say": "капуттес дісплей",
+     "exCs": "Entschuldigung, das ist ein kaputtes Display.",
+     "exUk": "Вибачте, це розбитий екран."
+    },
+    {
+     "cs": "Schutzglas",
+     "uk": "захисне скло",
+     "say": "шутцґлас",
+     "exCs": "Danke, ich brauche Schutzglas.",
+     "exUk": "Дякую, мені потрібне захисне скло."
+    },
+    {
+     "cs": "Ladegerät in der Tasche",
+     "uk": "зарядка в сумці",
+     "say": "ладеґерет ін дер таше",
+     "exCs": "Hallo, das ist ein Ladegerät in der Tasche.",
+     "exUk": "Привіт, у мене зарядка в сумці."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе тихий режим. Що кажеш?",
+     "right": "Ich habe den Lautlos-Modus.",
+     "wrong": [
+      "Das ist ein kaputtes Display.",
+      "Ich brauche Schutzglas."
+     ],
+     "why": "Lautlos-Modus — тихий режим."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «скло» без діакритики.",
+     "sentence": "Danke, ich brauche Schutz___.",
+     "answers": [
+      "glas"
+     ],
+     "hint": "Починається на g, чотири літери.",
+     "why": "Schutzglas — захисне скло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зарядка в сумці.",
+     "sentence": "Hallo, das ist [ein Ladegerät in der Tasche|der Lautlos-Modus].",
+     "why": "Ladegerät in der Tasche — зарядка в сумці."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Телефон у кишені.",
+     "right": "Guten Tag, Handy in der Tasche.",
+     "wrong": [
+      "Guten Tag, in der Tasche Handy ist.",
+      "Ist Guten Tag Handy in der Tasche."
+     ],
+     "why": "Handy in der Tasche — телефон у кишені."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, у мене тихий режим». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe den Lautlos-Modus.",
+     "why": "Lautlos-Modus — тихий режим."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тихий режим",
+       "Lautlos-Modus"
+      ],
+      [
+       "телефон у кишені",
+       "Handy in der Tasche"
+      ],
+      [
+       "розбитий екран",
+       "Kaputtes Display"
+      ],
+      [
+       "захисне скло",
+       "Schutzglas"
+      ],
+      [
+       "зарядка в сумці",
+       "Ladegerät in der Tasche"
+      ]
+     ],
+     "why": "Це про телефон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kaputtes Display. Lautlos-Modus. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Kaputtes Display — розбитий екран."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У сервісі.",
+     "dialogue": [
+      [
+       "Майстер",
+       "Was ist passiert?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist ein kaputtes Display."
+      ]
+     ],
+     "right": "Ти кажеш, що це розбитий екран.",
+     "wrong": [
+      "Ти кажеш, що екран втік на пляж.",
+      "Ти кажеш, що телефонів не буває."
+     ],
+     "why": "Kaputtes Display — розбитий екран."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про телефон",
+   "goal": "Поговорити про телефон з другом.",
+   "repeat": [
+    "Schwacher Akku",
+    "WLAN einschalten",
+    "Foto teilen",
+    "Passwort fürs Konto",
+    "Daten schützen",
+    "Benachrichtigungen ausschalten",
+    "Lautlos-Modus",
+    "Kaputtes Display"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, das ist ein schwacher Akku und ein kaputtes Display.",
+      "Freund: WLAN einschalten und Foto teilen?",
+      "Du: Ja. Passwort fürs Konto schützen.",
+      "Freund: Benachrichtigungen ausschalten? Lautlos-Modus!"
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Друг",
+       "Warum reagierst du nicht?"
+      ],
+      [
+       "Du",
+       "Guten Tag, Lautlos-Modus und schwacher Akku."
+      ]
+     ],
+     "right": "Ти кажеш, що в тебе тихий режим і слабка батарея.",
+     "wrong": [
+      "Ти кажеш, що телефон пішов до кафе без тебе.",
+      "Ти кажеш, що ніколи не мав телефону."
+     ],
+     "why": "Lautlos-Modus — тихий режим."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це пароль до акаунта». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist das Passwort fürs Konto.",
+     "why": "Passwort fürs Konto — пароль до акаунта."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Слабка батарея",
+       "Schwacher Akku."
+      ],
+      [
+       "Увімкнути вайфай",
+       "WLAN einschalten."
+      ],
+      [
+       "Тихий режим",
+       "Lautlos-Modus."
+      ],
+      [
+       "Захищати дані",
+       "Daten schützen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Розбитий екран.",
+     "right": "Entschuldigung, kaputtes Display.",
+     "wrong": [
+      "Entschuldigung, Display kaputtes ist.",
+      "Ist Entschuldigung kaputtes Display."
+     ],
+     "why": "Kaputtes Display — розбитий екран."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, Benachrichtigungen ausschalten. Daten schützen.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Benachrichtigungen ausschalten — вимкнути сповіщення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «пароль до акаунта»?",
+     "right": "Passwort fürs Konto",
+     "wrong": [
+      "Lautlos-Modus",
+      "Foto teilen"
+     ],
+     "why": "Passwort fürs Konto — пароль до акаунта."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення й підозрілі лінки",
+   "goal": "Писати повідомлення й берегтися лінків.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Kopfhörer anschließen",
+     "uk": "під’єднати навушники",
+     "say": "копфгьорер аншліссен",
+     "exCs": "Hallo, ich will Kopfhörer anschließen.",
+     "exUk": "Привіт, хочу під’єднати навушники."
+    },
+    {
+     "cs": "Abo kündigen",
+     "uk": "скасувати підписку",
+     "say": "або кюндіґен",
+     "exCs": "Guten Tag, ich will Abo kündigen.",
+     "exUk": "Добрий день, хочу скасувати підписку."
+    },
+    {
+     "cs": "Fremder Link",
+     "uk": "чуже посилання",
+     "say": "фремдер лінк",
+     "exCs": "Entschuldigung, das ist ein fremder Link.",
+     "exUk": "Вибачте, це чуже посилання."
+    },
+    {
+     "cs": "Nachrichten prüfen",
+     "uk": "перевірити повідомлення",
+     "say": "нахріхтен прюфен",
+     "exCs": "Danke, ich muss Nachrichten prüfen.",
+     "exUk": "Дякую, мушу перевірити повідомлення."
+    },
+    {
+     "cs": "Gruppenchat",
+     "uk": "груповий чат",
+     "say": "ґруппенчет",
+     "exCs": "Hallo, das ist ein Gruppenchat.",
+     "exUk": "Привіт, це груповий чат."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш під’єднати навушники. Що кажеш?",
+     "right": "Ich will Kopfhörer anschließen.",
+     "wrong": [
+      "Das ist ein fremder Link.",
+      "Das ist ein Gruppenchat."
+     ],
+     "why": "Kopfhörer anschließen — під’єднати навушники."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Груповий чат.",
+     "sentence": "Hallo, das ist [ein Gruppenchat|ein fremder Link].",
+     "why": "Gruppenchat — груповий чат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Скасувати підписку.",
+     "right": "Guten Tag, Abo kündigen.",
+     "wrong": [
+      "Guten Tag, Abo kündigen ist.",
+      "Ist Guten Tag Abo kündigen."
+     ],
+     "why": "Abo kündigen — скасувати підписку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу під’єднати навушники». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will Kopfhörer anschließen.",
+     "why": "Kopfhörer anschließen — під’єднати навушники."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "під’єднати навушники",
+       "Kopfhörer anschließen"
+      ],
+      [
+       "скасувати підписку",
+       "Abo kündigen"
+      ],
+      [
+       "чуже посилання",
+       "Fremder Link"
+      ],
+      [
+       "перевірити повідомлення",
+       "Nachrichten prüfen"
+      ],
+      [
+       "груповий чат",
+       "Gruppenchat"
+      ]
+     ],
+     "why": "Це про повідомлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fremder Link. Gruppenchat. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Fremder Link — чуже посилання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У повідомленні.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was ist das?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist ein fremder Link."
+      ]
+     ],
+     "right": "Ти кажеш, що це чуже посилання.",
+     "wrong": [
+      "Ти кажеш, що посилання вміє варити суп.",
+      "Ти кажеш, що повідомлень не буває."
+     ],
+     "why": "Fremder Link — чуже посилання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «повідомлення» без діакритики.",
+     "sentence": "Danke, ich muss ___ prüfen.",
+     "answers": [
+      "Nachrichten"
+     ],
+     "hint": "Починається на N, 11 літер.",
+     "why": "Nachrichten prüfen — перевірити повідомлення."
+    }
+   ]
+  },
+  {
+   "title": "Відповіді й пауза",
+   "goal": "Відповідати вчасно й робити паузу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Nachricht zum Hören",
+     "uk": "голосове повідомлення",
+     "say": "нахріхт цум гьорен",
+     "exCs": "Hallo, das ist eine Nachricht zum Hören.",
+     "exUk": "Привіт, це голосове повідомлення."
+    },
+    {
+     "cs": "Späte Antwort",
+     "uk": "пізня відповідь",
+     "say": "шпете антворт",
+     "exCs": "Guten Tag, das ist eine späte Antwort.",
+     "exUk": "Добрий день, це пізня відповідь."
+    },
+    {
+     "cs": "Sofortige Antwort",
+     "uk": "відповідь одразу",
+     "say": "зофортіґе антворт",
+     "exCs": "Entschuldigung, das ist eine sofortige Antwort.",
+     "exUk": "Вибачте, це відповідь одразу."
+    },
+    {
+     "cs": "Handy in die Hand",
+     "uk": "телефон у руку",
+     "say": "генді ін ді ганд",
+     "exCs": "Danke, ich nehme das Handy in die Hand.",
+     "exUk": "Дякую, візьму телефон у руку."
+    },
+    {
+     "cs": "Pause vom Handy",
+     "uk": "перерва від телефону",
+     "say": "паузе фом генді",
+     "exCs": "Hallo, das ist eine Pause vom Handy.",
+     "exUk": "Привіт, це перерва від телефону."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це голосове повідомлення. Що кажеш?",
+     "right": "Das ist eine Nachricht zum Hören.",
+     "wrong": [
+      "Das ist eine späte Antwort.",
+      "Das ist eine Pause vom Handy."
+     ],
+     "why": "Nachricht zum Hören — голосове повідомлення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Голосове повідомлення.",
+     "right": "Guten Tag, Nachricht zum Hören.",
+     "wrong": [
+      "Guten Tag, Hören zum Nachricht ist.",
+      "Ist Guten Tag Nachricht zum Hören."
+     ],
+     "why": "Nachricht zum Hören — голосове повідомлення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це перерва від телефону». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine Pause vom Handy.",
+     "why": "Pause vom Handy — перерва від телефону."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "голосове повідомлення",
+       "Nachricht zum Hören"
+      ],
+      [
+       "пізня відповідь",
+       "Späte Antwort"
+      ],
+      [
+       "відповідь одразу",
+       "Sofortige Antwort"
+      ],
+      [
+       "телефон у руку",
+       "Handy in die Hand"
+      ],
+      [
+       "перерва від телефону",
+       "Pause vom Handy"
+      ]
+     ],
+     "why": "Це про відповіді."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Späte Antwort. Nachricht zum Hören. Der Kaffee ist hier.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Späte Antwort — пізня відповідь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Warum schreibst du nicht?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, das ist eine sofortige Antwort."
+      ]
+     ],
+     "right": "Ти кажеш, що це відповідь одразу.",
+     "wrong": [
+      "Ти кажеш, що відповідь поїхала у відпустку.",
+      "Ти кажеш, що ніхто не відповідає ніколи."
+     ],
+     "why": "Sofortige Antwort — відповідь одразу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «руку» без діакритики.",
+     "sentence": "Danke, ich nehme das Handy in die ___.",
+     "answers": [
+      "Hand"
+     ],
+     "hint": "Починається на H, чотири літери.",
+     "why": "Handy in die Hand — телефон у руку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Перерва від телефону.",
+     "sentence": "Hallo, das ist [eine Pause vom Handy|eine späte Antwort].",
+     "why": "Pause vom Handy — перерва від телефону."
+    }
+   ]
+  },
+  {
+   "title": "З життя: підозріле повідомлення",
+   "goal": "Розпізнати підозріле повідомлення.",
+   "repeat": [
+    "Fremder Link",
+    "Daten schützen",
+    "Passwort fürs Konto",
+    "Gruppenchat",
+    "Nachricht zum Hören",
+    "Pause vom Handy",
+    "Benachrichtigungen ausschalten",
+    "Prüfen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай повідомлення.",
+     "title": "Nachricht von Unbekannt",
+     "fields": [
+      [
+       "Text",
+       "fremder Link, Passwort fürs Konto"
+      ],
+      [
+       "Was will er",
+       "Nachrichten sofort prüfen"
+      ],
+      [
+       "Vorsicht",
+       "Daten schützen"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "підозріле повідомлення",
+     "wrong": [
+      "меню шкільної їдальні",
+      "квиток у кіно"
+     ],
+     "why": "Fremder Link, Passwort fürs Konto: підозріле повідомлення."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Ich habe einen fremden Link bekommen. Er fragt nach dem Passwort fürs Konto. Ich klicke nicht. Ich muss Daten schützen. Schick eine Nachricht zum Hören.",
+     "question": "Що пише друг?",
+     "right": "що отримав чуже посилання й просить пароль, тому нічого не натискає",
+     "wrong": [
+      "що виграв телефон і радіє",
+      "що просить тебе дати йому пароль"
+     ],
+     "why": "Fremder Link: чуже посилання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Pause vom Handy»?",
+     "right": "перерва від телефону",
+     "wrong": [
+      "окрема картина на стіні",
+      "стара кулінарна книга"
+     ],
+     "why": "Pause vom Handy — перерва від телефону."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "чуже посилання",
+       "Fremder Link"
+      ],
+      [
+       "захищати дані",
+       "Daten schützen"
+      ],
+      [
+       "груповий чат",
+       "Gruppenchat"
+      ],
+      [
+       "голосове повідомлення",
+       "Nachricht zum Hören"
+      ]
+     ],
+     "why": "Це слова про повідомлення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чуже посилання.",
+     "right": "Guten Tag, fremder Link.",
+     "wrong": [
+      "Guten Tag, Link fremder ist.",
+      "Ist Guten Tag fremder Link."
+     ],
+     "why": "Fremder Link — чуже посилання."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Danke! Teile nie das Passwort fürs Konto. Ich kann Benachrichtigungen ausschalten und eine Pause vom Handy machen.",
+     "question": "Що відповідаєш ти?",
+     "right": "що не можна ділитися паролем",
+     "wrong": [
+      "що пароль треба всім надіслати",
+      "що телефон треба викинути до річки"
+     ],
+     "why": "Passwort fürs Konto: пароль до акаунта."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Passwort fürs Konto. Daten schützen. Der Kaffee ist hier.",
+     "statement": "Це про шкільний іспит.",
+     "answer": false,
+     "why": "Daten schützen — захищати дані."
+    }
+   ]
+  },
+  {
+   "title": "Гра: телефон і соцмережі",
+   "goal": "Закріпити слова про телефон у грі.",
+   "repeat": [
+    "Schlaues Handy",
+    "Foto für die Story",
+    "Kommentar unter dem Foto",
+    "Zu viel Zeit am Handy",
+    "Schutzglas",
+    "Ladegerät in der Tasche",
+    "Abo kündigen",
+    "Späte Antwort"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "смартфон",
+       "Schlaues Handy"
+      ],
+      [
+       "фото в історію",
+       "Foto für die Story"
+      ],
+      [
+       "коментар під фото",
+       "Kommentar unter dem Foto"
+      ],
+      [
+       "захисне скло",
+       "Schutzglas"
+      ],
+      [
+       "скасувати підписку",
+       "Abo kündigen"
+      ]
+     ],
+     "why": "Це слова про телефон."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag, schlaues Handy.",
+      "Freund: Foto für die Story?",
+      "Du: Ja. Schutzglas und Ladegerät in der Tasche.",
+      "Freund: Zu viel Zeit am Handy!"
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зарядка в сумці»?",
+     "right": "Ladegerät in der Tasche",
+     "wrong": [
+      "Späte Antwort",
+      "Abo kündigen"
+     ],
+     "why": "Ladegerät in der Tasche — зарядка в сумці."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Kommentar unter dem Foto. Schutzglas.",
+     "statement": "Це про телефон.",
+     "answer": true,
+     "why": "Kommentar unter dem Foto — коментар під фото."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пізня відповідь.",
+     "right": "Guten Tag, späte Antwort.",
+     "wrong": [
+      "Guten Tag, Antwort späte ist.",
+      "Ist Guten Tag späte Antwort."
+     ],
+     "why": "Späte Antwort — пізня відповідь."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Clever} Handy.",
+      "{Foto} für die Story.",
+      "{Schutz} glas."
+     ],
+     "extra": [
+      "Display"
+     ],
+     "why": "Це фрази про телефон."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це смартфон». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist ein schlaues Handy.",
+     "why": "Schlaues Handy — смартфон."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «підписку» без діакритики.",
+     "sentence": "Entschuldigung, ich will ___ kündigen.",
+     "answers": [
+      "Abo"
+     ],
+     "hint": "Починається на A, три літери.",
+     "why": "Abo kündigen — скасувати підписку."
+    }
+   ]
+  }
+ ]
+}

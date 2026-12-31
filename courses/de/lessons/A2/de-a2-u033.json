@@ -1,0 +1,1336 @@
+{
+ "id": "de-a2-u033",
+ "lessons": [
+  {
+   "title": "У касі: який квиток і скільки місць",
+   "goal": "Попросити квиток у касі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Was kostet eine Fahrkarte",
+     "uk": "скільки коштує квиток",
+     "say": "вас костет айне фаркарте",
+     "exCs": "Guten Tag, was kostet eine Fahrkarte?",
+     "exUk": "Добрий день, скільки коштує квиток?"
+    },
+    {
+     "cs": "Einzelfahrschein",
+     "uk": "квиток в один бік",
+     "say": "айнцельфаршайн",
+     "exCs": "Guten Tag, ein Einzelfahrschein.",
+     "exUk": "Добрий день, квиток в один бік."
+    },
+    {
+     "cs": "Hin- und Rückfahrt",
+     "uk": "квиток туди й назад",
+     "say": "хін унт рюкфарт",
+     "exCs": "Entschuldigung, Hin- und Rückfahrt.",
+     "exUk": "Вибачте, квиток туди й назад."
+    },
+    {
+     "cs": "Einen Platz",
+     "uk": "одне місце",
+     "say": "айнен плац",
+     "exCs": "Entschuldigung, einen Platz.",
+     "exUk": "Вибачте, одне місце."
+    },
+    {
+     "cs": "Zwei Plätze",
+     "uk": "два місця",
+     "say": "цвай плеце",
+     "exCs": "Danke, zwei Plätze.",
+     "exUk": "Дякую, два місця."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти підійшов до каси. Що питаєш про ціну?",
+     "right": "Was kostet eine Fahrkarte?",
+     "wrong": [
+      "Einen Platz.",
+      "Zwei Plätze."
+     ],
+     "why": "Was kostet eine Fahrkarte — скільки коштує квиток."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки коштує квиток",
+       "Was kostet eine Fahrkarte"
+      ],
+      [
+       "квиток в один бік",
+       "Einzelfahrschein"
+      ],
+      [
+       "квиток туди й назад",
+       "Hin- und Rückfahrt"
+      ],
+      [
+       "одне місце",
+       "Einen Platz"
+      ],
+      [
+       "два місця",
+       "Zwei Plätze"
+      ]
+     ],
+     "why": "Це фрази для каси."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Einzelfahrschein. Hin- und Rückfahrt. Der Kaffee ist hier.",
+     "statement": "Це про квитки.",
+     "answer": true,
+     "why": "Hin- und Rückfahrt — квиток туди й назад."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У касі.",
+     "dialogue": [
+      [
+       "Kassiererin",
+       "Guten Tag. Was wünschen Sie?"
+      ],
+      [
+       "Du",
+       "Hin- und Rückfahrt. Zwei Plätze."
+      ]
+     ],
+     "right": "Тобі треба два місця туди й назад.",
+     "wrong": [
+      "Тобі треба одне місце в один бік.",
+      "Ти питаєш про ціну."
+     ],
+     "why": "Zwei Plätze — два місця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «місця». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Danke, zwei ___.",
+     "answers": [
+      "Plaetze"
+     ],
+     "hint": "Починається на P, сім літер.",
+     "why": "Plätze — місця. Без діакритики Plätze."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі треба одне місце.",
+     "sentence": "Entschuldigung, [einen Platz|zwei Plätze].",
+     "why": "Einen Platz — одне місце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Квиток в один бік.",
+     "right": "Guten Tag, ein Einzelfahrschein.",
+     "wrong": [
+      "Guten Tag, Fahrschein einfacher ist.",
+      "Ist guten Tag ein Einzelfahrschein."
+     ],
+     "why": "Einzelfahrschein — квиток в один бік."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, скільки коштує квиток». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, was kostet eine Fahrkarte nach Köln?",
+     "why": "Was kostet eine Fahrkarte — скільки коштує квиток."
+    }
+   ]
+  },
+  {
+   "title": "Відправлення, прибуття, платформа",
+   "goal": "Читати табло на вокзалі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Abfahrt um acht",
+     "uk": "відправлення о восьмій",
+     "say": "абфарт умм ахт",
+     "exCs": "Guten Tag, Abfahrt um acht.",
+     "exUk": "Добрий день, відправлення о восьмій."
+    },
+    {
+     "cs": "Ankunft um neun",
+     "uk": "прибуття о дев’ятій",
+     "say": "анкунфт умм нойн",
+     "exCs": "Guten Tag, Ankunft um neun.",
+     "exUk": "Добрий день, прибуття о дев’ятій."
+    },
+    {
+     "cs": "Gleis Nummer drei",
+     "uk": "платформа номер три",
+     "say": "ґлайс нуммер драй",
+     "exCs": "Entschuldigung, Gleis Nummer drei.",
+     "exUk": "Вибачте, платформа номер три."
+    },
+    {
+     "cs": "Das Gleis ist frei",
+     "uk": "платформа вільна",
+     "say": "дас ґлайс іст фрай",
+     "exCs": "Entschuldigung, das Gleis ist frei.",
+     "exUk": "Вибачте, платформа вільна."
+    },
+    {
+     "cs": "Fahrkartenautomat",
+     "uk": "автомат для квитків",
+     "say": "фаркартенаутомат",
+     "exCs": "Danke, Fahrkartenautomat.",
+     "exUk": "Дякую, автомат для квитків."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На табло час поїзда. Що кажеш про відправлення?",
+     "right": "Abfahrt um acht.",
+     "wrong": [
+      "Ankunft um neun.",
+      "Das Gleis ist frei."
+     ],
+     "why": "Abfahrt um acht — відправлення о восьмій."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Abfahrt um acht. Ankunft um neun. Der Kaffee ist hier.",
+     "statement": "Це про розклад.",
+     "answer": true,
+     "why": "Ankunft um neun — прибуття о дев’ятій."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Tourist",
+       "Wohin muss ich gehen?"
+      ],
+      [
+       "Du",
+       "Gleis Nummer drei. Das Gleis ist frei."
+      ]
+     ],
+     "right": "Іти треба на третю платформу.",
+     "wrong": [
+      "Іти треба до автомата.",
+      "Поїзд уже приїхав."
+     ],
+     "why": "Gleis Nummer drei — платформа номер три."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вісім».",
+     "sentence": "Guten Tag, Abfahrt um ___.",
+     "answers": [
+      "acht"
+     ],
+     "hint": "Починається на a, чотири літери.",
+     "why": "Acht — вісім."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Платформа вільна.",
+     "sentence": "Danke, [das Gleis ist frei|Abfahrt um acht].",
+     "why": "Das Gleis ist frei — платформа вільна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Автомат для квитків.",
+     "right": "Entschuldigung, Fahrkartenautomat.",
+     "wrong": [
+      "Entschuldigung, Fahrkarten Automat ist.",
+      "Ist Entschuldigung Fahrkartenautomat."
+     ],
+     "why": "Fahrkartenautomat — автомат для квитків."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, прибуття о дев’ятій». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, Ankunft um neun am Gleis.",
+     "why": "Ankunft um neun — прибуття о дев’ятій."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відправлення о восьмій",
+       "Abfahrt um acht"
+      ],
+      [
+       "прибуття о дев’ятій",
+       "Ankunft um neun"
+      ],
+      [
+       "платформа номер три",
+       "Gleis Nummer drei"
+      ],
+      [
+       "платформа вільна",
+       "Das Gleis ist frei"
+      ],
+      [
+       "автомат для квитків",
+       "Fahrkartenautomat"
+      ]
+     ],
+     "why": "Це фрази для вокзалу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: каса й табло",
+   "goal": "Повторити фрази про квиток і розклад.",
+   "repeat": [
+    "Was kostet eine Fahrkarte",
+    "Hin- und Rückfahrt",
+    "Einen Platz",
+    "Abfahrt um acht",
+    "Ankunft um neun",
+    "Gleis Nummer drei",
+    "Das Gleis ist frei",
+    "Fahrkartenautomat"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки коштує квиток",
+       "Was kostet eine Fahrkarte"
+      ],
+      [
+       "квиток туди й назад",
+       "Hin- und Rückfahrt"
+      ],
+      [
+       "одне місце",
+       "Einen Platz"
+      ],
+      [
+       "відправлення о восьмій",
+       "Abfahrt um acht"
+      ],
+      [
+       "прибуття о дев’ятій",
+       "Ankunft um neun"
+      ]
+     ],
+     "why": "Це фрази про квиток і розклад."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kassiererin: Guten Tag. Was wünschen Sie?",
+      "Du: Hin- und Rückfahrt. Einen Platz.",
+      "Kassiererin: Abfahrt um acht.",
+      "Du: Gleis Nummer drei? Danke."
+     ],
+     "why": "Спершу квиток, потім платформа."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «платформа номер три»?",
+     "right": "Gleis Nummer drei",
+     "wrong": [
+      "Fahrkartenautomat jetzt",
+      "Abfahrt heute um acht"
+     ],
+     "why": "Gleis Nummer drei — платформа номер три."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das Gleis ist frei. Abfahrt um acht.",
+     "statement": "Платформа вільна.",
+     "answer": true,
+     "why": "Das Gleis ist frei — платформа вільна."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Guten Tag, [was kostet eine Fahrkarte|Fahrkartenautomat].",
+     "why": "Was kostet eine Fahrkarte — скільки коштує квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вільна».",
+     "sentence": "Danke, das Gleis ist ___.",
+     "answers": [
+      "frei"
+     ],
+     "hint": "Починається на f, чотири літери.",
+     "why": "Frei — вільний. Без діакритики frei."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Одне місце.",
+     "right": "Danke, einen Platz.",
+     "wrong": [
+      "Danke, Platz einen ist.",
+      "Ist danke einen Platz."
+     ],
+     "why": "Einen Platz — одне місце."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, квиток туди й назад». Почни зі слова «Danke».",
+     "sentence": "Danke, Hin- und Rückfahrt nach Berlin bitte.",
+     "why": "Hin- und Rückfahrt — квиток туди й назад."
+    }
+   ]
+  },
+  {
+   "title": "Пересадка, контроль, черга",
+   "goal": "Розібратися з пересадкою й контролем.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich steige um",
+     "uk": "пересаджуюсь",
+     "say": "іх штайґе ум",
+     "exCs": "Guten Tag, ich steige um.",
+     "exUk": "Добрий день, пересаджуюсь."
+    },
+    {
+     "cs": "Ich habe einen Anschluss",
+     "uk": "в мене пересадка",
+     "say": "іх габе айнен аншлус",
+     "exCs": "Guten Tag, ich habe einen Anschluss.",
+     "exUk": "Добрий день, в мене пересадка."
+    },
+    {
+     "cs": "Fahrkartenkontrolle",
+     "uk": "контроль квитків",
+     "say": "фаркартенконтроле",
+     "exCs": "Entschuldigung, Fahrkartenkontrolle.",
+     "exUk": "Вибачте, контроль квитків."
+    },
+    {
+     "cs": "Gültiger Fahrschein",
+     "uk": "дійсний квиток",
+     "say": "ґюльтіґер фаршайн",
+     "exCs": "Entschuldigung, gültiger Fahrschein.",
+     "exUk": "Вибачте, дійсний квиток."
+    },
+    {
+     "cs": "Da steht eine Warteschlange",
+     "uk": "тут є черга",
+     "say": "да штет айне вартешлянґе",
+     "exCs": "Danke, da steht eine Warteschlange.",
+     "exUk": "Дякую, тут є черга."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти міняєш поїзд. Що кажеш?",
+     "right": "Ich steige um.",
+     "wrong": [
+      "Da steht eine Warteschlange.",
+      "Gültiger Fahrschein."
+     ],
+     "why": "Ich steige um — пересаджуюсь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У поїзді.",
+     "dialogue": [
+      [
+       "Zugbegleiter",
+       "Fahrkartenkontrolle."
+      ],
+      [
+       "Du",
+       "Guten Tag. Gültiger Fahrschein."
+      ]
+     ],
+     "right": "Ти показуєш дійсний квиток.",
+     "wrong": [
+      "Ти стоїш у черзі.",
+      "Ти пересаджуєшся."
+     ],
+     "why": "Gültiger Fahrschein — дійсний квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «черга».",
+     "sentence": "Danke, hier ist eine ___.",
+     "answers": [
+      "Warteschlange"
+     ],
+     "hint": "Починається на W, 13 літер.",
+     "why": "Warteschlange — черга."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тут є черга.",
+     "sentence": "Entschuldigung, [da steht eine Warteschlange|ich steige um].",
+     "why": "Da steht eine Warteschlange — тут є черга."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "В мене пересадка.",
+     "right": "Guten Tag, ich habe einen Anschluss.",
+     "wrong": [
+      "Guten Tag, Anschluss habe ich ist.",
+      "Ist guten Tag ich habe einen Anschluss."
+     ],
+     "why": "Ich habe einen Anschluss — в мене пересадка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, контроль квитків». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, Fahrkartenkontrolle im Zug.",
+     "why": "Fahrkartenkontrolle — контроль квитків."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пересаджуюсь",
+       "Ich steige um"
+      ],
+      [
+       "в мене пересадка",
+       "Ich habe einen Anschluss"
+      ],
+      [
+       "контроль квитків",
+       "Fahrkartenkontrolle"
+      ],
+      [
+       "дійсний квиток",
+       "Gültiger Fahrschein"
+      ],
+      [
+       "тут є черга",
+       "Da steht eine Warteschlange"
+      ]
+     ],
+     "why": "Це фрази для поїздки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich steige um. Ich habe einen Anschluss. Der Kaffee ist hier.",
+     "statement": "Це про пересадку.",
+     "answer": true,
+     "why": "Ich habe einen Anschluss — в мене пересадка."
+    }
+   ]
+  },
+  {
+   "title": "Встигаю, не встигаю, скасований рейс",
+   "goal": "Сказати, чи встигаєш на поїзд.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Wir kommen pünktlich an",
+     "uk": "приїдемо вчасно",
+     "say": "вір комен пюнктліх ан",
+     "exCs": "Guten Tag, wir kommen pünktlich an.",
+     "exUk": "Добрий день, приїдемо вчасно."
+    },
+    {
+     "cs": "Wir kommen zu spät an",
+     "uk": "приїдемо пізно",
+     "say": "вір комен цу шпет ан",
+     "exCs": "Guten Tag, wir kommen zu spät an.",
+     "exUk": "Добрий день, приїдемо пізно."
+    },
+    {
+     "cs": "Ich schaffe es nicht",
+     "uk": "я не встигаю",
+     "say": "іх шафе ес ніхт",
+     "exCs": "Entschuldigung, ich schaffe es nicht.",
+     "exUk": "Вибачте, я не встигаю."
+    },
+    {
+     "cs": "Ich schaffe es",
+     "uk": "я встигаю",
+     "say": "іх шафе ес",
+     "exCs": "Entschuldigung, ich schaffe es.",
+     "exUk": "Вибачте, я встигаю."
+    },
+    {
+     "cs": "Ausgefallene Verbindung",
+     "uk": "скасований рейс",
+     "say": "аусґефаллене фербіндунґ",
+     "exCs": "Danke, ausgefallene Verbindung.",
+     "exUk": "Дякую, скасований рейс."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти біжиш, поїзд скоро поїде. Що кажеш?",
+     "right": "Ich schaffe es nicht.",
+     "wrong": [
+      "Ich schaffe es.",
+      "Wir kommen pünktlich an."
+     ],
+     "why": "Ich schaffe es nicht — я не встигаю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вчасно». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, wir kommen ___ an.",
+     "answers": [
+      "puenktlich"
+     ],
+     "hint": "Починається на p, 10 літер.",
+     "why": "Pünktlich — вчасно. Без діакритики pünktlich."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти встигаєш.",
+     "sentence": "Entschuldigung, [ich schaffe es|ich schaffe es nicht].",
+     "why": "Ich schaffe es — я встигаю."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Скасований рейс.",
+     "right": "Danke, ausgefallene Verbindung.",
+     "wrong": [
+      "Danke, Verbindung ausgefallene ist.",
+      "Ist danke ausgefallene Verbindung."
+     ],
+     "why": "Ausgefallene Verbindung — скасований рейс."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, приїдемо пізно». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, wir kommen zu spät am Bahnhof an.",
+     "why": "Wir kommen zu spät an — приїдемо пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "приїдемо вчасно",
+       "Wir kommen pünktlich an"
+      ],
+      [
+       "приїдемо пізно",
+       "Wir kommen zu spät an"
+      ],
+      [
+       "я не встигаю",
+       "Ich schaffe es nicht"
+      ],
+      [
+       "я встигаю",
+       "Ich schaffe es"
+      ],
+      [
+       "скасований рейс",
+       "Ausgefallene Verbindung"
+      ]
+     ],
+     "why": "Це фрази про час у дорозі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wir kommen zu spät an. Ausgefallene Verbindung. Der Kaffee ist hier.",
+     "statement": "Це про запізнення.",
+     "answer": true,
+     "why": "Wir kommen zu spät an — приїдемо пізно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Freund",
+       "Schaffst du es?"
+      ],
+      [
+       "Du",
+       "Nein. Ich schaffe es nicht. Ausgefallene Verbindung."
+      ]
+     ],
+     "right": "Ти не встигаєш, рейс скасовано.",
+     "wrong": [
+      "Ти встигаєш.",
+      "Ти приїдеш вчасно."
+     ],
+     "why": "Ich schaffe es nicht — я не встигаю."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на вокзалі",
+   "goal": "Закріпити розмову про рейси.",
+   "repeat": [
+    "Ich steige um",
+    "Ich habe einen Anschluss",
+    "Gültiger Fahrschein",
+    "Da steht eine Warteschlange",
+    "Wir kommen pünktlich an",
+    "Ich schaffe es nicht",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Hallo. Schaffst du es?",
+      "Du: Ich schaffe es nicht. Da steht eine Warteschlange.",
+      "Freund: Und der Anschluss?",
+      "Du: Ich habe einen Anschluss. Wir kommen zu spät an. Danke."
+     ],
+     "why": "Через чергу ти не встигаєш."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Zugbegleiter",
+       "Haben Sie einen gültigen Fahrschein?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, gültiger Fahrschein. Ich steige um."
+      ]
+     ],
+     "right": "Квиток дійсний, ти пересаджуєшся.",
+     "wrong": [
+      "Квиток недійсний.",
+      "Ти стоїш у черзі."
+     ],
+     "why": "Gültiger Fahrschein — дійсний квиток."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, приїдемо вчасно». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wir kommen heute pünktlich am Bahnhof an.",
+     "why": "Wir kommen pünktlich an — приїдемо вчасно."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Пересаджуєшся",
+       "Ich steige um."
+      ],
+      [
+       "Пересадка є",
+       "Ich habe einen Anschluss."
+      ],
+      [
+       "Квиток дійсний",
+       "Gültiger Fahrschein."
+      ],
+      [
+       "Є черга",
+       "Da steht eine Warteschlange."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я не встигаю.",
+     "right": "Danke, ich schaffe es nicht.",
+     "wrong": [
+      "Danke, schaffe ich es nicht ist.",
+      "Ist danke ich schaffe es nicht."
+     ],
+     "why": "Ich schaffe es nicht — я не встигаю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, wir kommen pünktlich an. Ich schaffe es nicht.",
+     "statement": "Ти кажеш обидві фрази.",
+     "answer": true,
+     "why": "Wir kommen pünktlich an — приїдемо вчасно."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «тут є черга»?",
+     "right": "Da steht eine Warteschlange",
+     "wrong": [
+      "Ich schaffe es heute sofort nicht",
+      "Ich steige hier um"
+     ],
+     "why": "Da steht eine Warteschlange — тут є черга."
+    }
+   ]
+  },
+  {
+   "title": "Наступний рейс, віконце каси, годинник",
+   "goal": "Орієнтуватися, коли рейсів багато.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Nächste Verbindung",
+     "uk": "наступний рейс",
+     "say": "нехсте фербіндунґ",
+     "exCs": "Guten Tag, nächste Verbindung.",
+     "exUk": "Добрий день, наступний рейс."
+    },
+    {
+     "cs": "Die Verbindung fährt stündlich",
+     "uk": "рейс їде щогодини",
+     "say": "ді фербіндунґ фєрт штюндліх",
+     "exCs": "Guten Tag, die Verbindung fährt stündlich.",
+     "exUk": "Добрий день, рейс їде щогодини."
+    },
+    {
+     "cs": "Der Schalter ist geschlossen",
+     "uk": "віконце зачинене",
+     "say": "дер шалтер іст ґешлоссен",
+     "exCs": "Entschuldigung, der Schalter ist geschlossen.",
+     "exUk": "Вибачте, віконце зачинене."
+    },
+    {
+     "cs": "Der Schalter ist geöffnet",
+     "uk": "віконце відчинене",
+     "say": "дер шалтер іст ґеоффнет",
+     "exCs": "Entschuldigung, der Schalter ist geöffnet.",
+     "exUk": "Вибачте, віконце відчинене."
+    },
+    {
+     "cs": "Die Uhr am Bahnhof",
+     "uk": "годинник на вокзалі",
+     "say": "ді ур ам банхоф",
+     "exCs": "Danke, die Uhr am Bahnhof.",
+     "exUk": "Дякую, годинник на вокзалі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Твій рейс поїхав. Що кажеш?",
+     "right": "Nächste Verbindung.",
+     "wrong": [
+      "Der Schalter ist geschlossen.",
+      "Die Uhr am Bahnhof."
+     ],
+     "why": "Nächste Verbindung — наступний рейс."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Віконце відчинене.",
+     "sentence": "Guten Tag, [der Schalter ist geöffnet|der Schalter ist geschlossen].",
+     "why": "Der Schalter ist geöffnet — віконце відчинене."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Годинник на вокзалі.",
+     "right": "Danke, die Uhr am Bahnhof.",
+     "wrong": [
+      "Danke, Bahnhof Uhr am ist.",
+      "Ist danke die Uhr am Bahnhof."
+     ],
+     "why": "Die Uhr am Bahnhof — годинник на вокзалі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, віконце зачинене». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, der Schalter ist bis morgen früh geschlossen.",
+     "why": "Der Schalter ist geschlossen — віконце зачинене."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "наступний рейс",
+       "Nächste Verbindung"
+      ],
+      [
+       "рейс їде щогодини",
+       "Die Verbindung fährt stündlich"
+      ],
+      [
+       "віконце зачинене",
+       "Der Schalter ist geschlossen"
+      ],
+      [
+       "віконце відчинене",
+       "Der Schalter ist geöffnet"
+      ],
+      [
+       "годинник на вокзалі",
+       "Die Uhr am Bahnhof"
+      ]
+     ],
+     "why": "Це фрази про вокзал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Nächste Verbindung. Der Schalter ist geöffnet. Der Kaffee ist hier.",
+     "statement": "Це про вокзал.",
+     "answer": true,
+     "why": "Der Schalter ist geöffnet — віконце відчинене."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Tourist",
+       "Wann fährt die nächste Verbindung?"
+      ],
+      [
+       "Du",
+       "Die Verbindung fährt stündlich. Der Schalter ist geschlossen."
+      ]
+     ],
+     "right": "Рейси щогодини, віконце зачинене.",
+     "wrong": [
+      "Віконце відчинене.",
+      "Рейс скасований."
+     ],
+     "why": "Die Verbindung fährt stündlich — рейс їде щогодини."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «зачинене».",
+     "sentence": "Entschuldigung, der Schalter ist ___.",
+     "answers": [
+      "geschlossen"
+     ],
+     "hint": "Починається на g, 11 літер.",
+     "why": "geschlossen — зачинене. Без діакритики geschlossen."
+    }
+   ]
+  },
+  {
+   "title": "Знижки: діти, пенсіонери, студенти",
+   "goal": "Розуміти знижки на квитки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Der Fahrschein ist günstig",
+     "uk": "проїзний дешевий",
+     "say": "дер фаршайн іст ґюнстіх",
+     "exCs": "Guten Tag, der Fahrschein ist günstig.",
+     "exUk": "Добрий день, проїзний дешевий."
+    },
+    {
+     "cs": "Der Fahrschein ist teuer",
+     "uk": "проїзний дорогий",
+     "say": "дер фаршайн іст тойер",
+     "exCs": "Guten Tag, der Fahrschein ist teuer.",
+     "exUk": "Добрий день, проїзний дорогий."
+    },
+    {
+     "cs": "Ermäßigung für Kinder",
+     "uk": "знижка для дітей",
+     "say": "ермесіґунґ фюр кіндер",
+     "exCs": "Entschuldigung, Ermäßigung für Kinder.",
+     "exUk": "Вибачте, знижка для дітей."
+    },
+    {
+     "cs": "Ermäßigung für Senioren",
+     "uk": "знижка для пенсіонерів",
+     "say": "ермесіґунґ фюр зеніорен",
+     "exCs": "Entschuldigung, Ermäßigung für Senioren.",
+     "exUk": "Вибачте, знижка для пенсіонерів."
+    },
+    {
+     "cs": "Studentenrabatt",
+     "uk": "знижка для студентів",
+     "say": "штудентенрабат",
+     "exCs": "Danke, Studentenrabatt.",
+     "exUk": "Дякую, знижка для студентів."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про дешевий проїзний. Що кажеш?",
+     "right": "Der Fahrschein ist günstig.",
+     "wrong": [
+      "Der Fahrschein ist teuer.",
+      "Ermäßigung für Kinder."
+     ],
+     "why": "Der Fahrschein ist günstig — проїзний дешевий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Проїзний дорогий.",
+     "right": "Entschuldigung, der Fahrschein ist teuer.",
+     "wrong": [
+      "Entschuldigung, teurer Fahrschein ist ist.",
+      "Ist Entschuldigung der Fahrschein ist teuer."
+     ],
+     "why": "Der Fahrschein ist teuer — проїзний дорогий."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, знижка для дітей». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, Ermäßigung für Kinder gilt hier.",
+     "why": "Ermäßigung für Kinder — знижка для дітей."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "проїзний дешевий",
+       "Der Fahrschein ist günstig"
+      ],
+      [
+       "проїзний дорогий",
+       "Der Fahrschein ist teuer"
+      ],
+      [
+       "знижка для дітей",
+       "Ermäßigung für Kinder"
+      ],
+      [
+       "знижка для пенсіонерів",
+       "Ermäßigung für Senioren"
+      ],
+      [
+       "знижка для студентів",
+       "Studentenrabatt"
+      ]
+     ],
+     "why": "Це фрази про ціни."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ermäßigung für Kinder. Ermäßigung für Senioren. Der Kaffee ist hier.",
+     "statement": "Це про знижки.",
+     "answer": true,
+     "why": "Ermäßigung für Senioren — знижка для пенсіонерів."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У касі.",
+     "dialogue": [
+      [
+       "Oma",
+       "Gibt es eine Ermäßigung?"
+      ],
+      [
+       "Du",
+       "Ja. Ermäßigung für Senioren. Und Ermäßigung für Kinder."
+      ]
+     ],
+     "right": "Є знижка для пенсіонерів і дітей.",
+     "wrong": [
+      "Є тільки студентська знижка.",
+      "Знижок немає."
+     ],
+     "why": "Ermäßigung für Kinder — знижка для дітей."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «дешевий». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, der Fahrschein ist ___.",
+     "answers": [
+      "guenstig"
+     ],
+     "hint": "Починається на g, вісім літер.",
+     "why": "günstig — дешевий. Без діакритики günstig."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Знижка для студентів.",
+     "sentence": "Danke, [Studentenrabatt|Ermäßigung für Kinder].",
+     "why": "Studentenrabatt — знижка для студентів."
+    }
+   ]
+  },
+  {
+   "title": "З життя: табло, SMS і розклад",
+   "goal": "Прочитати табло й повідомлення.",
+   "repeat": [
+    "Hin- und Rückfahrt",
+    "Abfahrt um acht",
+    "Gleis Nummer drei",
+    "Wir kommen pünktlich an",
+    "Ich schaffe es nicht",
+    "Nächste Verbindung",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай табло на вокзалі.",
+     "title": "Abfahrten",
+     "fields": [
+      [
+       "Köln",
+       "8:00"
+      ],
+      [
+       "Bahnsteig",
+       "3"
+      ],
+      [
+       "Ausgefallene Verbindung",
+       "9:00"
+      ]
+     ],
+     "question": "Звідки поїзд о восьмій?",
+     "right": "з третьої платформи",
+     "wrong": [
+      "з другої платформи й із запізненням",
+      "з каси біля входу на вокзал"
+     ],
+     "why": "Gleis 3: платформа номер три."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Hallo! Ich habe Hin- und Rückfahrt. Abfahrt um acht, Gleis Nummer drei. Wir kommen pünktlich an. Ich warte auf dich.",
+     "question": "Що в SMS?",
+     "right": "друг має квиток туди й назад і чекає на платформі",
+     "wrong": [
+      "друг питає, скільки коштує квиток, і просить гроші",
+      "друг скасував поїздку й їде додому автобусом"
+     ],
+     "why": "Hin- und Rückfahrt — квиток туди й назад."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На табло «Abfahrt». Що це?",
+     "right": "відправлення",
+     "wrong": [
+      "прибуття",
+      "пересадка"
+     ],
+     "why": "Abfahrt — відправлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "квиток туди й назад",
+       "Hin- und Rückfahrt"
+      ],
+      [
+       "платформа номер три",
+       "Gleis Nummer drei"
+      ],
+      [
+       "приїдемо вчасно",
+       "Wir kommen pünktlich an"
+      ],
+      [
+       "я не встигаю",
+       "Ich schaffe es nicht"
+      ]
+     ],
+     "why": "Це фрази про поїздку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відправлення о восьмій.",
+     "right": "Hallo, Abfahrt um acht.",
+     "wrong": [
+      "Hallo, um acht Abfahrt ist.",
+      "Ist hallo Abfahrt um acht."
+     ],
+     "why": "Abfahrt um acht — відправлення о восьмій."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Hallo! Ich schaffe es nicht. Die Verbindung fährt stündlich. Ich komme zu spät, die nächste Verbindung ist um neun. Danke.",
+     "question": "Що в SMS?",
+     "right": "ти спізнюєшся й поїдеш наступним рейсом",
+     "wrong": [
+      "ти скасував поїздку, бо квиток був задорогий",
+      "ти просиш друга купити тобі квиток на потяг"
+     ],
+     "why": "Nächste Verbindung — наступний рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich schaffe es nicht. Die nächste Verbindung fährt in einer Stunde.",
+     "statement": "Ти їдеш наступним рейсом.",
+     "answer": true,
+     "why": "Nächste Verbindung — наступний рейс."
+    }
+   ]
+  },
+  {
+   "title": "Гра: на вокзал",
+   "goal": "Закріпити фрази про квиток і розклад у грі.",
+   "repeat": [
+    "Einzelfahrschein",
+    "Zwei Plätze",
+    "Ich steige um",
+    "Wir kommen zu spät an",
+    "Ausgefallene Verbindung",
+    "Ermäßigung für Kinder",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт на вокзалі. З’єднай.",
+     "pairs": [
+      [
+       "квиток в один бік",
+       "Einzelfahrschein"
+      ],
+      [
+       "два місця",
+       "Zwei Plätze"
+      ],
+      [
+       "пересаджуюсь",
+       "Ich steige um"
+      ],
+      [
+       "приїдемо пізно",
+       "Wir kommen zu spät an"
+      ],
+      [
+       "знижка для дітей",
+       "Ermäßigung für Kinder"
+      ]
+     ],
+     "why": "Це фрази про вокзал."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Einzelfahrschein.",
+      "Du: Hallo. Zwei Plätze. Ermäßigung für Kinder?",
+      "Katze: Ausgefallene Verbindung. Ich steige um.",
+      "Du: Gut. Wir kommen zu spät an. Danke."
+     ],
+     "why": "Спершу квитки, потім скасований рейс."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «скасований рейс»?",
+     "right": "Ausgefallene Verbindung",
+     "wrong": [
+      "Zwei Plätze heute",
+      "Ich steige sofort um"
+     ],
+     "why": "Ausgefallene Verbindung — скасований рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich steige um. Wir kommen zu spät an.",
+     "statement": "Ти пересаджуєшся.",
+     "answer": true,
+     "why": "Ich steige um — пересаджуюсь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Два місця.",
+     "right": "Hallo, zwei Plätze.",
+     "wrong": [
+      "Hallo, Plätze zwei ist.",
+      "Ist hallo zwei Plätze."
+     ],
+     "why": "Zwei Plätze — два місця."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Einzelfahrschein} Fahrschein.",
+      "{Ich steige um} zur nächsten.",
+      "{Ausgefallene} Verbindung."
+     ],
+     "extra": [
+      "Hin- und Rückfahrt"
+     ],
+     "why": "Це фрази про вокзал."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, знижка для дітей». Почни зі слова «Hallo».",
+     "sentence": "Hallo, Ermäßigung für Kinder gilt heute.",
+     "why": "Ermäßigung für Kinder — знижка для дітей."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рейс».",
+     "sentence": "Hallo, nächste ___.",
+     "answers": [
+      "Verbindung"
+     ],
+     "hint": "Починається на V, 10 літер.",
+     "why": "Verbindung — рейс, з’єднання."
+    }
+   ]
+  }
+ ]
+}

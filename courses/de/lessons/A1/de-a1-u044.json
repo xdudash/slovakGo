@@ -1,0 +1,1340 @@
+{
+ "id": "de-a1-u044",
+ "lessons": [
+  {
+   "title": "Таксист, лічильник, замовити, багажник",
+   "goal": "Назвати адресу.",
+   "repeat": [
+    "Taxi",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Taxifahrer",
+     "uk": "таксист",
+     "say": "таксіфарер",
+     "exCs": "Der Taxifahrer ist nett.",
+     "exUk": "Таксист привітний."
+    },
+    {
+     "cs": "Taxameter",
+     "uk": "таксометр",
+     "say": "таксаметер",
+     "exCs": "Das Taxameter läuft.",
+     "exUk": "Таксометр рахує."
+    },
+    {
+     "cs": "bestellen",
+     "uk": "замовити",
+     "say": "бештеллен",
+     "exCs": "Ich möchte ein Taxi bestellen.",
+     "exUk": "Хочу замовити таксі."
+    },
+    {
+     "cs": "Kofferraum",
+     "uk": "багажник",
+     "say": "кофферраум",
+     "exCs": "Der Kofferraum ist offen.",
+     "exUk": "Багажник відкритий."
+    },
+    {
+     "cs": "Zu dieser Adresse",
+     "uk": "на цю адресу",
+     "say": "цу дізер адресе",
+     "exCs": "Guten Tag, zu dieser Adresse bitte.",
+     "exUk": "Добрий день, на цю адресу будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти називаєш адресу. Що кажеш?",
+     "right": "Zu dieser Adresse bitte.",
+     "wrong": [
+      "Der Taxifahrer ist nett.",
+      "Der Kofferraum ist offen."
+     ],
+     "why": "Zu dieser Adresse — на цю адресу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "таксист",
+       "Taxifahrer"
+      ],
+      [
+       "таксометр",
+       "Taxameter"
+      ],
+      [
+       "замовити",
+       "bestellen"
+      ],
+      [
+       "багажник",
+       "Kofferraum"
+      ],
+      [
+       "на цю адресу",
+       "Zu dieser Adresse"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Bestellen, Taxifahrer, Taxameter, Kofferraum. Das ist Taxi.",
+     "statement": "Це про таксі.",
+     "answer": true,
+     "why": "Taxameter — таксометр."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У таксі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Zu dieser Adresse bitte."
+      ],
+      [
+       "Taxifahrer",
+       "Danke. Wir fahren."
+      ]
+     ],
+     "right": "Таксист їде.",
+     "wrong": [
+      "Таксист відмовляє.",
+      "Таксист спить."
+     ],
+     "why": "Zu dieser Adresse — на цю адресу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «багажник».",
+     "sentence": "Der ___ ist offen.",
+     "answers": [
+      "Kofferraum"
+     ],
+     "hint": "Починається на K, 10 літер.",
+     "why": "Kofferraum — багажник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що таксист привітний.",
+     "sentence": "[Der Taxifahrer|Das Taxameter] ist nett.",
+     "why": "Taxifahrer — таксист."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти називаєш адресу.",
+     "right": "Zu dieser Adresse bitte.",
+     "wrong": [
+      "Bitte zu dieser Adresse ist.",
+      "Ist zu dieser Adresse bitte."
+     ],
+     "why": "Zu dieser Adresse — на цю адресу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Таксометр рахує». Почни зі слова «Das».",
+     "sentence": "Das Taxameter läuft schon.",
+     "why": "Taxameter — таксометр."
+    }
+   ]
+  },
+  {
+   "title": "Багаж, ремінь, пристебнути, прискорити",
+   "goal": "Попросити відвезти.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Bahnhof",
+    "Taxifahrer"
+   ],
+   "words": [
+    {
+     "cs": "Gepäck",
+     "uk": "багаж",
+     "say": "ґепек",
+     "exCs": "Das Gepäck ist hinten.",
+     "exUk": "Багаж позаду."
+    },
+    {
+     "cs": "Sicherheitsgurt",
+     "uk": "ремінь",
+     "say": "зіхерхайтсґурт",
+     "exCs": "Der Sicherheitsgurt ist am Sitz.",
+     "exUk": "Ремінь біля сидіння."
+    },
+    {
+     "cs": "anschnallen",
+     "uk": "пристебнути",
+     "say": "аншналлен",
+     "exCs": "Ich möchte mich anschnallen.",
+     "exUk": "Хочу пристебнутися."
+    },
+    {
+     "cs": "schneller fahren",
+     "uk": "прискоритися",
+     "say": "шнеллер фарен",
+     "exCs": "Können Sie schneller fahren?",
+     "exUk": "Можете прискоритися?"
+    },
+    {
+     "cs": "Fahren Sie mich",
+     "uk": "відвезіть мене",
+     "say": "фарен зі міх",
+     "exCs": "Guten Tag, fahren Sie mich zum Bahnhof.",
+     "exUk": "Добрий день, відвезіть мене на вокзал."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш відвезти. Що кажеш?",
+     "right": "Fahren Sie mich zum Bahnhof.",
+     "wrong": [
+      "Das Gepäck ist hinten.",
+      "Der Sicherheitsgurt ist am Sitz."
+     ],
+     "why": "Fahren Sie mich — відвезіть мене."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gepäck, Sicherheitsgurt, schneller fahren. Das ist die Fahrt.",
+     "statement": "Це про поїздку.",
+     "answer": true,
+     "why": "Sicherheitsgurt — ремінь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У таксі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Fahren Sie mich zum Bahnhof."
+      ],
+      [
+       "Taxifahrer",
+       "Danke. Steigen Sie ein."
+      ]
+     ],
+     "right": "Таксист просить сісти.",
+     "wrong": [
+      "Таксист просить вийти.",
+      "Таксист їде геть."
+     ],
+     "why": "Fahren Sie mich — відвезіть мене."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ремінь».",
+     "sentence": "Der ___ ist am Sitz.",
+     "answers": [
+      "Reisepass"
+     ],
+     "hint": "Починається на R, дев’ять літер.",
+     "why": "Sicherheitsgurt — ремінь."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що багаж позаду.",
+     "sentence": "[Das Gepäck|Der Sicherheitsgurt] ist hinten.",
+     "why": "Gepäck — багаж."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш відвезти.",
+     "right": "Fahren Sie mich.",
+     "wrong": [
+      "Mich fahren Sie ist.",
+      "Ist fahren Sie mich."
+     ],
+     "why": "Fahren Sie mich — відвезіть мене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Хочу пристебнутися». Почни зі слова «Ich».",
+     "sentence": "Ich möchte mich anschnallen.",
+     "why": "Anschnallen — пристебнути."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "багаж",
+       "Gepäck"
+      ],
+      [
+       "ремінь",
+       "Sicherheitsgurt"
+      ],
+      [
+       "пристебнути",
+       "anschnallen"
+      ],
+      [
+       "прискоритися",
+       "schneller fahren"
+      ],
+      [
+       "відвезіть мене",
+       "Fahren Sie mich"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: таксі",
+   "goal": "Повторити слова про таксі.",
+   "repeat": [
+    "Taxifahrer",
+    "Taxameter",
+    "bestellen",
+    "Kofferraum",
+    "Gepäck",
+    "Sicherheitsgurt",
+    "Zu dieser Adresse",
+    "Fahren Sie mich"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "таксист",
+       "Taxifahrer"
+      ],
+      [
+       "замовити",
+       "bestellen"
+      ],
+      [
+       "багаж",
+       "Gepäck"
+      ],
+      [
+       "на цю адресу",
+       "Zu dieser Adresse"
+      ],
+      [
+       "відвезіть мене",
+       "Fahren Sie mich"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich möchte ein Taxi bestellen.",
+      "Disponent: Wohin fahren Sie?",
+      "Du: Zu dieser Adresse.",
+      "Disponent: Wir kommen."
+     ],
+     "why": "Спершу замовлення, потім адреса."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «таксометр»?",
+     "right": "Taxameter",
+     "wrong": [
+      "Kofferraum",
+      "Sicherheitsgurt"
+     ],
+     "why": "Taxameter — таксометр."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Taxifahrer ist nett. Das Gepäck ist hinten.",
+     "statement": "Багаж позаду.",
+     "answer": true,
+     "why": "Gepäck — багаж."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Der Kofferraum|Das Taxameter] ist offen.",
+     "why": "Kofferraum — багажник."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «замовити».",
+     "sentence": "Ich möchte ein Taxi ___.",
+     "answers": [
+      "bestellen"
+     ],
+     "hint": "Починається на b, дев’ять літер.",
+     "why": "Bestellen — замовити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти називаєш адресу.",
+     "right": "Zu dieser Adresse.",
+     "wrong": [
+      "Ist zu dieser Adresse.",
+      "Zu ist dieser Adresse."
+     ],
+     "why": "Zu dieser Adresse — на цю адресу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де таксі?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist das Taxi?",
+     "why": "Taxi — таксі."
+    }
+   ]
+  },
+  {
+   "title": "Сповільнити, зупинити, повернути, задній хід",
+   "goal": "Попросити зупинитися тут.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "schneller fahren",
+    "Taxifahrer"
+   ],
+   "words": [
+    {
+     "cs": "langsamer fahren",
+     "uk": "сповільнитися",
+     "say": "ланґзамер фарен",
+     "exCs": "Können Sie langsamer fahren?",
+     "exUk": "Можете сповільнитися?"
+    },
+    {
+     "cs": "anhalten",
+     "uk": "зупинитися",
+     "say": "анхальтен",
+     "exCs": "Können Sie anhalten?",
+     "exUk": "Можете зупинитися?"
+    },
+    {
+     "cs": "abbiegen",
+     "uk": "повернути",
+     "say": "аббіґен",
+     "exCs": "Sie müssen abbiegen.",
+     "exUk": "Треба повернути."
+    },
+    {
+     "cs": "Rückwärtsgang",
+     "uk": "задній хід",
+     "say": "рюквертсґанґ",
+     "exCs": "Der Rückwärtsgang ist hier.",
+     "exUk": "Задній хід тут."
+    },
+    {
+     "cs": "Halten Sie hier",
+     "uk": "зупиніться тут",
+     "say": "гальтен зі гір",
+     "exCs": "Guten Tag, halten Sie hier.",
+     "exUk": "Добрий день, зупиніться тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш зупинитися. Що кажеш?",
+     "right": "Halten Sie hier.",
+     "wrong": [
+      "Können Sie langsamer fahren?",
+      "Sie müssen abbiegen."
+     ],
+     "why": "Halten Sie hier — зупиніться тут."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У таксі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Halten Sie hier."
+      ],
+      [
+       "Taxifahrer",
+       "Danke. Ich halte an."
+      ]
+     ],
+     "right": "Таксист зупиняється.",
+     "wrong": [
+      "Таксист їде далі.",
+      "Таксист спить."
+     ],
+     "why": "Halten Sie hier — зупиніться тут."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «повернути».",
+     "sentence": "Sie müssen ___.",
+     "answers": [
+      "abbiegen"
+     ],
+     "hint": "Починається на a, вісім літер.",
+     "why": "Abbiegen — повернути. Без діакритики abbiegen."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що можна сповільнитися.",
+     "sentence": "Können Sie [langsamer fahren|schneller fahren]?",
+     "why": "Langsamer fahren — сповільнитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш зупинитися.",
+     "right": "Halten Sie hier.",
+     "wrong": [
+      "Hier halten Sie ist.",
+      "Ist halten Sie hier."
+     ],
+     "why": "Halten Sie hier — зупиніться тут."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Задній хід тут». Почни зі слова «Der».",
+     "sentence": "Der Rückwärtsgang ist genau hier.",
+     "why": "Rückwärtsgang — задній хід."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сповільнитися",
+       "langsamer fahren"
+      ],
+      [
+       "зупинитися",
+       "anhalten"
+      ],
+      [
+       "повернути",
+       "abbiegen"
+      ],
+      [
+       "задній хід",
+       "Rückwärtsgang"
+      ],
+      [
+       "зупиніться тут",
+       "Halten Sie hier"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Langsamer fahren, anhalten, abbiegen. Das ist die Fahrt.",
+     "statement": "Це про поїздку.",
+     "answer": true,
+     "why": "Abbiegen — повернути."
+    }
+   ]
+  },
+  {
+   "title": "Супутник, автокрісло, віконце, радіо",
+   "goal": "Попросити почекати.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Taxifahrer",
+    "Kind"
+   ],
+   "words": [
+    {
+     "cs": "Beifahrer",
+     "uk": "супутник",
+     "say": "байфарер",
+     "exCs": "Der Beifahrer sitzt vorne.",
+     "exUk": "Супутник сидить спереду."
+    },
+    {
+     "cs": "Kindersitz",
+     "uk": "автокрісло",
+     "say": "кіндерзіц",
+     "exCs": "Der Kindersitz ist für das Kind.",
+     "exUk": "Автокрісло для дитини."
+    },
+    {
+     "cs": "Autofenster",
+     "uk": "віконце",
+     "say": "аутофенстер",
+     "exCs": "Das Autofenster ist zu.",
+     "exUk": "Віконце зачинене."
+    },
+    {
+     "cs": "Autoradio",
+     "uk": "радіо",
+     "say": "аутоградіо",
+     "exCs": "Das Autoradio spielt.",
+     "exUk": "Радіо грає."
+    },
+    {
+     "cs": "Warten Sie hier",
+     "uk": "зачекайте тут",
+     "say": "вартен зі гір",
+     "exCs": "Guten Tag, warten Sie hier.",
+     "exUk": "Добрий день, зачекайте тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш зачекати. Що кажеш?",
+     "right": "Warten Sie hier.",
+     "wrong": [
+      "Das Autoradio spielt.",
+      "Das Autofenster ist zu."
+     ],
+     "why": "Warten Sie hier — зачекайте тут."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «радіо».",
+     "sentence": "Das ___ spielt.",
+     "answers": [
+      "Autoradio"
+     ],
+     "hint": "Починається на A, дев’ять літер.",
+     "why": "Autoradio — радіо. Без діакритики Autoradio."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що віконце зачинене.",
+     "sentence": "[Das Autofenster|Das Autoradio] ist zu.",
+     "why": "Schalter — віконце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш зачекати.",
+     "right": "Warten Sie hier.",
+     "wrong": [
+      "Hier warten Sie ist.",
+      "Ist warten Sie hier."
+     ],
+     "why": "Warten Sie hier — зачекайте тут."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Автокрісло для дитини». Почни зі слова «Der».",
+     "sentence": "Der Kindersitz ist nur für das Kind.",
+     "why": "Kindersitz — автокрісло."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "супутник",
+       "Beifahrer"
+      ],
+      [
+       "автокрісло",
+       "Kindersitz"
+      ],
+      [
+       "віконце",
+       "Autofenster"
+      ],
+      [
+       "радіо",
+       "Autoradio"
+      ],
+      [
+       "зачекайте тут",
+       "Warten Sie hier"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Beifahrer, Kindersitz, Autofenster, Autoradio. Das ist das Auto.",
+     "statement": "Це про авто.",
+     "answer": true,
+     "why": "Autoradio — радіо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля дому.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Warten Sie hier."
+      ],
+      [
+       "Taxifahrer",
+       "Danke. Ich warte."
+      ]
+     ],
+     "right": "Таксист чекає.",
+     "wrong": [
+      "Таксист їде.",
+      "Таксист не хоче."
+     ],
+     "why": "Warten Sie hier — зачекайте тут."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з таксистом",
+   "goal": "Закріпити фрази про таксі в розмові.",
+   "repeat": [
+    "Zu dieser Adresse",
+    "Fahren Sie mich",
+    "Halten Sie hier",
+    "Warten Sie hier",
+    "Kofferraum",
+    "Taxameter",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Fahren Sie mich zu dieser Adresse.",
+      "Taxifahrer: Wir fahren.",
+      "Du: Halten Sie hier.",
+      "Taxifahrer: Danke."
+     ],
+     "why": "Спершу адреса, потім зупинка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Таксист питає.",
+     "dialogue": [
+      [
+       "Taxifahrer",
+       "Wohin fahren wir?"
+      ],
+      [
+       "Du",
+       "Zu dieser Adresse."
+      ]
+     ],
+     "right": "Ти називаєш адресу.",
+     "wrong": [
+      "Ти просиш воду.",
+      "Ти просиш ключ."
+     ],
+     "why": "Zu dieser Adresse — на цю адресу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я вже виходжу». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich steige schon aus.",
+     "why": "Halten Sie hier — зупиніться тут."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Називаєш адресу",
+       "Zu dieser Adresse."
+      ],
+      [
+       "Просиш відвезти",
+       "Fahren Sie mich."
+      ],
+      [
+       "Просиш зупинитися",
+       "Halten Sie hier."
+      ],
+      [
+       "Просиш зачекати",
+       "Warten Sie hier."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш відвезти.",
+     "right": "Fahren Sie mich.",
+     "wrong": [
+      "Ist fahren Sie mich.",
+      "Fahren ist Sie mich."
+     ],
+     "why": "Fahren Sie mich — відвезіть мене."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das Taxameter läuft. Der Kofferraum ist offen.",
+     "statement": "Багажник відкритий.",
+     "answer": true,
+     "why": "Kofferraum — багажник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зачекайте тут»?",
+     "right": "Warten Sie hier",
+     "wrong": [
+      "Halten Sie hier",
+      "Fahren Sie mich"
+     ],
+     "why": "Warten Sie hier — зачекайте тут."
+    }
+   ]
+  },
+  {
+   "title": "Скорочення, доплата, фіксована ціна, бронь",
+   "goal": "Залишити решту.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Taxifahrer",
+    "Kleingeld"
+   ],
+   "words": [
+    {
+     "cs": "Abkürzung",
+     "uk": "скорочений шлях",
+     "say": "абкюрцунґ",
+     "exCs": "Die Abkürzung ist kürzer.",
+     "exUk": "Скорочений шлях коротший."
+    },
+    {
+     "cs": "Zuschlag",
+     "uk": "доплата",
+     "say": "цушлаґ",
+     "exCs": "Der Zuschlag gilt für die Nacht.",
+     "exUk": "Доплата за ніч."
+    },
+    {
+     "cs": "Pauschalpreis",
+     "uk": "фіксована ціна",
+     "say": "паушальпрайс",
+     "exCs": "Der Pauschalpreis ist günstig.",
+     "exUk": "Фіксована ціна дешева."
+    },
+    {
+     "cs": "Reservierung",
+     "uk": "бронь",
+     "say": "резервірунґ",
+     "exCs": "Die Reservierung ist auf den Namen.",
+     "exUk": "Бронь на ім’я."
+    },
+    {
+     "cs": "Der Rest ist für Sie",
+     "uk": "решту залиште собі",
+     "say": "дер рест іст фюр зі",
+     "exCs": "Guten Tag, der Rest ist für Sie.",
+     "exUk": "Добрий день, решту залиште собі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти залишаєш решту. Що кажеш?",
+     "right": "Der Rest ist für Sie.",
+     "wrong": [
+      "Die Abkürzung ist kürzer.",
+      "Der Zuschlag gilt für die Nacht."
+     ],
+     "why": "Der Rest ist für Sie — решту залиште собі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що фіксована ціна дешева.",
+     "sentence": "[Der Pauschalpreis|Die Abkürzung] ist günstig.",
+     "why": "Pauschalpreis — фіксована ціна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти залишаєш решту.",
+     "right": "Der Rest ist für Sie.",
+     "wrong": [
+      "Behalten Sie Kleingeld ist.",
+      "Ist Kleingeld behalten Sie."
+     ],
+     "why": "Der Rest ist für Sie — решту залиште собі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Бронь на ім’я». Почни зі слова «Die».",
+     "sentence": "Die Reservierung ist auf meinen Namen.",
+     "why": "Reservierung — бронь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скорочений шлях",
+       "Abkürzung"
+      ],
+      [
+       "доплата",
+       "Zuschlag"
+      ],
+      [
+       "фіксована ціна",
+       "Pauschalpreis"
+      ],
+      [
+       "бронь",
+       "Reservierung"
+      ],
+      [
+       "решту залиште собі",
+       "Der Rest ist für Sie"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Abkürzung, Zuschlag, Pauschalpreis, Reservierung. Das ist die Fahrt.",
+     "statement": "Це про поїздку.",
+     "answer": true,
+     "why": "Pauschalpreis — фіксована ціна."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля дому.",
+     "dialogue": [
+      [
+       "Taxifahrer",
+       "Guten Tag. Das macht hundertfünfzig Euro."
+      ],
+      [
+       "Du",
+       "Danke. Der Rest ist für Sie."
+      ]
+     ],
+     "right": "Ти залишаєш решту.",
+     "wrong": [
+      "Ти просиш решту.",
+      "Ти не платиш."
+     ],
+     "why": "Der Rest ist für Sie — решту залиште собі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «доплата».",
+     "sentence": "Der ___ gilt für die Nacht.",
+     "answers": [
+      "Zuschlag"
+     ],
+     "hint": "Починається на Z, вісім літер.",
+     "why": "Zuschlag — доплата. Без діакритики Zuschlag."
+    }
+   ]
+  },
+  {
+   "title": "Підтвердження, черга, дешево, дорого",
+   "goal": "Сказати, що замовлено.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Taxifahrer",
+    "Ich habe"
+   ],
+   "words": [
+    {
+     "cs": "Bestätigung",
+     "uk": "підтвердження",
+     "say": "бештетіґунґ",
+     "exCs": "Die Bestätigung ist im Telefon.",
+     "exUk": "Підтвердження в телефоні."
+    },
+    {
+     "cs": "Warteschlange",
+     "uk": "черга",
+     "say": "вартешланґе",
+     "exCs": "Die Warteschlange ist lang.",
+     "exUk": "Черга довга."
+    },
+    {
+     "cs": "billig",
+     "uk": "дешеве",
+     "say": "білліг",
+     "exCs": "Das Taxi ist billig.",
+     "exUk": "Таксі дешеве."
+    },
+    {
+     "cs": "teuer",
+     "uk": "дороге",
+     "say": "тойер",
+     "exCs": "Das Taxi ist teuer.",
+     "exUk": "Таксі дороге."
+    },
+    {
+     "cs": "Ich habe bestellt",
+     "uk": "маю замовлення",
+     "say": "іх габе бештеллт",
+     "exCs": "Guten Tag, ich habe bestellt.",
+     "exUk": "Добрий день, маю замовлення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти вже замовив таксі. Що кажеш?",
+     "right": "Ich habe bestellt.",
+     "wrong": [
+      "Die Warteschlange ist lang.",
+      "Das Taxi ist billig."
+     ],
+     "why": "Ich habe bestellt — маю замовлення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що маєш замовлення.",
+     "right": "Ich habe bestellt.",
+     "wrong": [
+      "Bestellt habe ich ist.",
+      "Ist habe ich bestellt."
+     ],
+     "why": "Ich habe bestellt — маю замовлення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Підтвердження в телефоні». Почни зі слова «Die».",
+     "sentence": "Die Bestätigung ist schon im Telefon.",
+     "why": "Bestätigung — підтвердження."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "підтвердження",
+       "Bestätigung"
+      ],
+      [
+       "черга",
+       "Warteschlange"
+      ],
+      [
+       "дешеве",
+       "billig"
+      ],
+      [
+       "дороге",
+       "teuer"
+      ],
+      [
+       "маю замовлення",
+       "Ich habe bestellt"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Bestätigung, Warteschlange, billig, teuer. Das ist Taxi.",
+     "statement": "Це про таксі.",
+     "answer": true,
+     "why": "Warteschlange — черга."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля дому.",
+     "dialogue": [
+      [
+       "Taxifahrer",
+       "Guten Tag. Haben Sie bestellt?"
+      ],
+      [
+       "Du",
+       "Danke. Ich habe bestellt."
+      ]
+     ],
+     "right": "У тебе є замовлення.",
+     "wrong": [
+      "У тебе немає замовлення.",
+      "Ти не знаєш."
+     ],
+     "why": "Ich habe bestellt — маю замовлення."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «черга».",
+     "sentence": "Die ___ ist lang.",
+     "answers": [
+      "Warteschlange"
+     ],
+     "hint": "Починається на W, 13 літер.",
+     "why": "Warteschlange — черга."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що таксі дороге.",
+     "sentence": "Das Taxi ist [teuer|billig].",
+     "why": "Teuer — дороге."
+    }
+   ]
+  },
+  {
+   "title": "З життя: SMS, чек і табличка",
+   "goal": "Прочитати SMS, чек і табличку.",
+   "repeat": [
+    "Danke",
+    "Entschuldigung",
+    "Zwanzig Euro",
+    "Kindersitz",
+    "Guten Tag",
+    "Reservierung",
+    "Zuschlag",
+    "Gepäck"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай чек.",
+     "title": "Taxi",
+     "fields": [
+      [
+       "Fahrt",
+       "zweihundert Euro"
+      ],
+      [
+       "Zuschlag",
+       "fünfzig Euro"
+      ],
+      [
+       "Gepäck",
+       "zwanzig Euro"
+      ]
+     ],
+     "question": "Що найдешевше?",
+     "right": "багаж",
+     "wrong": [
+      "доплата за ніч",
+      "поїздка"
+     ],
+     "why": "Gepäck — багаж."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від таксиста.",
+     "sender": "Taxifahrer (SMS)",
+     "body": "Guten Tag! Ich bin vor dem Haus. Das Auto ist weiß. Ich warte fünf Minuten. Danke.",
+     "question": "Яке авто?",
+     "right": "біле",
+     "wrong": [
+      "чорне",
+      "червоне"
+     ],
+     "why": "Auto — авто."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На чеку «Zuschlag». Що це?",
+     "right": "доплата",
+     "wrong": [
+      "багаж",
+      "черга"
+     ],
+     "why": "Zuschlag — доплата."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сповільнитися",
+       "langsamer fahren"
+      ],
+      [
+       "зупинитися",
+       "anhalten"
+      ],
+      [
+       "повернути",
+       "abbiegen"
+      ],
+      [
+       "задній хід",
+       "Rückwärtsgang"
+      ]
+     ],
+     "why": "Це слова про таксі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про таксі.",
+     "right": "Wo ist das Taxi?",
+     "wrong": [
+      "Ist wo Taxi?",
+      "Taxi wo ist?"
+     ],
+     "why": "Taxi — таксі."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай табличку в авто.",
+     "sender": "Taxi (Tafel)",
+     "body": "Achtung! Bitte anschnallen. Der Kindersitz ist für Kinder. Das Autoradio ist leise. Vielen Dank.",
+     "question": "Для кого автокрісло?",
+     "right": "для дітей",
+     "wrong": [
+      "для собак",
+      "для багажу"
+     ],
+     "why": "Kindersitz — автокрісло."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Reservierung ist auf den Namen. Die Bestätigung ist im Telefon.",
+     "statement": "Підтвердження в телефоні.",
+     "answer": true,
+     "why": "Bestätigung — підтвердження."
+    }
+   ]
+  },
+  {
+   "title": "Гра: таксі",
+   "goal": "Закріпити фрази про таксі в грі.",
+   "repeat": [
+    "Zu dieser Adresse",
+    "Fahren Sie mich",
+    "Halten Sie hier",
+    "Warten Sie hier",
+    "Der Rest ist für Sie",
+    "Ich habe bestellt",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сів на заднє сидіння. З’єднай.",
+     "pairs": [
+      [
+       "на цю адресу",
+       "Zu dieser Adresse"
+      ],
+      [
+       "відвезіть мене",
+       "Fahren Sie mich"
+      ],
+      [
+       "зупиніться тут",
+       "Halten Sie hier"
+      ],
+      [
+       "зачекайте тут",
+       "Warten Sie hier"
+      ],
+      [
+       "маю замовлення",
+       "Ich habe bestellt"
+      ]
+     ],
+     "why": "Це фрази про таксі."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich habe bestellt.",
+      "Taxifahrer: Steigen Sie ein.",
+      "Du: Zu dieser Adresse bitte.",
+      "Taxifahrer: Wir fahren."
+     ],
+     "why": "Спершу замовлення, потім адреса."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «решту залиште собі»?",
+     "right": "Der Rest ist für Sie",
+     "wrong": [
+      "Halten Sie hier",
+      "Ich habe bestellt"
+     ],
+     "why": "Der Rest ist für Sie — решту залиште собі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, die Abkürzung ist kürzer. Das Taxi ist billig.",
+     "statement": "Таксі дешеве.",
+     "answer": true,
+     "why": "Billig — дешеве."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш зупинитися.",
+     "right": "Halten Sie hier.",
+     "wrong": [
+      "Ist halten Sie hier.",
+      "Halten ist Sie hier."
+     ],
+     "why": "Halten Sie hier — зупиніться тут."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Fahren Sie {mich}.",
+      "Halten Sie an {da}.",
+      "Der Rest ist {für Sie}."
+     ],
+     "extra": [
+      "Warteschlange"
+     ],
+     "why": "Fahren Sie mich — відвезіть мене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де багажник?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist der Kofferraum?",
+     "why": "Kofferraum — багажник."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «підтвердження». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Die ___ ist im Telefon.",
+     "answers": [
+      "Bestaetigung"
+     ],
+     "hint": "Починається на B, 12 літер.",
+     "why": "Bestätigung — підтвердження. Без діакритики Bestätigung."
+    }
+   ]
+  }
+ ]
+}

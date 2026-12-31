@@ -1,0 +1,1342 @@
+{
+ "id": "de-a2-u078",
+ "lessons": [
+  {
+   "title": "Де я був",
+   "goal": "Розповісти, де ти був учора.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Fitnessstudio",
+    "wo"
+   ],
+   "words": [
+    {
+     "cs": "Ich war im Fitnessstudio",
+     "uk": "я був на роботі",
+     "say": "іх вар ім фітнесштудіо",
+     "exCs": "Guten Tag, ich war im Fitnessstudio.",
+     "exUk": "Добрий день, я був на роботі."
+    },
+    {
+     "cs": "Ich war zu Hause",
+     "uk": "я був удома",
+     "say": "іх вар цу гаузе",
+     "exCs": "Hallo, ich war zu Hause.",
+     "exUk": "Привіт, я був удома."
+    },
+    {
+     "cs": "Ich war in der Schule",
+     "uk": "я був у школі",
+     "say": "іх вар ін дер шуле",
+     "exCs": "Entschuldigung, ich war in der Schule.",
+     "exUk": "Вибачте, я був у школі."
+    },
+    {
+     "cs": "Ich war im Laden",
+     "uk": "я був у магазині",
+     "say": "іх вар ім ладен",
+     "exCs": "Danke, ich war im Laden.",
+     "exUk": "Дякую, я був у магазині."
+    },
+    {
+     "cs": "Ich war auf der Post",
+     "uk": "я був на пошті",
+     "say": "іх вар ауф дер пост",
+     "exCs": "Hallo, ich war auf der Post.",
+     "exUk": "Привіт, я був на пошті."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти був на роботі. Що кажеш?",
+     "right": "Ich war im Fitnessstudio.",
+     "wrong": [
+      "Ich war zu Hause.",
+      "Ich war auf der Post."
+     ],
+     "why": "Ich war im Fitnessstudio — я був на роботі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я був на роботі",
+       "Ich war im Fitnessstudio"
+      ],
+      [
+       "я був удома",
+       "Ich war zu Hause"
+      ],
+      [
+       "я був у школі",
+       "Ich war in der Schule"
+      ],
+      [
+       "я був у магазині",
+       "Ich war im Laden"
+      ],
+      [
+       "я був на пошті",
+       "Ich war auf der Post"
+      ]
+     ],
+     "why": "Це про те, де ти був."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich war in der Schule. Ich war im Laden. Der Kaffee ist hier.",
+     "statement": "Це про вчора.",
+     "answer": true,
+     "why": "Ich war im Laden — я був у магазині."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wo warst du gestern?"
+      ],
+      [
+       "Ти",
+       "Ich war zu Hause."
+      ]
+     ],
+     "right": "Ти кажеш, що був удома.",
+     "wrong": [
+      "Ти кажеш, що був на роботі.",
+      "Ти просиш каву."
+     ],
+     "why": "Ich war zu Hause — я був удома."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «школі» без діакритики.",
+     "sentence": "Hallo, ich war in der ___.",
+     "answers": [
+      "Schule"
+     ],
+     "hint": "Починається на S, шість літер.",
+     "why": "Der Schule — школі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я був у магазині.",
+     "sentence": "Guten Tag, [ich war im Laden|ich war im Fitnessstudio].",
+     "why": "Ich war im Laden — я був у магазині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я був на пошті.",
+     "right": "Hallo, ich war auf der Post.",
+     "wrong": [
+      "Hallo, ich war Post auf der ist.",
+      "Ist hallo ich war auf der Post."
+     ],
+     "why": "Ich war auf der Post — я був на пошті."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я був на роботі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich war bis fünf im Fitnessstudio.",
+     "why": "Ich war im Fitnessstudio — я був на роботі."
+    }
+   ]
+  },
+  {
+   "title": "Ранок і їжа",
+   "goal": "Розповісти, що ти робив зранку й що їв.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Brot"
+   ],
+   "words": [
+    {
+     "cs": "Ich bin um sieben aufgestanden",
+     "uk": "я встав о сьомій",
+     "say": "іх бін ум зібен ауфґештанден",
+     "exCs": "Guten Tag, ich bin um sieben aufgestanden.",
+     "exUk": "Добрий день, я встав о сьомій."
+    },
+    {
+     "cs": "Ich habe gefrühstückt",
+     "uk": "я снідав",
+     "say": "іх габе ґефрюштюкт",
+     "exCs": "Hallo, ich habe gefrühstückt.",
+     "exUk": "Привіт, я снідав."
+    },
+    {
+     "cs": "Ich habe zu Mittag gegessen",
+     "uk": "я обідала",
+     "say": "іх габе цу міттаґ ґеґессен",
+     "exCs": "Entschuldigung, ich habe zu Mittag gegessen.",
+     "exUk": "Вибачте, я обідала."
+    },
+    {
+     "cs": "Ich habe zu Abend gegessen",
+     "uk": "я вечеряв",
+     "say": "іх габе цу абент ґеґессен",
+     "exCs": "Danke, ich habe zu Abend gegessen.",
+     "exUk": "Дякую, я вечеряв."
+    },
+    {
+     "cs": "Ich habe das Mittagessen gekocht",
+     "uk": "я приготував обід",
+     "say": "іх габе дас міттаґессен ґекохт",
+     "exCs": "Hallo, ich habe das Mittagessen gekocht.",
+     "exUk": "Привіт, я приготував обід."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти рано встав. Що кажеш?",
+     "right": "Ich bin um sieben aufgestanden.",
+     "wrong": [
+      "Ich habe gefrühstückt.",
+      "Ich habe zu Abend gegessen."
+     ],
+     "why": "Ich bin um sieben aufgestanden — я встав о сьомій."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe zu Mittag gegessen. Ich habe das Mittagessen gekocht. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Ich habe zu Mittag gegessen — я обідала."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was hast du morgens gemacht?"
+      ],
+      [
+       "Ти",
+       "Ich bin um sieben aufgestanden. Ich habe gefrühstückt."
+      ]
+     ],
+     "right": "Ти встав о сьомій і поснідав.",
+     "wrong": [
+      "Ти спав до обіду.",
+      "Ти йдеш на роботу."
+     ],
+     "why": "Ich habe gefrühstückt — я снідав."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «обід» без діакритики.",
+     "sentence": "Hallo, ich habe das Mittagessen ___.",
+     "answers": [
+      "Mittagessen"
+     ],
+     "hint": "Починається на M, 11 літер.",
+     "why": "Mittagessen — обід."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я вечеряв.",
+     "sentence": "Guten Tag, [ich habe zu Abend gegessen|ich habe zu Mittag gegessen].",
+     "why": "Ich habe zu Abend gegessen — я вечеряв."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я обідала.",
+     "right": "Entschuldigung, ich habe zu Mittag gegessen.",
+     "wrong": [
+      "Entschuldigung, habe ich Mittag gegessen ist.",
+      "Ist Entschuldigung ich habe zu Mittag gegessen."
+     ],
+     "why": "Ich habe zu Mittag gegessen — я обідала."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я снідав». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe Brot und Tee zum Frühstück gehabt.",
+     "why": "Ich habe gefrühstückt — я снідав."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я встав о сьомій",
+       "Ich bin um sieben aufgestanden"
+      ],
+      [
+       "я снідав",
+       "Ich habe gefrühstückt"
+      ],
+      [
+       "я обідала",
+       "Ich habe zu Mittag gegessen"
+      ],
+      [
+       "я вечеряв",
+       "Ich habe zu Abend gegessen"
+      ],
+      [
+       "я приготував обід",
+       "Ich habe das Mittagessen gekocht"
+      ]
+     ],
+     "why": "Це про ранок і їжу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: учора",
+   "goal": "Повторити, де ти був і що їв.",
+   "repeat": [
+    "Ich war im Fitnessstudio",
+    "Ich war zu Hause",
+    "Ich war in der Schule",
+    "Ich war im Laden",
+    "Ich bin um sieben aufgestanden",
+    "Ich habe gefrühstückt",
+    "Ich habe das Mittagessen gekocht",
+    "Fitnessstudio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я був на роботі",
+       "Ich war im Fitnessstudio"
+      ],
+      [
+       "я був удома",
+       "Ich war zu Hause"
+      ],
+      [
+       "я був у магазині",
+       "Ich war im Laden"
+      ],
+      [
+       "я встав о сьомій",
+       "Ich bin um sieben aufgestanden"
+      ],
+      [
+       "я снідав",
+       "Ich habe gefrühstückt"
+      ]
+     ],
+     "why": "Це про вчорашній день."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Wo warst du gestern?",
+      "Du: Ich war in der Schule.",
+      "Freund: Und am Abend?",
+      "Du: Ich habe das Mittagessen gekocht. Ich habe zu Hause zu Abend gegessen."
+     ],
+     "why": "Спершу питання, потім відповідь."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я був у школі»?",
+     "right": "Ich war in der Schule",
+     "wrong": [
+      "Ich habe heute gefrühstückt",
+      "Ich habe sofort zu Abend gegessen"
+     ],
+     "why": "Ich war in der Schule — я був у школі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich war im Fitnessstudio. Ich habe gefrühstückt.",
+     "statement": "Це про вчора.",
+     "answer": true,
+     "why": "Ich war im Fitnessstudio — я був на роботі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [ich bin um sieben aufgestanden|ich war zu Hause].",
+     "why": "Ich bin um sieben aufgestanden — я встав о сьомій."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «роботі» без діакритики.",
+     "sentence": "Hallo, ich war im ___.",
+     "answers": [
+      "Fitnessstudio"
+     ],
+     "hint": "Починається на F, 13 літер.",
+     "why": "Fitnessstudio — роботі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я встав о сьомій.",
+     "right": "Hallo, ich bin um sieben aufgestanden.",
+     "wrong": [
+      "Hallo, ich bin sieben um aufgestanden ist.",
+      "Ist hallo ich bin um sieben aufgestanden."
+     ],
+     "why": "Ich bin um sieben aufgestanden — я встав о сьомій."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, я снідав». Почни зі слова «Danke».",
+     "sentence": "Danke, ich habe heute zu Hause gefrühstückt.",
+     "why": "Ich habe gefrühstückt — я снідав."
+    }
+   ]
+  },
+  {
+   "title": "Справи вдома",
+   "goal": "Розповісти про домашні справи й покупки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Brot"
+   ],
+   "words": [
+    {
+     "cs": "Ich habe die Wohnung aufgeräumt",
+     "uk": "я прибрав квартиру",
+     "say": "іх габе ді воунунґ ауфґероймт",
+     "exCs": "Guten Tag, ich habe die Wohnung aufgeräumt.",
+     "exUk": "Добрий день, я прибрав квартиру."
+    },
+    {
+     "cs": "Ich habe die Wäsche gewaschen",
+     "uk": "я попрала білизну",
+     "say": "іх габе ді веше ґевашен",
+     "exCs": "Hallo, ich habe die Wäsche gewaschen.",
+     "exUk": "Привіт, я попрала білизну."
+    },
+    {
+     "cs": "Ich habe Brot gekauft",
+     "uk": "я купив хліб",
+     "say": "іх габе брот ґекауфт",
+     "exCs": "Entschuldigung, ich habe Brot gekauft.",
+     "exUk": "Вибачте, я купив хліб."
+    },
+    {
+     "cs": "Ich habe Schuhe gekauft",
+     "uk": "я купила взуття",
+     "say": "іх габе шуе ґекауфт",
+     "exCs": "Danke, ich habe Schuhe gekauft.",
+     "exUk": "Дякую, я купила взуття."
+    },
+    {
+     "cs": "Ich habe Mama angerufen",
+     "uk": "я телефонував мамі",
+     "say": "іх габе мама анґеруфен",
+     "exCs": "Hallo, ich habe Mama angerufen.",
+     "exUk": "Привіт, я телефонував мамі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти прибрав удома. Що кажеш?",
+     "right": "Ich habe die Wohnung aufgeräumt.",
+     "wrong": [
+      "Ich habe die Wäsche gewaschen.",
+      "Ich habe Mama angerufen."
+     ],
+     "why": "Ich habe die Wohnung aufgeräumt — я прибрав квартиру."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was hast du gemacht?"
+      ],
+      [
+       "Ти",
+       "Ich habe die Wohnung aufgeräumt. Ich habe Mama angerufen."
+      ]
+     ],
+     "right": "Ти кажеш, що прибрав і телефонував мамі.",
+     "wrong": [
+      "Ти був у кіно.",
+      "Ти спав цілий день."
+     ],
+     "why": "Ich habe Mama angerufen — я телефонував мамі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «хліб» без діакритики.",
+     "sentence": "Hallo, ich habe ___ gekauft.",
+     "answers": [
+      "Brot"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Brot — хліб."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я попрала білизну.",
+     "sentence": "Guten Tag, [ich habe die Wäsche gewaschen|ich habe die Wohnung aufgeräumt].",
+     "why": "Ich habe die Wäsche gewaschen — я попрала білизну."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я купила взуття.",
+     "right": "Entschuldigung, ich habe Schuhe gekauft.",
+     "wrong": [
+      "Entschuldigung, habe ich gekauft Schuhe ist.",
+      "Ist Entschuldigung ich habe Schuhe gekauft."
+     ],
+     "why": "Ich habe Schuhe gekauft — я купила взуття."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я телефонував мамі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe abends Mama angerufen.",
+     "why": "Ich habe Mama angerufen — я телефонував мамі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я прибрав квартиру",
+       "Ich habe die Wohnung aufgeräumt"
+      ],
+      [
+       "я попрала білизну",
+       "Ich habe die Wäsche gewaschen"
+      ],
+      [
+       "я купив хліб",
+       "Ich habe Brot gekauft"
+      ],
+      [
+       "я купила взуття",
+       "Ich habe Schuhe gekauft"
+      ],
+      [
+       "я телефонував мамі",
+       "Ich habe Mama angerufen"
+      ]
+     ],
+     "why": "Це про справи вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe Brot gekauft. Ich habe Schuhe gekauft. Der Kaffee ist hier.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Ich habe Schuhe gekauft — я купила взуття."
+    }
+   ]
+  },
+  {
+   "title": "Вечір і дозвілля",
+   "goal": "Розповісти, як ти провів вечір.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Park"
+   ],
+   "words": [
+    {
+     "cs": "Ich habe einen Film gesehen",
+     "uk": "я дивився фільм",
+     "say": "іх габе айнен фільм ґезеєн",
+     "exCs": "Guten Tag, ich habe einen Film gesehen.",
+     "exUk": "Добрий день, я дивився фільм."
+    },
+    {
+     "cs": "Ich habe ein Buch gelesen",
+     "uk": "я читав книжку",
+     "say": "іх габе айн бух ґелезен",
+     "exCs": "Hallo, ich habe ein Buch gelesen.",
+     "exUk": "Привіт, я читав книжку."
+    },
+    {
+     "cs": "Ich habe eine Nachricht geschrieben",
+     "uk": "я писав повідомлення",
+     "say": "іх габе айне нахріхт ґешрібен",
+     "exCs": "Entschuldigung, ich habe eine Nachricht geschrieben.",
+     "exUk": "Вибачте, я писав повідомлення."
+    },
+    {
+     "cs": "Ich habe einen Freund getroffen",
+     "uk": "я зустрів друга",
+     "say": "іх габе айнен фройнд ґетроффен",
+     "exCs": "Danke, ich habe einen Freund getroffen.",
+     "exUk": "Дякую, я зустрів друга."
+    },
+    {
+     "cs": "Ich bin spazieren gegangen",
+     "uk": "я ходив на прогулянку",
+     "say": "іх бін шпацірен ґеґанґен",
+     "exCs": "Hallo, ich bin spazieren gegangen.",
+     "exUk": "Привіт, я ходив на прогулянку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти був у кіно. Що кажеш?",
+     "right": "Ich habe einen Film gesehen.",
+     "wrong": [
+      "Ich habe ein Buch gelesen.",
+      "Ich habe eine Nachricht geschrieben."
+     ],
+     "why": "Ich habe einen Film gesehen — я дивився фільм."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «фільм» без діакритики.",
+     "sentence": "Hallo, ich habe einen ___ gesehen.",
+     "answers": [
+      "Film"
+     ],
+     "hint": "Починається на F, чотири літери.",
+     "why": "Film — фільм."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я читав книжку.",
+     "sentence": "Guten Tag, [ich habe ein Buch gelesen|ich habe eine Nachricht geschrieben].",
+     "why": "Ich habe ein Buch gelesen — я читав книжку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я писав повідомлення.",
+     "right": "Entschuldigung, ich habe eine Nachricht geschrieben.",
+     "wrong": [
+      "Entschuldigung, habe ich geschrieben Nachricht ist.",
+      "Ist Entschuldigung ich habe eine Nachricht geschrieben."
+     ],
+     "why": "Ich habe eine Nachricht geschrieben — я писав повідомлення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я зустрів друга». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich habe im Park einen Freund getroffen.",
+     "why": "Ich habe einen Freund getroffen — я зустрів друга."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я дивився фільм",
+       "Ich habe einen Film gesehen"
+      ],
+      [
+       "я читав книжку",
+       "Ich habe ein Buch gelesen"
+      ],
+      [
+       "я писав повідомлення",
+       "Ich habe eine Nachricht geschrieben"
+      ],
+      [
+       "я зустрів друга",
+       "Ich habe einen Freund getroffen"
+      ],
+      [
+       "я ходив на прогулянку",
+       "Ich bin spazieren gegangen"
+      ]
+     ],
+     "why": "Це про вечір."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe einen Freund getroffen. Ich bin spazieren gegangen. Der Kaffee ist hier.",
+     "statement": "Це про вечір.",
+     "answer": true,
+     "why": "Ich bin spazieren gegangen — я ходив на прогулянку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was hast du abends gemacht?"
+      ],
+      [
+       "Ти",
+       "Ich bin spazieren gegangen. Ich habe einen Freund getroffen."
+      ]
+     ],
+     "right": "Ти гуляв і зустрів друга.",
+     "wrong": [
+      "Ти спав.",
+      "Ти працював."
+     ],
+     "why": "Ich habe einen Freund getroffen — я зустрів друга."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про вчора",
+   "goal": "Розповісти другові про свій день.",
+   "repeat": [
+    "Ich war im Fitnessstudio",
+    "Ich war zu Hause",
+    "Ich bin um sieben aufgestanden",
+    "Ich habe die Wohnung aufgeräumt",
+    "Ich habe Brot gekauft",
+    "Ich habe einen Film gesehen",
+    "Ich habe einen Freund getroffen",
+    "Fitnessstudio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Wo warst du gestern?",
+      "Du: Ich war im Fitnessstudio. Ich bin um sieben aufgestanden.",
+      "Freund: Ich habe zu Hause gefrühstückt. Und du?",
+      "Du: Ich habe Brot gekauft. Ich habe einen Freund getroffen."
+     ],
+     "why": "Спершу питання, потім відповідь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Und am Abend?"
+      ],
+      [
+       "Ти",
+       "Ich war zu Hause. Ich habe die Wohnung aufgeräumt. Ich habe einen Film gesehen."
+      ]
+     ],
+     "right": "Ти кажеш, що вдома прибирав і дивився фільм.",
+     "wrong": [
+      "Ти кажеш, що був на роботі.",
+      "Ти просиш чай."
+     ],
+     "why": "Ich habe die Wohnung aufgeräumt — я прибрав квартиру."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я був на роботі». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich war den ganzen Tag im Fitnessstudio.",
+     "why": "Ich war im Fitnessstudio — я був на роботі."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Я був на роботі",
+       "Ich war im Fitnessstudio."
+      ],
+      [
+       "Я встав о сьомій",
+       "Ich bin um sieben aufgestanden."
+      ],
+      [
+       "Я зустрів друга",
+       "Ich habe einen Freund getroffen."
+      ],
+      [
+       "Я дивився фільм",
+       "Ich habe einen Film gesehen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я прибрав квартиру.",
+     "right": "Guten Tag, ich habe die Wohnung aufgeräumt.",
+     "wrong": [
+      "Guten Tag, habe ich aufgeräumt Wohnung ist.",
+      "Ist guten Tag ich habe die Wohnung aufgeräumt."
+     ],
+     "why": "Ich habe die Wohnung aufgeräumt — я прибрав квартиру."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich habe einen Film gesehen. Ich war zu Hause.",
+     "statement": "Це про вечір.",
+     "answer": true,
+     "why": "Ich habe einen Film gesehen — я дивився фільм."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я купив хліб»?",
+     "right": "Ich habe Brot gekauft",
+     "wrong": [
+      "Ich war heute zu Hause",
+      "Ich habe sofort gefrühstückt"
+     ],
+     "why": "Ich habe Brot gekauft — я купив хліб."
+    }
+   ]
+  },
+  {
+   "title": "Неприємності",
+   "goal": "Розповісти, що пішло не так.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Ich bin zu spät"
+   ],
+   "words": [
+    {
+     "cs": "Ich habe den Bus verpasst",
+     "uk": "я запізнився на автобус",
+     "say": "іх габе ден бус ферпасст",
+     "exCs": "Guten Tag, ich habe den Bus verpasst.",
+     "exUk": "Добрий день, я запізнився на автобус."
+    },
+    {
+     "cs": "Ich bin zu spät gekommen",
+     "uk": "я прийшов пізно",
+     "say": "іх бін цу шпет ґекомен",
+     "exCs": "Hallo, ich bin zu spät gekommen.",
+     "exUk": "Привіт, я прийшов пізно."
+    },
+    {
+     "cs": "Ich habe das Portemonnaie verloren",
+     "uk": "я загубив гаманець",
+     "say": "іх габе дас портмоне ферлорен",
+     "exCs": "Entschuldigung, ich habe das Portemonnaie verloren.",
+     "exUk": "Вибачте, я загубив гаманець."
+    },
+    {
+     "cs": "Ich habe den Schlüssel gefunden",
+     "uk": "я знайшов ключ",
+     "say": "іх габе ден шлюссель ґефунден",
+     "exCs": "Danke, ich habe den Schlüssel gefunden.",
+     "exUk": "Дякую, я знайшов ключ."
+    },
+    {
+     "cs": "Ich hatte Hunger",
+     "uk": "я був голодний",
+     "say": "іх гатте гунґер",
+     "exCs": "Hallo, ich hatte Hunger.",
+     "exUk": "Привіт, я був голодний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти запізнився на автобус. Що кажеш?",
+     "right": "Ich habe den Bus verpasst.",
+     "wrong": [
+      "Ich bin zu spät gekommen.",
+      "Ich hatte Hunger."
+     ],
+     "why": "Ich habe den Bus verpasst — я запізнився на автобус."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я був голодний.",
+     "sentence": "Guten Tag, [ich hatte Hunger|ich habe den Schlüssel gefunden].",
+     "why": "Ich hatte Hunger — я був голодний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я знайшов ключ.",
+     "right": "Entschuldigung, ich habe den Schlüssel gefunden.",
+     "wrong": [
+      "Entschuldigung, habe ich gefunden Schlüssel ist.",
+      "Ist Entschuldigung ich habe den Schlüssel gefunden."
+     ],
+     "why": "Ich habe den Schlüssel gefunden — я знайшов ключ."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я був голодний». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich hatte Hunger nach dem Training.",
+     "why": "Ich hatte Hunger — я був голодний."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я запізнився на автобус",
+       "Ich habe den Bus verpasst"
+      ],
+      [
+       "я прийшов пізно",
+       "Ich bin zu spät gekommen"
+      ],
+      [
+       "я загубив гаманець",
+       "Ich habe das Portemonnaie verloren"
+      ],
+      [
+       "я знайшов ключ",
+       "Ich habe den Schlüssel gefunden"
+      ],
+      [
+       "я був голодний",
+       "Ich hatte Hunger"
+      ]
+     ],
+     "why": "Це про неприємності."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe das Portemonnaie verloren. Ich habe den Schlüssel gefunden. Der Kaffee ist hier.",
+     "statement": "Це про неприємності.",
+     "answer": true,
+     "why": "Ich habe das Portemonnaie verloren — я загубив гаманець."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На роботі.",
+     "dialogue": [
+      [
+       "Колега",
+       "Warum bist du so spät hier?"
+      ],
+      [
+       "Ти",
+       "Ich habe den Bus verpasst. Ich bin zu spät gekommen."
+      ]
+     ],
+     "right": "Ти пояснюєш, чому запізнився.",
+     "wrong": [
+      "Ти кажеш, що спав.",
+      "Ти йдеш на обід."
+     ],
+     "why": "Ich bin zu spät gekommen — я прийшов пізно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «гаманець» без діакритики.",
+     "sentence": "Hallo, ich habe das ___ verloren.",
+     "answers": [
+      "Portemonnaie"
+     ],
+     "hint": "Починається на P, 12 літер.",
+     "why": "Portemonnaie — гаманець."
+    }
+   ]
+  },
+  {
+   "title": "Підсумок дня",
+   "goal": "Розповісти, який був день.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Training"
+   ],
+   "words": [
+    {
+     "cs": "Ich war müde",
+     "uk": "я був втомлений",
+     "say": "іх вар мюде",
+     "exCs": "Guten Tag, ich war müde.",
+     "exUk": "Добрий день, я був втомлений."
+    },
+    {
+     "cs": "Ich habe lange geschlafen",
+     "uk": "я довго спав",
+     "say": "іх габе ланґе ґешлафен",
+     "exCs": "Hallo, ich habe lange geschlafen.",
+     "exUk": "Привіт, я довго спав."
+    },
+    {
+     "cs": "Schlechter Tag",
+     "uk": "поганий день",
+     "say": "шлехтер таґ",
+     "exCs": "Entschuldigung, schlechter Tag.",
+     "exUk": "Вибачте, поганий день."
+    },
+    {
+     "cs": "Nichts Besonderes",
+     "uk": "нічого особливого",
+     "say": "ніхтс безондерес",
+     "exCs": "Danke, nichts Besonderes.",
+     "exUk": "Дякую, нічого особливого."
+    },
+    {
+     "cs": "Wie war dein Tag",
+     "uk": "як минув твій день",
+     "say": "ві вар дайн таґ",
+     "exCs": "Hallo, wie war dein Tag.",
+     "exUk": "Привіт, як минув твій день."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш друга про день. Що кажеш?",
+     "right": "Wie war dein Tag.",
+     "wrong": [
+      "Schlechter Tag.",
+      "Nichts Besonderes."
+     ],
+     "why": "Wie war dein Tag — як минув твій день."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Нічого особливого.",
+     "right": "Entschuldigung, nichts Besonderes.",
+     "wrong": [
+      "Entschuldigung, Besonderes nichts ist.",
+      "Ist Entschuldigung nichts Besonderes."
+     ],
+     "why": "Nichts Besonderes — нічого особливого."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я був втомлений». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich war nach dem Training müde.",
+     "why": "Ich war müde — я був втомлений."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я був втомлений",
+       "Ich war müde"
+      ],
+      [
+       "я довго спав",
+       "Ich habe lange geschlafen"
+      ],
+      [
+       "поганий день",
+       "Schlechter Tag"
+      ],
+      [
+       "нічого особливого",
+       "Nichts Besonderes"
+      ],
+      [
+       "як минув твій день",
+       "Wie war dein Tag"
+      ]
+     ],
+     "why": "Це про підсумок дня."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich war müde. Ich habe lange geschlafen. Der Kaffee ist hier.",
+     "statement": "Це про сон.",
+     "answer": true,
+     "why": "Ich habe lange geschlafen — я довго спав."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У друга.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wie war dein Tag?"
+      ],
+      [
+       "Ти",
+       "Nichts Besonderes. Ich war müde."
+      ]
+     ],
+     "right": "Ти кажеш, що нічого особливого й що втомлений.",
+     "wrong": [
+      "Ти кажеш, що був на концерті.",
+      "Ти просиш каву."
+     ],
+     "why": "Nichts Besonderes — нічого особливого."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «довго» без діакритики.",
+     "sentence": "Hallo, ich habe ___ geschlafen.",
+     "answers": [
+      "lange"
+     ],
+     "hint": "Починається на l, п’ять літер.",
+     "why": "Lange — довго."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Поганий день.",
+     "sentence": "Guten Tag, [schlechter Tag|nichts Besonderes].",
+     "why": "Schlechter Tag — поганий день."
+    }
+   ]
+  },
+  {
+   "title": "З життя: щоденник",
+   "goal": "Прочитати щоденник і повідомлення.",
+   "repeat": [
+    "Ich war im Fitnessstudio",
+    "Ich habe den Bus verpasst",
+    "Ich bin zu spät gekommen",
+    "Ich habe das Portemonnaie verloren",
+    "Ich habe den Schlüssel gefunden",
+    "Ich war müde",
+    "Schlechter Tag",
+    "Ich bin zu spät"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запис у щоденнику.",
+     "title": "Tagebuch",
+     "fields": [
+      [
+       "Montag",
+       "Ich war im Fitnessstudio"
+      ],
+      [
+       "Dienstag",
+       "ich habe den Bus verpasst"
+      ],
+      [
+       "Mittwoch",
+       "Schlechter Tag"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "запис у щоденнику",
+     "wrong": [
+      "оголошення про відкриття магазину",
+      "розклад автобусів на вечір у вихідні"
+     ],
+     "why": "Ich war im Fitnessstudio, schlechter Tag: запис у щоденнику."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Heute schlechter Tag. Ich habe den Bus verpasst und bin zu spät gekommen. Ich war müde.",
+     "question": "Що пише друг?",
+     "right": "що в нього поганий день",
+     "wrong": [
+      "що купив квитки на концерт на суботу",
+      "що запрошує тебе на пікнік у неділю"
+     ],
+     "why": "Schlechter Tag, ich bin zu spät gekommen: у друга поганий день."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Ich habe den Bus verpasst»?",
+     "right": "я запізнився на автобус",
+     "wrong": [
+      "я купив квиток на автобус",
+      "я їхав автобусом додому"
+     ],
+     "why": "Ich habe den Bus verpasst — я запізнився на автобус."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "я був на роботі",
+       "Ich war im Fitnessstudio"
+      ],
+      [
+       "я загубив гаманець",
+       "Ich habe das Portemonnaie verloren"
+      ],
+      [
+       "я знайшов ключ",
+       "Ich habe den Schlüssel gefunden"
+      ],
+      [
+       "поганий день",
+       "Schlechter Tag"
+      ]
+     ],
+     "why": "Це слова про вчорашній день."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я прийшов пізно.",
+     "right": "Guten Tag, ich bin zu spät gekommen.",
+     "wrong": [
+      "Guten Tag, bin ich gekommen spät ist.",
+      "Ist guten Tag ich bin zu spät gekommen."
+     ],
+     "why": "Ich bin zu spät gekommen — я прийшов пізно."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай записку.",
+     "sender": "Nachbar (Zettel)",
+     "body": "Guten Tag! Ich war den ganzen Tag zu Hause. Ich habe das Portemonnaie verloren. Dann habe ich es gefunden. Danke!",
+     "question": "Що пише сусід?",
+     "right": "що знайшов загублений гаманець",
+     "wrong": [
+      "що загубив ключ від дверей будинку",
+      "що купив новий гаманець у магазині"
+     ],
+     "why": "Ich habe das Portemonnaie verloren, dann gefunden: гаманець знайшовся."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich habe den Schlüssel gefunden. Ich habe das Portemonnaie verloren.",
+     "statement": "Це про знахідку й втрату.",
+     "answer": true,
+     "why": "Ich habe den Schlüssel gefunden — я знайшов ключ."
+    }
+   ]
+  },
+  {
+   "title": "Гра: що я робив",
+   "goal": "Закріпити слова про вчора у грі.",
+   "repeat": [
+    "Ich war zu Hause",
+    "Ich habe gefrühstückt",
+    "Ich habe einen Film gesehen",
+    "Ich habe Brot gekauft",
+    "Ich bin zu spät gekommen",
+    "Ich hatte Hunger",
+    "Ich habe lange geschlafen",
+    "Nichts Besonderes"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сидить на щоденнику. З’єднай.",
+     "pairs": [
+      [
+       "я був удома",
+       "Ich war zu Hause"
+      ],
+      [
+       "я снідав",
+       "Ich habe gefrühstückt"
+      ],
+      [
+       "я дивився фільм",
+       "Ich habe einen Film gesehen"
+      ],
+      [
+       "я купив хліб",
+       "Ich habe Brot gekauft"
+      ],
+      [
+       "я прийшов пізно",
+       "Ich bin zu spät gekommen"
+      ]
+     ],
+     "why": "Це фрази про вчора."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Ich hatte Hunger!",
+      "Du: Ich habe Brot gekauft.",
+      "Freund: Ich habe lange geschlafen. Nichts Besonderes.",
+      "Du: Ich habe einen Film gesehen."
+     ],
+     "why": "Спершу кіт, потім люди."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я був голодний»?",
+     "right": "Ich hatte Hunger",
+     "wrong": [
+      "Ich habe heute gefrühstückt",
+      "Ich war sofort zu Hause"
+     ],
+     "why": "Ich hatte Hunger — я був голодний."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich habe gefrühstückt. Ich habe einen Film gesehen.",
+     "statement": "Це про вчора.",
+     "answer": true,
+     "why": "Ich habe gefrühstückt — я снідав."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я довго спав.",
+     "right": "Guten Tag, ich habe lange geschlafen.",
+     "wrong": [
+      "Guten Tag, bin ich lange geschlafen ist.",
+      "Ist guten Tag ich habe lange geschlafen."
+     ],
+     "why": "Ich habe lange geschlafen — я довго спав."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{War} bin ich zu Hause.",
+      "{Gefrühstückt} Ich bin.",
+      "{Gesehen} ich einen Film."
+     ],
+     "extra": [
+      "gekauft"
+     ],
+     "why": "Це фрази про вчора."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, я прийшов пізно». Почни зі слова «Danke».",
+     "sentence": "Danke, ich bin zu spät gekommen, Entschuldigung.",
+     "why": "Ich bin zu spät gekommen — я прийшов пізно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «нічого» без діакритики.",
+     "sentence": "Hallo, nichts ___.",
+     "answers": [
+      "Problem"
+     ],
+     "hint": "Починається на P, сім літер.",
+     "why": "Problem — нічого."
+    }
+   ]
+  }
+ ]
+}

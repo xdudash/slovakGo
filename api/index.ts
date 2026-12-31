@@ -1,3 +1,4 @@
+import { ensureAppColumns, hasUnknownApp } from "./_lib/apps";
 import { handleIntegrationHealth } from "./_lib/integrations";
 import { handleNativePushToken } from './_lib/nativePush';
 import { handleAdminCourse } from "./_lib/course";
@@ -19,7 +20,7 @@ import {
 import { handleLessonsPull, handleSyncPull, handleSyncPush } from "./_lib/sync";
 
 import {
-  handleAdminStats, handleTeacherStats, handleAdminErrors, handleAdminNotify, handleAdminUsers,
+  handleAdminApps, handleAdminStats, handleTeacherStats, handleAdminErrors, handleAdminNotify, handleAdminUsers,
   handleAdminUserDetail, handleAdminUserPatch, handleAdminImportLessons, handleAdminLessonsExport
 } from "./_lib/admin";
 
@@ -47,7 +48,7 @@ function setCors(req: VercelRequest, res: VercelResponse): void {
     res.setHeader("Access-Control-Allow-Credentials", "true");
   }
   res.setHeader("Access-Control-Allow-Methods", "GET, POST, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type, X-Requested-With, stripe-signature");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type, X-Requested-With, X-App, stripe-signature");
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("X-Frame-Options", "DENY");
 }
@@ -80,6 +81,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
 
   try {
     if (meth === "GET"  && (route === "/" || route === "/ping")) return await handlePing(res);
+    if (hasUnknownApp(req)) { res.status(400).json({ ok: false, error: "Unknown app" }); return; }
+    await ensureAppColumns();
     
     if (["GET", "POST"].includes(meth) && route === "/email/unsubscribe") return await handleUnsubscribe(req, res);
     if (meth === "GET" && route === "/user/email-preferences") return await handleEmailPreferences(req, res);
@@ -87,7 +90,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     // Auth Routes
     if (meth === "POST" && route === "/auth/register")     return await handleRegister(req, res, body);
     if (meth === "POST" && route === "/auth/login")        return await handleLogin(req, res, body);
-    if (meth === "POST" && route === "/auth/logout")       return await handleLogout(res);
+    if (meth === "POST" && route === "/auth/logout")       return await handleLogout(req, res);
     if (meth === "POST" && route === "/auth/forgot")       return await handleForgot(req, res, body);
     if (meth === "POST" && route === "/auth/reset")        return await handleReset(req, res, body);
     if (meth === "POST" && route === "/auth/delete")       return await handleDeleteAccount(req, res, body);
@@ -132,6 +135,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     // Admin Routes
     if (meth === "GET"  && route === "/teacher/stats")          return await handleTeacherStats(req, res);
     if (meth === "GET"  && route === "/admin/stats")            return await handleAdminStats(req, res);
+    if (meth === "GET"  && route === "/admin/apps")             return await handleAdminApps(req, res);
     if (meth === "GET"  && route === "/admin/errors")           return await handleAdminErrors(req, res);
     if (meth === "POST" && route === "/admin/notify")           return await handleAdminNotify(req, res, body);
     if (meth === "POST" && route === "/admin/lessons/import")   return await handleAdminImportLessons(req, res, body);

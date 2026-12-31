@@ -23,7 +23,8 @@ const db = createClient({
 const schema = `
 CREATE TABLE IF NOT EXISTS users (
   id                  TEXT PRIMARY KEY,
-  email               TEXT UNIQUE NOT NULL,
+  app                 TEXT NOT NULL DEFAULT 'sk',
+  email               TEXT NOT NULL,
   pw_hash             TEXT NOT NULL DEFAULT '',
   name_text           TEXT NOT NULL DEFAULT '',
   role                TEXT NOT NULL DEFAULT 'student',
@@ -72,7 +73,8 @@ CREATE TABLE IF NOT EXISTS lessons (
   data_json   TEXT NOT NULL,
   published   INTEGER NOT NULL DEFAULT 0,
   created_by  TEXT,
-  updated_at  TEXT NOT NULL
+  updated_at  TEXT NOT NULL,
+  app         TEXT NOT NULL DEFAULT 'sk'
 );
 
 CREATE TABLE IF NOT EXISTS user_words (
@@ -124,7 +126,8 @@ CREATE TABLE IF NOT EXISTS client_errors (
   url        TEXT,
   user_agent TEXT,
   ip         TEXT,
-  created_at TEXT NOT NULL
+  created_at TEXT NOT NULL,
+  app        TEXT NOT NULL DEFAULT 'sk'
 );
 
 CREATE TABLE IF NOT EXISTS email_log (
@@ -140,7 +143,8 @@ CREATE TABLE IF NOT EXISTS events (
   user_id    TEXT,
   name       TEXT NOT NULL,
   props_j    TEXT NOT NULL DEFAULT '{}',
-  created_at TEXT NOT NULL
+  created_at TEXT NOT NULL,
+  app        TEXT NOT NULL DEFAULT 'sk'
 );
 
 CREATE INDEX IF NOT EXISTS idx_events_name_date     ON events(name, created_at);
@@ -190,12 +194,21 @@ async function run() {
     "ALTER TABLE progress ADD COLUMN practice_awarded_at TEXT",
     "ALTER TABLE progress ADD COLUMN last_reminder_date TEXT",
     "ALTER TABLE users ADD COLUMN bonus_until TEXT",
+    "ALTER TABLE users ADD COLUMN app TEXT NOT NULL DEFAULT 'sk'",
+    "ALTER TABLE lessons ADD COLUMN app TEXT NOT NULL DEFAULT 'sk'",
+    "ALTER TABLE events ADD COLUMN app TEXT NOT NULL DEFAULT 'sk'",
+    "ALTER TABLE client_errors ADD COLUMN app TEXT NOT NULL DEFAULT 'sk'",
     "ALTER TABLE users ADD COLUMN referral_rewarded INTEGER NOT NULL DEFAULT 0",
   ]) {
     try { await db.execute(sql); } catch (error) {
       if (!String(error).includes("duplicate column name")) throw error;
     }
   }
+
+  for (const sql of [
+    "CREATE UNIQUE INDEX IF NOT EXISTS idx_users_app_email ON users(app, email)",
+    "CREATE INDEX IF NOT EXISTS idx_lessons_app ON lessons(app, published, updated_at)",
+  ]) await db.execute(sql);
 
   console.log("✓ Schema applied");
 

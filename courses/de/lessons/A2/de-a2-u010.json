@@ -1,0 +1,1339 @@
+{
+ "id": "de-a2-u010",
+ "lessons": [
+  {
+   "title": "Курка, фарш, шинка, ковбаса",
+   "goal": "Купити м’ясо в м’ясній лавці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Hackfleisch",
+    "Bratwurst"
+   ],
+   "words": [
+    {
+     "cs": "Ich hätte gern ein Hähnchenschnitzel",
+     "uk": "дайте курячий шніцель",
+     "say": "іх гете ґерн айн генхеншніцель",
+     "exCs": "Guten Tag, ich hätte gern ein Hähnchenschnitzel.",
+     "exUk": "Добрий день, дайте курячий шніцель."
+    },
+    {
+     "cs": "Ich hätte gern Hackfleisch",
+     "uk": "дайте фарш",
+     "say": "іх гете ґерн гаккфлайш",
+     "exCs": "Guten Tag, ich hätte gern Hackfleisch.",
+     "exUk": "Добрий день, дайте фарш."
+    },
+    {
+     "cs": "Ich hätte gern Kochschinken",
+     "uk": "дайте шинку",
+     "say": "іх гете ґерн кохшінкен",
+     "exCs": "Guten Tag, ich hätte gern Kochschinken.",
+     "exUk": "Добрий день, дайте шинку."
+    },
+    {
+     "cs": "Ich hätte gern Salami",
+     "uk": "дайте салямі",
+     "say": "іх гете ґерн залямі",
+     "exCs": "Guten Tag, ich hätte gern Salami.",
+     "exUk": "Добрий день, дайте салямі."
+    },
+    {
+     "cs": "Ich hätte gern eine Bratwurst",
+     "uk": "дайте ковбасу",
+     "say": "іх гете ґерн айне братвурст",
+     "exCs": "Guten Tag, ich hätte gern eine Bratwurst.",
+     "exUk": "Добрий день, дайте ковбасу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У м’ясній лавці. Хочеш фарш. Що кажеш?",
+     "right": "Ich hätte gern Hackfleisch.",
+     "wrong": [
+      "Ich hätte gern Kochschinken.",
+      "Ich hätte gern Salami."
+     ],
+     "why": "Ich hätte gern Hackfleisch — дайте фарш."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте курячий шніцель",
+       "Ich hätte gern ein Hähnchenschnitzel"
+      ],
+      [
+       "дайте фарш",
+       "Ich hätte gern Hackfleisch"
+      ],
+      [
+       "дайте шинку",
+       "Ich hätte gern Kochschinken"
+      ],
+      [
+       "дайте салямі",
+       "Ich hätte gern Salami"
+      ],
+      [
+       "дайте ковбасу",
+       "Ich hätte gern eine Bratwurst"
+      ]
+     ],
+     "why": "Це фрази з м’ясної лавки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich hätte gern Kochschinken. Ich hätte gern eine Bratwurst. Der Kaffee ist hier.",
+     "statement": "Це про м’ясо.",
+     "answer": true,
+     "why": "Ich hätte gern eine Bratwurst — дайте ковбасу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У м’ясній лавці.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Ich hätte gern Kochschinken und Salami."
+      ]
+     ],
+     "right": "Ти береш шинку й салямі.",
+     "wrong": [
+      "Ти береш лише хліб.",
+      "Ти береш рибу."
+     ],
+     "why": "Ich hätte gern Salami — дайте салямі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «шинка».",
+     "sentence": "Guten Tag, ich hätte gern ___.",
+     "answers": [
+      "Kochschinken"
+     ],
+     "hint": "Починається на K, 12 літер.",
+     "why": "Kochschinken — шинку. Без діакритики Kochschinken."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш ковбасу.",
+     "sentence": "Guten Tag, [ich hätte gern eine Bratwurst|ich hätte gern Kochschinken].",
+     "why": "Ich hätte gern eine Bratwurst — дайте ковбасу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш фарш.",
+     "right": "Guten Tag, ich hätte gern Hackfleisch.",
+     "wrong": [
+      "Guten Tag, Hackfleisch hätte ich gern ist.",
+      "Ist guten Tag ich hätte gern Hackfleisch."
+     ],
+     "why": "Ich hätte gern Hackfleisch — дайте фарш."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дайте курячий шніцель». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich hätte heute gern ein Hähnchenschnitzel.",
+     "why": "Ich hätte gern ein Hähnchenschnitzel — дайте курячий шніцель."
+    }
+   ]
+  },
+  {
+   "title": "Риба: лосось, форель, філе, сосиски",
+   "goal": "Купити рибу й сосиски.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Filet",
+    "Forelle"
+   ],
+   "words": [
+    {
+     "cs": "Ich hätte gern frischen Fisch",
+     "uk": "дайте свіжу рибу",
+     "say": "іх гете ґерн фрішен фіш",
+     "exCs": "Guten Tag, ich hätte gern frischen Fisch.",
+     "exUk": "Добрий день, дайте свіжу рибу."
+    },
+    {
+     "cs": "Ich hätte gern ein Filet",
+     "uk": "дайте філе",
+     "say": "іх гете ґерн айн філе",
+     "exCs": "Guten Tag, ich hätte gern ein Filet.",
+     "exUk": "Добрий день, дайте філе."
+    },
+    {
+     "cs": "Ich hätte gern Lachs",
+     "uk": "дайте лосося",
+     "say": "іх гете ґерн лакс",
+     "exCs": "Guten Tag, ich hätte gern Lachs.",
+     "exUk": "Добрий день, дайте лосося."
+    },
+    {
+     "cs": "Ich hätte gern eine Forelle",
+     "uk": "дайте форель",
+     "say": "іх гете ґерн айне фореле",
+     "exCs": "Guten Tag, ich hätte gern eine Forelle.",
+     "exUk": "Добрий день, дайте форель."
+    },
+    {
+     "cs": "Ich hätte gern Würstchen",
+     "uk": "дайте сосиски",
+     "say": "іх гете ґерн вюрстхен",
+     "exCs": "Guten Tag, ich hätte gern Würstchen.",
+     "exUk": "Добрий день, дайте сосиски."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш лосося. Що кажеш?",
+     "right": "Ich hätte gern Lachs.",
+     "wrong": [
+      "Ich hätte gern eine Forelle.",
+      "Ich hätte gern ein Filet."
+     ],
+     "why": "Ich hätte gern Lachs — дайте лосося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich hätte gern Lachs. Ich hätte gern Würstchen. Der Kaffee ist hier.",
+     "statement": "Це про рибу.",
+     "answer": true,
+     "why": "Ich hätte gern ein Filet — дайте філе."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У рибному відділі.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Ich hätte gern frischen Fisch."
+      ]
+     ],
+     "right": "Ти просиш свіжу рибу.",
+     "wrong": [
+      "Ти просиш стару рибу.",
+      "Ти просиш лише хліб."
+     ],
+     "why": "Ich hätte gern frischen Fisch — дайте свіжу рибу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сосиски». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, ich hätte gern ___.",
+     "answers": [
+      "Wuerstchen"
+     ],
+     "hint": "Починається на W, 10 літер.",
+     "why": "Würstchen — сосиски. Без діакритики Würstchen."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш форель.",
+     "sentence": "Guten Tag, [ich hätte gern eine Forelle|ich hätte gern Lachs].",
+     "why": "Ich hätte gern eine Forelle — дайте форель."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш філе.",
+     "right": "Guten Tag, ich hätte gern ein Filet.",
+     "wrong": [
+      "Guten Tag, Filet hätte ich gern ist.",
+      "Ist guten Tag ich hätte gern ein Filet."
+     ],
+     "why": "Ich hätte gern ein Filet — дайте філе."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дайте свіжу рибу». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich hätte heute gern frischen Fisch.",
+     "why": "Ich hätte gern frischen Fisch — дайте свіжу рибу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте свіжу рибу",
+       "Ich hätte gern frischen Fisch"
+      ],
+      [
+       "дайте філе",
+       "Ich hätte gern ein Filet"
+      ],
+      [
+       "дайте лосося",
+       "Ich hätte gern Lachs"
+      ],
+      [
+       "дайте форель",
+       "Ich hätte gern eine Forelle"
+      ],
+      [
+       "дайте сосиски",
+       "Ich hätte gern Würstchen"
+      ]
+     ],
+     "why": "Це фрази про рибу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: м’ясо й риба",
+   "goal": "Повторити фрази про м’ясо й рибу.",
+   "repeat": [
+    "Ich hätte gern Hackfleisch",
+    "Ich hätte gern Kochschinken",
+    "Ich hätte gern Salami",
+    "Ich hätte gern eine Bratwurst",
+    "Ich hätte gern Lachs",
+    "Ich hätte gern Würstchen",
+    "Ich hätte gern ein Filet"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте фарш",
+       "Ich hätte gern Hackfleisch"
+      ],
+      [
+       "дайте шинку",
+       "Ich hätte gern Kochschinken"
+      ],
+      [
+       "дайте лосося",
+       "Ich hätte gern Lachs"
+      ],
+      [
+       "дайте сосиски",
+       "Ich hätte gern Würstchen"
+      ],
+      [
+       "дайте ковбасу",
+       "Ich hätte gern eine Bratwurst"
+      ]
+     ],
+     "why": "Це фрази про м’ясо й рибу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was darf es sein?",
+      "Du: Ich hätte gern Kochschinken.",
+      "Nachbar: Und Fisch?",
+      "Du: Ich hätte gern Lachs. Danke."
+     ],
+     "why": "Спершу шинка, потім лосось."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте салямі»?",
+     "right": "Ich hätte gern Salami",
+     "wrong": [
+      "Ich hätte heute gern ein Filet",
+      "Ich hätte sofort gern Würstchen"
+     ],
+     "why": "Ich hätte gern Salami — дайте салямі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich hätte gern eine Bratwurst. Ich hätte gern Kochschinken.",
+     "statement": "Дайте ковбасу.",
+     "answer": true,
+     "why": "Ich hätte gern eine Bratwurst — дайте ковбасу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [ich hätte gern Lachs|ich hätte gern Kochschinken].",
+     "why": "Ich hätte gern Lachs — дайте лосося."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ковбасу».",
+     "sentence": "Entschuldigung, ich hätte gern ___.",
+     "answers": [
+      "eine Bratwurst"
+     ],
+     "hint": "Починається на e, 14 літер.",
+     "why": "Eine Bratwurst — ковбасу. Без діакритики eine Bratwurst."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш сосиски.",
+     "right": "Entschuldigung, ich hätte gern Würstchen.",
+     "wrong": [
+      "Entschuldigung, Würstchen hätte ich gern ist.",
+      "Ist Entschuldigung ich hätte gern Würstchen."
+     ],
+     "why": "Ich hätte gern Würstchen — дайте сосиски."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, дайте філе». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich hätte bitte gern ein Filet.",
+     "why": "Ich hätte gern ein Filet — дайте філе."
+    }
+   ]
+  },
+  {
+   "title": "Молоко, вершки, йогурт, сир",
+   "goal": "Купити молочні продукти.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Joghurt",
+    "Quark"
+   ],
+   "words": [
+    {
+     "cs": "Ich hätte gern Milch",
+     "uk": "дайте молоко",
+     "say": "іх гете ґерн мільх",
+     "exCs": "Guten Tag, ich hätte gern Milch.",
+     "exUk": "Добрий день, дайте молоко."
+    },
+    {
+     "cs": "Ich hätte gern Sahne",
+     "uk": "дайте вершки",
+     "say": "іх гете ґерн зане",
+     "exCs": "Guten Tag, ich hätte gern Sahne.",
+     "exUk": "Добрий день, дайте вершки."
+    },
+    {
+     "cs": "Ich hätte gern Joghurt",
+     "uk": "дайте йогурт",
+     "say": "іх гете ґерн йоґурт",
+     "exCs": "Guten Tag, ich hätte gern Joghurt.",
+     "exUk": "Добрий день, дайте йогурт."
+    },
+    {
+     "cs": "Ich hätte gern Quark",
+     "uk": "дайте сир кисломолочний",
+     "say": "іх гете ґерн кварк",
+     "exCs": "Guten Tag, ich hätte gern Quark.",
+     "exUk": "Добрий день, дайте кисломолочний сир."
+    },
+    {
+     "cs": "Ich hätte gern Butter",
+     "uk": "дайте масло",
+     "say": "іх гете ґерн бутер",
+     "exCs": "Guten Tag, ich hätte gern Butter.",
+     "exUk": "Добрий день, дайте масло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш молока. Що кажеш?",
+     "right": "Ich hätte gern Milch.",
+     "wrong": [
+      "Ich hätte gern Sahne.",
+      "Ich hätte gern Butter."
+     ],
+     "why": "Ich hätte gern Milch — дайте молоко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Ich hätte gern Milch und Butter."
+      ]
+     ],
+     "right": "Ти береш молоко й масло.",
+     "wrong": [
+      "Ти береш м’ясо.",
+      "Ти береш лише воду."
+     ],
+     "why": "Ich hätte gern Butter — дайте масло."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «молоко».",
+     "sentence": "Guten Tag, ich hätte gern ___.",
+     "answers": [
+      "Milch"
+     ],
+     "hint": "Починається на M, п’ять літер.",
+     "why": "Milch — молоко. Без діакритики Milch."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш вершки.",
+     "sentence": "Guten Tag, [ich hätte gern Sahne|ich hätte gern Milch].",
+     "why": "Ich hätte gern Sahne — дайте вершки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш йогурт.",
+     "right": "Guten Tag, ich hätte gern Joghurt.",
+     "wrong": [
+      "Guten Tag, Joghurt hätte ich gern ist.",
+      "Ist guten Tag ich hätte gern Joghurt."
+     ],
+     "why": "Ich hätte gern Joghurt — дайте йогурт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, дайте масло». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich hätte heute gern Butter.",
+     "why": "Ich hätte gern Butter — дайте масло."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте молоко",
+       "Ich hätte gern Milch"
+      ],
+      [
+       "дайте вершки",
+       "Ich hätte gern Sahne"
+      ],
+      [
+       "дайте йогурт",
+       "Ich hätte gern Joghurt"
+      ],
+      [
+       "дайте кисломолочний сир",
+       "Ich hätte gern Quark"
+      ],
+      [
+       "дайте масло",
+       "Ich hätte gern Butter"
+      ]
+     ],
+     "why": "Це фрази про молочне."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich hätte gern Milch. Ich hätte gern Joghurt. Der Kaffee ist hier.",
+     "statement": "Це про молочне.",
+     "answer": true,
+     "why": "Ich hätte gern Joghurt — дайте йогурт."
+    }
+   ]
+  },
+  {
+   "title": "Сир, кількість, грами",
+   "goal": "Замовити сир і м’ясо на вагу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Gouda",
+    "Zweihundert Gramm"
+   ],
+   "words": [
+    {
+     "cs": "Ich hätte gern Käse",
+     "uk": "дайте сир",
+     "say": "іх гете ґерн кезе",
+     "exCs": "Guten Tag, ich hätte gern Käse.",
+     "exUk": "Добрий день, дайте сир."
+    },
+    {
+     "cs": "Ich hätte gern Gouda",
+     "uk": "дайте едам",
+     "say": "іх гете ґерн ґауда",
+     "exCs": "Guten Tag, ich hätte gern Gouda.",
+     "exUk": "Добрий день, дайте едам."
+    },
+    {
+     "cs": "Ein halbes Pfund Fleisch",
+     "uk": "півкіла м’яса",
+     "say": "айн гальбес пфунд флайш",
+     "exCs": "Bitte, ein halbes Pfund Fleisch.",
+     "exUk": "Будь ласка, півкіла м’яса."
+    },
+    {
+     "cs": "Zweihundert Gramm Schinken",
+     "uk": "двадцять декаграмів шинки",
+     "say": "цвайгундерт ґрамм шінкен",
+     "exCs": "Bitte, zweihundert Gramm Schinken.",
+     "exUk": "Будь ласка, двадцять декаграмів шинки."
+    },
+    {
+     "cs": "Hundert Gramm Käse",
+     "uk": "десять декаграмів сиру",
+     "say": "гундерт ґрамм кезе",
+     "exCs": "Bitte, hundert Gramm Käse.",
+     "exUk": "Будь ласка, десять декаграмів сиру."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш півкіла м’яса. Що кажеш?",
+     "right": "Ein halbes Pfund Fleisch.",
+     "wrong": [
+      "Hundert Gramm Käse.",
+      "Ich hätte gern Gouda."
+     ],
+     "why": "Ein halbes Pfund Fleisch — півкіла м’яса."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сир».",
+     "sentence": "Guten Tag, ich hätte gern ___.",
+     "answers": [
+      "Kaese"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Käse — сир. Без діакритики Kaese."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти береш півкіла м’яса.",
+     "sentence": "Bitte, [ein halbes Pfund Fleisch|hundert Gramm Käse].",
+     "why": "Ein halbes Pfund Fleisch — півкіла м’яса."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш едам.",
+     "right": "Guten Tag, ich hätte gern Gouda.",
+     "wrong": [
+      "Guten Tag, Gouda hätte ich gern ist.",
+      "Ist guten Tag ich hätte gern Gouda."
+     ],
+     "why": "Ich hätte gern Gouda — дайте едам."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Будь ласка, двадцять декаграмів шинки». Почни зі слова «Bitte».",
+     "sentence": "Bitte, heute zweihundert Gramm Schinken.",
+     "why": "Zweihundert Gramm Schinken — двадцять декаграмів шинки."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте сир",
+       "Ich hätte gern Käse"
+      ],
+      [
+       "дайте едам",
+       "Ich hätte gern Gouda"
+      ],
+      [
+       "півкіла м’яса",
+       "Ein halbes Pfund Fleisch"
+      ],
+      [
+       "двадцять декаграмів шинки",
+       "Zweihundert Gramm Schinken"
+      ],
+      [
+       "десять декаграмів сиру",
+       "Hundert Gramm Käse"
+      ]
+     ],
+     "why": "Це фрази про вагу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ein halbes Pfund Fleisch. Zweihundert Gramm Schinken. Der Kaffee ist hier.",
+     "statement": "Це про вагу.",
+     "answer": true,
+     "why": "Zweihundert Gramm Schinken — двадцять декаграмів шинки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Wie viel darf es sein?"
+      ],
+      [
+       "Du",
+       "Hundert Gramm Käse, bitte."
+      ]
+     ],
+     "right": "Ти береш десять декаграмів сиру.",
+     "wrong": [
+      "Ти береш кілограм сиру.",
+      "Ти береш лише хліб."
+     ],
+     "why": "Hundert Gramm Käse — десять декаграмів сиру."
+    }
+   ]
+  },
+  {
+   "title": "Розмова біля прилавка",
+   "goal": "Закріпити розмову біля прилавка.",
+   "repeat": [
+    "Ich hätte gern Kochschinken",
+    "Ich hätte gern Milch",
+    "Ein halbes Pfund Fleisch",
+    "Hundert Gramm Käse",
+    "Ich hätte gern Lachs",
+    "Kaffee",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was darf es sein?",
+      "Du: Ich hätte gern Kochschinken. Zweihundert Gramm.",
+      "Nachbar: Und Käse?",
+      "Du: Hundert Gramm Käse. Danke."
+     ],
+     "why": "Спершу шинка, потім сир."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Guten Tag. Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Ich hätte gern Milch und ein halbes Pfund Fleisch. Der Kaffee ist hier."
+      ]
+     ],
+     "right": "Ти береш молоко й півкіла м’яса, кава поруч.",
+     "wrong": [
+      "Ти береш лише воду.",
+      "Ти нічого не береш."
+     ],
+     "why": "Ein halbes Pfund Fleisch — півкіла м’яса."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, дайте молоко». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich hätte bitte gern Milch.",
+     "why": "Ich hätte gern Milch — дайте молоко."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Береш молоко",
+       "Ich hätte gern Milch."
+      ],
+      [
+       "Береш півкіла м’яса",
+       "Ein halbes Pfund Fleisch."
+      ],
+      [
+       "Береш сир",
+       "Hundert Gramm Käse."
+      ],
+      [
+       "Береш шинку",
+       "Ich hätte gern Kochschinken."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти береш лосося.",
+     "right": "Entschuldigung, ich hätte gern Lachs.",
+     "wrong": [
+      "Entschuldigung, Lachs hätte ich gern ist.",
+      "Ist Entschuldigung ich hätte gern Lachs."
+     ],
+     "why": "Ich hätte gern Lachs — дайте лосося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich hätte gern Kochschinken. Der Kaffee ist hier.",
+     "statement": "Дайте шинку.",
+     "answer": true,
+     "why": "Ich hätte gern Kochschinken — дайте шинку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте молоко»?",
+     "right": "Ich hätte gern Milch",
+     "wrong": [
+      "Heute ein halbes Pfund Fleisch",
+      "Sofort hundert Gramm Käse"
+     ],
+     "why": "Ich hätte gern Milch — дайте молоко."
+    }
+   ]
+  },
+  {
+   "title": "Нарізати, тонко, свіже, з ферми",
+   "goal": "Попросити нарізати й спитати про свіжість.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "schneiden"
+   ],
+   "words": [
+    {
+     "cs": "Schneiden Sie es in Scheiben",
+     "uk": "наріжте скибочками",
+     "say": "шнайден зі ес ін шайбен",
+     "exCs": "Bitte, schneiden Sie es in Scheiben.",
+     "exUk": "Будь ласка, наріжте скибочками."
+    },
+    {
+     "cs": "Nicht zu dünn",
+     "uk": "не дуже тонкі",
+     "say": "ніхт цу дюн",
+     "exCs": "Danke, nicht zu dünn.",
+     "exUk": "Дякую, не дуже тонкі."
+    },
+    {
+     "cs": "Bitte aufschneiden",
+     "uk": "наріжте будь ласка",
+     "say": "бітте ауфшнайден",
+     "exCs": "Guten Tag, bitte aufschneiden.",
+     "exUk": "Добрий день, наріжте будь ласка."
+    },
+    {
+     "cs": "Das ist frisches Fleisch",
+     "uk": "це свіже м’ясо",
+     "say": "дас іст фріщес флайш",
+     "exCs": "Entschuldigung, das ist frisches Fleisch?",
+     "exUk": "Вибачте, це свіже м’ясо?"
+    },
+    {
+     "cs": "Das ist aus Haltung",
+     "uk": "це з ферми",
+     "say": "дас іст аус гальтунґ",
+     "exCs": "Danke, das ist aus Haltung.",
+     "exUk": "Дякую, це з ферми."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Просиш нарізати. Що кажеш?",
+     "right": "Bitte aufschneiden.",
+     "wrong": [
+      "Nicht zu dünn.",
+      "Das ist aus Haltung."
+     ],
+     "why": "Bitte aufschneiden — наріжте будь ласка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Просиш нарізати скибочками.",
+     "sentence": "Bitte, [schneiden Sie es in Scheiben|das ist aus Haltung].",
+     "why": "Schneiden Sie es in Scheiben — наріжте скибочками."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи свіже.",
+     "right": "Entschuldigung, das ist frisches Fleisch?",
+     "wrong": [
+      "Entschuldigung, frisches Fleisch das ist ist?",
+      "Ist Entschuldigung das ist frisches Fleisch."
+     ],
+     "why": "Das ist frisches Fleisch — це свіже м’ясо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, не дуже тонкі». Почни зі слова «Danke».",
+     "sentence": "Danke, heute nicht zu dünn.",
+     "why": "Nicht zu dünn — не дуже тонкі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "наріжте скибочками",
+       "Schneiden Sie es in Scheiben"
+      ],
+      [
+       "не дуже тонкі",
+       "Nicht zu dünn"
+      ],
+      [
+       "наріжте будь ласка",
+       "Bitte aufschneiden"
+      ],
+      [
+       "це свіже м’ясо",
+       "Das ist frisches Fleisch"
+      ],
+      [
+       "це з ферми",
+       "Das ist aus Haltung"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Bitte aufschneiden. Nicht zu dünn. Der Kaffee ist hier.",
+     "statement": "Це про нарізання.",
+     "answer": true,
+     "why": "Nicht zu dünn — не дуже тонкі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, das ist frisches Fleisch?"
+      ],
+      [
+       "Nachbar",
+       "Ja. Das ist aus Haltung."
+      ]
+     ],
+     "right": "Тобі кажуть, що м’ясо з ферми.",
+     "wrong": [
+      "Тобі кажуть, що м’ясо вчорашнє.",
+      "Тобі кажуть, що м’яса немає."
+     ],
+     "why": "Das ist aus Haltung — це з ферми."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тонкі». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Danke, nicht zu ___.",
+     "answers": [
+      "duenn"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Dünn — тонкі. Без діакритики dünn."
+    }
+   ]
+  },
+  {
+   "title": "Строк придатності, копчене",
+   "goal": "Розпитати про свіжість і строк.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "geräuchert"
+   ],
+   "words": [
+    {
+     "cs": "Wie viele Tage hält es sich",
+     "uk": "скільки днів це зберігається",
+     "say": "ві філе таґе гельт ес зіх",
+     "exCs": "Entschuldigung, wie viele Tage hält es sich?",
+     "exUk": "Вибачте, скільки днів це зберігається?"
+    },
+    {
+     "cs": "Bis wann ist es gut",
+     "uk": "до якого часу це придатне",
+     "say": "біс ван іст ес ґут",
+     "exCs": "Entschuldigung, bis wann ist es gut?",
+     "exUk": "Вибачте, до якого часу це придатне?"
+    },
+    {
+     "cs": "Es hat ein Verfallsdatum",
+     "uk": "має термін придатності",
+     "say": "ес гат айн ферфальсдатум",
+     "exCs": "Danke, es hat ein Verfallsdatum.",
+     "exUk": "Дякую, має термін придатності."
+    },
+    {
+     "cs": "Das ist geräuchert",
+     "uk": "це копчене",
+     "say": "дас іст ґеройхерт",
+     "exCs": "Entschuldigung, das ist geräuchert?",
+     "exUk": "Вибачте, це копчене?"
+    },
+    {
+     "cs": "Das ist ohne Knochen",
+     "uk": "це без кісток",
+     "say": "дас іст оне кноххен",
+     "exCs": "Danke, das ist ohne Knochen.",
+     "exUk": "Дякую, це без кісток."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш про строк. Що кажеш?",
+     "right": "Bis wann ist es gut?",
+     "wrong": [
+      "Das ist geräuchert?",
+      "Das ist ohne Knochen."
+     ],
+     "why": "Bis wann ist es gut — до якого часу це придатне."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, до якого часу придатне.",
+     "right": "Entschuldigung, bis wann ist es gut?",
+     "wrong": [
+      "Entschuldigung, bis wann gut ist es ist?",
+      "Ist Entschuldigung bis wann ist es gut."
+     ],
+     "why": "Bis wann ist es gut — до якого часу це придатне."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, має термін придатності». Почни зі слова «Danke».",
+     "sentence": "Danke, es hat heute ein Verfallsdatum.",
+     "why": "Es hat ein Verfallsdatum — має термін придатності."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки днів це зберігається",
+       "Wie viele Tage hält es sich"
+      ],
+      [
+       "до якого часу це придатне",
+       "Bis wann ist es gut"
+      ],
+      [
+       "має термін придатності",
+       "Es hat ein Verfallsdatum"
+      ],
+      [
+       "це копчене",
+       "Das ist geräuchert"
+      ],
+      [
+       "це без кісток",
+       "Das ist ohne Knochen"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Bis wann ist es gut? Das ist geräuchert. Der Kaffee ist hier.",
+     "statement": "Це про свіжість.",
+     "answer": true,
+     "why": "Das ist geräuchert — це копчене."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wie viele Tage hält es sich?"
+      ],
+      [
+       "Nachbar",
+       "Drei Tage im Kühlschrank."
+      ]
+     ],
+     "right": "Тобі кажуть, що три дні.",
+     "wrong": [
+      "Тобі кажуть, що рік.",
+      "Тобі кажуть, що один день."
+     ],
+     "why": "Wie viele Tage hält es sich — скільки днів це зберігається."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «копчене». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Entschuldigung, das schmeckt ___?",
+     "answers": [
+      "geraeuchert"
+     ],
+     "hint": "Починається на g, 11 літер.",
+     "why": "Geräuchert — копчене. Без діакритики geräuchert."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що це без кісток.",
+     "sentence": "Danke, [das ist ohne Knochen|das ist geräuchert].",
+     "why": "Das ist ohne Knochen — це без кісток."
+    }
+   ]
+  },
+  {
+   "title": "З життя: етикетка, чек, SMS",
+   "goal": "Прочитати етикетку й SMS про продукти.",
+   "repeat": [
+    "Ich hätte gern Kochschinken",
+    "Ich hätte gern Milch",
+    "Ein halbes Pfund Fleisch",
+    "Danke",
+    "Entschuldigung",
+    "Das ist aus Haltung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай етикетку.",
+     "title": "Fleisch",
+     "fields": [
+      [
+       "Hähnchenschnitzel",
+       "ohne Knochen"
+      ],
+      [
+       "Schinken",
+       "geräucherte"
+      ],
+      [
+       "Milch",
+       "gerade geerntet"
+      ]
+     ],
+     "question": "Що без кісток?",
+     "right": "курячий шніцель",
+     "wrong": [
+      "шинка в упаковці з холодильника",
+      "свіже молоко з домашньої ферми"
+     ],
+     "why": "Hähnchenschnitzel ohne Knochen — курячий шніцель без кісток."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Ich bin im Laden. Ich hätte gern Milch, Kochschinken und Käse. Danke!",
+     "question": "Що в SMS?",
+     "right": "друг у магазині, бере молоко, шинку й сир",
+     "wrong": [
+      "друг удома, бере лише хліб і воду з крана",
+      "друг на ринку, бере яблука, груші й банани"
+     ],
+     "why": "Ich hätte gern Kochschinken — дайте шинку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У повідомленні «Bitte aufschneiden». Що це?",
+     "right": "наріжте будь ласка",
+     "wrong": [
+      "запакуйте це красиво у святковий пакет",
+      "зважте це на кухонних терезах"
+     ],
+     "why": "Bitte aufschneiden — наріжте будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте молоко",
+       "Ich hätte gern Milch"
+      ],
+      [
+       "півкіла м’яса",
+       "Ein halbes Pfund Fleisch"
+      ],
+      [
+       "це з ферми",
+       "Das ist aus Haltung"
+      ],
+      [
+       "дайте лосося",
+       "Ich hätte gern Lachs"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про строк.",
+     "right": "Entschuldigung, wie viele Tage hält es sich?",
+     "wrong": [
+      "Entschuldigung, Tage wie viele hält es ist?",
+      "Ist Entschuldigung wie viele Tage hält es sich."
+     ],
+     "why": "Wie viele Tage hält es sich — скільки днів це зберігається."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай етикетку.",
+     "sender": "Verpackung (Etikett)",
+     "body": "Es hat ein Verfallsdatum. Das ist ohne Knochen. Im Kühlschrank aufbewahren.",
+     "question": "Що це означає?",
+     "right": "має термін, без кісток, зберігати в холодильнику",
+     "wrong": [
+      "без терміну, з кістками, зберігати надворі на сонці",
+      "прострочене давно, без кісток, лише викинути"
+     ],
+     "why": "Es hat ein Verfallsdatum — має термін придатності."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das ist geräuchert. Der Kaffee ist hier.",
+     "statement": "Це копчене.",
+     "answer": true,
+     "why": "Das ist geräuchert — це копчене."
+    }
+   ]
+  },
+  {
+   "title": "Гра: м’ясо й молочне",
+   "goal": "Закріпити фрази про м’ясо й молочне в грі.",
+   "repeat": [
+    "Ich hätte gern Kochschinken",
+    "Ich hätte gern Milch",
+    "Ich hätte gern Lachs",
+    "Ein halbes Pfund Fleisch",
+    "Hundert Gramm Käse",
+    "Bis wann ist es gut",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт біля прилавка. З’єднай.",
+     "pairs": [
+      [
+       "дайте шинку",
+       "Ich hätte gern Kochschinken"
+      ],
+      [
+       "дайте молоко",
+       "Ich hätte gern Milch"
+      ],
+      [
+       "дайте лосося",
+       "Ich hätte gern Lachs"
+      ],
+      [
+       "півкіла м’яса",
+       "Ein halbes Pfund Fleisch"
+      ],
+      [
+       "десять декаграмів сиру",
+       "Hundert Gramm Käse"
+      ]
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Nachbar: Guten Tag. Was darf es sein?",
+      "Du: Ich hätte gern Milch. Ein halbes Pfund Fleisch.",
+      "Nachbar: Noch etwas?",
+      "Du: Hundert Gramm Käse. Danke."
+     ],
+     "why": "Спершу молоко, потім сир."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте лосося»?",
+     "right": "Ich hätte gern Lachs",
+     "wrong": [
+      "Ich hätte heute gern Milch",
+      "Sofort ein halbes Pfund Fleisch"
+     ],
+     "why": "Ich hätte gern Lachs — дайте лосося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich hätte gern Milch. Ich hätte gern Kochschinken.",
+     "statement": "Дайте молоко.",
+     "answer": true,
+     "why": "Ich hätte gern Milch — дайте молоко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про строк.",
+     "right": "Entschuldigung, bis wann ist es gut?",
+     "wrong": [
+      "Entschuldigung, bis wann gut ist es ist?",
+      "Ist Entschuldigung bis wann ist es gut."
+     ],
+     "why": "Bis wann ist es gut — до якого часу це придатне."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich hätte gern} Milch.",
+      "{Halbes} Pfund Fleisch.",
+      "{Zehn} Gramm Käse."
+     ],
+     "extra": [
+      "Kochschinken"
+     ],
+     "why": "Це фрази біля прилавка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, дайте сир». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich hätte bitte gern Käse.",
+     "why": "Ich hätte gern Käse — дайте сир."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «масло».",
+     "sentence": "Entschuldigung, ich hätte gern ___.",
+     "answers": [
+      "Butter"
+     ],
+     "hint": "Починається на B, шість літер.",
+     "why": "Butter — масло. Без діакритики Butter."
+    }
+   ]
+  }
+ ]
+}

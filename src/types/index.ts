@@ -1,6 +1,7 @@
+import type { AppId } from "../../shared/apps";
 export type UserRole = "student" | "teacher" | "admin";
 export type UserLevel = "A0" | "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
-export type Locale = "uk" | "ru" | "sk" | "en";
+export type Locale = "uk" | "ru" | "sk" | "en" | "vi";
 /** Either a plain legacy string, or a per-locale map for newer multilingual lesson content. */
 export type LocalizedText = string | Partial<Record<Locale, string>>;
 /**
@@ -10,7 +11,7 @@ export type LocalizedText = string | Partial<Record<Locale, string>>;
 export type SubscriptionStatus = "free" | "trial" | "plus" | "past_due" | "expired" | "cancelled";
 
 export interface UserSettings {
-  language: "uk" | "ru" | "sk" | "en";
+  language: Locale;
   notificationsEnabled: boolean;
   soundEnabled: boolean;
   hapticsEnabled: boolean;
@@ -26,6 +27,8 @@ export interface User {
   email: string;
   role: UserRole;
   avatar?: string;
+  /** Language app the account belongs to (shared/apps). */
+  app?: AppId;
   /** Worn avatar frame id (see shared/economy FRAMES). */
   frame?: string | null;
   level: UserLevel;
@@ -413,12 +416,16 @@ export interface LessonAudioAsset {
 }
 
 export interface Lesson {
+  /** Catalog rows of the packed courses list words only for some lessons, but always their number. */
+  wordsCount?: number;
   /** API supplied metadata only; teaching content requires an authorized refresh. */
   contentLocked?: boolean;
   /** Catalog shell: readable, but content (exercises, theory…) is loaded when the lesson is opened. */
   contentDeferred?: boolean;
   /** Content was loaded on demand; kept in memory only, stored back as a shell. */
   contentLoaded?: boolean;
+  /** Language that content was requested in. */
+  contentLang?: Locale;
   id: string;
   level: UserLevel;
   title: LocalizedText;

@@ -1,0 +1,1343 @@
+{
+  "id": "cs-b1-u068",
+  "lessons": [
+    {
+      "title": "Даємо пораду",
+      "goal": "Порадити другові щось спробувати.",
+      "repeat": [
+        "káva",
+        "recept",
+        "počkat",
+        "nevím"
+      ],
+      "words": [
+        {
+          "cs": "Doporučuju ti",
+          "uk": "раджу тобі",
+          "say": "допоручую ті",
+          "exCs": "Ahoj, doporučuju ti tu knihu.",
+          "exUk": "Привіт, раджу тобі цю книжку."
+        },
+        {
+          "cs": "Radím ti počkat",
+          "uk": "раджу тобі зачекати",
+          "say": "радім ті почкат",
+          "exCs": "Ahoj, radím ti počkat.",
+          "exUk": "Привіт, раджу тобі зачекати."
+        },
+        {
+          "cs": "Vyzkoušej to",
+          "uk": "спробуй це",
+          "say": "визкоушей то",
+          "exCs": "Ahoj, vyzkoušej to.",
+          "exUk": "Привіт, спробуй це."
+        },
+        {
+          "cs": "Zkus to jinak",
+          "uk": "спробуй інакше",
+          "say": "зкус то йінак",
+          "exCs": "Ahoj, zkus to jinak.",
+          "exUk": "Привіт, спробуй інакше."
+        },
+        {
+          "cs": "Zkus nový recept",
+          "uk": "спробуй новий рецепт",
+          "say": "зкус новий рецепт",
+          "exCs": "Ahoj, zkus nový recept.",
+          "exUk": "Привіт, спробуй новий рецепт."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти радиш другові зачекати. Що кажеш?",
+          "right": "Radím ti počkat.",
+          "wrong": [
+            "Zkus to jinak.",
+            "Vyzkoušej to."
+          ],
+          "why": "Radím ti počkat — раджу тобі зачекати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "раджу тобі",
+              "Doporučuju ti"
+            ],
+            [
+              "раджу тобі зачекати",
+              "Radím ti počkat"
+            ],
+            [
+              "спробуй це",
+              "Vyzkoušej to"
+            ],
+            [
+              "спробуй інакше",
+              "Zkus to jinak"
+            ],
+            [
+              "спробуй новий рецепт",
+              "Zkus nový recept"
+            ]
+          ],
+          "why": "Це про поради."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vyzkoušej to. Doporučuju ti. Káva je tady.",
+          "statement": "Це про поради.",
+          "answer": true,
+          "why": "Vyzkoušej to — спробуй це."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, nevím, co mám dělat."
+            ],
+            [
+              "Ty",
+              "Ahoj, zkus nový recept."
+            ]
+          ],
+          "right": "Ти радиш спробувати новий рецепт.",
+          "wrong": [
+            "Ти кажеш, що рецепт — це гарна зелена гора.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Zkus nový recept — спробуй новий рецепт."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «інакше» без діакритики.",
+          "sentence": "Ahoj, zkus to ___.",
+          "answers": [
+            "jinak"
+          ],
+          "hint": "П’ять літер, починається на j.",
+          "why": "Zkus to jinak — спробуй інакше."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Раджу тобі.",
+          "sentence": "Ahoj, [doporučuju ti|vyzkoušej to] tu knihu.",
+          "why": "Doporučuju ti — раджу тобі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Спробуй це.",
+          "right": "Ahoj, vyzkoušej to.",
+          "wrong": [
+            "Ahoj, to vyzkoušej je.",
+            "Je ahoj vyzkoušej to."
+          ],
+          "why": "Vyzkoušej to — спробуй це."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, раджу тобі зачекати». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, radím ti počkat.",
+          "why": "Radím ti počkat — раджу тобі зачекати."
+        }
+      ]
+    },
+    {
+      "title": "Гарна чи погана ідея",
+      "goal": "Висловити ставлення до плану.",
+      "repeat": [
+        "káva",
+        "nápad",
+        "dobrý",
+        "tady"
+      ],
+      "words": [
+        {
+          "cs": "Je to dobrý nápad",
+          "uk": "це гарна ідея",
+          "say": "є то добри напад",
+          "exCs": "Ahoj, je to dobrý nápad.",
+          "exUk": "Привіт, це гарна ідея."
+        },
+        {
+          "cs": "Není to dobrý nápad",
+          "uk": "це погана ідея",
+          "say": "нєні то добри напад",
+          "exCs": "Promiňte, není to dobrý nápad.",
+          "exUk": "Вибачте, це погана ідея."
+        },
+        {
+          "cs": "Na tvém místě bych",
+          "uk": "на твоєму місці я б",
+          "say": "на твем містє біх",
+          "exCs": "Ahoj, na tvém místě bych počkal.",
+          "exUk": "Привіт, на твоєму місці я б зачекав."
+        },
+        {
+          "cs": "Je to na tobě",
+          "uk": "це залежить від тебе",
+          "say": "є то на тобє",
+          "exCs": "Ahoj, je to na tobě.",
+          "exUk": "Привіт, це залежить від тебе."
+        },
+        {
+          "cs": "Dobrá volba",
+          "uk": "гарний вибір",
+          "say": "добра волба",
+          "exCs": "To je dobrá volba.",
+          "exUk": "Це гарний вибір."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це гарна ідея. Що кажеш?",
+          "right": "Je to dobrý nápad.",
+          "wrong": [
+            "Není to dobrý nápad.",
+            "Je to na tobě."
+          ],
+          "why": "Je to dobrý nápad — це гарна ідея."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Není to dobrý nápad. Je to dobrý nápad. Káva je tady.",
+          "statement": "Це про ідею.",
+          "answer": true,
+          "why": "Není to dobrý nápad — це погана ідея."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, co si myslíš?"
+            ],
+            [
+              "Ty",
+              "Ahoj, na tvém místě bych počkal."
+            ]
+          ],
+          "right": "Ти кажеш, що на його місці зачекав би.",
+          "wrong": [
+            "Ти кажеш, що місце — це велика жовта риба.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Na tvém místě bych — на твоєму місці я б."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «тобі» без діакритики.",
+          "sentence": "Ahoj, je to na ___.",
+          "answers": [
+            "tobe"
+          ],
+          "hint": "Чотири літери, починається на t.",
+          "why": "Je to na tobě — це залежить від тебе."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Гарний вибір.",
+          "sentence": "To je [dobrá volba|dobrý nápad].",
+          "why": "Dobrá volba — гарний вибір."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Гарний вибір.",
+          "right": "To je dobrá volba.",
+          "wrong": [
+            "To volba dobrá je je.",
+            "Je to je dobrá volba."
+          ],
+          "why": "Dobrá volba — гарний вибір."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це гарна ідея». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, je to dobrý nápad.",
+          "why": "Je to dobrý nápad — це гарна ідея."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "це гарна ідея",
+              "Je to dobrý nápad"
+            ],
+            [
+              "це погана ідея",
+              "Není to dobrý nápad"
+            ],
+            [
+              "на твоєму місці я б",
+              "Na tvém místě bych"
+            ],
+            [
+              "це залежить від тебе",
+              "Je to na tobě"
+            ],
+            [
+              "гарний вибір",
+              "Dobrá volba"
+            ]
+          ],
+          "why": "Це про ставлення до плану."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: поради",
+      "goal": "Повторити слова про поради.",
+      "repeat": [
+        "Doporučuju ti",
+        "Radím ti počkat",
+        "Vyzkoušej to",
+        "Zkus to jinak",
+        "Je to dobrý nápad",
+        "Není to dobrý nápad",
+        "Na tvém místě bych",
+        "Je to na tobě"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "раджу тобі",
+              "Doporučuju ti"
+            ],
+            [
+              "спробуй це",
+              "Vyzkoušej to"
+            ],
+            [
+              "це гарна ідея",
+              "Je to dobrý nápad"
+            ],
+            [
+              "на твоєму місці я б",
+              "Na tvém místě bych"
+            ],
+            [
+              "це залежить від тебе",
+              "Je to na tobě"
+            ]
+          ],
+          "why": "Це слова про поради."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, doporučuju ti ten film.",
+            "Kamarád: Není to dobrý nápad.",
+            "Ty: Zkus to jinak. Vyzkoušej to.",
+            "Kamarád: Na tvém místě bych počkal. Je to na tobě."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «спробуй інакше»?",
+          "right": "Zkus to jinak",
+          "wrong": [
+            "Vyzkoušej to",
+            "Je to na tobě"
+          ],
+          "why": "Zkus to jinak — спробуй інакше."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, radím ti počkat. Je to dobrý nápad.",
+          "statement": "Це про поради.",
+          "answer": true,
+          "why": "Radím ti počkat — раджу тобі зачекати."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Це погана ідея.",
+          "sentence": "Promiňte, [není to dobrý nápad|je to na tobě].",
+          "why": "Není to dobrý nápad — це погана ідея."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «зачекати» без діакритики.",
+          "sentence": "Ahoj, radím ti ___.",
+          "answers": [
+            "pockat"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Radím ti počkat — раджу тобі зачекати."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "На твоєму місці я б.",
+          "right": "Ahoj, na tvém místě bych počkal.",
+          "wrong": [
+            "Ahoj, místě na tvém bych počkal je.",
+            "Je ahoj na tvém místě bych počkal."
+          ],
+          "why": "Na tvém místě bych — на твоєму місці я б."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це залежить від тебе». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, je to na tobě.",
+          "why": "Je to na tobě — це залежить від тебе."
+        }
+      ]
+    },
+    {
+      "title": "Підбадьорюємо",
+      "goal": "Підтримати друга добрим словом.",
+      "repeat": [
+        "káva",
+        "zítra",
+        "tady",
+        "Ahoj"
+      ],
+      "words": [
+        {
+          "cs": "Nevzdávej se",
+          "uk": "не здавайся",
+          "say": "невздавей се",
+          "exCs": "Ahoj, nevzdávej se.",
+          "exUk": "Привіт, не здавайся."
+        },
+        {
+          "cs": "Dej tomu čas",
+          "uk": "дай цьому час",
+          "say": "дей тому час",
+          "exCs": "Ahoj, dej tomu čas.",
+          "exUk": "Привіт, дай цьому час."
+        },
+        {
+          "cs": "Nevěš hlavu",
+          "uk": "не вішай носа",
+          "say": "невєш главу",
+          "exCs": "Ahoj, nevěš hlavu.",
+          "exUk": "Привіт, не вішай носа."
+        },
+        {
+          "cs": "Držím ti palce",
+          "uk": "тримаю за тебе кулаки",
+          "say": "држім ті пальце",
+          "exCs": "Ahoj, držím ti palce.",
+          "exUk": "Привіт, тримаю за тебе кулаки."
+        },
+        {
+          "cs": "Věř si",
+          "uk": "вір у себе",
+          "say": "вєрж сі",
+          "exCs": "Ahoj, věř si.",
+          "exUk": "Привіт, вір у себе."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш другові не здаватися. Що кажеш?",
+          "right": "Nevzdávej se.",
+          "wrong": [
+            "Nevěš hlavu.",
+            "Věř si."
+          ],
+          "why": "Nevzdávej se — не здавайся."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, mám zítra zkoušku."
+            ],
+            [
+              "Ty",
+              "Ahoj, nevěš hlavu."
+            ]
+          ],
+          "right": "Ти кажеш не вішати носа.",
+          "wrong": [
+            "Ти кажеш, що носа — це дуже смачний торт.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Nevěš hlavu — не вішай носа."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «кулаки» без діакритики.",
+          "sentence": "Ahoj, držím ti ___.",
+          "answers": [
+            "palce"
+          ],
+          "hint": "П’ять літер, починається на p.",
+          "why": "Držím ti palce — тримаю за тебе кулаки."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Вір у себе.",
+          "sentence": "Ahoj, [věř si|nevzdávej se].",
+          "why": "Věř si — вір у себе."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Вір у себе.",
+          "right": "Ahoj, věř si.",
+          "wrong": [
+            "Ahoj, si věř je.",
+            "Je ahoj věř si."
+          ],
+          "why": "Věř si — вір у себе."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, не здавайся». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, nevzdávej se.",
+          "why": "Nevzdávej se — не здавайся."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "не здавайся",
+              "Nevzdávej se"
+            ],
+            [
+              "дай цьому час",
+              "Dej tomu čas"
+            ],
+            [
+              "не вішай носа",
+              "Nevěš hlavu"
+            ],
+            [
+              "тримаю за тебе кулаки",
+              "Držím ti palce"
+            ],
+            [
+              "вір у себе",
+              "Věř si"
+            ]
+          ],
+          "why": "Це про підтримку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dej tomu čas. Nevzdávej se. Káva je tady.",
+          "statement": "Це про підтримку.",
+          "answer": true,
+          "why": "Dej tomu čas — дай цьому час."
+        }
+      ]
+    },
+    {
+      "title": "Обережно й без поспіху",
+      "goal": "Порадити не поспішати.",
+      "repeat": [
+        "káva",
+        "koupit",
+        "Pozor",
+        "Hned"
+      ],
+      "words": [
+        {
+          "cs": "Buď trpělivý",
+          "uk": "будь терплячий",
+          "say": "буд трпєліві",
+          "exCs": "Ahoj, buď trpělivý.",
+          "exUk": "Привіт, будь терплячий."
+        },
+        {
+          "cs": "Buď opatrný",
+          "uk": "будь обережний",
+          "say": "буд опатрні",
+          "exCs": "Ahoj, buď opatrný.",
+          "exUk": "Привіт, будь обережний."
+        },
+        {
+          "cs": "Spi na to",
+          "uk": "виспися й подумай",
+          "say": "спі на то",
+          "exCs": "Ahoj, spi na to.",
+          "exUk": "Привіт, виспися й подумай."
+        },
+        {
+          "cs": "Dávej pozor",
+          "uk": "будь уважний",
+          "say": "давей позор",
+          "exCs": "Ahoj, dávej pozor.",
+          "exUk": "Привіт, будь уважний."
+        },
+        {
+          "cs": "Neukvapuj se",
+          "uk": "не поспішай",
+          "say": "неуквапуй се",
+          "exCs": "Ahoj, neukvapuj se.",
+          "exUk": "Привіт, не поспішай."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти радиш бути терплячим. Що кажеш?",
+          "right": "Buď trpělivý.",
+          "wrong": [
+            "Buď opatrný.",
+            "Neukvapuj se."
+          ],
+          "why": "Buď trpělivý — будь терплячий."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «увага» без діакритики.",
+          "sentence": "Ahoj, dávej ___.",
+          "answers": [
+            "pozor"
+          ],
+          "hint": "П’ять літер, починається на p.",
+          "why": "Dávej pozor — будь уважний."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Не поспішай.",
+          "sentence": "Ahoj, [neukvapuj se|buď opatrný].",
+          "why": "Neukvapuj se — не поспішай."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не поспішай.",
+          "right": "Ahoj, neukvapuj se.",
+          "wrong": [
+            "Ahoj, se neukvapuj je.",
+            "Je ahoj neukvapuj se."
+          ],
+          "why": "Neukvapuj se — не поспішай."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, будь обережний». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, buď opatrný.",
+          "why": "Buď opatrný — будь обережний."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "будь терплячий",
+              "Buď trpělivý"
+            ],
+            [
+              "будь обережний",
+              "Buď opatrný"
+            ],
+            [
+              "виспися й подумай",
+              "Spi na to"
+            ],
+            [
+              "будь уважний",
+              "Dávej pozor"
+            ],
+            [
+              "не поспішай",
+              "Neukvapuj se"
+            ]
+          ],
+          "why": "Це про обережність."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Buď opatrný. Buď trpělivý. Káva je tady.",
+          "statement": "Це про обережність.",
+          "answer": true,
+          "why": "Buď opatrný — будь обережний."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, chci to koupit hned."
+            ],
+            [
+              "Ty",
+              "Ahoj, spi na to."
+            ]
+          ],
+          "right": "Ти радиш виспатися й подумати.",
+          "wrong": [
+            "Ти кажеш, що сон — це велика біла хмара.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Spi na to — виспися й подумай."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про пораду",
+      "goal": "Порадити щось другові.",
+      "repeat": [
+        "Radím ti počkat",
+        "Zkus nový recept",
+        "Na tvém místě bych",
+        "Je to na tobě",
+        "Nevzdávej se",
+        "Držím ti palce",
+        "Buď opatrný",
+        "Dávej pozor"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Chci zkusit nový recept.",
+            "Ty: Radím ti počkat. Zkus nový recept.",
+            "Kamarád: Je to na tobě.",
+            "Ty: Na tvém místě bych počkal. Buď opatrný.",
+            "Kamarád: Dávej pozor. Držím ti palce."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, nevím, co mám dělat."
+            ],
+            [
+              "Ty",
+              "Nevzdávej se."
+            ]
+          ],
+          "right": "Ти кажеш, що не треба здаватися.",
+          "wrong": [
+            "Ти кажеш, що друг — це велика біла хмара.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Nevzdávej se — не здавайся."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, тримаю за тебе кулаки». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, držím ti palce.",
+          "why": "Držím ti palce — тримаю за тебе кулаки."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Раджу тобі зачекати",
+              "Radím ti počkat."
+            ],
+            [
+              "Спробуй новий рецепт",
+              "Zkus nový recept."
+            ],
+            [
+              "Будь обережний",
+              "Buď opatrný."
+            ],
+            [
+              "Будь уважний",
+              "Dávej pozor."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не здавайся.",
+          "right": "Ahoj, nevzdávej se.",
+          "wrong": [
+            "Ahoj, se nevzdávej je.",
+            "Je ahoj nevzdávej se."
+          ],
+          "why": "Nevzdávej se — не здавайся."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dávej pozor. Buď opatrný. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Dávej pozor — будь уважний."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «тримаю за тебе кулаки»?",
+          "right": "Držím ti palce",
+          "wrong": [
+            "Buď opatrný",
+            "Je to na tobě"
+          ],
+          "why": "Držím ti palce — тримаю за тебе кулаки."
+        }
+      ]
+    },
+    {
+      "title": "Запитати й вирішити",
+      "goal": "Порадитися й подумати.",
+      "repeat": [
+        "káva",
+        "nevím",
+        "tady",
+        "Ahoj"
+      ],
+      "words": [
+        {
+          "cs": "Zeptej se někoho",
+          "uk": "запитай когось",
+          "say": "зептей се нєкого",
+          "exCs": "Ahoj, zeptej se někoho.",
+          "exUk": "Привіт, запитай когось."
+        },
+        {
+          "cs": "Co bys mi poradil",
+          "uk": "що б ти мені порадив",
+          "say": "цо біс мі пораділ",
+          "exCs": "Ahoj, co bys mi poradil?",
+          "exUk": "Привіт, що б ти мені порадив?"
+        },
+        {
+          "cs": "Rozmysli si to",
+          "uk": "обміркуй це",
+          "say": "розмисли сі то",
+          "exCs": "Ahoj, rozmysli si to.",
+          "exUk": "Привіт, обміркуй це."
+        },
+        {
+          "cs": "Zeptej se kamaráda",
+          "uk": "запитай друга",
+          "say": "зептей се камарада",
+          "exCs": "Ahoj, zeptej se kamaráda.",
+          "exUk": "Привіт, запитай друга."
+        },
+        {
+          "cs": "Poradím ti",
+          "uk": "пораджу тобі",
+          "say": "порадім ті",
+          "exCs": "Ahoj, poradím ti.",
+          "exUk": "Привіт, пораджу тобі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти радиш запитати когось. Що кажеш?",
+          "right": "Zeptej se někoho.",
+          "wrong": [
+            "Zeptej se kamaráda.",
+            "Rozmysli si to."
+          ],
+          "why": "Zeptej se někoho — запитай когось."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пораджу тобі.",
+          "sentence": "Ahoj, [poradím ti|rozmysli si to].",
+          "why": "Poradím ti — пораджу тобі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пораджу тобі.",
+          "right": "Ahoj, poradím ti.",
+          "wrong": [
+            "Ahoj, ti poradím je.",
+            "Je ahoj poradím ti."
+          ],
+          "why": "Poradím ti — пораджу тобі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, запитай друга». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, zeptej se kamaráda.",
+          "why": "Zeptej se kamaráda — запитай друга."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "запитай когось",
+              "Zeptej se někoho"
+            ],
+            [
+              "що б ти мені порадив",
+              "Co bys mi poradil"
+            ],
+            [
+              "обміркуй це",
+              "Rozmysli si to"
+            ],
+            [
+              "запитай друга",
+              "Zeptej se kamaráda"
+            ],
+            [
+              "пораджу тобі",
+              "Poradím ti"
+            ]
+          ],
+          "why": "Це про пораду й роздуми."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Co bys mi poradil? Zeptej se někoho. Káva je tady.",
+          "statement": "Це про пораду й роздуми.",
+          "answer": true,
+          "why": "Co bys mi poradil — що б ти мені порадив."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, nevím, co mám dělat."
+            ],
+            [
+              "Ty",
+              "Ahoj, rozmysli si to."
+            ]
+          ],
+          "right": "Ти кажеш обміркувати це.",
+          "wrong": [
+            "Ти кажеш, що думка — це гарна зелена гора.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Rozmysli si to — обміркуй це."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «друга» без діакритики.",
+          "sentence": "Ahoj, zeptej se ___.",
+          "answers": [
+            "kamarada"
+          ],
+          "hint": "Вісім літер, починається на k.",
+          "why": "Zeptej se kamaráda — запитай друга."
+        }
+      ]
+    },
+    {
+      "title": "Відгуки й подяка",
+      "goal": "Порівняти й подякувати за пораду.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Tady je",
+        "kniha"
+      ],
+      "words": [
+        {
+          "cs": "Přečti si recenze",
+          "uk": "прочитай відгуки",
+          "say": "пршечті сі рецензе",
+          "exCs": "Ahoj, přečti si recenze.",
+          "exUk": "Привіт, прочитай відгуки."
+        },
+        {
+          "cs": "Srovnej ceny",
+          "uk": "порівняй ціни",
+          "say": "сровней цени",
+          "exCs": "Ahoj, srovnej ceny.",
+          "exUk": "Привіт, порівняй ціни."
+        },
+        {
+          "cs": "Doporučená kniha",
+          "uk": "рекомендована книжка",
+          "say": "допоручена книга",
+          "exCs": "To je doporučená kniha.",
+          "exUk": "Це рекомендована книжка."
+        },
+        {
+          "cs": "Díky za radu",
+          "uk": "дякую за пораду",
+          "say": "дікі за раду",
+          "exCs": "Dobrý den, díky za radu.",
+          "exUk": "Добрий день, дякую за пораду."
+        },
+        {
+          "cs": "Skvělá rada",
+          "uk": "чудова порада",
+          "say": "сквєла рада",
+          "exCs": "To je skvělá rada.",
+          "exUk": "Це чудова порада."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти радиш прочитати відгуки. Що кажеш?",
+          "right": "Přečti si recenze.",
+          "wrong": [
+            "Srovnej ceny.",
+            "Díky za radu."
+          ],
+          "why": "Přečti si recenze — прочитай відгуки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Чудова порада.",
+          "right": "To je skvělá rada.",
+          "wrong": [
+            "To rada skvělá je je.",
+            "Je to je skvělá rada."
+          ],
+          "why": "Skvělá rada — чудова порада."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, порівняй ціни». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, srovnej ceny.",
+          "why": "Srovnej ceny — порівняй ціни."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "прочитай відгуки",
+              "Přečti si recenze"
+            ],
+            [
+              "порівняй ціни",
+              "Srovnej ceny"
+            ],
+            [
+              "рекомендована книжка",
+              "Doporučená kniha"
+            ],
+            [
+              "дякую за пораду",
+              "Díky za radu"
+            ],
+            [
+              "чудова порада",
+              "Skvělá rada"
+            ]
+          ],
+          "why": "Це про відгуки й подяку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Srovnej ceny. Přečti si recenze. Káva je tady.",
+          "statement": "Це про відгуки.",
+          "answer": true,
+          "why": "Srovnej ceny — порівняй ціни."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "З другом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Ahoj, tady je kniha."
+            ],
+            [
+              "Ty",
+              "To je doporučená kniha."
+            ]
+          ],
+          "right": "Ти кажеш, що це рекомендована книжка.",
+          "wrong": [
+            "Ти кажеш, що книжка — це дуже смачний торт.",
+            "Ти кажеш, що друга нема."
+          ],
+          "why": "Doporučená kniha — рекомендована книжка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «пораду» без діакритики.",
+          "sentence": "Dobrý den, díky za ___.",
+          "answers": [
+            "radu"
+          ],
+          "hint": "Чотири літери, починається на r.",
+          "why": "Díky za radu — дякую за пораду."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Чудова порада.",
+          "sentence": "To je [skvělá rada|doporučená kniha].",
+          "why": "Skvělá rada — чудова порада."
+        }
+      ]
+    },
+    {
+      "title": "З життя: порада щодо покупки",
+      "goal": "Прочитати розмову про пораду.",
+      "repeat": [
+        "Doporučuju ti",
+        "Není to dobrý nápad",
+        "Dej tomu čas",
+        "Buď trpělivý",
+        "Zeptej se kamaráda",
+        "Rozmysli si to",
+        "Přečti si recenze",
+        "Díky za radu"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листування.",
+          "title": "Порада щодо телефону",
+          "fields": [
+            [
+              "Kamarád",
+              "Doporučuju ti ten telefon. Přečti si recenze."
+            ],
+            [
+              "Já",
+              "Koupit hned? Není to dobrý nápad. Dej tomu čas."
+            ],
+            [
+              "Kamarád",
+              "Buď trpělivý. Zeptej se kamaráda. Rozmysli si to."
+            ]
+          ],
+          "question": "Що це?",
+          "right": "розмова про пораду",
+          "wrong": [
+            "рецепт борщу для великої родини",
+            "розклад поїздів на ранок у столиці"
+          ],
+          "why": "Doporučuju ti ten telefon: це розмова про пораду."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kamarád (zpráva)",
+          "body": "Ahoj! Doporučuju ti ten telefon. Buď trpělivý.",
+          "question": "Що пише друг?",
+          "right": "що радить телефон",
+          "wrong": [
+            "що купив новий диван і два крісла вчора",
+            "що їде в гори з усією родиною"
+          ],
+          "why": "Doporučuju ti: раджу тобі."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Přečti si recenze»?",
+          "right": "прочитай відгуки",
+          "wrong": [
+            "стара лампа на кухні біля вікна",
+            "гарна картина в залі з садом"
+          ],
+          "why": "Přečti si recenze — прочитай відгуки."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "це погана ідея",
+              "Není to dobrý nápad"
+            ],
+            [
+              "дай цьому час",
+              "Dej tomu čas"
+            ],
+            [
+              "будь терплячий",
+              "Buď trpělivý"
+            ],
+            [
+              "обміркуй це",
+              "Rozmysli si to"
+            ]
+          ],
+          "why": "Це слова про пораду."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дякую за пораду.",
+          "right": "Dobrý den, díky za radu.",
+          "wrong": [
+            "Dobrý den, za radu díky je.",
+            "Je dobrý den díky za radu."
+          ],
+          "why": "Díky za radu — дякую за пораду."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Já (zpráva)",
+          "body": "Díky za radu! Rozmysli si to.",
+          "question": "Що пишеш ти?",
+          "right": "що дякуєш за пораду",
+          "wrong": [
+            "що вже купив нову машину в місті",
+            "що зараз їдеш на концерт з друзями"
+          ],
+          "why": "Díky za radu: дякую за пораду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Přečti si recenze. Zeptej se kamaráda. Káva je tady.",
+          "statement": "Це про футбольний матч.",
+          "answer": false,
+          "why": "Přečti si recenze — прочитай відгуки."
+        }
+      ]
+    },
+    {
+      "title": "Гра: поради",
+      "goal": "Закріпити слова у грі.",
+      "repeat": [
+        "Zkus to jinak",
+        "Dobrá volba",
+        "Věř si",
+        "Spi na to",
+        "Neukvapuj se",
+        "Co bys mi poradil",
+        "Srovnej ceny",
+        "Skvělá rada"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "спробуй інакше",
+              "Zkus to jinak"
+            ],
+            [
+              "гарний вибір",
+              "Dobrá volba"
+            ],
+            [
+              "вір у себе",
+              "Věř si"
+            ],
+            [
+              "виспися й подумай",
+              "Spi na to"
+            ],
+            [
+              "не поспішай",
+              "Neukvapuj se"
+            ]
+          ],
+          "why": "Це слова про поради."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, co bys mi poradil?",
+            "Kamarád: Srovnej ceny.",
+            "Ty: Skvělá rada.",
+            "Kamarád: Zkus to jinak."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «чудова порада»?",
+          "right": "Skvělá rada",
+          "wrong": [
+            "Dobrá volba",
+            "Věř si"
+          ],
+          "why": "Skvělá rada — чудова порада."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, spi na to. Neukvapuj se.",
+          "statement": "Це про поради.",
+          "answer": true,
+          "why": "Spi na to — виспися й подумай."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Що б ти мені порадив?",
+          "right": "Ahoj, co bys mi poradil?",
+          "wrong": [
+            "Ahoj, bys co mi poradil je.",
+            "Je ahoj co bys mi poradil."
+          ],
+          "why": "Co bys mi poradil — що б ти мені порадив."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Zkus} to jinak.",
+            "{Věř} si.",
+            "{Dobrá} volba."
+          ],
+          "extra": [
+            "ano"
+          ],
+          "why": "Це фрази про поради."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, чудова порада». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, skvělá rada.",
+          "why": "Skvělá rada — чудова порада."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «порада» без діакритики.",
+          "sentence": "Dobrý den, skvělá ___.",
+          "answers": [
+            "rada"
+          ],
+          "hint": "Чотири літери, починається на r.",
+          "why": "Skvělá rada — чудова порада."
+        }
+      ]
+    }
+  ]
+}

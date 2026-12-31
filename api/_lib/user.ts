@@ -1,3 +1,4 @@
+import { APPS, appOf, requestApp } from "./apps";
 import { checkEmail } from "../../shared/email";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import bcrypt from "bcryptjs";
@@ -5,7 +6,7 @@ import { randomUUID } from "node:crypto";
 import { settleLeague } from "./league";
 import {
   exec, query, queryOne, nowIso, safeJson, clientIp, currentWeekId, ensureCol,
-  requireUid, getUid, respond, fail
+  requireUid, getUid, userApp, respond, fail
 } from "./core";
 
 export async function handleUserEmail(req: VercelRequest, res: VercelResponse, body: Record<string, unknown>): Promise<void> {
@@ -21,7 +22,7 @@ export async function handleUserEmail(req: VercelRequest, res: VercelResponse, b
     return fail(res, "Email Google-акаунта керується через Google", 409);
   if (!hash || (hash !== "DEV:skip" && !(await bcrypt.compare(password, hash))))
     return fail(res, "Невірний поточний пароль", 422);
-  if (await queryOne("SELECT id FROM users WHERE email = ? AND id != ? LIMIT 1", [email, uid]))
+  if (await queryOne("SELECT id FROM users WHERE email = ? AND app = ? AND id != ? LIMIT 1", [email, await userApp(uid), uid]))
     return fail(res, "Email вже використовується", 409);
   await exec("UPDATE users SET email = ?, updated_at = ? WHERE id = ?", [email, nowIso(), uid]);
   respond(res, { ok: true });
@@ -113,7 +114,7 @@ export async function handleUserReferral(req: VercelRequest, res: VercelResponse
   if (!referrerId || referrerId === uid) return respond(res, { ok: true });
   const cur = await queryOne("SELECT referred_by FROM users WHERE id = ? LIMIT 1", [uid]);
   if (!cur || String(cur.referred_by ?? "") !== "") return respond(res, { ok: true });
-  if (!(await queryOne("SELECT id FROM users WHERE id = ? AND is_blocked = 0 LIMIT 1", [referrerId])))
+  if (!(await queryOne("SELECT id FROM users WHERE id = ? AND app = ? AND is_blocked = 0 LIMIT 1", [referrerId, await userApp(uid)])))
     return respond(res, { ok: true });
   // Only record the link here. The reward is paid out in the Stripe webhook once
   // the invited learner actually pays — granting it at signup was farmable with
@@ -147,16 +148,17 @@ export async function handleAvatarImage(res: VercelResponse, userId: string): Pr
 export async function handleLeaderboard(req: VercelRequest, res: VercelResponse): Promise<void> {
   const uid = await requireUid(req, res); if (!uid) return;
   const weekId = currentWeekId();
+  const app = await userApp(uid);
   await ensureCol("users", "frame", "TEXT");
   await settleLeague();
 
   const rows = await query(
     `SELECT u.id, u.name_text, u.avatar, u.frame, u.country, p.xp_weekly, p.week_id
      FROM progress p JOIN users u ON u.id = p.user_id
-     WHERE u.is_blocked = 0 AND u.role = 'student'
+     WHERE u.is_blocked = 0 AND u.role = 'student' AND u.app = ?
      ORDER BY CASE WHEN p.week_id = ? THEN p.xp_weekly ELSE 0 END DESC, u.id ASC
      LIMIT 50`,
-    [weekId]
+    [app, weekId]
   );
 
   const entries = rows.map((r, idx) => ({
@@ -176,9 +178,9 @@ export async function handleLeaderboard(req: VercelRequest, res: VercelResponse)
     const myXp    = myProg && String(myProg.week_id) === weekId ? Number(myProg.xp_weekly) : 0;
     const rankRow = await queryOne(
       `SELECT COUNT(*) + 1 AS rank FROM progress p JOIN users u ON u.id = p.user_id
-       WHERE u.is_blocked = 0 AND u.role = 'student'
+       WHERE u.is_blocked = 0 AND u.role = 'student' AND u.app = ?
          AND (CASE WHEN p.week_id = ? THEN p.xp_weekly ELSE 0 END) > ?`,
-      [weekId, myXp]
+      [app, weekId, myXp]
     );
     myRank = Number(rankRow?.rank ?? 0);
   }
@@ -206,12 +208,13 @@ export async function handlePostEvents(req: VercelRequest, res: VercelResponse, 
        props_j TEXT NOT NULL DEFAULT '{}', created_at TEXT NOT NULL)`
   );
 
+  const app = uid ? await userApp(uid) : requestApp(req);
   for (const e of (raw as Record<string, unknown>[]).slice(0, 20)) {
     const name = String(e?.name ?? "").trim();
     if (!name || name.length > 60) continue;
     await exec(
-      "INSERT INTO events (user_id, name, props_j, created_at) VALUES (?, ?, ?, ?)",
-      [uid ?? null, name, JSON.stringify(e?.props ?? {}).slice(0, 1000), nowIso()]
+      "INSERT INTO events (user_id, name, props_j, created_at, app) VALUES (?, ?, ?, ?, ?)",
+      [uid ?? null, name, JSON.stringify(e?.props ?? {}).slice(0, 1000), nowIso(), app]
     );
   }
   respond(res, { ok: true });
@@ -220,12 +223,13 @@ export async function handlePostEvents(req: VercelRequest, res: VercelResponse, 
 export async function handlePostErrors(req: VercelRequest, res: VercelResponse, body: unknown): Promise<void> {
   const uid  = await getUid(req);
   const errs = Array.isArray(body) ? body : Array.isArray((body as Record<string, unknown>)?.errors) ? (body as Record<string, unknown[]>).errors : [body];
+  const app = uid ? await userApp(uid) : requestApp(req);
   for (const e of (errs as Record<string, unknown>[]).slice(0, 10)) {
     if (!e?.message) continue;
     await exec(
-      "INSERT INTO client_errors (id, user_id, message, stack, url, user_agent, ip, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+      "INSERT INTO client_errors (id, user_id, message, stack, url, user_agent, ip, created_at, app) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
       [randomUUID(), uid ?? null, String(e.message).slice(0, 2000), e.stack ? String(e.stack).slice(0, 5000) : null,
-       e.url ? String(e.url).slice(0, 500) : null, String(req.headers["user-agent"] ?? "").slice(0, 300), clientIp(req), nowIso()]
+       e.url ? String(e.url).slice(0, 500) : null, String(req.headers["user-agent"] ?? "").slice(0, 300), clientIp(req), nowIso(), app]
     );
   }
   respond(res, { ok: true });
@@ -237,9 +241,10 @@ export async function handleSupportSend(req: VercelRequest, res: VercelResponse,
   const msg   = String(body.message ?? "").slice(0, 5000).trim();
   if (!topic || !msg) return fail(res, "Вкажи тему та повідомлення", 422);
 
-  const row = await queryOne("SELECT email, name_text FROM users WHERE id = ? LIMIT 1", [uid]);
+  const row = await queryOne("SELECT email, name_text, app FROM users WHERE id = ? LIMIT 1", [uid]);
   if (!row) return fail(res, "Користувача не знайдено", 404);
 
+  const appName    = APPS[appOf(row.app)].name;
   const userEmail  = String(row.email);
   const userName   = String(row.name_text ?? "Користувач");
   const appVersion = String(body.appVersion ?? "—");
@@ -254,7 +259,7 @@ export async function handleSupportSend(req: VercelRequest, res: VercelResponse,
     bug: "Баг", question: "Питання", other: "Інше",
   };
   const topicLabel = topicLabels[topic] ?? topic;
-  const subject    = `[SlovakGO Support] ${topicLabel} від ${userName}`;
+  const subject    = `[${appName} Support] ${topicLabel} від ${userName}`;
 
   const inHtml = `<!DOCTYPE html><html><head><meta charset="utf-8"></head>
 <body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8f7ff;margin:0;padding:32px 16px;">
@@ -268,13 +273,13 @@ export async function handleSupportSend(req: VercelRequest, res: VercelResponse,
     <tr><td style="padding:4px 12px 4px 0;color:#9ca3af;white-space:nowrap;">User Agent</td><td style="word-break:break-all;font-size:12px;">${userAgent}</td></tr>
   </table>
   <div style="background:#f3f4f6;border-radius:8px;padding:16px;font-size:15px;line-height:1.6;white-space:pre-wrap;color:#1f2937;">${msg.replace(/</g, "&lt;").replace(/>/g, "&gt;")}</div>
-  <p style="margin:20px 0 0;font-size:12px;color:#d1d5db;">Надіслано через форму підтримки SlovakGO</p>
+  <p style="margin:20px 0 0;font-size:12px;color:#d1d5db;">Надіслано через форму підтримки ${appName}</p>
 </div></body></html>`;
 
   const replyHtml = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>
 <body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8f7ff;margin:0;padding:40px 20px;">
 <div style="max-width:480px;margin:0 auto;background:#fff;border-radius:16px;padding:40px 32px;box-shadow:0 4px 24px rgba(0,0,0,0.08);">
-  <h1 style="font-size:22px;font-weight:800;color:#1a1040;margin:0 0 4px;">SlovakGO</h1>
+  <h1 style="font-size:22px;font-weight:800;color:#1a1040;margin:0 0 4px;">${appName}</h1>
   <p style="color:#9ca3af;margin:0 0 32px;font-size:13px;">Підтримка</p>
   <h2 style="font-size:18px;font-weight:700;color:#1a1040;margin:0 0 12px;">Ми отримали твоє звернення!</h2>
   <p style="color:#374151;line-height:1.6;margin:0 0 16px;">Привіт, ${userName}! Дякуємо за повідомлення — ми відповімо протягом 24 годин.</p>
@@ -283,7 +288,7 @@ export async function handleSupportSend(req: VercelRequest, res: VercelResponse,
     <strong>Повідомлення:</strong> ${msg.replace(/</g, "&lt;").replace(/>/g, "&gt;").slice(0, 200)}${msg.length > 200 ? "…" : ""}
   </div>
   <hr style="border:none;border-top:1px solid #e5e7eb;margin:0 0 20px;">
-  <p style="color:#d1d5db;font-size:11px;margin:0;">© 2026 SlovakGO · <a href="https://slovakgo.sk" style="color:#9ca3af;">slovakgo.sk</a></p>
+  <p style="color:#d1d5db;font-size:11px;margin:0;">© 2026 ${appName} · <a href="https://slovakgo.sk" style="color:#9ca3af;">slovakgo.sk</a></p>
 </div></body></html>`;
 
   await Promise.all([
@@ -295,7 +300,7 @@ export async function handleSupportSend(req: VercelRequest, res: VercelResponse,
     fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${resendKey}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from: fromAddr, to: userEmail, subject: "Ми отримали твоє звернення — SlovakGO", html: replyHtml }),
+      body: JSON.stringify({ from: fromAddr, to: userEmail, subject: `Ми отримали твоє звернення — ${appName}`, html: replyHtml }),
     }).then(r => { if (!r.ok) r.text().then(t => console.error("[support] auto-reply failed:", t)); }),
   ]);
 

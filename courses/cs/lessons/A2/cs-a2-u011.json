@@ -1,0 +1,1337 @@
+{
+  "id": "cs-a2-u011",
+  "lessons": [
+    {
+      "title": "Кошик, візок, де що шукати",
+      "goal": "Знайти кошик, візок і потрібні продукти.",
+      "repeat": [
+        "káva",
+        "potřebuju",
+        "Promiňte",
+        "prodavač"
+      ],
+      "words": [
+        {
+          "cs": "Potřebuju košík",
+          "uk": "мені потрібен кошик",
+          "say": "потржебую кошік",
+          "exCs": "Promiňte, potřebuju košík.",
+          "exUk": "Вибачте, мені потрібен кошик."
+        },
+        {
+          "cs": "Potřebuju vozík",
+          "uk": "мені потрібен візок",
+          "say": "потржебую возік",
+          "exCs": "Promiňte, potřebuju vozík.",
+          "exUk": "Вибачте, мені потрібен візок."
+        },
+        {
+          "cs": "Kde jsou vozíky",
+          "uk": "де візки",
+          "say": "кде йсоу возікі",
+          "exCs": "Promiňte, kde jsou vozíky?",
+          "exUk": "Вибачте, де візки?"
+        },
+        {
+          "cs": "Hledám mléko",
+          "uk": "шукаю молоко",
+          "say": "гледам млеко",
+          "exCs": "Promiňte, hledám mléko.",
+          "exUk": "Вибачте, шукаю молоко."
+        },
+        {
+          "cs": "Kde najdu chleba",
+          "uk": "де знайти хліб",
+          "say": "кде найду хлеба",
+          "exCs": "Promiňte, kde najdu chleba?",
+          "exUk": "Вибачте, де знайти хліб?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Заходиш у супермаркет. Тобі треба кошик. Що кажеш?",
+          "right": "Potřebuju košík.",
+          "wrong": [
+            "Hledám mléko.",
+            "Kde najdu chleba?"
+          ],
+          "why": "Potřebuju košík — мені потрібен кошик."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мені потрібен кошик",
+              "Potřebuju košík"
+            ],
+            [
+              "мені потрібен візок",
+              "Potřebuju vozík"
+            ],
+            [
+              "де візки",
+              "Kde jsou vozíky"
+            ],
+            [
+              "шукаю молоко",
+              "Hledám mléko"
+            ],
+            [
+              "де знайти хліб",
+              "Kde najdu chleba"
+            ]
+          ],
+          "why": "Це фрази для входу в магазин."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kde jsou vozíky? Potřebuju vozík. Káva je tady.",
+          "statement": "Це про візок.",
+          "answer": true,
+          "why": "Potřebuju vozík — мені потрібен візок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У супермаркеті.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kde najdu chleba?"
+            ],
+            [
+              "Prodavač",
+              "Támhle vzadu."
+            ]
+          ],
+          "right": "Ти шукаєш хліб.",
+          "wrong": [
+            "Ти шукаєш візок.",
+            "Ти шукаєш касу."
+          ],
+          "why": "Kde najdu chleba — де знайти хліб."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «кошик».",
+          "sentence": "Promiňte, potřebuju ___.",
+          "answers": [
+            "kosik"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Košík — кошик. Без діакритики kosik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти шукаєш молоко.",
+          "sentence": "Promiňte, [hledám mléko|potřebuju košík].",
+          "why": "Hledám mléko — шукаю молоко."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де візки.",
+          "right": "Promiňte, kde jsou vozíky?",
+          "wrong": [
+            "Promiňte, vozíky jsou kde je?",
+            "Je promiňte kde jsou vozíky."
+          ],
+          "why": "Kde jsou vozíky — де візки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, мені потрібен кошик». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, potřebuju košík dnes.",
+          "why": "Potřebuju košík — мені потрібен кошик."
+        }
+      ]
+    },
+    {
+      "title": "Акція, знижка, купон",
+      "goal": "Зрозуміти акції й знижки.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Je to v akci do pátku",
+          "uk": "акція до п’ятниці",
+          "say": "є то в акці до пятку",
+          "exCs": "Dobrý den, je to v akci do pátku.",
+          "exUk": "Добрий день, акція до п’ятниці."
+        },
+        {
+          "cs": "Je to zlevněné",
+          "uk": "це зі знижкою",
+          "say": "є то злевнєне",
+          "exCs": "Promiňte, je to zlevněné?",
+          "exUk": "Вибачте, це зі знижкою?"
+        },
+        {
+          "cs": "Dvě za cenu jedné",
+          "uk": "дві за ціною однієї",
+          "say": "двє за ценю єдне",
+          "exCs": "Děkuju, dvě za cenu jedné.",
+          "exUk": "Дякую, дві за ціною однієї."
+        },
+        {
+          "cs": "Máte slevu",
+          "uk": "у вас є знижка",
+          "say": "мате слеву",
+          "exCs": "Promiňte, máte slevu?",
+          "exUk": "Вибачте, у вас є знижка?"
+        },
+        {
+          "cs": "Mám slevový kupón",
+          "uk": "маю купон на знижку",
+          "say": "мам слевові купон",
+          "exCs": "Dobrý den, mám slevový kupón.",
+          "exUk": "Добрий день, маю купон на знижку."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш, чи є знижка. Що кажеш?",
+          "right": "Máte slevu?",
+          "wrong": [
+            "Je to zlevněné.",
+            "Dvě za cenu jedné."
+          ],
+          "why": "Máte slevu — у вас є знижка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Je to zlevněné. Dvě za cenu jedné. Káva je tady.",
+          "statement": "Це про знижки.",
+          "answer": true,
+          "why": "Dvě za cenu jedné — дві за ціною однієї."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den, mám slevový kupón."
+            ],
+            [
+              "Prodavač",
+              "Děkuju. Je to v akci do pátku."
+            ]
+          ],
+          "right": "Ти маєш купон, а акція до п’ятниці.",
+          "wrong": [
+            "Ти не маєш купона.",
+            "Акція вже скінчилась."
+          ],
+          "why": "Mám slevový kupón — маю купон на знижку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «знижка».",
+          "sentence": "Promiňte, máte ___?",
+          "answers": [
+            "slevu"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Slevu — знижку."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі кажуть про акцію до п’ятниці.",
+          "sentence": "Dobrý den, [je to v akci do pátku|je to zlevněné].",
+          "why": "Je to v akci do pátku — акція до п’ятниці."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, чи зі знижкою.",
+          "right": "Promiňte, je to zlevněné?",
+          "wrong": [
+            "Promiňte, zlevněné je je to?",
+            "Je promiňte je to zlevněné."
+          ],
+          "why": "Je to zlevněné — це зі знижкою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, маю купон на знижку». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, mám slevový kupón dnes.",
+          "why": "Mám slevový kupón — маю купон на знижку."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "акція до п’ятниці",
+              "Je to v akci do pátku"
+            ],
+            [
+              "це зі знижкою",
+              "Je to zlevněné"
+            ],
+            [
+              "дві за ціною однієї",
+              "Dvě za cenu jedné"
+            ],
+            [
+              "у вас є знижка",
+              "Máte slevu"
+            ],
+            [
+              "маю купон на знижку",
+              "Mám slevový kupón"
+            ]
+          ],
+          "why": "Це фрази про знижки."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: вхід і акції",
+      "goal": "Повторити фрази з входу й акцій.",
+      "repeat": [
+        "Potřebuju košík",
+        "Potřebuju vozík",
+        "Kde jsou vozíky",
+        "Hledám mléko",
+        "Kde najdu chleba",
+        "Je to zlevněné",
+        "Máte slevu",
+        "Dvě za cenu jedné"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мені потрібен кошик",
+              "Potřebuju košík"
+            ],
+            [
+              "де візки",
+              "Kde jsou vozíky"
+            ],
+            [
+              "де знайти хліб",
+              "Kde najdu chleba"
+            ],
+            [
+              "це зі знижкою",
+              "Je to zlevněné"
+            ],
+            [
+              "у вас є знижка",
+              "Máte slevu"
+            ]
+          ],
+          "why": "Це фрази з магазину."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Promiňte, potřebuju vozík.",
+            "Prodavač: Kde jsou vozíky? Támhle.",
+            "Ty: Děkuju. Hledám mléko.",
+            "Prodavač: Je to zlevněné."
+          ],
+          "why": "Спершу візок, потім молоко."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «дві за ціною однієї»?",
+          "right": "Dvě za cenu jedné",
+          "wrong": [
+            "Hledám mléko dnes",
+            "Potřebuju košík hned"
+          ],
+          "why": "Dvě za cenu jedné — дві за ціною однієї."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, potřebuju vozík. Hledám mléko.",
+          "statement": "Мені потрібен візок.",
+          "answer": true,
+          "why": "Potřebuju vozík — мені потрібен візок."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, [máte slevu|kde najdu chleba].",
+          "why": "Máte slevu — у вас є знижка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «хліб».",
+          "sentence": "Promiňte, kde najdu ___?",
+          "answers": [
+            "chleba"
+          ],
+          "hint": "Шість літер, починається на c.",
+          "why": "Chleba — хліб."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш молоко.",
+          "right": "Promiňte, hledám mléko.",
+          "wrong": [
+            "Promiňte, mléko hledám je.",
+            "Je promiňte hledám mléko."
+          ],
+          "why": "Hledám mléko — шукаю молоко."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де візки». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde jsou vozíky prosím?",
+          "why": "Kde jsou vozíky — де візки."
+        }
+      ]
+    },
+    {
+      "title": "Вага, ціна за кіло, пакування",
+      "goal": "Зрозуміти вагу, ціну й пакування.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "Promiňte",
+        "prodavač"
+      ],
+      "words": [
+        {
+          "cs": "Kolik je to celkem",
+          "uk": "скільки це разом",
+          "say": "колік є то целкем",
+          "exCs": "Promiňte, kolik je to celkem?",
+          "exUk": "Вибачте, скільки це разом?"
+        },
+        {
+          "cs": "Cena za kilo",
+          "uk": "ціна за кілограм",
+          "say": "цена за кіло",
+          "exCs": "Děkuju, cena za kilo.",
+          "exUk": "Дякую, ціна за кілограм."
+        },
+        {
+          "cs": "Je to na váhu",
+          "uk": "це на вагу",
+          "say": "є то на вагу",
+          "exCs": "Dobrý den, je to na váhu.",
+          "exUk": "Добрий день, це на вагу."
+        },
+        {
+          "cs": "Chci menší balení",
+          "uk": "хочу менше пакування",
+          "say": "хці меншї балені",
+          "exCs": "Promiňte, chci menší balení.",
+          "exUk": "Вибачте, хочу менше пакування."
+        },
+        {
+          "cs": "Chci větší balení",
+          "uk": "хочу більше пакування",
+          "say": "хці вєтші балені",
+          "exCs": "Promiňte, chci větší balení.",
+          "exUk": "Вибачте, хочу більше пакування."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш підсумок. Що кажеш?",
+          "right": "Kolik je to celkem?",
+          "wrong": [
+            "Cena za kilo.",
+            "Je to na váhu."
+          ],
+          "why": "Kolik je to celkem — скільки це разом."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У відділі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, chci větší balení."
+            ],
+            [
+              "Prodavač",
+              "Támhle je větší."
+            ]
+          ],
+          "right": "Ти хочеш більше пакування.",
+          "wrong": [
+            "Ти хочеш менше пакування.",
+            "Ти хочеш платити карткою."
+          ],
+          "why": "Chci větší balení — хочу більше пакування."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пакування».",
+          "sentence": "Promiňte, chci menší ___.",
+          "answers": [
+            "baleni"
+          ],
+          "hint": "Шість літер, починається на b.",
+          "why": "Balení — пакування. Без діакритики baleni."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш менше пакування.",
+          "sentence": "Promiňte, [chci menší balení|chci větší balení].",
+          "why": "Chci menší balení — хочу менше пакування."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, скільки разом.",
+          "right": "Promiňte, kolik je to celkem?",
+          "wrong": [
+            "Promiňte, celkem kolik je to je?",
+            "Je promiňte kolik je to celkem."
+          ],
+          "why": "Kolik je to celkem — скільки це разом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, ціна за кілограм». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, cena za kilo dnes.",
+          "why": "Cena za kilo — ціна за кілограм."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "скільки це разом",
+              "Kolik je to celkem"
+            ],
+            [
+              "ціна за кілограм",
+              "Cena za kilo"
+            ],
+            [
+              "це на вагу",
+              "Je to na váhu"
+            ],
+            [
+              "хочу менше пакування",
+              "Chci menší balení"
+            ],
+            [
+              "хочу більше пакування",
+              "Chci větší balení"
+            ]
+          ],
+          "why": "Це фрази про вагу й ціну."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Cena za kilo. Je to na váhu. Káva je tady.",
+          "statement": "Це про вагу.",
+          "answer": true,
+          "why": "Je to na váhu — це на вагу."
+        }
+      ]
+    },
+    {
+      "title": "Каса, черга, оплата",
+      "goal": "Дійти до каси й заплатити.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Jdu k pokladně",
+          "uk": "іду до каси",
+          "say": "йду к поклядне",
+          "exCs": "Promiňte, jdu k pokladně.",
+          "exUk": "Вибачте, іду до каси."
+        },
+        {
+          "cs": "Je tady fronta",
+          "uk": "тут черга",
+          "say": "є тади фронта",
+          "exCs": "Promiňte, je tady fronta.",
+          "exUk": "Вибачте, тут черга."
+        },
+        {
+          "cs": "Platím hotově",
+          "uk": "плачу готівкою",
+          "say": "платім готове",
+          "exCs": "Dobrý den, platím hotově.",
+          "exUk": "Добрий день, плачу готівкою."
+        },
+        {
+          "cs": "Mohu platit kartou",
+          "uk": "можна платити карткою",
+          "say": "могу платіт картоу",
+          "exCs": "Promiňte, mohu platit kartou?",
+          "exUk": "Вибачте, можна платити карткою?"
+        },
+        {
+          "cs": "Dáte mi účtenku",
+          "uk": "дайте мені чек",
+          "say": "дате мі учтенку",
+          "exCs": "Děkuju, dáte mi účtenku?",
+          "exUk": "Дякую, дайте мені чек?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Хочеш платити карткою. Що кажеш?",
+          "right": "Mohu platit kartou?",
+          "wrong": [
+            "Platím hotově.",
+            "Jdu k pokladně."
+          ],
+          "why": "Mohu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «чек».",
+          "sentence": "Děkuju, dáte mi ___?",
+          "answers": [
+            "uctenku"
+          ],
+          "hint": "Сім літер, починається на u.",
+          "why": "Účtenku — чек. Без діакритики uctenku."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти платиш готівкою.",
+          "sentence": "Dobrý den, [platím hotově|jdu k pokladně].",
+          "why": "Platím hotově — плачу готівкою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про картку.",
+          "right": "Promiňte, mohu platit kartou?",
+          "wrong": [
+            "Promiňte, platit kartou mohu je?",
+            "Je promiňte mohu platit kartou."
+          ],
+          "why": "Mohu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, іду до каси». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, jdu k pokladně dnes.",
+          "why": "Jdu k pokladně — іду до каси."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "іду до каси",
+              "Jdu k pokladně"
+            ],
+            [
+              "тут черга",
+              "Je tady fronta"
+            ],
+            [
+              "плачу готівкою",
+              "Platím hotově"
+            ],
+            [
+              "можна платити карткою",
+              "Mohu platit kartou"
+            ],
+            [
+              "дайте мені чек",
+              "Dáte mi účtenku"
+            ]
+          ],
+          "why": "Це фрази біля каси."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jdu k pokladně. Je tady fronta. Káva je tady.",
+          "statement": "Це про касу.",
+          "answer": true,
+          "why": "Je tady fronta — тут черга."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Platíte kartou?"
+            ],
+            [
+              "Ty",
+              "Platím hotově. Dáte mi účtenku?"
+            ]
+          ],
+          "right": "Ти платиш готівкою й просиш чек.",
+          "wrong": [
+            "Ти платиш карткою.",
+            "Ти не просиш чек."
+          ],
+          "why": "Dáte mi účtenku — дайте мені чек."
+        }
+      ]
+    },
+    {
+      "title": "Розмова біля каси",
+      "goal": "Закріпити розмову в магазині.",
+      "repeat": [
+        "Potřebuju košík",
+        "Kolik je to celkem",
+        "Jdu k pokladně",
+        "Platím hotově",
+        "Mohu platit kartou",
+        "Dáte mi účtenku",
+        "Děkuju"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Prodavač: Dobrý den. Kolik je to celkem?",
+            "Ty: Jdu k pokladně. Platím hotově.",
+            "Prodavač: Je tady fronta.",
+            "Ty: Děkuju. Dáte mi účtenku?"
+          ],
+          "why": "Спершу каса, потім чек."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Dobrý den. Platíte kartou?"
+            ],
+            [
+              "Ty",
+              "Mohu platit kartou? Káva je tady."
+            ]
+          ],
+          "right": "Ти питаєш про картку, кава поруч.",
+          "wrong": [
+            "Ти платиш готівкою.",
+            "Ти нічого не купуєш."
+          ],
+          "why": "Mohu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, можна платити карткою». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, mohu platit kartou prosím?",
+          "why": "Mohu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Хочеш кошик",
+              "Potřebuju košík."
+            ],
+            [
+              "Платиш готівкою",
+              "Platím hotově."
+            ],
+            [
+              "Питаєш підсумок",
+              "Kolik je to celkem?"
+            ],
+            [
+              "Просиш чек",
+              "Dáte mi účtenku?"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, скільки разом.",
+          "right": "Dobrý den, kolik je to celkem?",
+          "wrong": [
+            "Dobrý den, celkem kolik je to je?",
+            "Je dobrý den kolik je to celkem."
+          ],
+          "why": "Kolik je to celkem — скільки це разом."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, jdu k pokladně. Platím hotově.",
+          "statement": "Я іду до каси.",
+          "answer": true,
+          "why": "Jdu k pokladně — іду до каси."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «дайте мені чек»?",
+          "right": "Dáte mi účtenku",
+          "wrong": [
+            "Je tady fronta dnes",
+            "Platím hotově hned"
+          ],
+          "why": "Dáte mi účtenku — дайте мені чек."
+        }
+      ]
+    },
+    {
+      "title": "Картка клієнта, решта, полиці",
+      "goal": "Спитати про картку, решту й відділи.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "Promiňte",
+        "oddělení"
+      ],
+      "words": [
+        {
+          "cs": "Máte věrnostní kartu",
+          "uk": "у вас є картка клієнта",
+          "say": "мате вєрностні карту",
+          "exCs": "Dobrý den, máte věrnostní kartu?",
+          "exUk": "Добрий день, у вас є картка клієнта?"
+        },
+        {
+          "cs": "Vrátíte mi drobné",
+          "uk": "поверніть мені решту",
+          "say": "вратіте мі дробне",
+          "exCs": "Děkuju, vrátíte mi drobné?",
+          "exUk": "Дякую, поверніть мені решту?"
+        },
+        {
+          "cs": "Cena je správná",
+          "uk": "ціна правильна",
+          "say": "цена є справна",
+          "exCs": "Promiňte, cena je správná.",
+          "exUk": "Вибачте, ціна правильна."
+        },
+        {
+          "cs": "Kde je regál",
+          "uk": "де полиця",
+          "say": "кде є регал",
+          "exCs": "Promiňte, kde je regál?",
+          "exUk": "Вибачте, де полиця?"
+        },
+        {
+          "cs": "Kde je oddělení",
+          "uk": "де відділ",
+          "say": "кде є оддєлені",
+          "exCs": "Promiňte, kde je oddělení?",
+          "exUk": "Вибачте, де відділ?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Касир питає про картку. Що він каже?",
+          "right": "Máte věrnostní kartu?",
+          "wrong": [
+            "Kde je regál?",
+            "Cena je správná."
+          ],
+          "why": "Máte věrnostní kartu — у вас є картка клієнта."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про відділ.",
+          "sentence": "Promiňte, [kde je oddělení|kde je regál].",
+          "why": "Kde je oddělení — де відділ."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш решту.",
+          "right": "Děkuju, vrátíte mi drobné?",
+          "wrong": [
+            "Děkuju, drobné vrátíte mi je?",
+            "Je děkuju vrátíte mi drobné."
+          ],
+          "why": "Vrátíte mi drobné — поверніть мені решту."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де полиця». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je regál prosím?",
+          "why": "Kde je regál — де полиця."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "у вас є картка клієнта",
+              "Máte věrnostní kartu"
+            ],
+            [
+              "поверніть мені решту",
+              "Vrátíte mi drobné"
+            ],
+            [
+              "ціна правильна",
+              "Cena je správná"
+            ],
+            [
+              "де полиця",
+              "Kde je regál"
+            ],
+            [
+              "де відділ",
+              "Kde je oddělení"
+            ]
+          ],
+          "why": "Це фрази з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Máte věrnostní kartu? Cena je správná. Káva je tady.",
+          "statement": "Це про картку.",
+          "answer": true,
+          "why": "Cena je správná — ціна правильна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Máte věrnostní kartu?"
+            ],
+            [
+              "Ty",
+              "Ne. Vrátíte mi drobné?"
+            ]
+          ],
+          "right": "Ти не маєш картки й просиш решту.",
+          "wrong": [
+            "Ти маєш картку.",
+            "Ти не просиш решту."
+          ],
+          "why": "Vrátíte mi drobné — поверніть мені решту."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «полиця».",
+          "sentence": "Promiňte, kde je ___?",
+          "answers": [
+            "regal"
+          ],
+          "hint": "П’ять літер, починається на r.",
+          "why": "Regál — полиця. Без діакритики regal."
+        }
+      ]
+    },
+    {
+      "title": "Прилавок, знижка, сир, пакет",
+      "goal": "Знайти прилавок, сир і пакет.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "prodavač"
+      ],
+      "words": [
+        {
+          "cs": "Je to ve slevě",
+          "uk": "це в знижці",
+          "say": "є то ве слеве",
+          "exCs": "Dobrý den, je to ve slevě.",
+          "exUk": "Добрий день, це в знижці."
+        },
+        {
+          "cs": "Kde je pult",
+          "uk": "де прилавок",
+          "say": "кде є пульт",
+          "exCs": "Promiňte, kde je pult?",
+          "exUk": "Вибачте, де прилавок?"
+        },
+        {
+          "cs": "Je to na prodejně",
+          "uk": "це в магазині",
+          "say": "є то на продейне",
+          "exCs": "Děkuju, je to na prodejně.",
+          "exUk": "Дякую, це в магазині."
+        },
+        {
+          "cs": "Hledám sýr",
+          "uk": "шукаю сир",
+          "say": "гледам сір",
+          "exCs": "Promiňte, hledám sýr.",
+          "exUk": "Вибачте, шукаю сир."
+        },
+        {
+          "cs": "Máte tašku",
+          "uk": "у вас є пакет",
+          "say": "мате ташку",
+          "exCs": "Promiňte, máte tašku?",
+          "exUk": "Вибачте, у вас є пакет?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Шукаєш сир. Що кажеш?",
+          "right": "Hledám sýr.",
+          "wrong": [
+            "Kde je pult?",
+            "Máte tašku?"
+          ],
+          "why": "Hledám sýr — шукаю сир."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти шукаєш сир.",
+          "right": "Promiňte, hledám sýr.",
+          "wrong": [
+            "Promiňte, sýr hledám je.",
+            "Je promiňte hledám sýr."
+          ],
+          "why": "Hledám sýr — шукаю сир."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, це в знижці». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, je to ve slevě dnes.",
+          "why": "Je to ve slevě — це в знижці."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "це в знижці",
+              "Je to ve slevě"
+            ],
+            [
+              "де прилавок",
+              "Kde je pult"
+            ],
+            [
+              "це в магазині",
+              "Je to na prodejně"
+            ],
+            [
+              "шукаю сир",
+              "Hledám sýr"
+            ],
+            [
+              "у вас є пакет",
+              "Máte tašku"
+            ]
+          ],
+          "why": "Це фрази з магазину."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Je to ve slevě. Máte tašku? Káva je tady.",
+          "statement": "Це про знижку.",
+          "answer": true,
+          "why": "Je to ve slevě — це в знижці."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, kde je pult?"
+            ],
+            [
+              "Prodavač",
+              "Támhle. Je to na prodejně."
+            ]
+          ],
+          "right": "Тобі кажуть, де прилавок.",
+          "wrong": [
+            "Тобі кажуть, що прилавка немає.",
+            "Тобі кажуть, що це вдома."
+          ],
+          "why": "Je to na prodejně — це в магазині."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пакет».",
+          "sentence": "Promiňte, máte ___?",
+          "answers": [
+            "tasku"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Tašku — пакет. Без діакритики tasku."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про прилавок.",
+          "sentence": "Promiňte, [kde je pult|hledám sýr].",
+          "why": "Kde je pult — де прилавок."
+        }
+      ]
+    },
+    {
+      "title": "З життя: листівка, SMS, чек",
+      "goal": "Прочитати листівку, SMS і чек.",
+      "repeat": [
+        "Potřebuju košík",
+        "Dvě za cenu jedné",
+        "Cena za kilo",
+        "Platím hotově",
+        "Mohu platit kartou",
+        "Máte slevu",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай листівку з акціями.",
+          "title": "Akce týdne",
+          "fields": [
+            [
+              "Mléko",
+              "v akci do pátku"
+            ],
+            [
+              "Sýr",
+              "dvě za cenu jedné"
+            ],
+            [
+              "Chleba",
+              "zlevněné"
+            ]
+          ],
+          "question": "Що дві за ціною однієї?",
+          "right": "сир",
+          "wrong": [
+            "молоко в упаковці з чотирьох пакетів",
+            "хліб із насінням і родзинками"
+          ],
+          "why": "Sýr — dvě za cenu jedné — сир дві за ціною однієї."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Kamarád (SMS)",
+          "body": "Dobrý den! Jsem v obchodě. Mám slevový kupón. Hledám mléko. Je tady fronta.",
+          "question": "Що в SMS?",
+          "right": "друг у магазині з купоном шукає молоко",
+          "wrong": [
+            "друг удома, шукає купон і довго чекає на автобус",
+            "друг у кафе, платить карткою й замовляє каву з тортом"
+          ],
+          "why": "Mám slevový kupón — маю купон на знижку."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У SMS «Máte slevu?». Що це?",
+          "right": "у вас є знижка?",
+          "wrong": [
+            "у вас є пакет з чека?",
+            "де знаходиться каса магазину?"
+          ],
+          "why": "Máte slevu — у вас є знижка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мені потрібен кошик",
+              "Potřebuju košík"
+            ],
+            [
+              "ціна за кілограм",
+              "Cena za kilo"
+            ],
+            [
+              "плачу готівкою",
+              "Platím hotově"
+            ],
+            [
+              "дві за ціною однієї",
+              "Dvě za cenu jedné"
+            ]
+          ],
+          "why": "Це фрази з магазину."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про картку.",
+          "right": "Promiňte, mohu platit kartou?",
+          "wrong": [
+            "Promiňte, platit mohu kartou je?",
+            "Je promiňte platit mohu kartou."
+          ],
+          "why": "Mohu platit kartou — можна платити карткою."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай цінник.",
+          "sender": "Cedulka (cena)",
+          "body": "Jablka jsou na váhu. Cena za kilo je ve slevě. Je to v akci do pátku.",
+          "question": "Що це означає?",
+          "right": "яблука на вагу, акція до п’ятниці",
+          "wrong": [
+            "яблука в упаковці, акція закінчилась минулого місяця",
+            "яблука не продаються, акція почнеться наступного року"
+          ],
+          "why": "Je to na váhu — це на вагу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, máte slevu. Káva je tady.",
+          "statement": "У вас є знижка.",
+          "answer": true,
+          "why": "Máte slevu — у вас є знижка."
+        }
+      ]
+    },
+    {
+      "title": "Гра: супермаркет",
+      "goal": "Закріпити фрази супермаркету в грі.",
+      "repeat": [
+        "Potřebuju košík",
+        "Hledám mléko",
+        "Je to zlevněné",
+        "Kolik je to celkem",
+        "Jdu k pokladně",
+        "Platím hotově",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт у супермаркеті. З’єднай.",
+          "pairs": [
+            [
+              "мені потрібен кошик",
+              "Potřebuju košík"
+            ],
+            [
+              "шукаю молоко",
+              "Hledám mléko"
+            ],
+            [
+              "це зі знижкою",
+              "Je to zlevněné"
+            ],
+            [
+              "скільки це разом",
+              "Kolik je to celkem"
+            ],
+            [
+              "іду до каси",
+              "Jdu k pokladně"
+            ]
+          ],
+          "why": "Це фрази для магазину."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Potřebuju košík.",
+            "Ty: Promiňte, hledám mléko.",
+            "Kočka: Je to zlevněné.",
+            "Ty: Jdu k pokladně. Platím hotově."
+          ],
+          "why": "Спершу кошик, потім каса."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «шукаю молоко»?",
+          "right": "Hledám mléko",
+          "wrong": [
+            "Je to zlevněné dnes",
+            "Jdu k pokladně hned"
+          ],
+          "why": "Hledám mléko — шукаю молоко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, jdu k pokladně. Platím hotově.",
+          "statement": "Я плачу готівкою.",
+          "answer": true,
+          "why": "Platím hotově — плачу готівкою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, скільки разом.",
+          "right": "Promiňte, kolik je to celkem?",
+          "wrong": [
+            "Promiňte, kolik celkem je to je?",
+            "Je promiňte kolik je to celkem."
+          ],
+          "why": "Kolik je to celkem — скільки це разом."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Potřebuju} košík.",
+            "{Hledám} mléko.",
+            "{Jdu} k pokladně."
+          ],
+          "extra": [
+            "platím"
+          ],
+          "why": "Це фрази для магазину."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, плачу готівкою». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, platím hotově prosím.",
+          "why": "Platím hotově — плачу готівкою."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «каса».",
+          "sentence": "Promiňte, jdu k ___.",
+          "answers": [
+            "pokladne"
+          ],
+          "hint": "Вісім літер, починається на p.",
+          "why": "Pokladně — касі. Без діакритики pokladne."
+        }
+      ]
+    }
+  ]
+}

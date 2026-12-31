@@ -1,0 +1,1196 @@
+{
+ "id": "de-a0-u001",
+ "lessons": [
+  {
+   "title": "Зайшов і привітався",
+   "goal": "Привітатися в магазині й з другом.",
+   "tip": {
+    "title": "Чужим і своїм",
+    "text": "Не знаєш людину? Кажи Guten Tag, а коли йдеш, Auf Wiedersehen. Друзям кажи Hallo або Hi: і коли прийшов, і коли йдеш.",
+    "examples": [
+     {
+      "cs": "Guten Tag!",
+      "uk": "Добрий день!"
+     },
+     {
+      "cs": "Hallo!",
+      "uk": "Привіт!"
+     }
+    ],
+    "rule": "Сумніваєшся? Кажи Guten Tag."
+   },
+   "repeat": [],
+   "words": [
+    {
+     "cs": "Guten Tag",
+     "uk": "добрий день",
+     "say": "гутен таг",
+     "exCs": "Guten Tag, haben Sie Brot?",
+     "exUk": "Добрий день, у вас є хліб?"
+    },
+    {
+     "cs": "Auf Wiedersehen",
+     "uk": "до побачення",
+     "say": "ауф відерзен",
+     "exCs": "Also, auf Wiedersehen!",
+     "exUk": "Ну, до побачення!"
+    },
+    {
+     "cs": "Hallo",
+     "uk": "привіт",
+     "say": "халло",
+     "exCs": "Hallo, Max!",
+     "exUk": "Привіт, Мареку!"
+    },
+    {
+     "cs": "Hi",
+     "uk": "бувай",
+     "say": "хай",
+     "exCs": "Hi, Peter!",
+     "exUk": "Бувай, Петере!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заходиш у пекарню. За прилавком незнайома жінка.",
+     "right": "Guten Tag.",
+     "wrong": [
+      "Hi.",
+      "Auf Wiedersehen."
+     ],
+     "why": "Незнайомим кажуть Guten Tag."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Guten Tag",
+       "добрий день"
+      ],
+      [
+       "Auf Wiedersehen",
+       "до побачення"
+      ],
+      [
+       "Hallo",
+       "привіт"
+      ],
+      [
+       "Hi",
+       "бувай"
+      ]
+     ],
+     "why": "Hallo і Hi для своїх, решта для всіх."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Друг махає тобі рукою. Відповідай.",
+     "dialogue": [
+      [
+       "Max",
+       "Hallo!"
+      ]
+     ],
+     "right": "Hallo!",
+     "wrong": [
+      "Auf Wiedersehen!",
+      "Guten Appetit!"
+     ],
+     "why": "Другові відповідаємо так само: Hallo!"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кому що скажеш?",
+     "groups": {
+      "Касирці": [
+       "Guten Tag.",
+       "Auf Wiedersehen."
+      ],
+      "Другові": [
+       "Hallo!",
+       "Hi!",
+       "Hi, Peter!"
+      ]
+     },
+     "why": "Hi і Hallo тільки для своїх."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши «привіт». Слово починається на H.",
+     "sentence": "___, Max!",
+     "answers": [
+      "Hallo"
+     ],
+     "why": "Hallo: привіт для своїх."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hi» доречно сказати незнайомому охоронцеві.",
+     "answer": false,
+     "why": "Чужій людині краще Auf Wiedersehen."
+    }
+   ]
+  },
+  {
+   "title": "Від ранку до ночі",
+   "goal": "Вітатися зранку, увечері й перед сном.",
+   "repeat": [
+    "Guten Tag",
+    "Auf Wiedersehen"
+   ],
+   "words": [
+    {
+     "cs": "Guten Morgen",
+     "uk": "доброго ранку",
+     "say": "гутен морґен",
+     "exCs": "Guten Morgen, wir gehen los.",
+     "exUk": "Доброго ранку, йдемо на роботу."
+    },
+    {
+     "cs": "Guten Abend",
+     "uk": "добрий вечір",
+     "say": "гутен абенд",
+     "exCs": "Guten Abend, haben Sie einen freien Tisch?",
+     "exUk": "Добрий вечір, є вільний столик?"
+    },
+    {
+     "cs": "Gute Nacht",
+     "uk": "на добраніч",
+     "say": "гуте нахт",
+     "exCs": "Gute Nacht, Mama!",
+     "exUk": "На добраніч, мамо!"
+    },
+    {
+     "cs": "Schönen Tag",
+     "uk": "гарного дня",
+     "say": "шнен таг",
+     "exCs": "Schönen Tag, auf Wiedersehen!",
+     "exUk": "Гарного дня, до побачення!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Сьома ранку, ти приходиш на зміну. Що кажеш?",
+     "right": "Guten Morgen!",
+     "wrong": [
+      "Gute Nacht!",
+      "Guten Abend!"
+     ],
+     "why": "Morgen означає ранок."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Guten Morgen",
+       "доброго ранку"
+      ],
+      [
+       "Guten Abend",
+       "добрий вечір"
+      ],
+      [
+       "Gute Nacht",
+       "на добраніч"
+      ],
+      [
+       "Schönen Tag",
+       "гарного дня"
+      ]
+     ],
+     "why": "Schönen Tag кажуть, коли хтось іде."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дитина йде спати. Що скажеш?",
+     "sentence": "Gute [Nacht|Tag|Morgen]!",
+     "why": "Nacht означає ніч."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавчиня прощається. Відповідай.",
+     "dialogue": [
+      [
+       "Verkäuferin",
+       "Auf Wiedersehen, schönen Tag!"
+      ]
+     ],
+     "right": "Auf Wiedersehen.",
+     "wrong": [
+      "Guten Morgen.",
+      "Guten Abend."
+     ],
+     "why": "На прощання відповідаємо прощанням."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери все, що кажуть, коли приходять.",
+     "right": [
+      "Guten Tag!",
+      "Guten Abend!"
+     ],
+     "wrong": [
+      "Gute Nacht!",
+      "Auf Wiedersehen!"
+     ],
+     "why": "Schönen Tag і Gute Nacht кажуть наприкінці."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Побажай гарного дня. Впиши слово «день».",
+     "sentence": "Schönen ___!",
+     "answers": [
+      "Tag"
+     ],
+     "why": "Tag означає день."
+    }
+   ]
+  },
+  {
+   "title": "Привіт на всі випадки",
+   "goal": "Швидко обрати правильне привітання.",
+   "repeat": [
+    "Guten Tag",
+    "Auf Wiedersehen",
+    "Hallo",
+    "Hi",
+    "Guten Morgen",
+    "Guten Abend",
+    "Gute Nacht",
+    "Schönen Tag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Восьма вечора. Ти заходиш у ресторан.",
+     "right": "Guten Abend.",
+     "wrong": [
+      "Guten Morgen.",
+      "Hi."
+     ],
+     "why": "Уже вечір, а люди незнайомі."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прийшов чи йдеш?",
+     "groups": {
+      "Прийшов": [
+       "Guten Morgen!",
+       "Willkommen!",
+       "Schön, dich zu sehen!"
+      ],
+      "Іду": [
+       "Auf Wiedersehen!",
+       "Gute Nacht!",
+       "Bis dann!"
+      ]
+     },
+     "why": "Guten Morgen, willkommen, schön, dich zu sehen — при зустрічі. Auf Wiedersehen, gute Nacht, bis dann — при розставанні."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Склади розмову в булочній.",
+     "lines": [
+      "Ти: Guten Tag.",
+      "Продавчиня: Guten Tag, was darf es sein?",
+      "Ти: Ein Brötchen, bitte.",
+      "Продавчиня: Bitte sehr. Auf Wiedersehen."
+     ],
+     "why": "Привітання, покупка, прощання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Gute Nacht» кажуть, коли приходять на роботу.",
+     "answer": false,
+     "why": "Gute Nacht кажуть перед сном."
+    },
+    {
+     "type": "matching",
+     "instruction": "Хто що каже?",
+     "pairs": [
+      [
+       "Другові на вулиці",
+       "Hallo!"
+      ],
+      [
+       "Колегам о сьомій ранку",
+       "Guten Morgen!"
+      ],
+      [
+       "Дитині перед сном",
+       "Gute Nacht!"
+      ],
+      [
+       "Клієнту на прощання",
+       "Schönen Tag!"
+      ]
+     ],
+     "why": "Дивись на час доби й на людину."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Друг іде додому. Що йому скажеш?",
+     "right": "Hi!",
+     "wrong": [
+      "Guten Morgen!",
+      "Guten Tag!"
+     ],
+     "why": "Hi підходить, коли прощаєшся зі своїми."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Попрощайся з лікаркою.",
+     "sentence": "Auf [Wiedersehen|Abend|Morgen]!",
+     "why": "Auf Wiedersehen: до побачення для всіх."
+    }
+   ]
+  },
+  {
+   "title": "Як справи?",
+   "goal": "Запитати, як справи, і відповісти.",
+   "tip": {
+    "title": "Одна літера для ввічливості",
+    "text": "Другові кажемо Wie geht's dir? Незнайомій або старшій людині кажемо Wie geht es Ihnen? Відповідь для всіх однакова: Mir geht's gut.",
+    "examples": [
+     {
+      "cs": "Hallo, wie geht's dir?",
+      "uk": "Привіт, як справи?"
+     },
+     {
+      "cs": "Guten Tag, wie geht es Ihnen?",
+      "uk": "Добрий день, як у вас справи?"
+     }
+    ],
+    "rule": "Свій: geht's dir. Чужий: geht es Ihnen."
+   },
+   "repeat": [
+    "Hallo",
+    "Gute Nacht"
+   ],
+   "words": [
+    {
+     "cs": "Wie geht's dir",
+     "uk": "як справи",
+     "say": "ві геетс дір",
+     "exCs": "Hallo, wie geht's dir?",
+     "exUk": "Привіт, як справи?"
+    },
+    {
+     "cs": "Wie geht es Ihnen",
+     "uk": "як у вас справи",
+     "say": "ві гет ес інен",
+     "exCs": "Guten Tag, wie geht es Ihnen?",
+     "exUk": "Добрий день, як у вас справи?"
+    },
+    {
+     "cs": "Mir geht's gut",
+     "uk": "у мене все добре",
+     "say": "мір гехтз гут",
+     "exCs": "Mir geht's gut, danke.",
+     "exUk": "У мене все добре, дякую."
+    },
+    {
+     "cs": "Es geht",
+     "uk": "нормально",
+     "say": "ес геет",
+     "exCs": "Es geht, ich bin bei der Arbeit.",
+     "exUk": "Нормально, я на роботі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай, що все добре.",
+     "dialogue": [
+      [
+       "Max",
+       "Hallo, wie geht's dir?"
+      ]
+     ],
+     "right": "Mir geht's gut.",
+     "wrong": [
+      "Gute Nacht.",
+      "Schönen Tag."
+     ],
+     "why": "Mir geht's gut: у мене все добре."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Wie geht's dir?",
+       "як справи?"
+      ],
+      [
+       "Wie geht es Ihnen?",
+       "як у вас справи?"
+      ],
+      [
+       "Mir geht's gut.",
+       "у мене все добре"
+      ],
+      [
+       "Es geht.",
+       "нормально"
+      ]
+     ],
+     "why": "Geht's dir кажемо другові, geht es Ihnen чужій людині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Як запитаєш, як справи?",
+     "situation": "Ти зустрів сусідку, їй 70 років.",
+     "right": "Wie geht es Ihnen?",
+     "wrong": [
+      "Wie geht's dir?",
+      "Es geht."
+     ],
+     "why": "Старшій сусідці кажемо Wie geht es Ihnen?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади запитання.",
+     "context": "Запитай друга, як справи. Почни з «Wie».",
+     "sentence": "Wie geht's dir?",
+     "why": "Готова фраза: Wie geht's dir?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Друг каже «Es geht». Як у нього справи?",
+     "right": "нормально",
+     "wrong": [
+      "жахливо",
+      "найкраще у світі"
+     ],
+     "why": "Es geht: нормально, потихеньку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Скажи, що все добре.",
+     "sentence": "Mir geht's [gut|Tag|hallo].",
+     "why": "Gut означає добре."
+    }
+   ]
+  },
+  {
+   "title": "Чудово чи так собі",
+   "goal": "Сказати, як у тебе справи, і запитати у відповідь.",
+   "repeat": [
+    "Mir geht's gut",
+    "Wie geht's dir"
+   ],
+   "words": [
+    {
+     "cs": "Super",
+     "uk": "чудово",
+     "say": "зупер",
+     "exCs": "Mir geht's super!",
+     "exUk": "У мене все чудово!"
+    },
+    {
+     "cs": "Nicht so toll",
+     "uk": "так собі",
+     "say": "ніхт зо толь",
+     "exCs": "Heute nicht so toll.",
+     "exUk": "Сьогодні так собі."
+    },
+    {
+     "cs": "Schlecht",
+     "uk": "погано",
+     "say": "шлехт",
+     "exCs": "Mir ist schlecht.",
+     "exUk": "Мені погано."
+    },
+    {
+     "cs": "Und du",
+     "uk": "а ти",
+     "say": "унд ду",
+     "exCs": "Mir geht's gut. Und du?",
+     "exUk": "У мене все добре. А ти?"
+    },
+    {
+     "cs": "Und Sie",
+     "uk": "а ви",
+     "say": "унд зі",
+     "exCs": "Es geht. Und Sie?",
+     "exUk": "Нормально. А ви?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "drag_to_category",
+     "instruction": "Який настрій?",
+     "groups": {
+      "Усе добре": [
+       "Super!",
+       "Mir geht's gut.",
+       "Mir geht's super!"
+      ],
+      "Не дуже": [
+       "Nicht so toll.",
+       "Schlecht."
+      ]
+     },
+     "why": "Nicht so toll: так собі, schlecht: погано."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Скажи «чудово» і запитай друга у відповідь.",
+     "dialogue": [
+      [
+       "Peter",
+       "Wie geht's dir?"
+      ]
+     ],
+     "right": "Super! Und du?",
+     "wrong": [
+      "Schlecht! Und Sie?",
+      "Gute Nacht!"
+     ],
+     "why": "Und du? для друга, Und Sie? для незнайомих."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Super",
+       "чудово"
+      ],
+      [
+       "Nicht so toll",
+       "так собі"
+      ],
+      [
+       "Schlecht",
+       "погано"
+      ],
+      [
+       "Und du?",
+       "а ти?"
+      ],
+      [
+       "Und Sie?",
+       "а ви?"
+      ]
+     ],
+     "why": "Und du і Und Sie повертають запитання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Скажи «так собі». Впиши друге слово.",
+     "sentence": "Nicht ___.",
+     "answers": [
+      "toll"
+     ],
+     "why": "Nicht so toll: так собі."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Anna",
+     "body": "Hallo! Heute nicht so toll. Und du?",
+     "question": "Як справи в Анни?",
+     "right": "не дуже",
+     "wrong": [
+      "чудово",
+      "вона вже спить"
+     ],
+     "why": "Nicht so toll: день так собі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Запитай начальника у відповідь.",
+     "sentence": "Mir geht's gut. Und [Sie|du|Tag]?",
+     "why": "Начальникові кажемо Und Sie?"
+    }
+   ]
+  },
+  {
+   "title": "Коротка розмова",
+   "goal": "Провести першу маленьку розмову.",
+   "repeat": [
+    "Guten Tag",
+    "Hallo",
+    "Wie geht's dir",
+    "Wie geht es Ihnen",
+    "Mir geht's gut",
+    "Nicht so toll",
+    "Super",
+    "Und Sie",
+    "Schönen Tag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Склади розмову двох друзів.",
+     "lines": [
+      "Anna: Hallo, Peter!",
+      "Peter: Hallo, Anna! Wie geht's dir?",
+      "Anna: Super! Und du?",
+      "Peter: Nicht so toll, ich habe viel zu tun."
+     ],
+     "why": "Привітання, питання, відповідь, питання у відповідь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що відповіси?",
+     "situation": "Лікарка питає: «Wie geht es Ihnen?» У тебе все добре.",
+     "right": "Mir geht's gut. Und Sie?",
+     "wrong": [
+      "Nicht so toll. Und du?",
+      "Gute Nacht."
+     ],
+     "why": "Лікарці кажемо Und Sie?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай репліку з відповіддю.",
+     "pairs": [
+      [
+       "Guten Tag!",
+       "Guten Tag!"
+      ],
+      [
+       "Wie geht es Ihnen?",
+       "Mir geht's gut."
+      ],
+      [
+       "Schönen Tag!",
+       "Danke, Ihnen auch."
+      ],
+      [
+       "Super. Und du?",
+       "Auch super."
+      ]
+     ],
+     "why": "На вітання вітаємось, на побажання дякуємо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mir geht's super» каже людина, якій дуже погано.",
+     "answer": false,
+     "why": "Super: чудово."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади відповідь.",
+     "context": "Скажи «У мене все добре». Почни з «Mir».",
+     "sentence": "Mir geht's gut.",
+     "why": "Mir geht's gut: готова фраза."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Колега твого віку вітається. Відповідай і запитай у відповідь.",
+     "dialogue": [
+      [
+       "Tom",
+       "Hallo!"
+      ]
+     ],
+     "right": "Hallo! Wie geht's dir?",
+     "wrong": [
+      "Gute Nacht! Und Sie?",
+      "Auf Wiedersehen!"
+     ],
+     "why": "Він каже Hallo, отже ви на «ти»."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Що можна сказати сусідові 70 років?",
+     "right": [
+      "Guten Tag!",
+      "Wie geht es Ihnen?"
+     ],
+     "wrong": [
+      "Wie geht's dir?",
+      "Hi!"
+     ],
+     "why": "Старшій людині кажемо на «ви»."
+    }
+   ]
+  },
+  {
+   "title": "Побачимося!",
+   "goal": "Попрощатися по-дружньому.",
+   "repeat": [
+    "Auf Wiedersehen",
+    "Hi"
+   ],
+   "words": [
+    {
+     "cs": "Bis dann",
+     "uk": "до зустрічі",
+     "say": "біс дан",
+     "exCs": "Bis dann, Anna!",
+     "exUk": "До зустрічі, Анно!"
+    },
+    {
+     "cs": "Bis bald",
+     "uk": "побачимося",
+     "say": "біс бальд",
+     "exCs": "Bis bald! Wir sehen uns Freitag.",
+     "exUk": "Побачимося в п’ятницю."
+    },
+    {
+     "cs": "Mach's gut",
+     "uk": "тримайся",
+     "say": "махс гут",
+     "exCs": "Mach's gut, ich rufe dich an.",
+     "exUk": "Тримайся, я тобі подзвоню."
+    },
+    {
+     "cs": "Machen Sie's gut",
+     "uk": "усього вам доброго",
+     "say": "махен зі гутс",
+     "exCs": "Machen Sie's gut und bis bald!",
+     "exUk": "Усього вам доброго!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Друг іде на автобус. Він каже «Bis dann!» Що це означає?",
+     "right": "до зустрічі",
+     "wrong": [
+      "я запізнився",
+      "ходи сюди"
+     ],
+     "why": "Bis dann: до зустрічі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Bis dann",
+       "до зустрічі"
+      ],
+      [
+       "Bis bald",
+       "побачимося"
+      ],
+      [
+       "Mach's gut",
+       "тримайся"
+      ],
+      [
+       "Machen Sie's gut",
+       "усього вам доброго"
+      ]
+     ],
+     "why": "Mach's gut для друга, Machen Sie's gut для «ви»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Як попрощаєшся?",
+     "situation": "Клієнтка забрала замовлення і йде.",
+     "right": "Machen Sie's gut und bis bald!",
+     "wrong": [
+      "Mach's gut!",
+      "Hallo, wie geht's dir?"
+     ],
+     "why": "Клієнтці кажемо на «ви»."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кому це скажеш?",
+     "groups": {
+      "Другові": [
+       "Hi!",
+       "Mach's gut!",
+       "Bis dann!"
+      ],
+      "Лікарці": [
+       "Auf Wiedersehen!",
+       "Machen Sie's gut und bis bald!"
+      ]
+     },
+     "why": "Hi і Mach's gut для своїх."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Скажи «побачимося в п’ятницю».",
+     "sentence": "[Bis bald|Guten Tag|Schönen Abend], wir sehen uns Freitag.",
+     "why": "Bis bald: побачимося."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Peter",
+     "body": "Bis dann! Bis Freitag.",
+     "question": "Що це означає?",
+     "right": "вони зустрінуться в п’ятницю",
+     "wrong": [
+      "Петер захворів",
+      "Петер образився"
+     ],
+     "why": "Bis bald! Wir sehen uns Freitag: побачимося в п’ятницю."
+    }
+   ]
+  },
+  {
+   "title": "Заходьте, раді вас бачити",
+   "goal": "Зустріти гостей і зайти в гості.",
+   "repeat": [
+    "Guten Tag",
+    "Wie geht's dir"
+   ],
+   "words": [
+    {
+     "cs": "Willkommen",
+     "uk": "ласкаво просимо",
+     "say": "вільком'єн",
+     "exCs": "Willkommen bei uns!",
+     "exUk": "Ласкаво просимо до нас!"
+    },
+    {
+     "cs": "Kommen Sie rein",
+     "uk": "заходьте",
+     "say": "комен зі райн",
+     "exCs": "Guten Tag, kommen Sie rein.",
+     "exUk": "Добрий день, заходьте."
+    },
+    {
+     "cs": "Schön, dich zu sehen",
+     "uk": "радий тебе бачити",
+     "say": "шьон діх цу зеєн",
+     "exCs": "Hallo, schön, dich zu sehen!",
+     "exUk": "Привіт, радий тебе бачити!"
+    },
+    {
+     "cs": "Lange nicht gesehen",
+     "uk": "давно не бачилися",
+     "say": "ланге ніхт гезеєн",
+     "exCs": "Oh, lange nicht gesehen!",
+     "exUk": "О, давно не бачилися!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Господар відчиняє двері й каже «Kommen Sie rein». Що робиш?",
+     "right": "заходжу",
+     "wrong": [
+      "чекаю надворі",
+      "іду додому"
+     ],
+     "why": "Kommen Sie rein: заходьте."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Willkommen",
+       "ласкаво просимо"
+      ],
+      [
+       "Kommen Sie rein",
+       "заходьте"
+      ],
+      [
+       "Schön, dich zu sehen",
+       "радий тебе бачити"
+      ],
+      [
+       "Lange nicht gesehen",
+       "давно не бачилися"
+      ]
+     ],
+     "why": "Schön, dich zu sehen каже чоловік, жінка скаже Schön, dich zu sehen!."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Гості прийшли. Склади розмову.",
+     "lines": [
+      "Гість: Guten Tag!",
+      "Господар: Guten Tag, willkommen! Kommen Sie rein.",
+      "Гість: Danke. Wie geht es Ihnen?",
+      "Господар: Super!"
+     ],
+     "why": "Спершу вітання, потім запрошення зайти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти випадково зустрів друга, якого не бачив рік.",
+     "right": "Oh, lange nicht gesehen!",
+     "wrong": [
+      "Gute Nacht!",
+      "Willkommen bei uns!"
+     ],
+     "why": "Ви не бачилися цілий рік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Запроси гостей зайти.",
+     "sentence": "Kommen Sie [rein|Tag|Nacht]!",
+     "why": "Kommen Sie rein: заходьте."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Привітай друга й запитай, як справи.",
+     "dialogue": [
+      [
+       "Max",
+       "Hallo! Lange nicht gesehen!"
+      ]
+     ],
+     "right": "Schön, dich zu sehen! Wie geht's dir?",
+     "wrong": [
+      "Auf Wiedersehen! Wie geht's dir?",
+      "Schön, dich zu sehen! Gute Nacht!"
+     ],
+     "why": "Зустріч, а не прощання."
+    }
+   ]
+  },
+  {
+   "title": "З життя: двері, чат, вивіска",
+   "goal": "Зрозуміти вітання на вивісках і в чаті.",
+   "repeat": [
+    "Willkommen",
+    "Guten Morgen",
+    "Mach's gut",
+    "Nicht so toll",
+    "Wie geht's dir",
+    "Schönen Tag",
+    "Schön, dich zu sehen",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Ти бачиш табличку в готелі.",
+     "title": "Hotel Linde",
+     "fields": [
+      [
+       "Willkommen!",
+       "Rezeption: 1. Stock"
+      ]
+     ],
+     "question": "Про що перший рядок?",
+     "right": "гостей вітають",
+     "wrong": [
+      "готель зачинено",
+      "тут не можна палити"
+     ],
+     "why": "Willkommen: ласкаво просимо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай повідомлення з відповіддю.",
+     "pairs": [
+      [
+       "Wie geht's dir?",
+       "Nicht so toll, ich bin müde."
+      ],
+      [
+       "Guten Morgen!",
+       "Guten Morgen auch dir!"
+      ],
+      [
+       "Wir sehen uns morgen?",
+       "Ja, morgen um fünf."
+      ],
+      [
+       "Mach's gut!",
+       "Du auch!"
+      ]
+     ],
+     "why": "Дивись, про що питають."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Anna",
+     "body": "Hallo, heute kann ich nicht. Wir sehen uns morgen!",
+     "question": "Коли Анна хоче зустрітися?",
+     "right": "завтра",
+     "wrong": [
+      "сьогодні",
+      "ніколи"
+     ],
+     "why": "Morgen: завтра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що відповіси касирові?",
+     "situation": "Касир каже: «Schönen Tag!»",
+     "right": "Danke, Ihnen auch!",
+     "wrong": [
+      "Guten Morgen, Mama!",
+      "Nicht so toll!"
+     ],
+     "why": "Так відповідають на побажання."
+    },
+    {
+     "type": "real_document",
+     "instruction": "Подивись на чек.",
+     "title": "Lebensmittel bei Karl",
+     "fields": [
+      [
+       "Brot",
+       "42 €"
+      ],
+      [
+       "Danke und alles Gute",
+       "schönen Tag"
+      ]
+     ],
+     "question": "Чого бажають унизу чека?",
+     "right": "гарного дня",
+     "wrong": [
+      "загальна ціна",
+      "назва магазину"
+     ],
+     "why": "Schönen Tag: гарного дня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Напиши другові, що радий його бачити.",
+     "sentence": "Schön, dich zu [sehen|Tag|rein]!",
+     "why": "Schön, dich zu sehen: радий тебе бачити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "text": "22:30 Anna: Guten Morgen!",
+     "statement": "Анна написала звичне вітання для цієї години.",
+     "answer": false,
+     "why": "Guten Morgen пишуть зранку."
+    }
+   ]
+  },
+  {
+   "title": "Гра: хто це сказав?",
+   "goal": "Повторити всі вітання.",
+   "repeat": [
+    "Guten Abend",
+    "Hi",
+    "Super",
+    "Schlecht",
+    "Bis dann",
+    "Machen Sie's gut",
+    "Kommen Sie rein",
+    "Lange nicht gesehen",
+    "Auf Wiedersehen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Хто це сказав?",
+     "pairs": [
+      [
+       "Гість у ресторані ввечері",
+       "Guten Abend!"
+      ],
+      [
+       "Господар біля дверей",
+       "Kommen Sie rein!"
+      ],
+      [
+       "Друг біля автобуса",
+       "Bis dann!"
+      ],
+      [
+       "Однокласник через десять років",
+       "Lange nicht gesehen!"
+      ]
+     ],
+     "why": "Уяви ситуацію: ресторан, двері, автобус, стара дружба."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Петер виграв у лотерею. Як у нього справи?",
+     "right": "Super!",
+     "wrong": [
+      "Schlecht.",
+      "Nicht so toll."
+     ],
+     "why": "Super: чудово."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Усе добре чи не дуже?",
+     "groups": {
+      "Усе добре": [
+       "Super!",
+       "Mir geht's gut."
+      ],
+      "Не дуже": [
+       "Nicht so toll.",
+       "Schlecht.",
+       "Mir ist schlecht."
+      ]
+     },
+     "why": "Super і mir geht's gut — усе добре. Nicht so toll і schlecht — не дуже."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Знайди жартівливу, але ввічливу відповідь.",
+     "dialogue": [
+      [
+       "Kollegin",
+       "Wie geht es Ihnen?"
+      ]
+     ],
+     "right": "Super, es ist Freitag!",
+     "wrong": [
+      "Auf Wiedersehen, es ist Freitag!",
+      "Kommen Sie rein, es ist Freitag!"
+     ],
+     "why": "Питають про справи, а п’ятниця радує всіх."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Запитай друга «а ти?». Впиши друге слово.",
+     "sentence": "Mir geht's gut. Und ___?",
+     "answers": [
+      "du"
+     ],
+     "why": "Und du? для друга."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Хто скаже «Machen Sie's gut» на «ви»?",
+     "right": [
+      "продавець клієнтові",
+      "лікар пацієнтові"
+     ],
+     "wrong": [
+      "мама доні (на «ти»)",
+      "друг другові (на «ти»)"
+     ],
+     "why": "Machen Sie's gut кажуть людям на «ви»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Закінчи розмову з найкращим другом.",
+     "situation": "Ви випили каву, і тобі час іти.",
+     "right": "Hi, bis dann!",
+     "wrong": [
+      "Guten Abend, Herr Weber!",
+      "Machen Sie's gut, Herr Weber!"
+     ],
+     "why": "Своїм: Hi або Bis dann."
+    }
+   ]
+  }
+ ]
+}

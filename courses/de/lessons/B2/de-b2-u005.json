@@ -1,0 +1,1347 @@
+{
+ "id": "de-b2-u005",
+ "lessons": [
+  {
+   "title": "Побачення",
+   "goal": "Запросити й піти на побачення.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Spaziergang",
+    "einladen"
+   ],
+   "words": [
+    {
+     "cs": "Erstes Date",
+     "uk": "перше побачення",
+     "say": "ерстес дейт",
+     "exCs": "Hallo, das ist ein erstes Date.",
+     "exUk": "Привіт, це перше побачення."
+    },
+    {
+     "cs": "Verliebtes Paar",
+     "uk": "закохана пара",
+     "say": "ферлібтес паар",
+     "exCs": "Hallo, das ist ein verliebtes Paar.",
+     "exUk": "Привіт, це закохана пара."
+    },
+    {
+     "cs": "Ein Abend zu zweit",
+     "uk": "вечір удвох",
+     "say": "айн абенд цу цвайт",
+     "exCs": "Hallo, das ist ein Abend zu zweit.",
+     "exUk": "Привіт, це вечір удвох."
+    },
+    {
+     "cs": "Zum Abendessen einladen",
+     "uk": "запросити на вечерю",
+     "say": "цум абендессен айнладен",
+     "exCs": "Hallo, ich will zum Abendessen einladen.",
+     "exUk": "Привіт, хочу запросити на вечерю."
+    },
+    {
+     "cs": "Romantischer Spaziergang",
+     "uk": "романтична прогулянка",
+     "say": "романтішер шпацірґанґ",
+     "exCs": "Hallo, das ist ein romantischer Spaziergang.",
+     "exUk": "Привіт, це романтична прогулянка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «перше побачення»?",
+     "right": "Das ist ein erstes Date.",
+     "wrong": [
+      "Das ist ein verliebtes Paar.",
+      "Das ist ein Abend zu zweit."
+     ],
+     "why": "Erstes Date — перше побачення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "перше побачення",
+       "Erstes Date"
+      ],
+      [
+       "закохана пара",
+       "Verliebtes Paar"
+      ],
+      [
+       "вечір удвох",
+       "Ein Abend zu zweit"
+      ],
+      [
+       "запросити на вечерю",
+       "Zum Abendessen einladen"
+      ],
+      [
+       "романтична прогулянка",
+       "Romantischer Spaziergang"
+      ]
+     ],
+     "why": "Це про побачення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Verliebtes Paar. Ein Abend zu zweit. Der Kaffee ist hier.",
+     "statement": "Це про побачення.",
+     "answer": true,
+     "why": "Ein Abend zu zweit — вечір удвох."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На побаченні.",
+     "dialogue": [
+      [
+       "Подруга",
+       "Guten Tag, was willst du abends machen?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist ein Abend zu zweit."
+      ]
+     ],
+     "right": "Ти кажеш: «це вечір удвох».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Ein Abend zu zweit — вечір удвох."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вечерю» без діакритики.",
+     "sentence": "Hallo, ich will zum ___ einladen.",
+     "answers": [
+      "Abendessen"
+     ],
+     "hint": "Починається на A, 10 літер.",
+     "why": "Zum Abendessen einladen — запросити на вечерю."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Романтична прогулянка.",
+     "sentence": "Hallo, das ist [ein romantischer Spaziergang|ein verliebtes Paar].",
+     "why": "Romantischer Spaziergang — романтична прогулянка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Романтична прогулянка.",
+     "right": "Hallo, das ist ein romantischer Spaziergang.",
+     "wrong": [
+      "Hallo, Spaziergang romantischer ist das ist.",
+      "Ist Hallo das ist ein romantischer Spaziergang."
+     ],
+     "why": "Romantischer Spaziergang — романтична прогулянка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це закохана пара». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist ein verliebtes Paar.",
+     "why": "Verliebtes Paar — закохана пара."
+    }
+   ]
+  },
+  {
+   "title": "Почуття",
+   "goal": "Сказати про свої почуття.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Liebe",
+    "sehr"
+   ],
+   "words": [
+    {
+     "cs": "Ich mag dich sehr",
+     "uk": "я тебе люблю",
+     "say": "іх маґ діх зер",
+     "exCs": "Hallo, ich mag dich sehr.",
+     "exUk": "Привіт, я тебе люблю."
+    },
+    {
+     "cs": "Du fehlst mir",
+     "uk": "мені тебе бракує",
+     "say": "ду фельст мір",
+     "exCs": "Hallo, du fehlst mir.",
+     "exUk": "Привіт, мені тебе бракує."
+    },
+    {
+     "cs": "Neue Liebe",
+     "uk": "нове кохання",
+     "say": "нойе лібе",
+     "exCs": "Hallo, das ist eine neue Liebe.",
+     "exUk": "Привіт, це нове кохання."
+    },
+    {
+     "cs": "Schmetterlinge im Bauch",
+     "uk": "метелики в животі",
+     "say": "шметерлінґе ім баух",
+     "exCs": "Hallo, Schmetterlinge im Bauch.",
+     "exUk": "Привіт, метелики в животі."
+    },
+    {
+     "cs": "Eifersucht",
+     "uk": "ревнощі",
+     "say": "айферзухт",
+     "exCs": "Hallo, das ist Eifersucht.",
+     "exUk": "Привіт, це ревнощі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «я тебе люблю»?",
+     "right": "Ich mag dich sehr.",
+     "wrong": [
+      "Du fehlst mir.",
+      "Das ist eine neue Liebe."
+     ],
+     "why": "Ich mag dich sehr — я тебе люблю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Du fehlst mir. Neue Liebe. Der Kaffee ist hier.",
+     "statement": "Це про почуття.",
+     "answer": true,
+     "why": "Neue Liebe — нове кохання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вечірня розмова.",
+     "dialogue": [
+      [
+       "Партнер",
+       "Guten Tag, wie fühlst du dich?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist eine neue Liebe."
+      ]
+     ],
+     "right": "Ти кажеш: «це нове кохання».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Neue Liebe — нове кохання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «животі» без діакритики.",
+     "sentence": "Hallo, Schmetterlinge im ___.",
+     "answers": [
+      "Bauch"
+     ],
+     "hint": "Починається на B, п’ять літер.",
+     "why": "Schmetterlinge im Bauch — метелики в животі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ревнощі.",
+     "sentence": "Hallo, [das ist Eifersucht|du fehlst mir].",
+     "why": "Eifersucht — ревнощі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ревнощі.",
+     "right": "Hallo, das ist Eifersucht.",
+     "wrong": [
+      "Hallo, Eifersucht ist das ist.",
+      "Ist Hallo das ist Eifersucht."
+     ],
+     "why": "Eifersucht — ревнощі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, мені тебе бракує». Почни зі слова «Hallo».",
+     "sentence": "Hallo, du fehlst mir.",
+     "why": "Du fehlst mir — мені тебе бракує."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я тебе люблю",
+       "Ich mag dich sehr"
+      ],
+      [
+       "мені тебе бракує",
+       "Du fehlst mir"
+      ],
+      [
+       "нове кохання",
+       "Neue Liebe"
+      ],
+      [
+       "метелики в животі",
+       "Schmetterlinge im Bauch"
+      ],
+      [
+       "ревнощі",
+       "Eifersucht"
+      ]
+     ],
+     "why": "Це про почуття."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: побачення",
+   "goal": "Повторити слова про побачення й почуття.",
+   "repeat": [
+    "Erstes Date",
+    "Verliebtes Paar",
+    "Ein Abend zu zweit",
+    "Romantischer Spaziergang",
+    "Ich mag dich sehr",
+    "Du fehlst mir",
+    "Neue Liebe",
+    "Schmetterlinge im Bauch"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "перше побачення",
+       "Erstes Date"
+      ],
+      [
+       "закохана пара",
+       "Verliebtes Paar"
+      ],
+      [
+       "вечір удвох",
+       "Ein Abend zu zweit"
+      ],
+      [
+       "я тебе люблю",
+       "Ich mag dich sehr"
+      ],
+      [
+       "мені тебе бракує",
+       "Du fehlst mir"
+      ]
+     ],
+     "why": "Це про побачення й почуття."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, erstes Date.",
+      "Freund: Verliebtes Paar. Romantischer Spaziergang.",
+      "Du: Ich mag dich sehr. Du fehlst mir.",
+      "Freund: Neue Liebe. Schmetterlinge im Bauch."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «нове кохання»?",
+     "right": "Neue Liebe",
+     "wrong": [
+      "Verliebtes Paar",
+      "Eifersucht"
+     ],
+     "why": "Neue Liebe — нове кохання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Erstes Date. Verliebtes Paar. Der Kaffee ist hier.",
+     "statement": "Це про побачення й почуття.",
+     "answer": true,
+     "why": "Verliebtes Paar — закохана пара."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нове кохання.",
+     "sentence": "Guten Tag, [neue Liebe|erstes Date].",
+     "why": "Neue Liebe — нове кохання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «удвох» без діакритики.",
+     "sentence": "Hallo, das ist ein Abend zu ___.",
+     "answers": [
+      "zweit"
+     ],
+     "hint": "Починається на z, п’ять літер.",
+     "why": "Ein Abend zu zweit — вечір удвох."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Перше побачення.",
+     "right": "Hallo, das ist ein erstes Date.",
+     "wrong": [
+      "Hallo, Date erstes ist das ist.",
+      "Ist Hallo das ist ein erstes Date."
+     ],
+     "why": "Erstes Date — перше побачення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це нове кохання». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine neue Liebe.",
+     "why": "Neue Liebe — нове кохання."
+    }
+   ]
+  },
+  {
+   "title": "Подарунки й ніжність",
+   "goal": "Подарувати й виявити ніжність.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was",
+    "Hier"
+   ],
+   "words": [
+    {
+     "cs": "Kleines Mitbringsel",
+     "uk": "малий подарунок",
+     "say": "клайнес мітбрінґзель",
+     "exCs": "Hallo, das ist ein kleines Mitbringsel.",
+     "exUk": "Привіт, це малий подарунок."
+    },
+    {
+     "cs": "Geburtstagsüberraschung",
+     "uk": "сюрприз на день народження",
+     "say": "ґебуртстаґсюберрашунґ",
+     "exCs": "Hallo, das ist eine Geburtstagsüberraschung.",
+     "exUk": "Привіт, це сюрприз на день народження."
+    },
+    {
+     "cs": "Küssen",
+     "uk": "поцілувати",
+     "say": "кюсен",
+     "exCs": "Hallo, ich will küssen.",
+     "exUk": "Привіт, хочу поцілувати."
+    },
+    {
+     "cs": "Strauß Rosen",
+     "uk": "букет троянд",
+     "say": "штраус розен",
+     "exCs": "Hallo, das ist ein Strauß Rosen.",
+     "exUk": "Привіт, це букет троянд."
+    },
+    {
+     "cs": "Umarmen",
+     "uk": "обійняти",
+     "say": "умармен",
+     "exCs": "Hallo, ich will umarmen.",
+     "exUk": "Привіт, хочу обійняти."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «малий подарунок»?",
+     "right": "Das ist ein kleines Mitbringsel.",
+     "wrong": [
+      "Das ist eine Geburtstagsüberraschung.",
+      "Ich will küssen."
+     ],
+     "why": "Kleines Mitbringsel — малий подарунок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед святом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Guten Tag, was willst du tun?"
+      ],
+      [
+       "Du",
+       "Hallo, ich will küssen."
+      ]
+     ],
+     "right": "Ти кажеш: «хочу поцілувати».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Küssen — поцілувати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «троянд» без діакритики.",
+     "sentence": "Hallo, das ist ein Strauß ___.",
+     "answers": [
+      "Rosen"
+     ],
+     "hint": "Починається на R, п’ять літер.",
+     "why": "Strauß Rosen — букет троянд."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обійняти.",
+     "sentence": "Hallo, ich will [umarmen|eine Geburtstagsüberraschung].",
+     "why": "Umarmen — обійняти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Обійняти.",
+     "right": "Hallo, ich will umarmen.",
+     "wrong": [
+      "Hallo, umarmen ich will ist.",
+      "Ist Hallo ich will umarmen."
+     ],
+     "why": "Umarmen — обійняти."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це сюрприз на день народження». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine Geburtstagsüberraschung.",
+     "why": "Geburtstagsüberraschung — сюрприз на день народження."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "малий подарунок",
+       "Kleines Mitbringsel"
+      ],
+      [
+       "сюрприз на день народження",
+       "Geburtstagsüberraschung"
+      ],
+      [
+       "поцілувати",
+       "Küssen"
+      ],
+      [
+       "букет троянд",
+       "Strauß Rosen"
+      ],
+      [
+       "обійняти",
+       "Umarmen"
+      ]
+     ],
+     "why": "Це про подарунки й ніжність."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Geburtstagsüberraschung. Küssen. Der Kaffee ist hier.",
+     "statement": "Це про подарунки й ніжність.",
+     "answer": true,
+     "why": "Küssen — поцілувати."
+    }
+   ]
+  },
+  {
+   "title": "Роки разом",
+   "goal": "Розповісти про стосунки на роки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Hallo",
+    "wie"
+   ],
+   "words": [
+    {
+     "cs": "Lange Beziehung",
+     "uk": "довгі стосунки",
+     "say": "лянґе безіунґ",
+     "exCs": "Hallo, das ist eine lange Beziehung.",
+     "exUk": "Привіт, це довгі стосунки."
+    },
+    {
+     "cs": "Beziehung auf Distanz",
+     "uk": "стосунки на відстані",
+     "say": "безіунґ ауф дістанц",
+     "exCs": "Hallo, das ist eine Beziehung auf Distanz.",
+     "exUk": "Привіт, це стосунки на відстані."
+    },
+    {
+     "cs": "Gemeinsame Zeit",
+     "uk": "спільний час",
+     "say": "ґемайнзаме цайт",
+     "exCs": "Hallo, das ist gemeinsame Zeit.",
+     "exUk": "Привіт, це спільний час."
+    },
+    {
+     "cs": "Händchen halten",
+     "uk": "тримати за руку",
+     "say": "хентхен гальтен",
+     "exCs": "Hallo, ich will Händchen halten.",
+     "exUk": "Привіт, хочу тримати за руку."
+    },
+    {
+     "cs": "Gemeinsame Interessen",
+     "uk": "спільні інтереси",
+     "say": "ґемайнзаме інтересен",
+     "exCs": "Hallo, das sind gemeinsame Interessen.",
+     "exUk": "Привіт, це спільні інтереси."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «довгі стосунки»?",
+     "right": "Das ist eine lange Beziehung.",
+     "wrong": [
+      "Das ist eine Beziehung auf Distanz.",
+      "Das ist gemeinsame Zeit."
+     ],
+     "why": "Lange Beziehung — довгі стосунки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «руку» без діакритики.",
+     "sentence": "Hallo, ich will Händchen ___.",
+     "answers": [
+      "Arm"
+     ],
+     "hint": "Починається на A, три літери.",
+     "why": "Händchen halten — тримати за руку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Спільні інтереси.",
+     "sentence": "Hallo, das sind [gemeinsame Interessen|eine Beziehung auf Distanz].",
+     "why": "Gemeinsame Interessen — спільні інтереси."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Спільні інтереси.",
+     "right": "Hallo, das sind gemeinsame Interessen.",
+     "wrong": [
+      "Hallo, Interessen gemeinsame sind das ist.",
+      "Ist Hallo das sind gemeinsame Interessen."
+     ],
+     "why": "Gemeinsame Interessen — спільні інтереси."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це стосунки на відстані». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine Beziehung auf Distanz.",
+     "why": "Beziehung auf Distanz — стосунки на відстані."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "довгі стосунки",
+       "Lange Beziehung"
+      ],
+      [
+       "стосунки на відстані",
+       "Beziehung auf Distanz"
+      ],
+      [
+       "спільний час",
+       "Gemeinsame Zeit"
+      ],
+      [
+       "тримати за руку",
+       "Händchen halten"
+      ],
+      [
+       "спільні інтереси",
+       "Gemeinsame Interessen"
+      ]
+     ],
+     "why": "Це про стосунки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Beziehung auf Distanz. Gemeinsame Zeit. Der Kaffee ist hier.",
+     "statement": "Це про стосунки.",
+     "answer": true,
+     "why": "Gemeinsame Zeit — спільний час."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Розмова по телефону.",
+     "dialogue": [
+      [
+       "Мама",
+       "Guten Tag, wie läuft es bei euch?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist gemeinsame Zeit."
+      ]
+     ],
+     "right": "Ти кажеш: «це спільний час».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Gemeinsame Zeit — спільний час."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про стосунки",
+   "goal": "Поговорити про стосунки з другом.",
+   "repeat": [
+    "Erstes Date",
+    "Ein Abend zu zweit",
+    "Ich mag dich sehr",
+    "Du fehlst mir",
+    "Neue Liebe",
+    "Schmetterlinge im Bauch",
+    "Kleines Mitbringsel",
+    "Geburtstagsüberraschung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Hallo, wie geht es dir?",
+      "Du: Lange Beziehung. Gemeinsame Zeit.",
+      "Freund: Kleines Mitbringsel? Strauß Rosen?",
+      "Du: Händchen halten. Ich mag dich sehr.",
+      "Freund: Neue Liebe. Schmetterlinge im Bauch."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З подругою.",
+     "dialogue": [
+      [
+       "Подруга",
+       "Hallo, was macht ihr abends?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist ein Abend zu zweit."
+      ]
+     ],
+     "right": "Ти кажеш: «це вечір удвох».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Ein Abend zu zweit — вечір удвох."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це малий подарунок». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist ein kleines Mitbringsel.",
+     "why": "Kleines Mitbringsel — малий подарунок."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Ти сумуєш",
+       "Du fehlst mir."
+      ],
+      [
+       "Побачення",
+       "Erstes Date."
+      ],
+      [
+       "Подарунок",
+       "Kleines Mitbringsel."
+      ],
+      [
+       "Спільний час",
+       "Gemeinsame Zeit."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я тебе люблю.",
+     "right": "Hallo, ich mag dich sehr.",
+     "wrong": [
+      "Hallo, sehr dich ich mag ist.",
+      "Ist Hallo ich mag dich sehr."
+     ],
+     "why": "Ich mag dich sehr — я тебе люблю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Geburtstagsüberraschung. Gemeinsame Zeit. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Gemeinsame Zeit — спільний час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «довгі стосунки»?",
+     "right": "Lange Beziehung",
+     "wrong": [
+      "Kleines Mitbringsel",
+      "Ich mag dich sehr"
+     ],
+     "why": "Lange Beziehung — довгі стосунки."
+    }
+   ]
+  },
+  {
+   "title": "Довіра й чесність",
+   "goal": "Говорити чесно про довіру.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Humor",
+    "Was"
+   ],
+   "words": [
+    {
+     "cs": "Ehrlich sein",
+     "uk": "бути щирим",
+     "say": "ерліх зайн",
+     "exCs": "Hallo, ich will ehrlich sein.",
+     "exUk": "Привіт, хочу бути щирим."
+    },
+    {
+     "cs": "Die Wahrheit sagen",
+     "uk": "сказати правду",
+     "say": "ді вархайт заґен",
+     "exCs": "Hallo, ich will die Wahrheit sagen.",
+     "exUk": "Привіт, хочу сказати правду."
+    },
+    {
+     "cs": "Sinn für Humor",
+     "uk": "почуття гумору",
+     "say": "зін фюр хумор",
+     "exCs": "Hallo, das ist Sinn für Humor.",
+     "exUk": "Привіт, це почуття гумору."
+    },
+    {
+     "cs": "Treue",
+     "uk": "вірність",
+     "say": "трое",
+     "exCs": "Hallo, das ist Treue.",
+     "exUk": "Привіт, це вірність."
+    },
+    {
+     "cs": "Ehemaliger Partner",
+     "uk": "колишній партнер",
+     "say": "ехемалігер партнер",
+     "exCs": "Hallo, das ist ein ehemaliger Partner.",
+     "exUk": "Привіт, це колишній партнер."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «бути щирим»?",
+     "right": "Ich will ehrlich sein.",
+     "wrong": [
+      "Ich will die Wahrheit sagen.",
+      "Das ist Sinn für Humor."
+     ],
+     "why": "Ehrlich sein — бути щирим."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Колишній партнер.",
+     "sentence": "Hallo, das ist [ein ehemaliger Partner|die Wahrheit sagen].",
+     "why": "Ehemaliger Partner — колишній партнер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Колишній партнер.",
+     "right": "Hallo, das ist ein ehemaliger Partner.",
+     "wrong": [
+      "Hallo, Partner ehemaliger ist das ist.",
+      "Ist Hallo das ist ein ehemaliger Partner."
+     ],
+     "why": "Ehemaliger Partner — колишній партнер."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу сказати правду». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich will die Wahrheit sagen.",
+     "why": "Die Wahrheit sagen — сказати правду."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "бути щирим",
+       "Ehrlich sein"
+      ],
+      [
+       "сказати правду",
+       "Die Wahrheit sagen"
+      ],
+      [
+       "почуття гумору",
+       "Sinn für Humor"
+      ],
+      [
+       "вірність",
+       "Treue"
+      ],
+      [
+       "колишній партнер",
+       "Ehemaliger Partner"
+      ]
+     ],
+     "why": "Це про довіру."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Wahrheit sagen. Sinn für Humor. Der Kaffee ist hier.",
+     "statement": "Це про довіру.",
+     "answer": true,
+     "why": "Sinn für Humor — почуття гумору."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Чесна розмова.",
+     "dialogue": [
+      [
+       "Подруга",
+       "Guten Tag, was denkst du?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist Sinn für Humor."
+      ]
+     ],
+     "right": "Ти кажеш: «це почуття гумору».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Sinn für Humor — почуття гумору."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вірність» без діакритики.",
+     "sentence": "Hallo, das ist ein ___.",
+     "answers": [
+      "Treue"
+     ],
+     "hint": "Починається на T, п’ять літер.",
+     "why": "Treue — вірність."
+    }
+   ]
+  },
+  {
+   "title": "Весілля й майбутнє",
+   "goal": "Розповісти про весілля й спільне майбутнє.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Hochzeit",
+    "Jahrestag"
+   ],
+   "words": [
+    {
+     "cs": "Heiratsantrag machen",
+     "uk": "зробити пропозицію",
+     "say": "хайратсантраґ махен",
+     "exCs": "Hallo, ich will einen Heiratsantrag machen.",
+     "exUk": "Привіт, хочу зробити пропозицію."
+    },
+    {
+     "cs": "Verlobung",
+     "uk": "заручини",
+     "say": "ферлобунґ",
+     "exCs": "Hallo, das ist die Verlobung.",
+     "exUk": "Привіт, це заручини."
+    },
+    {
+     "cs": "Hochzeitstag",
+     "uk": "день весілля",
+     "say": "хохцайтстаґ",
+     "exCs": "Hallo, das ist der Hochzeitstag.",
+     "exUk": "Привіт, це день весілля."
+    },
+    {
+     "cs": "Jahrestag der Hochzeit",
+     "uk": "річниця весілля",
+     "say": "ярестаґ дер хохцайт",
+     "exCs": "Hallo, das ist der Jahrestag der Hochzeit.",
+     "exUk": "Привіт, це річниця весілля."
+    },
+    {
+     "cs": "Gemeinsame Zukunft",
+     "uk": "спільне майбутнє",
+     "say": "ґемайнзаме цукунфт",
+     "exCs": "Hallo, das ist gemeinsame Zukunft.",
+     "exUk": "Привіт, це спільне майбутнє."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «зробити пропозицію»?",
+     "right": "Ich will einen Heiratsantrag machen.",
+     "wrong": [
+      "Das ist die Verlobung.",
+      "Das ist der Hochzeitstag."
+     ],
+     "why": "Heiratsantrag machen — зробити пропозицію."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Спільне майбутнє.",
+     "right": "Hallo, das ist gemeinsame Zukunft.",
+     "wrong": [
+      "Hallo, Zukunft gemeinsame ist das ist.",
+      "Ist Hallo das ist gemeinsame Zukunft."
+     ],
+     "why": "Gemeinsame Zukunft — спільне майбутнє."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це заручини». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist die Verlobung.",
+     "why": "Verlobung — заручини."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зробити пропозицію",
+       "Heiratsantrag machen"
+      ],
+      [
+       "заручини",
+       "Verlobung"
+      ],
+      [
+       "день весілля",
+       "Hochzeitstag"
+      ],
+      [
+       "річниця весілля",
+       "Jahrestag der Hochzeit"
+      ],
+      [
+       "спільне майбутнє",
+       "Gemeinsame Zukunft"
+      ]
+     ],
+     "why": "Це про весілля."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Verlobung. Hochzeitstag. Der Kaffee ist hier.",
+     "statement": "Це про весілля.",
+     "answer": true,
+     "why": "Hochzeitstag — день весілля."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Родинна розмова.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Guten Tag, wann ist die Hochzeit?"
+      ],
+      [
+       "Du",
+       "Hallo, das ist der Hochzeitstag."
+      ]
+     ],
+     "right": "Ти кажеш: «це день весілля».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Hochzeitstag — день весілля."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «весілля» без діакритики.",
+     "sentence": "Hallo, das ist der Jahrestag der ___.",
+     "answers": [
+      "Hochzeit"
+     ],
+     "hint": "Починається на H, вісім літер.",
+     "why": "Jahrestag der Hochzeit — річниця весілля."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Спільне майбутнє.",
+     "sentence": "Hallo, das ist [gemeinsame Zukunft|die Verlobung].",
+     "why": "Gemeinsame Zukunft — спільне майбутнє."
+    }
+   ]
+  },
+  {
+   "title": "З життя: вечір удвох",
+   "goal": "Прочитати запрошення й повідомлення.",
+   "repeat": [
+    "Erstes Date",
+    "Zum Abendessen einladen",
+    "Romantischer Spaziergang",
+    "Strauß Rosen",
+    "Kleines Mitbringsel",
+    "Ich mag dich sehr",
+    "Du fehlst mir",
+    "Gemeinsame Zeit"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запрошення.",
+     "title": "Запрошення на вечір",
+     "fields": [
+      [
+       "Ich",
+       "Erstes Date. Zum Abendessen einladen."
+      ],
+      [
+       "Freund",
+       "Romantischer Spaziergang. Ein Abend zu zweit."
+      ],
+      [
+       "Ich",
+       "Strauß Rosen. Kleines Mitbringsel."
+      ],
+      [
+       "Freund",
+       "Ich mag dich sehr. Du fehlst mir. Gemeinsame Zeit."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "вечір удвох",
+     "wrong": [
+      "розклад поїздів до великого міста на ранок",
+      "довгий список покупок на весь тиждень у магазині"
+     ],
+     "why": "Erstes Date: це запрошення на вечір удвох."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (повідомлення)",
+     "body": "Hallo! Du fehlst mir. Ich will gemeinsame Zeit. Erstes Date?",
+     "question": "Що пише друг?",
+     "right": "що сумує за тобою",
+     "wrong": [
+      "що купив нову машину у сусіда з нашого будинку",
+      "що їде на море з усією родиною вже завтра вранці"
+     ],
+     "why": "Du fehlst mir: мені тебе бракує."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Du fehlst mir»?",
+     "right": "мені тебе бракує",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Du fehlst mir: мені тебе бракує."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "перше побачення",
+       "Erstes Date"
+      ],
+      [
+       "букет троянд",
+       "Strauß Rosen"
+      ],
+      [
+       "малий подарунок",
+       "Kleines Mitbringsel"
+      ],
+      [
+       "спільний час",
+       "Gemeinsame Zeit"
+      ]
+     ],
+     "why": "Це слова про вечір удвох."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Довгі стосунки.",
+     "right": "Hallo, das ist eine lange Beziehung.",
+     "wrong": [
+      "Hallo, Beziehung lange ist das ist.",
+      "Ist Hallo das ist eine lange Beziehung."
+     ],
+     "why": "Lange Beziehung — довгі стосунки."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ich (повідомлення)",
+     "body": "Hallo! Romantischer Spaziergang. Ich mag dich sehr. Ich will zum Abendessen einladen.",
+     "question": "Що пишеш ти?",
+     "right": "що запрошуєш на вечерю",
+     "wrong": [
+      "що вже загубив усі ключі від дому в місті",
+      "що не прийдеш на жодне побачення цього тижня"
+     ],
+     "why": "Zum Abendessen einladen — запросити на вечерю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Strauß Rosen. Kleines Mitbringsel. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Strauß Rosen — букет троянд."
+    }
+   ]
+  },
+  {
+   "title": "Гра: стосунки",
+   "goal": "Закріпити все у грі.",
+   "repeat": [
+    "Lange Beziehung",
+    "Beziehung auf Distanz",
+    "Händchen halten",
+    "Ehrlich sein",
+    "Die Wahrheit sagen",
+    "Sinn für Humor",
+    "Heiratsantrag machen",
+    "Hochzeitstag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "довгі стосунки",
+       "Lange Beziehung"
+      ],
+      [
+       "стосунки на відстані",
+       "Beziehung auf Distanz"
+      ],
+      [
+       "тримати за руку",
+       "Händchen halten"
+      ],
+      [
+       "бути щирим",
+       "Ehrlich sein"
+      ],
+      [
+       "день весілля",
+       "Hochzeitstag"
+      ]
+     ],
+     "why": "Це слова про стосунки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, lange Beziehung.",
+      "Freund: Ehrlich sein. Die Wahrheit sagen.",
+      "Du: Sinn für Humor.",
+      "Freund: Heiratsantrag machen. Hochzeitstag."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «сказати правду»?",
+     "right": "Die Wahrheit sagen",
+     "wrong": [
+      "Beziehung auf Distanz",
+      "Hochzeitstag"
+     ],
+     "why": "Die Wahrheit sagen — сказати правду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, lange Beziehung. Sinn für Humor.",
+     "statement": "Це про стосунки.",
+     "answer": true,
+     "why": "Sinn für Humor — почуття гумору."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Почуття гумору.",
+     "right": "Hallo, das ist Sinn für Humor.",
+     "wrong": [
+      "Hallo, Humor für Sinn ist das ist.",
+      "Ist Hallo das ist Sinn für Humor."
+     ],
+     "why": "Sinn für Humor — почуття гумору."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Händchen} halten.",
+      "{Sagen} Recht.",
+      "{Hochzeits} Tag."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про стосунки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це довгі стосунки». Почни зі слова «Danke».",
+     "sentence": "Danke, das ist eine lange Beziehung.",
+     "why": "Lange Beziehung — довгі стосунки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «відстані» без діакритики.",
+     "sentence": "Hallo, das ist eine Beziehung auf ___.",
+     "answers": [
+      "Distanz"
+     ],
+     "hint": "Починається на D, сім літер.",
+     "why": "Beziehung auf Distanz — стосунки на відстані."
+    }
+   ]
+  }
+ ]
+}
