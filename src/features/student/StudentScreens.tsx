@@ -3182,7 +3182,7 @@ function LevelsScreen() {
   return (
     <main className="page-content">
       <PageHeader title={t("student.levels.title")} subtitle={t("student.levels.subtitle")} />
-      {lessonService.levels.map((level) => {
+      {lessonService.levels.slice(0, lessonService.levels.indexOf(brand.topLevel) + 1).map((level) => {
         const percent = lessonService.levelProgress(data.lessons, progress, level);
         return <Card key={level} className="level-row"><div><h2>{level}</h2><p>{t(`student.level_desc.${level}`)}</p><ProgressBar value={percent} /></div><Button variant={user.level === level ? "primary" : "secondary"} onClick={() => setPending(level)}>{user.level === level ? t("student.levels.current") : t("student.levels.change")}</Button></Card>;
       })}

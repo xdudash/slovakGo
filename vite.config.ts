@@ -49,8 +49,32 @@ export function brandHtml(html: string, appId: string | undefined): string {
     .replace('background: #5a45d6;', `background: ${c.hero};`);
 }
 
+/** Browser test version under /test/<app>/ (scripts/build-test-apps.mjs): iPhone look, own storage. */
+function testApp(appId: string) {
+  return {
+    name: 'browser-test-app',
+    enforce: 'pre' as const,
+    // Pictures are addressed from the site root in the code; there they would be SlovakGO's.
+    transform: (code: string, id: string) => /\/src\/.*\.tsx?$/.test(id)
+      ? code.replace(/(["'`])\/(brand\/|brand-avatar-v1\.webp|apple-icon\.png)/g, `$1/test/${appId}/$2`) : undefined,
+    transformIndexHtml: { order: 'pre' as const, handler: (html: string) => html.replace('<head>', `<head>
+    <meta name="robots" content="noindex" />
+    <script>
+      (function () {
+        // Capacitor takes this for an iPhone.
+        Object.defineProperty(window, 'webkit', { configurable: true, value: { messageHandlers: { bridge: { postMessage: function () {} } } } });
+        // Same address as SlovakGO, so keep its saved session and progress apart.
+        var s = Storage.prototype, get = s.getItem, set = s.setItem, remove = s.removeItem, p = '${appId}:';
+        s.getItem = function (k) { return get.call(this, p + k); };
+        s.setItem = function (k, v) { set.call(this, p + k, v); };
+        s.removeItem = function (k) { remove.call(this, p + k); };
+      })();
+    </script>`) },
+  };
+}
+
 export default defineConfig(({ mode }) => ({
-  plugins: [react(), injectFcmConfig(), {
+  plugins: [react(), injectFcmConfig(), ...(process.env.VITE_TEST_APP ? [testApp(process.env.VITE_APP_ID!)] : []), {
     name: 'language-app-brand',
     transformIndexHtml: { order: 'pre', handler: (html: string) => brandHtml(html, process.env.VITE_APP_ID) },
   }, {
