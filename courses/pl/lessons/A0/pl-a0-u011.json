@@ -1,0 +1,1314 @@
+{
+ "id": "pl-a0-u011",
+ "lessons": [
+  {
+   "title": "Телефон і номер",
+   "goal": "Спитати номер телефону й назвати свій.",
+   "repeat": [
+    "Przepraszam",
+    "Która godzina",
+    "Gdzie jest"
+   ],
+   "words": [
+    {
+     "cs": "telefon",
+     "uk": "телефон",
+     "say": "телефон",
+     "exCs": "Telefon jest tutaj.",
+     "exUk": "Телефон тут."
+    },
+    {
+     "cs": "numer",
+     "uk": "номер",
+     "say": "нумер",
+     "exCs": "Mój numer to pięć.",
+     "exUk": "Мій номер п’ять."
+    },
+    {
+     "cs": "Mój numer to",
+     "uk": "мій номер",
+     "say": "мій нумер то",
+     "exCs": "Mój numer to dziesięć.",
+     "exUk": "Мій номер десять."
+    },
+    {
+     "cs": "Jaki jest pana numer",
+     "uk": "який у вас номер",
+     "say": "яки єст пана нумер",
+     "exCs": "Przepraszam, jaki jest pana numer?",
+     "exUk": "Вибачте, який у вас номер?"
+    },
+    {
+     "cs": "Nie mam telefonu",
+     "uk": "у мене немає телефону",
+     "say": "нє мам телефону",
+     "exCs": "Przepraszam, nie mam telefonu.",
+     "exUk": "Вибачте, у мене немає телефону."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш знати чужий номер. Що спитаєш?",
+     "right": "Jaki jest pana numer?",
+     "wrong": [
+      "Która godzina?",
+      "Gdzie jest telefon?"
+     ],
+     "why": "Jaki jest pana numer — який у вас номер?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "телефон",
+       "telefon"
+      ],
+      [
+       "номер",
+       "numer"
+      ],
+      [
+       "мій номер",
+       "Mój numer to"
+      ],
+      [
+       "у мене немає телефону",
+       "Nie mam telefonu"
+      ]
+     ],
+     "why": "Це слова про телефон."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш номер. Сусід відповідає.",
+     "dialogue": [
+      [
+       "Ty",
+       "Jaki jest pana numer?"
+      ],
+      [
+       "Sąsiad",
+       "Mój numer to dziesięć."
+      ]
+     ],
+     "right": "Його номер десять.",
+     "wrong": [
+      "Його телефон зламаний.",
+      "Номера немає."
+     ],
+     "why": "Mój numer to dziesięć — мій номер десять."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, nie mam telefonu. Numeru nie mam.",
+     "statement": "У людини немає телефону.",
+     "answer": true,
+     "why": "Nie mam telefonu — у мене немає телефону."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «номер» без діакритики.",
+     "sentence": "Jaki jest pana ___?",
+     "answers": [
+      "numer"
+     ],
+     "hint": "Починається на n, п’ять літер.",
+     "why": "Numer — номер. Без діакритики numer."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти називаєш свій номер.",
+     "sentence": "[Mój numer to|Nie mam telefonu] dziesięć.",
+     "why": "Mój numer to — мій номер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш номер телефону.",
+     "right": "Jaki jest pana numer?",
+     "wrong": [
+      "Numer pana jaki jest jest?",
+      "Jaki numer jest telefon pana?"
+     ],
+     "why": "Jaki jest pana numer — який у вас номер?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Мій номер десять». Почни зі слова «Mój».",
+     "sentence": "Mój numer to dziesięć.",
+     "why": "Mój numer to dziesięć — мій номер десять."
+    }
+   ]
+  },
+  {
+   "title": "Зателефонувати й написати",
+   "goal": "Сказати, що подзвониш або напишеш.",
+   "repeat": [
+    "telefon",
+    "Nie mam telefonu",
+    "wczoraj",
+    "jutro"
+   ],
+   "words": [
+    {
+     "cs": "zadzwonić",
+     "uk": "зателефонувати",
+     "say": "задзвонічь",
+     "exCs": "Mogę zadzwonić.",
+     "exUk": "Я можу зателефонувати."
+    },
+    {
+     "cs": "napisać",
+     "uk": "написати",
+     "say": "написачь",
+     "exCs": "Mogę napisać.",
+     "exUk": "Я можу написати."
+    },
+    {
+     "cs": "Zadzwonię do pana",
+     "uk": "я вам зателефоную",
+     "say": "задзвоню до пана",
+     "exCs": "Zadzwonię do pana jutro.",
+     "exUk": "Я вам зателефоную завтра."
+    },
+    {
+     "cs": "Napiszę panu",
+     "uk": "я вам напишу",
+     "say": "напішен пану",
+     "exCs": "Napiszę panu SMS.",
+     "exUk": "Я вам напишу SMS."
+    },
+    {
+     "cs": "SMS",
+     "uk": "есемес",
+     "say": "смс",
+     "exCs": "Wyślę panu SMS.",
+     "exUk": "Я надішлю вам SMS."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зателефонувати",
+       "zadzwonić"
+      ],
+      [
+       "написати",
+       "napisać"
+      ],
+      [
+       "я вам зателефоную",
+       "Zadzwonię do pana"
+      ],
+      [
+       "я вам напишу",
+       "Napiszę panu"
+      ]
+     ],
+     "why": "Це слова про зв’язок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що подзвониш завтра. Що скажеш?",
+     "right": "Zadzwonię do pana jutro.",
+     "wrong": [
+      "Napiszę panu wczoraj.",
+      "Nie mam telefonu."
+     ],
+     "why": "Zadzwonię do pana — я вам зателефоную."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zadzwonię do pana jutro. Napiszę panu SMS.",
+     "statement": "Людина обіцяє зателефонувати.",
+     "answer": true,
+     "why": "Zadzwonię do pana — я вам зателефоную."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти кажеш сусіду, що напишеш.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Może pan zadzwonić?"
+      ],
+      [
+       "Ty",
+       "Nie. Napiszę panu SMS."
+      ]
+     ],
+     "right": "Він напише SMS.",
+     "wrong": [
+      "Він зателефонує.",
+      "Він не напише."
+     ],
+     "why": "Napiszę panu SMS — я вам напишу SMS."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «написати» без діакритики.",
+     "sentence": "Mogę ___.",
+     "answers": [
+      "napisac"
+     ],
+     "hint": "Починається на n, сім літер.",
+     "why": "Napisać — написати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш подзвонити.",
+     "sentence": "Mogę [zadzwonić|napisać] jutro?",
+     "why": "Zadzwonić — зателефонувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш пообіцяти подзвонити.",
+     "right": "Zadzwonię do pana.",
+     "wrong": [
+      "Panu zadzwonię jest tak.",
+      "Zadzwonię zadzwonić panu."
+     ],
+     "why": "Zadzwonię do pana — я вам зателефоную."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Я вам напишу завтра». Почни зі слова «Napiszę».",
+     "sentence": "Napiszę panu jutro.",
+     "why": "Napiszę panu jutro — я вам напишу завтра."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: телефон і SMS",
+   "goal": "Повторити телефон, номер і зв’язок.",
+   "repeat": [
+    "telefon",
+    "numer",
+    "Mój numer to",
+    "Zadzwonię do pana",
+    "Napiszę panu",
+    "SMS",
+    "Przepraszam",
+    "Dziękuję"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "телефон",
+       "telefon"
+      ],
+      [
+       "номер",
+       "numer"
+      ],
+      [
+       "я вам зателефоную",
+       "Zadzwonię do pana"
+      ],
+      [
+       "я вам напишу",
+       "Napiszę panu"
+      ],
+      [
+       "есемес",
+       "SMS"
+      ]
+     ],
+     "why": "Це слова про зв’язок."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Przepraszam, jaki jest pana numer?",
+      "Sąsiad: Mój numer to dziesięć.",
+      "Ty: Dziękuję. Zadzwonię do pana jutro.",
+      "Sąsiad: Dobrze. Napiszę panu SMS."
+     ],
+     "why": "Спершу номер, потім обіцянка зателефонувати."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «мій номер»?",
+     "right": "Mój numer to",
+     "wrong": [
+      "Zadzwonię do pana",
+      "Nie mam telefonu"
+     ],
+     "why": "Mój numer to — мій номер."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mój numer to dziesięć. Zadzwonię do pana jutro.",
+     "statement": "Людина зателефонує завтра.",
+     "answer": true,
+     "why": "Zadzwonię do pana jutro — я вам зателефоную завтра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mogę [napisać|zadzwonić] SMS?",
+     "why": "Napisać — написати SMS."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «телефон».",
+     "sentence": "Nie mam ___.",
+     "answers": [
+      "telefon"
+     ],
+     "hint": "Починається на t, сім літер.",
+     "why": "Telefon — телефон."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш номер телефону.",
+     "right": "Przepraszam, jaki jest pana numer?",
+     "wrong": [
+      "Jaki przepraszam numer jest pana?",
+      "Pana numer jest jaki przepraszam?"
+     ],
+     "why": "Jaki jest pana numer — який у вас номер?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, я вам зателефоную». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, zadzwonię do pana.",
+     "why": "Dziękuję, zadzwonię do pana — дякую, я вам зателефоную."
+    }
+   ]
+  },
+  {
+   "title": "Алло, хто телефонує?",
+   "goal": "Відповісти на дзвінок і представитися.",
+   "repeat": [
+    "Dzień dobry",
+    "Nie mam telefonu",
+    "Zadzwonię do pana",
+    "Przepraszam"
+   ],
+   "words": [
+    {
+     "cs": "Halo",
+     "uk": "алло",
+     "say": "хало",
+     "exCs": "Halo, dzień dobry.",
+     "exUk": "Алло, добрий день."
+    },
+    {
+     "cs": "Kto dzwoni",
+     "uk": "хто телефонує",
+     "say": "кто дзвоні",
+     "exCs": "Halo, kto dzwoni?",
+     "exUk": "Алло, хто телефонує?"
+    },
+    {
+     "cs": "Mówi Piotr",
+     "uk": "це говорить Петр",
+     "say": "муві пьотр",
+     "exCs": "Halo, mówi Piotr.",
+     "exUk": "Алло, це говорить Петр."
+    },
+    {
+     "cs": "Czy mnie pan słyszy",
+     "uk": "ви мене чуєте",
+     "say": "чи мнє пан слиши",
+     "exCs": "Halo, czy mnie pan słyszy?",
+     "exUk": "Алло, ви мене чуєте?"
+    },
+    {
+     "cs": "Nie słyszę pana",
+     "uk": "я вас не чую",
+     "say": "нє слишє пана",
+     "exCs": "Przepraszam, nie słyszę pana.",
+     "exUk": "Вибачте, я вас не чую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти взяв слухавку. Що скажеш?",
+     "right": "Halo.",
+     "wrong": [
+      "Zadzwonię do pana.",
+      "Nie mam telefonu."
+     ],
+     "why": "Halo — алло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти телефонуєш, а тебе погано чути.",
+     "dialogue": [
+      [
+       "Sąsiad",
+       "Halo? Kto dzwoni?"
+      ],
+      [
+       "Ty",
+       "Mówi Piotr. Czy mnie pan słyszy?"
+      ]
+     ],
+     "right": "Це говорить Петр, питає, чи чують.",
+     "wrong": [
+      "Це сусід.",
+      "Він не телефонує."
+     ],
+     "why": "Mówi Piotr — це говорить Петр. Czy mnie pan słyszy — ви мене чуєте?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Halo, tu Piotr. Nie słyszę pana.",
+     "statement": "Петр не чує співрозмовника.",
+     "answer": true,
+     "why": "Nie słyszę pana — я вас не чую."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «алло» без діакритики.",
+     "sentence": "___, dzień dobry.",
+     "answers": [
+      "halo"
+     ],
+     "hint": "Починається на h, чотири літери.",
+     "why": "Halo — алло. Без діакритики halo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти не чуєш людину.",
+     "sentence": "Przepraszam, [nie słyszę pana|zadzwonię do pana].",
+     "why": "Nie słyszę pana — я вас не чую."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти телефонуєш і називаєш себе.",
+     "right": "Mówi Piotr.",
+     "wrong": [
+      "Jest tutaj Piotr tutaj.",
+      "Piotr tutaj jest telefon."
+     ],
+     "why": "Mówi Piotr — це говорить Петр."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Алло, ви мене чуєте?». Почни зі слова «Halo».",
+     "sentence": "Halo, czy mnie pan słyszy?",
+     "why": "Halo, czy mnie pan słyszy — алло, ви мене чуєте?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "алло",
+       "Halo"
+      ],
+      [
+       "хто телефонує",
+       "Kto dzwoni"
+      ],
+      [
+       "ви мене чуєте",
+       "Czy mnie pan słyszy"
+      ],
+      [
+       "я вас не чую",
+       "Nie słyszę pana"
+      ]
+     ],
+     "why": "Це фрази для розмови по телефону."
+    }
+   ]
+  },
+  {
+   "title": "Зарядка й інтернет",
+   "goal": "Попросити зарядку й Wi-Fi.",
+   "repeat": [
+    "Przepraszam",
+    "Czy jest"
+   ],
+   "words": [
+    {
+     "cs": "ładowarka",
+     "uk": "зарядка",
+     "say": "уадовачка",
+     "exCs": "Nie mam ładowarki.",
+     "exUk": "У мене немає зарядки."
+    },
+    {
+     "cs": "bateria",
+     "uk": "батарея",
+     "say": "батерья",
+     "exCs": "Bateria jest słaba.",
+     "exUk": "Батарея слабка."
+    },
+    {
+     "cs": "Wi-Fi",
+     "uk": "вайфай",
+     "say": "вай-фай",
+     "exCs": "Czy jest Wi-Fi?",
+     "exUk": "У вас є вайфай?"
+    },
+    {
+     "cs": "hasło",
+     "uk": "пароль",
+     "say": "хасуо",
+     "exCs": "Jakie jest hasło?",
+     "exUk": "Який пароль?"
+    },
+    {
+     "cs": "Czy jest Wi-Fi",
+     "uk": "у вас є вайфай",
+     "say": "чи йест ві-фі",
+     "exCs": "Przepraszam, czy jest Wi-Fi?",
+     "exUk": "Вибачте, у вас є вайфай?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Батарея телефону сіла. Що тобі потрібно?",
+     "right": "ładowarka",
+     "wrong": [
+      "hasło",
+      "Wi-Fi"
+     ],
+     "why": "Ładowarka — зарядка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зарядка",
+       "ładowarka"
+      ],
+      [
+       "батарея",
+       "bateria"
+      ],
+      [
+       "вайфай",
+       "Wi-Fi"
+      ],
+      [
+       "пароль",
+       "hasło"
+      ]
+     ],
+     "why": "Це слова про телефон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, czy jest Wi-Fi? Jakie jest hasło?",
+     "statement": "Людина питає пароль.",
+     "answer": true,
+     "why": "Jakie jest hasło — який пароль?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про вайфай у кафе.",
+     "dialogue": [
+      [
+       "Ty",
+       "Czy jest Wi-Fi?"
+      ],
+      [
+       "Kelner",
+       "Tak. Hasło jest na paragonie."
+      ]
+     ],
+     "right": "Пароль на чеку.",
+     "wrong": [
+      "Пароль на дверях.",
+      "Вайфаю немає."
+     ],
+     "why": "Hasło jest na paragonie — пароль на чеку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «пароль» без діакритики.",
+     "sentence": "Jakie jest ___?",
+     "answers": [
+      "haslo"
+     ],
+     "hint": "Починається на h, п’ять літер.",
+     "why": "Hasło — пароль."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Телефон скоро вимкнеться.",
+     "sentence": "Moja [bateria|hasło] jest słaba.",
+     "why": "Bateria — батарея."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про вайфай у кав’ярні.",
+     "right": "Przepraszam, czy jest Wi-Fi?",
+     "wrong": [
+      "Czy jest Wi-Fi przepraszam jest?",
+      "Wi-Fi czy jest przepraszam gdzie?"
+     ],
+     "why": "Czy jest Wi-Fi — у вас є вайфай?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «У мене немає зарядки». Почни зі слова «Nie».",
+     "sentence": "Nie mam ładowarki, przepraszam.",
+     "why": "Nie mam ładowarki — у мене немає зарядки."
+    }
+   ]
+  },
+  {
+   "title": "Розмова по телефону",
+   "goal": "Пройти всю телефонну розмову від «алло» до «дякую».",
+   "repeat": [
+    "Halo",
+    "Kto dzwoni",
+    "Czy mnie pan słyszy",
+    "Zadzwonię do pana",
+    "Napiszę panu",
+    "telefon",
+    "Dziękuję",
+    "Do widzenia"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Szef: Halo, kto dzwoni?",
+      "Ty: Mówi Piotr. Czy mnie pan słyszy?",
+      "Szef: Tak. Jutro masz wolne.",
+      "Ty: Dziękuję. Napiszę panu SMS.",
+      "Szef: Do widzenia."
+     ],
+     "why": "Спершу представляєшся, потім отримуєш новину й дякуєш."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти кажеш, що не чуєш. Що відповість шеф?",
+     "dialogue": [
+      [
+       "Ty",
+       "Nie słyszę pana."
+      ]
+     ],
+     "right": "Zadzwonię do pana jeszcze raz.",
+     "wrong": [
+      "Czy jest Wi-Fi?",
+      "Smacznego."
+     ],
+     "why": "Zadzwonię do pana jeszcze raz — я вам зателефоную ще раз."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Це Петр, я вам напишу». Почни зі слова «Mówi».",
+     "sentence": "Mówi Piotr, napiszę panu.",
+     "why": "Mówi Piotr — це Петр, napiszę panu — я вам напишу."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Береш слухавку",
+       "Halo."
+      ],
+      [
+       "Представляєшся",
+       "Mówi Piotr."
+      ],
+      [
+       "Погано чути",
+       "Nie słyszę pana."
+      ],
+      [
+       "Прощаєшся",
+       "Do widzenia."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Телефон дзвонить, ти береш слухавку.",
+     "right": "Halo, kto dzwoni?",
+     "wrong": [
+      "Kto dzwoni halo jest?",
+      "Dzwoni kto halo telefon?"
+     ],
+     "why": "Halo, kto dzwoni — алло, хто телефонує?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Halo, tu Piotr. Zadzwonię do pana jutro.",
+     "statement": "Петр зателефонує.",
+     "answer": true,
+     "why": "Zadzwonię do pana — я вам зателефоную."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «хто телефонує»?",
+     "right": "Kto dzwoni",
+     "wrong": [
+      "Halo",
+      "Nie słyszę pana"
+     ],
+     "why": "Kto dzwoni — хто телефонує."
+    }
+   ]
+  },
+  {
+   "title": "Знайомимось у месенджері",
+   "goal": "Написати коротке повідомлення в чаті.",
+   "repeat": [
+    "Cześć",
+    "Nie słyszę pana",
+    "Dziękuję",
+    "jutro"
+   ],
+   "words": [
+    {
+     "cs": "wiadomość",
+     "uk": "повідомлення",
+     "say": "вядомошчь",
+     "exCs": "Wyślę panu wiadomość.",
+     "exUk": "Я надішлю вам повідомлення."
+    },
+    {
+     "cs": "Wyślę panu wiadomość",
+     "uk": "я надішлю вам повідомлення",
+     "say": "вишлє пану вядомошчь",
+     "exCs": "Wyślę panu wiadomość jutro.",
+     "exUk": "Надішлю вам повідомлення завтра."
+    },
+    {
+     "cs": "odpowiedź",
+     "uk": "відповідь",
+     "say": "одповєдь",
+     "exCs": "Czekam na odpowiedź.",
+     "exUk": "Чекаю на відповідь."
+    },
+    {
+     "cs": "Czekam na odpowiedź",
+     "uk": "чекаю на відповідь",
+     "say": "чекам на одповєдь",
+     "exCs": "Czekam na odpowiedź, dziękuję.",
+     "exUk": "Чекаю на відповідь, дякую."
+    },
+    {
+     "cs": "Dobrze",
+     "uk": "добре",
+     "say": "добже",
+     "exCs": "Dobrze, dziękuję.",
+     "exUk": "Добре, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш сказати «добре». Що напишеш?",
+     "right": "Dobrze",
+     "wrong": [
+      "Halo",
+      "Wiadomość"
+     ],
+     "why": "Dobrze — добре."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, wyślę panu wiadomość. Czekam na odpowiedź.",
+     "statement": "Людина чекає відповіді.",
+     "answer": true,
+     "why": "Czekam na odpowiedź — чекаю на відповідь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Друг пише тобі.",
+     "dialogue": [
+      [
+       "Kolega",
+       "Cześć! Wyślę ci wiadomość jutro."
+      ],
+      [
+       "Ty",
+       "Dobrze, dziękuję."
+      ]
+     ],
+     "right": "Ти погоджуєшся.",
+     "wrong": [
+      "Ти відмовляєшся.",
+      "Ти запитуєш ціну."
+     ],
+     "why": "Dobrze, dziękuję — добре, дякую."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «повідомлення» без діакритики.",
+     "sentence": "Wyślę panu ___.",
+     "answers": [
+      "wiadomosc"
+     ],
+     "hint": "Починається на w, дев’ять літер.",
+     "why": "Wiadomość — повідомлення. У фразі wiadomość."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти чекаєш на листа.",
+     "sentence": "[Czekam na odpowiedź|Nie słyszę pana].",
+     "why": "Czekam na odpowiedź — чекаю на відповідь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти погоджуєшся в чаті.",
+     "right": "Dobrze, dziękuję.",
+     "wrong": [
+      "Dobrze dziękuję jest tak.",
+      "Dziękuję dobrze jest tak."
+     ],
+     "why": "Dobrze, dziękuję — добре, дякую."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Надішлю вам повідомлення завтра». Почни зі слова «Wyślę».",
+     "sentence": "Wyślę panu wiadomość jutro.",
+     "why": "Wyślę panu wiadomość jutro — надішлю вам повідомлення завтра."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "повідомлення",
+       "wiadomość"
+      ],
+      [
+       "відповідь",
+       "odpowiedź"
+      ],
+      [
+       "чекаю на відповідь",
+       "Czekam na odpowiedź"
+      ],
+      [
+       "добре",
+       "Dobrze"
+      ]
+     ],
+     "why": "Це слова для чату."
+    }
+   ]
+  },
+  {
+   "title": "Сигнал і додатки",
+   "goal": "Сказати, що немає сигналу, і попросити зв’язатися.",
+   "repeat": [
+    "Przepraszam",
+    "Napiszę panu",
+    "Proszę",
+    "jutro"
+   ],
+   "words": [
+    {
+     "cs": "zasięg",
+     "uk": "сигнал",
+     "say": "засєнг",
+     "exCs": "Nie mam zasięgu.",
+     "exUk": "У мене немає сигналу."
+    },
+    {
+     "cs": "Nie mam zasięgu",
+     "uk": "у мене немає сигналу",
+     "say": "нє мам засєгу",
+     "exCs": "Przepraszam, nie mam zasięgu.",
+     "exUk": "Вибачте, у мене немає сигналу."
+    },
+    {
+     "cs": "aplikacja",
+     "uk": "додаток",
+     "say": "аплікацья",
+     "exCs": "Mam aplikację.",
+     "exUk": "У мене є додаток."
+    },
+    {
+     "cs": "Proszę do mnie zadzwonić",
+     "uk": "зателефонуйте мені",
+     "say": "прошє до мнє задзвонічь",
+     "exCs": "Proszę do mnie zadzwonić jutro.",
+     "exUk": "Зателефонуйте мені завтра."
+    },
+    {
+     "cs": "Proszę wysłać mi wiadomość",
+     "uk": "надішліть мені повідомлення",
+     "say": "прошє вислачь мі вядомошчь",
+     "exCs": "Proszę wysłać mi wiadomość.",
+     "exUk": "Надішліть мені повідомлення, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У підвалі телефон не ловить. Що скажеш?",
+     "right": "Nie mam zasięgu.",
+     "wrong": [
+      "Mam aplikację.",
+      "Halo."
+     ],
+     "why": "Nie mam zasięgu — у мене немає сигналу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти просиш друга.",
+     "dialogue": [
+      [
+       "Ty",
+       "Nie mam zasięgu. Proszę wysłać mi wiadomość."
+      ],
+      [
+       "Kolega",
+       "Dobrze."
+      ]
+     ],
+     "right": "Друг надішле повідомлення.",
+     "wrong": [
+      "Друг зателефонує.",
+      "Друг відмовився."
+     ],
+     "why": "Proszę wysłać mi wiadomość — надішліть мені повідомлення."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «сигнал» без діакритики.",
+     "sentence": "Nie mam ___.",
+     "answers": [
+      "zasieg"
+     ],
+     "hint": "Починається на z, шість літер.",
+     "why": "Zasięg — сигнал. Без діакритики zasięg."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти просиш подзвонити.",
+     "sentence": "[Proszę do mnie zadzwonić|Napiszę panu] jutro.",
+     "why": "Proszę do mnie zadzwonić — зателефонуйте мені."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш подзвонити завтра.",
+     "right": "Proszę do mnie zadzwonić jutro.",
+     "wrong": [
+      "Mi jutro zadzwonić jest tak.",
+      "Zadzwonić jutro mi jest."
+     ],
+     "why": "Proszę do mnie zadzwonić — зателефонуйте мені."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Надішліть мені повідомлення, будь ласка». Почни зі слова «Proszę».",
+     "sentence": "Proszę wysłać mi wiadomość.",
+     "why": "Proszę wysłać mi wiadomość — надішліть мені повідомлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сигнал",
+       "zasięg"
+      ],
+      [
+       "додаток",
+       "aplikacja"
+      ],
+      [
+       "зателефонуйте мені",
+       "Proszę do mnie zadzwonić"
+      ],
+      [
+       "надішліть мені повідомлення",
+       "Proszę wysłać mi wiadomość"
+      ]
+     ],
+     "why": "Це слова про зв’язок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, nie mam zasięgu. Proszę wysłać mi wiadomość.",
+     "statement": "У людини немає сигналу.",
+     "answer": true,
+     "why": "Nie mam zasięgu — у мене немає сигналу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: контакти, SMS, чат",
+   "goal": "Прочитати візитку, SMS і чат.",
+   "repeat": [
+    "telefon",
+    "numer",
+    "Mój numer to",
+    "SMS",
+    "Zadzwonię do pana",
+    "Wi-Fi",
+    "hasło",
+    "Dobrze"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай візитку.",
+     "title": "Wizytówka",
+     "fields": [
+      [
+       "Imię",
+       "Piotr Nowak"
+      ],
+      [
+       "Telefon",
+       "dziesięć dziesięć dwadzieścia"
+      ],
+      [
+       "Wi-Fi",
+       "hasło: kawa"
+      ]
+     ],
+     "question": "Що на візитці є для вайфаю?",
+     "right": "пароль",
+     "wrong": [
+      "номер",
+      "адреса"
+     ],
+     "why": "Hasło — пароль."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від шефа.",
+     "sender": "Szef (SMS)",
+     "body": "Dzień dobry. Jutro zadzwonię do pana rano. Mój numer to dziesięć. Dobrze?",
+     "question": "Що робитиме шеф?",
+     "right": "зателефонує вранці",
+     "wrong": [
+      "напише ввечері",
+      "не зателефонує"
+     ],
+     "why": "Zadzwonię do pana rano — я вам зателефоную вранці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У кафе на столі «Wi-Fi: hasło na paragonie». Що це?",
+     "right": "пароль на чеку",
+     "wrong": [
+      "вайфай безкоштовно",
+      "вайфаю немає"
+     ],
+     "why": "Hasło na paragonie — пароль на чеку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "телефон",
+       "telefon"
+      ],
+      [
+       "пароль",
+       "hasło"
+      ],
+      [
+       "зарядка",
+       "ładowarka"
+      ],
+      [
+       "повідомлення",
+       "wiadomość"
+      ]
+     ],
+     "why": "Це слова про зв’язок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Друг питає твій номер.",
+     "right": "Mój numer to dziesięć.",
+     "wrong": [
+      "Numer jest mój dziesięć jest tak.",
+      "Dziesięć numer mój jest jaki."
+     ],
+     "why": "Mój numer to dziesięć — мій номер десять."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Sąsiad (chat)",
+     "body": "Cześć! Nie mam ładowarki. Masz ładowarkę? Zadzwonię do ciebie wieczorem.",
+     "question": "Що потрібно сусіду?",
+     "right": "зарядка",
+     "wrong": [
+      "пароль",
+      "квиток"
+     ],
+     "why": "Nie mam ładowarki — немає зарядки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wi-Fi: hasło jest kawa.",
+     "statement": "Пароль до вайфаю — слово «kawa».",
+     "answer": true,
+     "why": "Hasło jest kawa — пароль «kawa»."
+    }
+   ]
+  },
+  {
+   "title": "Гра: хто телефонує?",
+   "goal": "Закріпити все про телефон у грі.",
+   "repeat": [
+    "Halo",
+    "Kto dzwoni",
+    "telefon",
+    "numer",
+    "SMS",
+    "Zadzwonię do pana",
+    "Napiszę panu",
+    "Wi-Fi",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда натискав на телефон. З’єднай.",
+     "pairs": [
+      [
+       "телефон",
+       "telefon"
+      ],
+      [
+       "номер",
+       "numer"
+      ],
+      [
+       "вайфай",
+       "Wi-Fi"
+      ],
+      [
+       "пароль",
+       "hasło"
+      ],
+      [
+       "зарядка",
+       "ładowarka"
+      ]
+     ],
+     "why": "Це слова про телефон."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Halo, kto dzwoni?",
+      "Sąsiad: Tu sąsiad. Mój numer to dziesięć.",
+      "Ty: Dziękuję. Napiszę panu SMS.",
+      "Sąsiad: Dobrze."
+     ],
+     "why": "Спершу алло, потім номер і SMS."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я вам зателефоную»?",
+     "right": "Zadzwonię do pana",
+     "wrong": [
+      "Napiszę panu",
+      "Nie słyszę pana"
+     ],
+     "why": "Zadzwonię do pana — я вам зателефоную."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Halo, czy mnie pan słyszy? Nie słyszę pana.",
+     "statement": "Людина не чує співрозмовника.",
+     "answer": true,
+     "why": "Nie słyszę pana — я вас не чую."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Телефон дзвонить.",
+     "right": "Halo, kto dzwoni?",
+     "wrong": [
+      "Kto halo dzwoni jest?",
+      "Halo dzwoni kto tak?"
+     ],
+     "why": "Halo, kto dzwoni — алло, хто телефонує?"
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Mój {numer} jest dziesiąta.",
+      "{Zadzwonię} panu jutro.",
+      "Jaki jest {hasło}?"
+     ],
+     "extra": [
+      "bateria"
+     ],
+     "why": "Numer — номер, zadzwonię — я зателефоную, hasło — пароль."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, у вас є вайфай?». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, czy jest Wi-Fi?",
+     "why": "Przepraszam — вибачте, czy jest Wi-Fi — у вас є вайфай?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «телефон».",
+     "sentence": "Halo, tu ___.",
+     "answers": [
+      "telefon"
+     ],
+     "hint": "Починається на t, сім літер.",
+     "why": "Telefon — телефон."
+    }
+   ]
+  }
+ ]
+}

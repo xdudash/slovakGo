@@ -4,6 +4,7 @@ import { sendNativeBroadcast } from './nativePush';
 export { handleAdminUsers } from "./adminUsers";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import type { Arg } from "./core";
+import { forgetCatalog } from "./catalog";
 import { normalizeLessonPayload } from "./lessonValidation";
 import {
   exec, query, queryOne, nowIso, safeJson, ensureCol, effectiveSubSql, ensureSubscriptionColumns,
@@ -19,7 +20,7 @@ export async function handleTeacherStats(req: VercelRequest, res: VercelResponse
   const [studentRow, progressRows, lessonRows] = await Promise.all([
     queryOne("SELECT COUNT(*) AS c FROM users WHERE role = 'student' AND is_blocked = 0 AND app = ?", [app]),
     query("SELECT completed_j, mistakes_j FROM progress p JOIN users u ON u.id = p.user_id WHERE u.role = 'student' AND u.is_blocked = 0 AND u.app = ?", [app]),
-    query("SELECT id, data_json FROM lessons WHERE app = ? ORDER BY rowid", [app]),
+    query("SELECT id, json_extract(data_json, '$.title') AS title, json_array_length(data_json, '$.exercises') AS exercises FROM lessons WHERE app = ? ORDER BY rowid", [app]),
   ]);
 
   const completions = new Map<string, number>();
@@ -31,11 +32,12 @@ export async function handleTeacherStats(req: VercelRequest, res: VercelResponse
   }
 
   const lessons = lessonRows.map((row) => {
-    const lesson = safeJson<Record<string, unknown>>(String(row.data_json ?? "{}"), {});
+    // A multilingual title comes back as JSON text.
+    const title = String(row.title ?? "");
     return {
       id: String(row.id),
-      title: lesson.title ?? String(row.id),
-      exercises: Array.isArray(lesson.exercises) ? lesson.exercises.length : 0,
+      title: (title.startsWith("{") ? safeJson<unknown>(title, title) : title) || String(row.id),
+      exercises: Number(row.exercises ?? 0),
       completions: completions.get(String(row.id)) ?? 0,
     };
   });
@@ -476,5 +478,6 @@ export async function handleAdminImportLessons(req: VercelRequest, res: VercelRe
     }
   }
 
+  forgetCatalog();
   respond(res, { ok: true, imported, skipped, errors });
 }

@@ -53,7 +53,11 @@ export async function apiRequest<T>(path: string, init: RequestInit = {}, timeou
 
 export interface CoursePlan {
   course: number;
+  /** False until one email can register in several apps. */
+  prepared: boolean;
   levels: Record<string, number>;
+  /** Per level: lessons already in the app and how many learners can see. */
+  state: Record<string, { loaded: number; published: number }>;
   existing: number;
   toInsert: number;
   toUpdate: number;
@@ -96,8 +100,8 @@ export const apiClient = {
     return apiRequest<unknown>(`/sync/pull?since=${since}&includeLessons=${includeLessons ? "1" : "0"}`);
   },
 
-  getLesson(id: string) {
-    return apiRequest<{ ok: boolean; lesson: unknown }>(`/lessons/${encodeURIComponent(id)}`, {}, 20_000);
+  getLesson(id: string, lang: string) {
+    return apiRequest<{ ok: boolean; lesson: unknown }>(`/lessons/${encodeURIComponent(id)}?lang=${lang}`, {}, 20_000);
   },
 
   exportLessonsPage(offset: number, app?: AppId) {
@@ -105,10 +109,9 @@ export const apiClient = {
   },
 
   /** `app` opens another app's catalog; the server honours it for teachers and admins only. */
-  lessonsPull(version?: string, app?: AppId) {
-    const params = new URLSearchParams({ ...(version ? { version } : {}), ...(app ? { app } : {}) }).toString();
-    const query = params ? `?${params}` : "";
-    return apiRequest<{ ok: boolean; unchanged: boolean; version: string; lessons?: unknown[] }>(`/lessons${query}`, {}, 20_000);
+  lessonsPull(lang: string, version?: string, app?: AppId) {
+    const params = new URLSearchParams({ lang, ...(version ? { version } : {}), ...(app ? { app } : {}) }).toString();
+    return apiRequest<{ ok: boolean; unchanged: boolean; version: string; lessons?: unknown[] }>(`/lessons?${params}`, {}, 20_000);
   },
 
   getEmailPreferences() { return apiRequest<{ marketingConsent: boolean }>("/user/email-preferences"); },
@@ -332,7 +335,7 @@ export const apiClient = {
     return apiRequest<{ ok: boolean; plan: CoursePlan }>(`/admin/course?app=${app}`, {}, 55_000);
   },
 
-  courseStep(app: AppId, body: { step: "backup" } | { step: "upsert"; offset: number; limit?: number } | { step: "cleanup" }) {
+  courseStep(app: AppId, body: { step: "prepare" } | { step: "backup" } | { step: "upsert"; offset: number; limit?: number } | { step: "publish"; level: string; published: boolean } | { step: "cleanup" }) {
     return apiRequest<{ ok: boolean; backupId?: string; lessons?: number; written?: number; next?: number; total?: number; done?: boolean; deleted?: number }>("/admin/course", {
       method: "POST",
       body: JSON.stringify({ ...body, app }),

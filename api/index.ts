@@ -90,7 +90,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     // Auth Routes
     if (meth === "POST" && route === "/auth/register")     return await handleRegister(req, res, body);
     if (meth === "POST" && route === "/auth/login")        return await handleLogin(req, res, body);
-    if (meth === "POST" && route === "/auth/logout")       return await handleLogout(res);
+    if (meth === "POST" && route === "/auth/logout")       return await handleLogout(req, res);
     if (meth === "POST" && route === "/auth/forgot")       return await handleForgot(req, res, body);
     if (meth === "POST" && route === "/auth/reset")        return await handleReset(req, res, body);
     if (meth === "POST" && route === "/auth/delete")       return await handleDeleteAccount(req, res, body);

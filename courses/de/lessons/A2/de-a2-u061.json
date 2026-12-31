@@ -1,0 +1,1340 @@
+{
+ "id": "de-a2-u061",
+ "lessons": [
+  {
+   "title": "Іду до аптеки",
+   "goal": "Знайти аптеку й запитати про неї.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Apotheke"
+   ],
+   "words": [
+    {
+     "cs": "Ich gehe in die Apotheke",
+     "uk": "піду в аптеку",
+     "say": "іх ґее ін ді апотеке",
+     "exCs": "Hallo, ich gehe in die Apotheke.",
+     "exUk": "Привіт, піду в аптеку."
+    },
+    {
+     "cs": "Die Apotheke ist nebenan",
+     "uk": "аптека поруч",
+     "say": "ді апотеке іст небенан",
+     "exCs": "Guten Tag, die Apotheke ist nebenan.",
+     "exUk": "Добрий день, аптека поруч."
+    },
+    {
+     "cs": "Apotheker",
+     "uk": "фармацевт",
+     "say": "апотекер",
+     "exCs": "Entschuldigung, Apotheker.",
+     "exUk": "Вибачте, фармацевт."
+    },
+    {
+     "cs": "Die Apotheke hat offen",
+     "uk": "аптека відчинена",
+     "say": "ді апотхеке хат оффен",
+     "exCs": "Danke, die Apotheke hat offen.",
+     "exUk": "Дякую, аптека відчинена."
+    },
+    {
+     "cs": "Notdienst",
+     "uk": "нічне чергування",
+     "say": "нотдінст",
+     "exCs": "Hallo, Notdienst.",
+     "exUk": "Привіт, нічне чергування."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти йдеш по ліки. Що кажеш?",
+     "right": "Ich gehe in die Apotheke.",
+     "wrong": [
+      "Apotheker.",
+      "Notdienst."
+     ],
+     "why": "Ich gehe in die Apotheke — піду в аптеку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "піду в аптеку",
+       "Ich gehe in die Apotheke"
+      ],
+      [
+       "аптека поруч",
+       "Die Apotheke ist nebenan"
+      ],
+      [
+       "фармацевт",
+       "Apotheker"
+      ],
+      [
+       "аптека відчинена",
+       "Die Apotheke hat offen"
+      ],
+      [
+       "нічне чергування",
+       "Notdienst"
+      ]
+     ],
+     "why": "Це фрази про аптеку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich gehe in die Apotheke. Apotheker. Der Kaffee ist hier.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Apotheker — фармацевт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вулиці.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Wo ist die Apotheke?"
+      ],
+      [
+       "Ти",
+       "Die Apotheke ist nebenan. Die Apotheke hat offen."
+      ]
+     ],
+     "right": "Ти кажеш, що аптека поруч і відчинена.",
+     "wrong": [
+      "Аптека далеко.",
+      "Аптека зачинена."
+     ],
+     "why": "Die Apotheke ist nebenan — аптека поруч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «поруч» без діакритики.",
+     "sentence": "Guten Tag, die Apotheke ist ___.",
+     "answers": [
+      "nebenan"
+     ],
+     "hint": "Починається на n, сім літер.",
+     "why": "Nebenan — поруч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нічне чергування.",
+     "sentence": "Hallo, [Notdienst|Apotheker].",
+     "why": "Notdienst — нічне чергування."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Піду в аптеку.",
+     "right": "Hallo, ich gehe in die Apotheke.",
+     "wrong": [
+      "Hallo, in Apotheke gehe ich ist.",
+      "Ist hallo ich gehe in die Apotheke."
+     ],
+     "why": "Ich gehe in die Apotheke — піду в аптеку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, фармацевт». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, der Apotheker ist hier.",
+     "why": "Apotheker — фармацевт."
+    }
+   ]
+  },
+  {
+   "title": "Від болю",
+   "goal": "Попросити щось від болю.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich brauche etwas gegen Schmerzen",
+     "uk": "мені треба щось від болю",
+     "say": "іх брауе етвас ґеґен шмерцен",
+     "exCs": "Guten Tag, ich brauche etwas gegen Schmerzen.",
+     "exUk": "Добрий день, мені треба щось від болю."
+    },
+    {
+     "cs": "Schmerzpulver",
+     "uk": "порошок від болю",
+     "say": "шмерцпульфер",
+     "exCs": "Hallo, Schmerzpulver.",
+     "exUk": "Привіт, порошок від болю."
+    },
+    {
+     "cs": "Tabletten",
+     "uk": "таблетки",
+     "say": "таблеттен",
+     "exCs": "Entschuldigung, Tabletten.",
+     "exUk": "Вибачте, таблетки."
+    },
+    {
+     "cs": "Kapseln",
+     "uk": "капсули",
+     "say": "капсельн",
+     "exCs": "Danke, Kapseln.",
+     "exUk": "Дякую, капсули."
+    },
+    {
+     "cs": "Wärmesalbe",
+     "uk": "зігрівальна мазь",
+     "say": "вермезальбе",
+     "exCs": "Hallo, Wärmesalbe.",
+     "exUk": "Привіт, зігрівальна мазь."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш у аптекаря щось від болю. Що кажеш?",
+     "right": "Ich brauche etwas gegen Schmerzen.",
+     "wrong": [
+      "Wärmesalbe.",
+      "Kapseln."
+     ],
+     "why": "Ich brauche etwas gegen Schmerzen — мені треба щось від болю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tabletten. Kapseln. Der Kaffee ist hier.",
+     "statement": "Це слова про ліки.",
+     "answer": true,
+     "why": "Kapseln — капсули."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apotheker",
+       "Was brauchen Sie?"
+      ],
+      [
+       "Du",
+       "Ich brauche etwas gegen Schmerzen. Tabletten, bitte."
+      ]
+     ],
+     "right": "Ти просиш таблетки від болю.",
+     "wrong": [
+      "Ти просиш мазь.",
+      "Ти нічого не хочеш."
+     ],
+     "why": "Tabletten — таблетки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «біль» без діакритики.",
+     "sentence": "Guten Tag, Schmerzpulver gegen ___.",
+     "answers": [
+      "Schmerzen"
+     ],
+     "hint": "Починається на S, дев’ять літер.",
+     "why": "Schmerzen — біль."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зігрівальна мазь.",
+     "sentence": "Hallo, [Wärmesalbe|Kapseln].",
+     "why": "Wärmesalbe — зігрівальна мазь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Таблетки.",
+     "right": "Entschuldigung, Tabletten.",
+     "wrong": [
+      "Entschuldigung, Tabletten sind ist.",
+      "Ist Entschuldigung Tabletten."
+     ],
+     "why": "Tabletten — таблетки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, капсули». Почни зі слова «Danke».",
+     "sentence": "Danke, die Kapseln sind hier.",
+     "why": "Kapseln — капсули."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мені треба щось від болю",
+       "Ich brauche etwas gegen Schmerzen"
+      ],
+      [
+       "порошок від болю",
+       "Schmerzpulver"
+      ],
+      [
+       "таблетки",
+       "Tabletten"
+      ],
+      [
+       "капсули",
+       "Kapseln"
+      ],
+      [
+       "зігрівальна мазь",
+       "Wärmesalbe"
+      ]
+     ],
+     "why": "Це слова про ліки від болю."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: аптека",
+   "goal": "Повторити фрази про аптеку.",
+   "repeat": [
+    "Ich gehe in die Apotheke",
+    "Die Apotheke ist nebenan",
+    "Apotheker",
+    "Die Apotheke hat offen",
+    "Ich brauche etwas gegen Schmerzen",
+    "Schmerzpulver",
+    "Tabletten",
+    "Kapseln"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "піду в аптеку",
+       "Ich gehe in die Apotheke"
+      ],
+      [
+       "аптека поруч",
+       "Die Apotheke ist nebenan"
+      ],
+      [
+       "фармацевт",
+       "Apotheker"
+      ],
+      [
+       "порошок від болю",
+       "Schmerzpulver"
+      ],
+      [
+       "таблетки",
+       "Tabletten"
+      ]
+     ],
+     "why": "Це фрази про аптеку."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Ich gehe in die Apotheke.",
+      "Nachbar: Die Apotheke ist nebenan.",
+      "Du: Hat die Apotheke offen?",
+      "Nachbar: Ja. Der Apotheker ist da."
+     ],
+     "why": "Спершу питання, потім відповідь."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «капсули»?",
+     "right": "Kapseln",
+     "wrong": [
+      "Tabletten heute",
+      "Apotheker sofort"
+     ],
+     "why": "Kapseln — капсули."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich brauche etwas gegen Schmerzen. Tabletten.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Tabletten — таблетки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [Schmerzpulver|die Apotheke hat offen].",
+     "why": "Schmerzpulver — порошок від болю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «аптека» у фразі, без діакритики.",
+     "sentence": "Hallo, ich gehe in die ___.",
+     "answers": [
+      "Apotheke"
+     ],
+     "hint": "Починається на A, вісім літер.",
+     "why": "Apotheke — аптека у фразі «ich gehe in die Apotheke»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Аптека поруч.",
+     "right": "Guten Tag, die Apotheke ist nebenan.",
+     "wrong": [
+      "Guten Tag, nebenan ist Apotheke ist.",
+      "Ist guten Tag die Apotheke ist nebenan."
+     ],
+     "why": "Die Apotheke ist nebenan — аптека поруч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, фармацевт». Почни зі слова «Danke».",
+     "sentence": "Danke, der Apotheker ist nett.",
+     "why": "Apotheker — фармацевт."
+    }
+   ]
+  },
+  {
+   "title": "Краплі й сироп",
+   "goal": "Назвати форми ліків.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Erkältung",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Nasentropfen",
+     "uk": "краплі в ніс",
+     "say": "назентропфен",
+     "exCs": "Hallo, Nasentropfen.",
+     "exUk": "Привіт, краплі в ніс."
+    },
+    {
+     "cs": "Augentropfen",
+     "uk": "краплі в очі",
+     "say": "аугентропфен",
+     "exCs": "Guten Tag, Augentropfen.",
+     "exUk": "Добрий день, краплі в очі."
+    },
+    {
+     "cs": "Hustensaft",
+     "uk": "сироп від кашлю",
+     "say": "густензафт",
+     "exCs": "Entschuldigung, Hustensaft.",
+     "exUk": "Вибачте, сироп від кашлю."
+    },
+    {
+     "cs": "Halspastillen",
+     "uk": "пастилки для горла",
+     "say": "гальспастілен",
+     "exCs": "Danke, Halspastillen.",
+     "exUk": "Дякую, пастилки для горла."
+    },
+    {
+     "cs": "Tee gegen Erkältung",
+     "uk": "чай від застуди",
+     "say": "те ґеґен еркельтунґ",
+     "exCs": "Hallo, Tee gegen Erkältung.",
+     "exUk": "Привіт, чай від застуди."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш сироп від кашлю. Що кажеш?",
+     "right": "Hustensaft.",
+     "wrong": [
+      "Nasentropfen.",
+      "Tee gegen Erkältung."
+     ],
+     "why": "Hustensaft — сироп від кашлю."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apotheker",
+       "Was darf es sein?"
+      ],
+      [
+       "Du",
+       "Nasentropfen und Tee gegen Erkältung, bitte."
+      ]
+     ],
+     "right": "Ти просиш краплі в ніс і чай від застуди.",
+     "wrong": [
+      "Ти просиш краплі в очі.",
+      "Ти просиш сироп."
+     ],
+     "why": "Tee gegen Erkältung — чай від застуди."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ніс» у фразі, без діакритики.",
+     "sentence": "Hallo, ___ tropfen.",
+     "answers": [
+      "Nasen"
+     ],
+     "hint": "Починається на N, п’ять літер.",
+     "why": "Nasen — ніс у фразі «Nasentropfen»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Краплі в очі.",
+     "sentence": "Guten Tag, [Augentropfen|Halspastillen].",
+     "why": "Augentropfen — краплі в очі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пастилки для горла.",
+     "right": "Entschuldigung, Halspastillen.",
+     "wrong": [
+      "Entschuldigung, für Hals Pastillen ist.",
+      "Ist Entschuldigung Halspastillen."
+     ],
+     "why": "Halspastillen — пастилки для горла."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, чай від застуди». Почни зі слова «Hallo».",
+     "sentence": "Hallo, Tee gegen Erkältung bitte.",
+     "why": "Tee gegen Erkältung — чай від застуди."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "краплі в ніс",
+       "Nasentropfen"
+      ],
+      [
+       "краплі в очі",
+       "Augentropfen"
+      ],
+      [
+       "сироп від кашлю",
+       "Hustensaft"
+      ],
+      [
+       "пастилки для горла",
+       "Halspastillen"
+      ],
+      [
+       "чай від застуди",
+       "Tee gegen Erkältung"
+      ]
+     ],
+     "why": "Це слова про ліки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Nasentropfen. Hustensaft. Der Kaffee ist hier.",
+     "statement": "Це слова про ліки.",
+     "answer": true,
+     "why": "Hustensaft — сироп від кашлю."
+    }
+   ]
+  },
+  {
+   "title": "Пластир і пов’язка",
+   "goal": "Назвати предмети першої допомоги.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Geben Sie mir ein Pflaster",
+     "uk": "дайте мені пластир",
+     "say": "ґебен зі мір айн пфластер",
+     "exCs": "Guten Tag, geben Sie mir ein Pflaster.",
+     "exUk": "Добрий день, дайте мені пластир."
+    },
+    {
+     "cs": "Verband für die Hand",
+     "uk": "пов’язка на руку",
+     "say": "фербанд фюр ді ганд",
+     "exCs": "Hallo, Verband für die Hand.",
+     "exUk": "Привіт, пов’язка на руку."
+    },
+    {
+     "cs": "Klebeband",
+     "uk": "липка стрічка",
+     "say": "клебебанд",
+     "exCs": "Entschuldigung, Klebeband.",
+     "exUk": "Вибачте, липка стрічка."
+    },
+    {
+     "cs": "Fieberthermometer",
+     "uk": "термометр",
+     "say": "фібертермометер",
+     "exCs": "Danke, Fieberthermometer.",
+     "exUk": "Дякую, термометр."
+    },
+    {
+     "cs": "Sterile Mullbinde",
+     "uk": "стерильна марля",
+     "say": "штеріле мульбінде",
+     "exCs": "Hallo, sterile Mullbinde.",
+     "exUk": "Привіт, стерильна марля."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У дитини подряпина. Що кажеш?",
+     "right": "Geben Sie mir ein Pflaster.",
+     "wrong": [
+      "Klebeband.",
+      "Sterile Mullbinde."
+     ],
+     "why": "Geben Sie mir ein Pflaster — дайте мені пластир."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пластир» без діакритики.",
+     "sentence": "Guten Tag, geben Sie mir ein ___.",
+     "answers": [
+      "Pflaster"
+     ],
+     "hint": "Починається на P, вісім літер.",
+     "why": "Pflaster — пластир."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Стерильна марля.",
+     "sentence": "Hallo, [sterile Mullbinde|Klebeband].",
+     "why": "Sterile Mullbinde — стерильна марля."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пов’язка на руку.",
+     "right": "Entschuldigung, Verband für die Hand.",
+     "wrong": [
+      "Entschuldigung, für Hand Verband ist.",
+      "Ist Entschuldigung Verband für die Hand."
+     ],
+     "why": "Verband für die Hand — пов’язка на руку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, липка стрічка». Почни зі слова «Danke».",
+     "sentence": "Danke, das Klebeband ist hier.",
+     "why": "Klebeband — липка стрічка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "дайте мені пластир",
+       "Geben Sie mir ein Pflaster"
+      ],
+      [
+       "пов’язка на руку",
+       "Verband für die Hand"
+      ],
+      [
+       "липка стрічка",
+       "Klebeband"
+      ],
+      [
+       "термометр",
+       "Fieberthermometer"
+      ],
+      [
+       "стерильна марля",
+       "Sterile Mullbinde"
+      ]
+     ],
+     "why": "Це слова про першу допомогу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Geben Sie mir ein Pflaster. Verband für die Hand. Der Kaffee ist hier.",
+     "statement": "Це слова про першу допомогу.",
+     "answer": true,
+     "why": "Verband für die Hand — пов’язка на руку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was brauchen wir?"
+      ],
+      [
+       "Ти",
+       "Geben Sie mir ein Pflaster. Fieberthermometer auch."
+      ]
+     ],
+     "right": "Ти просиш пластир і термометр.",
+     "wrong": [
+      "Ти просиш марлю.",
+      "Тобі нічого не треба."
+     ],
+     "why": "Fieberthermometer — термометр."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в аптеці",
+   "goal": "Закріпити розмову в аптеці.",
+   "repeat": [
+    "Ich gehe in die Apotheke",
+    "Die Apotheke ist nebenan",
+    "Ich brauche etwas gegen Schmerzen",
+    "Nasentropfen",
+    "Geben Sie mir ein Pflaster",
+    "Guten Tag",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich brauche etwas gegen Schmerzen.",
+      "Apotheker: Tabletten?",
+      "Du: Ja. Nasentropfen auch.",
+      "Apotheker: Bitte sehr.",
+      "Du: Danke. Geben Sie mir noch ein Pflaster."
+     ],
+     "why": "Спершу привітання, потім прохання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apotheker",
+       "Guten Tag. Was brauchen Sie?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich brauche etwas gegen Schmerzen."
+      ]
+     ],
+     "right": "Ти просиш щось від болю.",
+     "wrong": [
+      "Ти просиш пластир.",
+      "Ти питаєш, де аптека."
+     ],
+     "why": "Ich brauche etwas gegen Schmerzen — мені треба щось від болю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, піду в аптеку». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich gehe sofort in die Apotheke.",
+     "why": "Ich gehe in die Apotheke — піду в аптеку."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Аптека поруч",
+       "Die Apotheke ist nebenan."
+      ],
+      [
+       "Біль",
+       "Ich brauche etwas gegen Schmerzen."
+      ],
+      [
+       "Пластир",
+       "Geben Sie mir ein Pflaster."
+      ],
+      [
+       "Краплі",
+       "Nasentropfen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Краплі в ніс.",
+     "right": "Hallo, Nasentropfen.",
+     "wrong": [
+      "Hallo, in Nase Tropfen ist.",
+      "Ist hallo Nasentropfen."
+     ],
+     "why": "Nasentropfen — краплі в ніс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Guten Tag, ich gehe in die Apotheke. Danke.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Ich gehe in die Apotheke — піду в аптеку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте мені пластир»?",
+     "right": "Geben Sie mir ein Pflaster",
+     "wrong": [
+      "Ich gehe heute in die Apotheke",
+      "Nasentropfen sofort"
+     ],
+     "why": "Geben Sie mir ein Pflaster — дайте мені пластир."
+    }
+   ]
+  },
+  {
+   "title": "Упаковка",
+   "goal": "Порахувати упаковки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Apotheker"
+   ],
+   "words": [
+    {
+     "cs": "Eine Schachtel",
+     "uk": "одна коробочка",
+     "say": "айне шахтель",
+     "exCs": "Hallo, eine Schachtel.",
+     "exUk": "Привіт, одна коробочка."
+    },
+    {
+     "cs": "Zwei Packungen",
+     "uk": "дві упаковки",
+     "say": "цвай пакунґен",
+     "exCs": "Guten Tag, zwei Packungen.",
+     "exUk": "Добрий день, дві упаковки."
+    },
+    {
+     "cs": "Fläschchen",
+     "uk": "пляшечка",
+     "say": "флешхен",
+     "exCs": "Entschuldigung, Fläschchen.",
+     "exUk": "Вибачте, пляшечка."
+    },
+    {
+     "cs": "Packungsbeilage",
+     "uk": "інструкція в упаковці",
+     "say": "пакунґсбайлаґе",
+     "exCs": "Danke, Packungsbeilage.",
+     "exUk": "Дякую, інструкція в упаковці."
+    },
+    {
+     "cs": "Verfallsdatum",
+     "uk": "термін придатності",
+     "say": "ферфальсдатум",
+     "exCs": "Hallo, Verfallsdatum.",
+     "exUk": "Привіт, термін придатності."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти береш одну коробочку. Що кажеш?",
+     "right": "Eine Schachtel.",
+     "wrong": [
+      "Zwei Packungen.",
+      "Fläschchen."
+     ],
+     "why": "Eine Schachtel — одна коробочка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Термін придатності.",
+     "sentence": "Guten Tag, [Verfallsdatum|Packungsbeilage].",
+     "why": "Verfallsdatum — термін придатності."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Інструкція в упаковці.",
+     "right": "Entschuldigung, Packungsbeilage.",
+     "wrong": [
+      "Entschuldigung, Beilage Packungs ist.",
+      "Ist Entschuldigung Packungsbeilage."
+     ],
+     "why": "Packungsbeilage — інструкція в упаковці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, термін придатності». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das Verfallsdatum ist hier.",
+     "why": "Verfallsdatum — термін придатності."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "одна коробочка",
+       "Eine Schachtel"
+      ],
+      [
+       "дві упаковки",
+       "Zwei Packungen"
+      ],
+      [
+       "пляшечка",
+       "Fläschchen"
+      ],
+      [
+       "інструкція в упаковці",
+       "Packungsbeilage"
+      ],
+      [
+       "термін придатності",
+       "Verfallsdatum"
+      ]
+     ],
+     "why": "Це слова про упаковку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fläschchen. Zwei Packungen. Der Kaffee ist hier.",
+     "statement": "Це слова про упаковку.",
+     "answer": true,
+     "why": "Fläschchen — пляшечка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В аптеці.",
+     "dialogue": [
+      [
+       "Apotheker",
+       "Wie viele Schachteln?"
+      ],
+      [
+       "Du",
+       "Eine Schachtel und zwei Packungen, bitte."
+      ]
+     ],
+     "right": "Ти береш одну коробочку й дві упаковки.",
+     "wrong": [
+      "Ти не береш нічого.",
+      "Ти береш дві пляшечки."
+     ],
+     "why": "Zwei Packungen — дві упаковки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «коробочка» без діакритики.",
+     "sentence": "Hallo, eine ___.",
+     "answers": [
+      "Schachtel"
+     ],
+     "hint": "Починається на S, дев’ять літер.",
+     "why": "Schächtelchen — коробочка."
+    }
+   ]
+  },
+  {
+   "title": "Рецепт і каса",
+   "goal": "Заплатити в аптеці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Auf Rezept",
+     "uk": "за рецептом",
+     "say": "ауф рецепт",
+     "exCs": "Guten Tag, auf Rezept.",
+     "exUk": "Добрий день, за рецептом."
+    },
+    {
+     "cs": "Ich habe eine Medikamentenallergie",
+     "uk": "у мене алергія на ліки",
+     "say": "іх габе айне медікаментеналлергі",
+     "exCs": "Entschuldigung, ich habe eine Medikamentenallergie.",
+     "exUk": "Вибачте, у мене алергія на ліки."
+    },
+    {
+     "cs": "Kasse in der Apotheke",
+     "uk": "каса в аптеці",
+     "say": "кассе ін дер апотеке",
+     "exCs": "Danke, Kasse in der Apotheke.",
+     "exUk": "Дякую, каса в аптеці."
+    },
+    {
+     "cs": "Ich zahle mit der Karte",
+     "uk": "заплачу карткою",
+     "say": "іх цахле міт дер карте",
+     "exCs": "Hallo, ich zahle mit der Karte.",
+     "exUk": "Привіт, заплачу карткою."
+    },
+    {
+     "cs": "Ich brauche einen Kassenbon",
+     "uk": "мені потрібен чек",
+     "say": "іх браухе айнен каззенбон",
+     "exCs": "Guten Tag, ich brauche einen Kassenbon.",
+     "exUk": "Добрий день, мені потрібен чек."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш заплатити карткою. Що кажеш?",
+     "right": "Ich zahle mit der Karte.",
+     "wrong": [
+      "Auf Rezept.",
+      "Ich brauche einen Kassenbon."
+     ],
+     "why": "Ich zahle mit der Karte — заплачу карткою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Каса в аптеці.",
+     "right": "Entschuldigung, Kasse in der Apotheke.",
+     "wrong": [
+      "Entschuldigung, in Apotheke Kasse ist.",
+      "Ist Entschuldigung Kasse in der Apotheke."
+     ],
+     "why": "Kasse in der Apotheke — каса в аптеці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, заплачу карткою». Почни зі слова «Danke».",
+     "sentence": "Danke, ich zahle sofort mit der Karte.",
+     "why": "Ich zahle mit der Karte — заплачу карткою."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "за рецептом",
+       "Auf Rezept"
+      ],
+      [
+       "у мене алергія на ліки",
+       "Ich habe eine Medikamentenallergie"
+      ],
+      [
+       "каса в аптеці",
+       "Kasse in der Apotheke"
+      ],
+      [
+       "заплачу карткою",
+       "Ich zahle mit der Karte"
+      ],
+      [
+       "мені потрібен чек",
+       "Ich brauche einen Kassenbon"
+      ]
+     ],
+     "why": "Це слова про оплату в аптеці."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Auf Rezept. Kasse in der Apotheke. Der Kaffee ist hier.",
+     "statement": "Це слова про аптеку.",
+     "answer": true,
+     "why": "Auf Rezept — за рецептом."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Apotheker",
+       "Zahlen Sie mit Karte?"
+      ],
+      [
+       "Du",
+       "Ja, ich zahle mit der Karte. Ich brauche einen Kassenbon."
+      ]
+     ],
+     "right": "Ти платиш карткою й просиш чек.",
+     "wrong": [
+      "Ти платиш готівкою.",
+      "Ти не хочеш чек."
+     ],
+     "why": "Ich brauche einen Kassenbon — мені потрібен чек."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «чек» без діакритики.",
+     "sentence": "Guten Tag, ich brauche einen ___.",
+     "answers": [
+      "Kassenbon"
+     ],
+     "hint": "Починається на K, дев’ять літер.",
+     "why": "Kassenzettel — чек у фразі «ich brauche einen Kassenbon»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Алергія на ліки.",
+     "sentence": "Hallo, [ich habe eine Medikamentenallergie|ich zahle mit der Karte].",
+     "why": "Ich habe eine Medikamentenallergie — у мене алергія на ліки."
+    }
+   ]
+  },
+  {
+   "title": "З життя: SMS з аптеки",
+   "goal": "Прочитати повідомлення з аптеки.",
+   "repeat": [
+    "Ich gehe in die Apotheke",
+    "Die Apotheke ist nebenan",
+    "Nasentropfen",
+    "Geben Sie mir ein Pflaster",
+    "Eine Schachtel",
+    "Ich zahle mit der Karte",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення на дверях аптеки.",
+     "title": "Apotheke",
+     "fields": [
+      [
+       "Geöffnet",
+       "die Apotheke hat offen"
+      ],
+      [
+       "Notdienst",
+       "Klingel rechts"
+      ],
+      [
+       "Kasse",
+       "Kartenzahlung"
+      ]
+     ],
+     "question": "Що це означає?",
+     "right": "аптека відчинена, платити можна карткою",
+     "wrong": [
+      "аптека зачинена, картки не беруть, дзвоніть вранці",
+      "аптека переїхала, платити можна лише готівкою"
+     ],
+     "why": "Die Apotheke hat offen, Kartenzahlung: аптека відчинена, платити можна карткою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Apotheke (SMS)",
+     "body": "Guten Tag. Eine Schachtel liegt bereit. Die Kasse in der Apotheke ist rechts. Das Verfallsdatum steht auf dem Fläschchen.",
+     "question": "Що в SMS?",
+     "right": "твоє замовлення готове в аптеці",
+     "wrong": [
+      "аптека закрита до наступного тижня",
+      "твоє замовлення скасоване без причини"
+     ],
+     "why": "Eine Schachtel — одна коробочка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Notdienst»?",
+     "right": "нічне чергування",
+     "wrong": [
+      "пластир",
+      "пляшечка"
+     ],
+     "why": "Notdienst — нічне чергування."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "краплі в ніс",
+       "Nasentropfen"
+      ],
+      [
+       "фармацевт",
+       "Apotheker"
+      ],
+      [
+       "пляшечка",
+       "Fläschchen"
+      ],
+      [
+       "пластир",
+       "Geben Sie mir ein Pflaster"
+      ]
+     ],
+     "why": "Це слова про аптеку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Одна коробочка.",
+     "right": "Hallo, eine Schachtel.",
+     "wrong": [
+      "Hallo, Schachtel eine ist.",
+      "Ist hallo eine Schachtel."
+     ],
+     "why": "Eine Schachtel — одна коробочка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Guten Tag. Danke. Ich gehe in die Apotheke. Ich zahle mit der Karte und brauche einen Kassenbon. Die Apotheke ist nebenan.",
+     "question": "Що в SMS?",
+     "right": "ти прийдеш і заплатиш карткою",
+     "wrong": [
+      "ти просиш привезти ліки додому завтра",
+      "ти скасовуєш замовлення з аптеки"
+     ],
+     "why": "Ich zahle mit der Karte — заплачу карткою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich gehe in die Apotheke. Geben Sie mir ein Pflaster.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Geben Sie mir ein Pflaster — дайте мені пластир."
+    }
+   ]
+  },
+  {
+   "title": "Гра: день в аптеці",
+   "goal": "Закріпити фрази про аптеку у грі.",
+   "repeat": [
+    "Ich gehe in die Apotheke",
+    "Nasentropfen",
+    "Geben Sie mir ein Pflaster",
+    "Eine Schachtel",
+    "Auf Rezept",
+    "Ich zahle mit der Karte",
+    "Ich brauche einen Kassenbon",
+    "Hustensaft"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт іде в аптеку. З’єднай.",
+     "pairs": [
+      [
+       "піду в аптеку",
+       "Ich gehe in die Apotheke"
+      ],
+      [
+       "краплі в ніс",
+       "Nasentropfen"
+      ],
+      [
+       "дайте мені пластир",
+       "Geben Sie mir ein Pflaster"
+      ],
+      [
+       "одна коробочка",
+       "Eine Schachtel"
+      ],
+      [
+       "сироп від кашлю",
+       "Hustensaft"
+      ]
+     ],
+     "why": "Це фрази про аптеку."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Ich gehe in die Apotheke.",
+      "Du: Geben Sie mir ein Pflaster und Hustensaft.",
+      "Katze: Miau. Eine Schachtel.",
+      "Du: Ich zahle mit der Karte. Ich brauche einen Kassenbon."
+     ],
+     "why": "Спершу аптека, потім каса."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «мені потрібен чек»?",
+     "right": "Ich brauche einen Kassenbon",
+     "wrong": [
+      "Ich zahle heute mit der Karte",
+      "Auf Rezept sofort"
+     ],
+     "why": "Ich brauche einen Kassenbon — мені потрібен чек."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich gehe in die Apotheke. Eine Schachtel.",
+     "statement": "Це про аптеку.",
+     "answer": true,
+     "why": "Eine Schachtel — одна коробочка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Заплачу карткою.",
+     "right": "Hallo, ich zahle mit der Karte.",
+     "wrong": [
+      "Hallo, mit der Karte zahle ich ist.",
+      "Ist hallo ich zahle mit der Karte."
+     ],
+     "why": "Ich zahle mit der Karte — заплачу карткою."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Gehe} in die Apotheke.",
+      "{Geben Sie} mir ein Pflaster.",
+      "{Ich zahle} Karte."
+     ],
+     "extra": [
+      "auf Rezept"
+     ],
+     "why": "Це фрази про аптеку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, краплі в ніс». Почни зі слова «Danke».",
+     "sentence": "Danke, die Nasentropfen sind hier.",
+     "why": "Nasentropfen — краплі в ніс."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Закінчи фразу словом «карткою».",
+     "sentence": "Guten Tag, ich zahle mit der ___.",
+     "answers": [
+      "Karte"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Mit Karte — карткою."
+    }
+   ]
+  }
+ ]
+}

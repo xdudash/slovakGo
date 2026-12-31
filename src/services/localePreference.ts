@@ -1,8 +1,9 @@
 import type { Locale } from '../types';
+import { brand } from '../brand';
 import { isNativeApp } from './platform';
 
 export const LOCALE_KEY = 'slovakgo.guest-lang';
-export const supportedLocales = ['uk', 'ru', 'sk', 'en'] as const;
+export const supportedLocales = brand.locales;
 
 export function preferredLocale(languages: readonly string[]): Locale {
   for (const language of languages) {

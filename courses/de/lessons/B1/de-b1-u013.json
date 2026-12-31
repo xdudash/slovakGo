@@ -1,0 +1,1338 @@
+{
+ "id": "de-b1-u013",
+ "lessons": [
+  {
+   "title": "Готуємо вдома",
+   "goal": "Розповісти, що готуєш удома.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Was machst du",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Schmecken",
+     "uk": "смакувати",
+     "say": "шмекен",
+     "exCs": "Hallo, das Essen wird schmecken.",
+     "exUk": "Привіт, їжа буде смакувати."
+    },
+    {
+     "cs": "Suppe kochen",
+     "uk": "варити суп",
+     "say": "зуппе кохен",
+     "exCs": "Guten Tag, ich will Suppe kochen.",
+     "exUk": "Добрий день, хочу варити суп."
+    },
+    {
+     "cs": "Obstkuchen backen",
+     "uk": "пекти пиріг",
+     "say": "опсткухен бакен",
+     "exCs": "Entschuldigung, ich kann Obstkuchen backen.",
+     "exUk": "Вибачте, вмію пекти пиріг."
+    },
+    {
+     "cs": "Zwiebel schneiden",
+     "uk": "нарізати цибулю",
+     "say": "цвібель шнайден",
+     "exCs": "Danke, ich muss die Zwiebel schneiden.",
+     "exUk": "Дякую, мушу нарізати цибулю."
+    },
+    {
+     "cs": "Salz dazugeben",
+     "uk": "додати сіль",
+     "say": "зальц дацуґебен",
+     "exCs": "Hallo, ich will Salz dazugeben.",
+     "exUk": "Привіт, хочу додати сіль."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш варити суп. Що кажеш?",
+     "right": "Ich will Suppe kochen.",
+     "wrong": [
+      "Ich kann Obstkuchen backen.",
+      "Ich muss die Zwiebel schneiden."
+     ],
+     "why": "Suppe kochen — варити суп."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "смакувати",
+       "Schmecken"
+      ],
+      [
+       "варити суп",
+       "Suppe kochen"
+      ],
+      [
+       "пекти пиріг",
+       "Obstkuchen backen"
+      ],
+      [
+       "нарізати цибулю",
+       "Zwiebel schneiden"
+      ],
+      [
+       "додати сіль",
+       "Salz dazugeben"
+      ]
+     ],
+     "why": "Це про кухню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Obstkuchen backen. Salz dazugeben. Der Kaffee ist hier.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Obstkuchen backen — пекти пиріг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was machst du?"
+      ],
+      [
+       "Du",
+       "Ich muss die Zwiebel schneiden."
+      ]
+     ],
+     "right": "Ти кажеш, що нарізаєш цибулю.",
+     "wrong": [
+      "Ти кажеш, що йдеш гуляти.",
+      "Ти кажеш, що спиш."
+     ],
+     "why": "Zwiebel schneiden — нарізати цибулю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «сіль» без діакритики.",
+     "sentence": "Hallo, ich will ___ dazugeben.",
+     "answers": [
+      "Salz"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Salz dazugeben — додати сіль."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Смакувати.",
+     "sentence": "Hallo, das Essen wird [schmecken|kochen].",
+     "why": "Schmecken — смакувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Варити суп.",
+     "right": "Guten Tag, Suppe kochen.",
+     "wrong": [
+      "Guten Tag, Suppe kochen ist.",
+      "Ist guten Tag Suppe kochen."
+     ],
+     "why": "Suppe kochen — варити суп."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, вмію пекти пиріг». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich kann Obstkuchen backen.",
+     "why": "Obstkuchen backen — пекти пиріг."
+    }
+   ]
+  },
+  {
+   "title": "Смаки",
+   "goal": "Розповісти, що ти любиш на смак.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Scharf gewürzt",
+     "uk": "гострий",
+     "say": "шарф ґевюрцт",
+     "exCs": "Hallo, die Soße ist scharf gewürzt.",
+     "exUk": "Привіт, цей соус гострий."
+    },
+    {
+     "cs": "Frisch",
+     "uk": "свіжий",
+     "say": "фріш",
+     "exCs": "Guten Tag, ich will frisches Brot.",
+     "exUk": "Добрий день, хочу свіжий хліб."
+    },
+    {
+     "cs": "Ich mag es scharf gewürzt",
+     "uk": "я люблю гостре",
+     "say": "іх маг ез шарф гевюрцт",
+     "exCs": "Entschuldigung, ich mag es scharf gewürzt.",
+     "exUk": "Вибачте, я люблю гостре."
+    },
+    {
+     "cs": "Ich kann Zwiebeln nicht leiden",
+     "uk": "терпіти не можу цибулю",
+     "say": "іх канн цвібельн ніхт лайден",
+     "exCs": "Danke, ich kann Zwiebeln nicht leiden.",
+     "exUk": "Дякую, терпіти не можу цибулю."
+    },
+    {
+     "cs": "Hervorragender Geschmack",
+     "uk": "чудовий смак",
+     "say": "херфорраґендер ґешмак",
+     "exCs": "Hallo, das hat hervorragenden Geschmack.",
+     "exUk": "Привіт, це має чудовий смак."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що любиш гостре. Що кажеш?",
+     "right": "Ich mag es scharf gewürzt.",
+     "wrong": [
+      "Ich kann Zwiebeln nicht leiden.",
+      "Hervorragender Geschmack."
+     ],
+     "why": "Ich mag es scharf gewürzt — я люблю гостре."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Scharf gewürzt. Frisch. Der Kaffee ist hier.",
+     "statement": "Це про смак.",
+     "answer": true,
+     "why": "Frisch — свіжий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За столом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Möchtest du Zwiebeln?"
+      ],
+      [
+       "Du",
+       "Nein, danke. Ich kann Zwiebeln nicht leiden."
+      ]
+     ],
+     "right": "Ти кажеш, що терпіти не можеш цибулю.",
+     "wrong": [
+      "Ти кажеш, що обожнюєш цибулю.",
+      "Ти кажеш, що вже їв."
+     ],
+     "why": "Ich kann Zwiebeln nicht leiden — терпіти не можу цибулю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «свіжий» без діакритики.",
+     "sentence": "Guten Tag, ich will ___ Brot.",
+     "answers": [
+      "frisches"
+     ],
+     "hint": "Починається на f, вісім літер.",
+     "why": "Frisch — свіжий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Чудовий смак.",
+     "sentence": "Hallo, das hat [hervorragenden Geschmack|scharf gewürzt].",
+     "why": "Hervorragender Geschmack — чудовий смак."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я люблю гостре.",
+     "right": "Entschuldigung, ich mag es scharf gewürzt.",
+     "wrong": [
+      "Entschuldigung, gern scharf gewürzt ich mag ist.",
+      "Ist Entschuldigung ich mag es scharf gewürzt."
+     ],
+     "why": "Ich mag es scharf gewürzt — я люблю гостре."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, цей соус гострий». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Soße ist scharf gewürzt.",
+     "why": "Scharf gewürzt — гострий."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "гострий",
+       "Scharf gewürzt"
+      ],
+      [
+       "свіжий",
+       "Frisch"
+      ],
+      [
+       "я люблю гостре",
+       "Ich mag es scharf gewürzt"
+      ],
+      [
+       "терпіти не можу цибулю",
+       "Ich kann Zwiebeln nicht leiden"
+      ],
+      [
+       "чудовий смак",
+       "Hervorragender Geschmack"
+      ]
+     ],
+     "why": "Це про смак."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: кухня",
+   "goal": "Повторити слова про кухню й смаки.",
+   "repeat": [
+    "Schmecken",
+    "Suppe kochen",
+    "Obstkuchen backen",
+    "Zwiebel schneiden",
+    "Salz dazugeben",
+    "Scharf gewürzt",
+    "Frisch",
+    "Hervorragender Geschmack"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "смакувати",
+       "Schmecken"
+      ],
+      [
+       "варити суп",
+       "Suppe kochen"
+      ],
+      [
+       "гострий",
+       "Scharf gewürzt"
+      ],
+      [
+       "свіжий",
+       "Frisch"
+      ],
+      [
+       "чудовий смак",
+       "Hervorragender Geschmack"
+      ]
+     ],
+     "why": "Це слова про їжу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Was kochst du?",
+      "Mama: Suppe kochen.",
+      "Du: Soll ich Salz dazugeben?",
+      "Mama: Ja. Dann wird es schmecken."
+     ],
+     "why": "Спершу ти, потім мама."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «пекти пиріг»?",
+     "right": "Obstkuchen backen",
+     "wrong": [
+      "Salz dazugeben",
+      "Schmecken"
+     ],
+     "why": "Obstkuchen backen — пекти пиріг."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, frisches Brot. Scharf gewürzt.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Frisch — свіжий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Entschuldigung, das hat [hervorragenden Geschmack|Zwiebel schneiden].",
+     "why": "Hervorragender Geschmack — чудовий смак."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пекти» без діакритики.",
+     "sentence": "Guten Tag, ich kann Obstkuchen ___.",
+     "answers": [
+      "backen"
+     ],
+     "hint": "Починається на b, шість літер.",
+     "why": "Obstkuchen backen — пекти пиріг."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Нарізати цибулю.",
+     "right": "Danke, Zwiebel schneiden.",
+     "wrong": [
+      "Danke, Zwiebel schneiden ist.",
+      "Ist danke Zwiebel schneiden."
+     ],
+     "why": "Zwiebel schneiden — нарізати цибулю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, хочу варити суп». Почни зі слова «Danke».",
+     "sentence": "Danke, ich will Suppe kochen.",
+     "why": "Suppe kochen — варити суп."
+    }
+   ]
+  },
+  {
+   "title": "Тісто й духовка",
+   "goal": "Розповісти, як готується випічка.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Kartoffeln",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Hefeteig",
+     "uk": "тісто",
+     "say": "хефетайґ",
+     "exCs": "Hallo, der Hefeteig ist fertig.",
+     "exUk": "Привіт, тісто готове."
+    },
+    {
+     "cs": "In den Ofen schieben",
+     "uk": "поставити в духовку",
+     "say": "ін ден офен шібен",
+     "exCs": "Guten Tag, ich muss den Obstkuchen in den Ofen schieben.",
+     "exUk": "Добрий день, мушу поставити пиріг у духовку."
+    },
+    {
+     "cs": "Kartoffeln schälen",
+     "uk": "чистити картоплю",
+     "say": "картоффельн шелен",
+     "exCs": "Entschuldigung, ich will Kartoffeln schälen.",
+     "exUk": "Вибачте, хочу чистити картоплю."
+    },
+    {
+     "cs": "Schmoren",
+     "uk": "тушкувати",
+     "say": "шморен",
+     "exCs": "Danke, ich werde Fleisch schmoren.",
+     "exUk": "Дякую, буду тушкувати м’ясо."
+    },
+    {
+     "cs": "Auf dem Rost garen",
+     "uk": "смажити на грилі",
+     "say": "ауф дем рост ґарен",
+     "exCs": "Hallo, ich will auf dem Rost garen.",
+     "exUk": "Привіт, хочу смажити на грилі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ставиш пиріг у духовку. Що кажеш?",
+     "right": "Ich muss den Obstkuchen in den Ofen schieben.",
+     "wrong": [
+      "Ich will Kartoffeln schälen.",
+      "Ich werde Fleisch schmoren."
+     ],
+     "why": "In den Ofen schieben — поставити в духовку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед вечерею.",
+     "dialogue": [
+      [
+       "Тато",
+       "Was jetzt?"
+      ],
+      [
+       "Du",
+       "Ich will Kartoffeln schälen."
+      ]
+     ],
+     "right": "Ти кажеш, що чистиш картоплю.",
+     "wrong": [
+      "Ти кажеш, що йдеш у кіно.",
+      "Ти кажеш, що вже поїв."
+     ],
+     "why": "Kartoffeln schälen — чистити картоплю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тісто» без діакритики.",
+     "sentence": "Hallo, der ___ ist fertig.",
+     "answers": [
+      "Teig"
+     ],
+     "hint": "Починається на T, чотири літери.",
+     "why": "Hefeteig — тісто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тушкувати.",
+     "sentence": "Danke, ich werde Fleisch [schmoren|auf dem Rost garen].",
+     "why": "Schmoren — тушкувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Смажити на грилі.",
+     "right": "Hallo, ich will auf dem Rost garen.",
+     "wrong": [
+      "Hallo, grillen ich will ist.",
+      "Ist Hallo ich will auf dem Rost garen."
+     ],
+     "why": "Auf dem Rost garen — смажити на грилі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу чистити картоплю». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich will Kartoffeln schälen.",
+     "why": "Kartoffeln schälen — чистити картоплю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тісто",
+       "Hefeteig"
+      ],
+      [
+       "поставити в духовку",
+       "In den Ofen schieben"
+      ],
+      [
+       "чистити картоплю",
+       "Kartoffeln schälen"
+      ],
+      [
+       "тушкувати",
+       "Schmoren"
+      ],
+      [
+       "смажити на грилі",
+       "Auf dem Rost garen"
+      ]
+     ],
+     "why": "Це про готування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hefeteig. Auf dem Rost garen. Der Kaffee ist hier.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Auf dem Rost garen — смажити на грилі."
+    }
+   ]
+  },
+  {
+   "title": "Рецепт крок за кроком",
+   "goal": "Прочитати й розповісти рецепт.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Nachwürzen",
+     "uk": "приправляти",
+     "say": "нахвюрцен",
+     "exCs": "Hallo, ich werde die Suppe gern nachwürzen.",
+     "exUk": "Привіт, із задоволенням приправлятиму суп."
+    },
+    {
+     "cs": "Mit Wasser aufgießen",
+     "uk": "залити водою",
+     "say": "міт вассер ауфґісен",
+     "exCs": "Guten Tag, ich muss den Reis mit Wasser aufgießen.",
+     "exUk": "Добрий день, мушу залити рис водою."
+    },
+    {
+     "cs": "Köcheln lassen",
+     "uk": "залишити варитися",
+     "say": "кхелн лаззен",
+     "exCs": "Entschuldigung, ich muss die Suppe köcheln lassen.",
+     "exUk": "Вибачте, мушу залишити суп варитися."
+    },
+    {
+     "cs": "Kochbuch",
+     "uk": "кулінарна книга",
+     "say": "кохбух",
+     "exCs": "Danke, ich habe ein neues Kochbuch.",
+     "exUk": "Дякую, у мене нова кулінарна книга."
+    },
+    {
+     "cs": "Hauptspeise",
+     "uk": "головна страва",
+     "say": "гауптшпайзе",
+     "exCs": "Hallo, die Hauptspeise ist Fleisch.",
+     "exUk": "Привіт, головна страва — м’ясо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що заливаєш рис водою. Що кажеш?",
+     "right": "Ich muss den Reis mit Wasser aufgießen.",
+     "wrong": [
+      "Ich habe ein neues Kochbuch.",
+      "Die Hauptspeise ist Fleisch."
+     ],
+     "why": "Mit Wasser aufgießen — залити водою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «рис» без діакритики.",
+     "sentence": "Guten Tag, ich muss den ___ mit Wasser aufgießen.",
+     "answers": [
+      "Reis"
+     ],
+     "hint": "Починається на R, чотири літери.",
+     "why": "Mit Wasser aufgießen — залити водою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Приправляти.",
+     "sentence": "Hallo, ich werde die Suppe gern [nachwürzen|schmoren].",
+     "why": "Nachwürzen — приправляти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Головна страва.",
+     "right": "Hallo, Hauptspeise.",
+     "wrong": [
+      "Hallo, Gericht Haupt ist.",
+      "Ist Hallo Hauptspeise."
+     ],
+     "why": "Hauptspeise — головна страва."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, у мене нова кулінарна книга». Почни зі слова «Danke».",
+     "sentence": "Danke, ich habe ein neues Kochbuch.",
+     "why": "Kochbuch — кулінарна книга."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "приправляти",
+       "Nachwürzen"
+      ],
+      [
+       "залити водою",
+       "Mit Wasser aufgießen"
+      ],
+      [
+       "залишити варитися",
+       "Köcheln lassen"
+      ],
+      [
+       "кулінарна книга",
+       "Kochbuch"
+      ],
+      [
+       "головна страва",
+       "Hauptspeise"
+      ]
+     ],
+     "why": "Це про рецепт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kochbuch. Hauptspeise. Der Kaffee ist hier.",
+     "statement": "Це про рецепт.",
+     "answer": true,
+     "why": "Kochbuch — кулінарна книга."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З рецептом.",
+     "dialogue": [
+      [
+       "Бабуся",
+       "Was steht im Kochbuch?"
+      ],
+      [
+       "Du",
+       "Ich muss die Suppe köcheln lassen."
+      ]
+     ],
+     "right": "Ти кажеш, що суп треба залишити варитися.",
+     "wrong": [
+      "Ти кажеш, що суп уже холодний.",
+      "Ти кажеш, що рецепту нема."
+     ],
+     "why": "Köcheln lassen — залишити варитися."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на кухні",
+   "goal": "Розмовляти про готування вдома.",
+   "repeat": [
+    "Suppe kochen",
+    "Obstkuchen backen",
+    "Salz dazugeben",
+    "Ich mag es scharf gewürzt",
+    "Hefeteig",
+    "In den Ofen schieben",
+    "Mit Wasser aufgießen",
+    "Hauptspeise"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Was gibt es zum Abendessen?",
+      "Du: Die Hauptspeise ist Fleisch und Hefeteig für den Obstkuchen.",
+      "Freund: Ich mag es scharf gewürzt.",
+      "Du: Gut, Salz dazugeben und Suppe kochen."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Рецепт.",
+     "dialogue": [
+      [
+       "Друг",
+       "Und was dann?"
+      ],
+      [
+       "Du",
+       "Mit Wasser aufgießen und in den Ofen schieben."
+      ]
+     ],
+     "right": "Ти кажеш залити водою й поставити в духовку.",
+     "wrong": [
+      "Ти кажеш викинути все.",
+      "Ти кажеш піти спати."
+     ],
+     "why": "Mit Wasser aufgießen — залити водою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я люблю гостре». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich mag es scharf gewürzt.",
+     "why": "Ich mag es scharf gewürzt — я люблю гостре."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Варити суп",
+       "Suppe kochen."
+      ],
+      [
+       "Додати сіль",
+       "Salz dazugeben."
+      ],
+      [
+       "Поставити в духовку",
+       "In den Ofen schieben."
+      ],
+      [
+       "Головна страва",
+       "Hauptspeise."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пекти пиріг.",
+     "right": "Guten Tag, Obstkuchen backen.",
+     "wrong": [
+      "Guten Tag, Obstkuchen backen ist.",
+      "Ist guten Tag Obstkuchen backen."
+     ],
+     "why": "Obstkuchen backen — пекти пиріг."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Hefeteig. Suppe kochen.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Hefeteig — тісто."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я люблю гостре»?",
+     "right": "Ich mag es scharf gewürzt",
+     "wrong": [
+      "Salz dazugeben",
+      "Hauptspeise"
+     ],
+     "why": "Ich mag es scharf gewürzt — я люблю гостре."
+    }
+   ]
+  },
+  {
+   "title": "Приправи й олія",
+   "goal": "Розповісти про приправи.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Würzen",
+     "uk": "приправляти спеціями",
+     "say": "вюрцен",
+     "exCs": "Hallo, ich werde gern würzen.",
+     "exUk": "Привіт, із задоволенням приправлятиму спеціями."
+    },
+    {
+     "cs": "Löffel Öl",
+     "uk": "ложка олії",
+     "say": "лоффель ель",
+     "exCs": "Guten Tag, ich brauche einen Löffel Öl.",
+     "exUk": "Добрий день, мені потрібна ложка олії."
+    },
+    {
+     "cs": "Stück Butter",
+     "uk": "шматочок масла",
+     "say": "штюк бутер",
+     "exCs": "Entschuldigung, ich will ein Stück Butter.",
+     "exUk": "Вибачте, хочу шматочок масла."
+    },
+    {
+     "cs": "Fest werden",
+     "uk": "застигнути",
+     "say": "фест вердер",
+     "exCs": "Danke, die Creme muss fest werden.",
+     "exUk": "Дякую, крем має застигнути."
+    },
+    {
+     "cs": "Salzen",
+     "uk": "посолити",
+     "say": "залцен",
+     "exCs": "Hallo, ich muss die Suppe salzen.",
+     "exUk": "Привіт, мушу посолити суп."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі треба ложка олії. Що кажеш?",
+     "right": "Ich brauche einen Löffel Öl.",
+     "wrong": [
+      "Ich will ein Stück Butter.",
+      "Ich muss die Suppe salzen."
+     ],
+     "why": "Löffel Öl — ложка олії."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Застигнути.",
+     "sentence": "Danke, die Creme muss [fest werden|salzen].",
+     "why": "Fest werden — застигнути."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ложка олії.",
+     "right": "Guten Tag, Löffel Öl.",
+     "wrong": [
+      "Guten Tag, Öl Löffel ist.",
+      "Ist guten Tag Löffel Öl."
+     ],
+     "why": "Löffel Öl — ложка олії."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, із задоволенням приправлятиму спеціями». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich werde gern würzen.",
+     "why": "Würzen — приправляти спеціями."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "приправляти спеціями",
+       "Würzen"
+      ],
+      [
+       "ложка олії",
+       "Löffel Öl"
+      ],
+      [
+       "шматочок масла",
+       "Stück Butter"
+      ],
+      [
+       "застигнути",
+       "Fest werden"
+      ],
+      [
+       "посолити",
+       "Salzen"
+      ]
+     ],
+     "why": "Це про кухню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Würzen. Salzen. Der Kaffee ist hier.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Salzen — посолити."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was möchtest du?"
+      ],
+      [
+       "Du",
+       "Ich will ein Stück Butter."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш шматочок масла.",
+     "wrong": [
+      "Ти кажеш, що не хочеш їсти.",
+      "Ти кажеш, що хочеш води."
+     ],
+     "why": "Stück Butter — шматочок масла."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «посолити» без діакритики.",
+     "sentence": "Hallo, ich muss die Suppe ___.",
+     "answers": [
+      "salzen"
+     ],
+     "hint": "Починається на s, шість літер.",
+     "why": "Salzen — посолити."
+    }
+   ]
+  },
+  {
+   "title": "Готово до столу",
+   "goal": "Розповісти, що вже готово.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Pfeffern",
+     "uk": "поперчити",
+     "say": "пфеффер",
+     "exCs": "Hallo, ich muss das Fleisch pfeffern.",
+     "exUk": "Привіт, мушу поперчити м’ясо."
+    },
+    {
+     "cs": "Fertig backen",
+     "uk": "спекти",
+     "say": "фертіґ бакен",
+     "exCs": "Guten Tag, ich will den Obstkuchen fertig backen.",
+     "exUk": "Добрий день, хочу спекти пиріг."
+    },
+    {
+     "cs": "Fertig kochen",
+     "uk": "зварити",
+     "say": "фертіґ кохен",
+     "exCs": "Entschuldigung, ich muss den Reis fertig kochen.",
+     "exUk": "Вибачте, мушу зварити рис."
+    },
+    {
+     "cs": "Anbraten",
+     "uk": "засмажити",
+     "say": "анбратен",
+     "exCs": "Danke, ich will ein Schnitzel anbraten.",
+     "exUk": "Дякую, хочу засмажити шніцель."
+    },
+    {
+     "cs": "Essen für einen Tag",
+     "uk": "їжа на один день",
+     "say": "ессен фюр айнен таґ",
+     "exCs": "Hallo, ich will Essen für einen Tag.",
+     "exUk": "Привіт, хочу їжу на один день."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що треба зварити рис. Що кажеш?",
+     "right": "Ich muss den Reis fertig kochen.",
+     "wrong": [
+      "Ich will den Obstkuchen fertig backen.",
+      "Ich muss das Fleisch pfeffern."
+     ],
+     "why": "Fertig kochen — зварити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Засмажити.",
+     "right": "Danke, anbraten.",
+     "wrong": [
+      "Danke, anbraten ist.",
+      "Ist danke anbraten."
+     ],
+     "why": "Anbraten — засмажити."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мушу зварити рис». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich muss den Reis fertig kochen.",
+     "why": "Fertig kochen — зварити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "поперчити",
+       "Pfeffern"
+      ],
+      [
+       "спекти",
+       "Fertig backen"
+      ],
+      [
+       "зварити",
+       "Fertig kochen"
+      ],
+      [
+       "засмажити",
+       "Anbraten"
+      ],
+      [
+       "їжа на один день",
+       "Essen für einen Tag"
+      ]
+     ],
+     "why": "Це про готову їжу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Fertig backen. Anbraten. Der Kaffee ist hier.",
+     "statement": "Це про готування.",
+     "answer": true,
+     "why": "Anbraten — засмажити."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед роботою.",
+     "dialogue": [
+      [
+       "Колега",
+       "Was hast du dabei?"
+      ],
+      [
+       "Du",
+       "Ich will Essen für einen Tag."
+      ]
+     ],
+     "right": "Ти кажеш, що береш їжу на один день.",
+     "wrong": [
+      "Ти кажеш, що нічого не береш.",
+      "Ти кажеш, що йдеш у ресторан."
+     ],
+     "why": "Essen für einen Tag — їжа на один день."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «спекти» без діакритики.",
+     "sentence": "Guten Tag, ich will den Obstkuchen ___.",
+     "answers": [
+      "fertig backen"
+     ],
+     "hint": "Починається на f, 13 літер.",
+     "why": "Fertig backen — спекти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Поперчити.",
+     "sentence": "Hallo, ich muss das Fleisch [pfeffern|fertig kochen].",
+     "why": "Pfeffern — поперчити."
+    }
+   ]
+  },
+  {
+   "title": "З життя: рецепт у повідомленні",
+   "goal": "Прочитати рецепт у повідомленні.",
+   "repeat": [
+    "Hefeteig",
+    "In den Ofen schieben",
+    "Salz dazugeben",
+    "Mit Wasser aufgießen",
+    "Köcheln lassen",
+    "Hauptspeise",
+    "Frisch",
+    "Hervorragender Geschmack"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай рецепт.",
+     "title": "Schnelle Suppe",
+     "fields": [
+      [
+       "Schritt eins",
+       "mit Wasser aufgießen, Salz dazugeben"
+      ],
+      [
+       "Schritt zwei",
+       "köcheln lassen"
+      ],
+      [
+       "Schritt drei",
+       "frisches Brot, hervorragender Geschmack"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "рецепт простого супу",
+     "wrong": [
+      "оголошення про футбольний матч",
+      "розклад автобусів на вихідні"
+     ],
+     "why": "Mit Wasser aufgießen, köcheln lassen: рецепт супу."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Oma (Nachricht)",
+     "body": "Hallo! Heute Hefeteig für den Obstkuchen. Bitte um fünf in den Ofen schieben. Die Hauptspeise ist Suppe. Es wird hervorragenden Geschmack haben!",
+     "question": "Що пише бабуся?",
+     "right": "що тісто треба поставити в духовку о п’ятій",
+     "wrong": [
+      "що сьогодні вечері не буде зовсім",
+      "що пиріг уже з’їли минулого тижня"
+     ],
+     "why": "Um fünf in den Ofen schieben: поставити в духовку о п’ятій."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Köcheln lassen»?",
+     "right": "залишити варитися",
+     "wrong": [
+      "взяти й викинути",
+      "швидко з’їсти все"
+     ],
+     "why": "Köcheln lassen — залишити варитися."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "тісто",
+       "Hefeteig"
+      ],
+      [
+       "свіжий",
+       "Frisch"
+      ],
+      [
+       "головна страва",
+       "Hauptspeise"
+      ],
+      [
+       "чудовий смак",
+       "Hervorragender Geschmack"
+      ]
+     ],
+     "why": "Це слова про рецепт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Залити водою.",
+     "right": "Entschuldigung, mit Wasser aufgießen.",
+     "wrong": [
+      "Entschuldigung, mit Wasser aufgießen ist.",
+      "Ist Entschuldigung mit Wasser aufgießen."
+     ],
+     "why": "Mit Wasser aufgießen — залити водою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Hallo! Danke, um fünf in den Ofen schieben. Ich kaufe frisches Brot und Salz in die Suppe dazugeben kann ich auch.",
+     "question": "Що відповідаєш ти?",
+     "right": "що поставиш у духовку й купиш свіжий хліб",
+     "wrong": [
+      "що нічого не будеш робити сьогодні вдома",
+      "що терпіти не можеш бабусин пиріг"
+     ],
+     "why": "Frisches Brot: свіжий хліб."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hefeteig. In den Ofen schieben. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "In den Ofen schieben — поставити в духовку."
+    }
+   ]
+  },
+  {
+   "title": "Гра: кухня",
+   "goal": "Закріпити слова про кухню в грі.",
+   "repeat": [
+    "Schmecken",
+    "Suppe kochen",
+    "Obstkuchen backen",
+    "Scharf gewürzt",
+    "Hefeteig",
+    "Schmoren",
+    "Kochbuch",
+    "Salzen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "смакувати",
+       "Schmecken"
+      ],
+      [
+       "гострий",
+       "Scharf gewürzt"
+      ],
+      [
+       "тісто",
+       "Hefeteig"
+      ],
+      [
+       "тушкувати",
+       "Schmoren"
+      ],
+      [
+       "посолити",
+       "Salzen"
+      ]
+     ],
+     "why": "Це слова про кухню."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Was kochst du heute?",
+      "Du: Suppe kochen und Obstkuchen backen.",
+      "Freund: Wird es schmecken?",
+      "Du: Ja. Ich habe ein neues Kochbuch."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «кулінарна книга»?",
+     "right": "Kochbuch",
+     "wrong": [
+      "Scharf gewürzt",
+      "Hefeteig"
+     ],
+     "why": "Kochbuch — кулінарна книга."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, schmoren. Salzen.",
+     "statement": "Це про кухню.",
+     "answer": true,
+     "why": "Schmoren — тушкувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пекти пиріг.",
+     "right": "Guten Tag, Obstkuchen backen.",
+     "wrong": [
+      "Guten Tag, Obstkuchen ist backen.",
+      "Ist guten Tag Obstkuchen backen."
+     ],
+     "why": "Obstkuchen backen — пекти пиріг."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Kochen} Suppe.",
+      "{Backen} Kuchen.",
+      "{Dazugeben} Salz."
+     ],
+     "extra": [
+      "anbraten"
+     ],
+     "why": "Це фрази про кухню."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, цей соус гострий». Почни зі слова «Danke».",
+     "sentence": "Danke, die Soße ist scharf gewürzt.",
+     "why": "Scharf gewürzt — гострий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «смакувати» без діакритики.",
+     "sentence": "Hallo, das Essen wird ___.",
+     "answers": [
+      "schmecken"
+     ],
+     "hint": "Починається на s, дев’ять літер.",
+     "why": "Schmecken — смакувати."
+    }
+   ]
+  }
+ ]
+}

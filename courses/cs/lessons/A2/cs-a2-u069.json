@@ -1,0 +1,1339 @@
+{
+  "id": "cs-a2-u069",
+  "lessons": [
+    {
+      "title": "Гості на порозі",
+      "goal": "Зустріти гостей удома.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Pojďte dál prosím",
+          "uk": "заходьте будь ласка",
+          "say": "пойдте дал просім",
+          "exCs": "Dobrý den, pojďte dál prosím.",
+          "exUk": "Добрий день, заходьте будь ласка."
+        },
+        {
+          "cs": "Rozgostěte se",
+          "uk": "почувайтеся як удома",
+          "say": "розгостьте се",
+          "exCs": "Ahoj, rozgostěte se.",
+          "exUk": "Привіт, почувайтеся як удома."
+        },
+        {
+          "cs": "Zouvat se",
+          "uk": "роззуватися",
+          "say": "зоувать се",
+          "exCs": "Promiňte, zouvat se?",
+          "exUk": "Вибачте, роззуватися?"
+        },
+        {
+          "cs": "Přezuvky",
+          "uk": "капці для гостей",
+          "say": "пржезувкі",
+          "exCs": "Děkuju, přezuvky.",
+          "exUk": "Дякую, капці для гостей."
+        },
+        {
+          "cs": "Otevřít dveře",
+          "uk": "відчинити двері",
+          "say": "отевржіт двжере",
+          "exCs": "Ahoj, otevřít dveře.",
+          "exUk": "Привіт, відчинити двері."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Гості стоять у дверях. Що кажеш?",
+          "right": "Pojďte dál prosím.",
+          "wrong": [
+            "Zouvat se.",
+            "Přezuvky."
+          ],
+          "why": "Pojďte dál prosím — заходьте будь ласка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "заходьте будь ласка",
+              "Pojďte dál prosím"
+            ],
+            [
+              "почувайтеся як удома",
+              "Rozgostěte se"
+            ],
+            [
+              "роззуватися",
+              "Zouvat se"
+            ],
+            [
+              "капці для гостей",
+              "Přezuvky"
+            ],
+            [
+              "відчинити двері",
+              "Otevřít dveře"
+            ]
+          ],
+          "why": "Це слова для гостей."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pojďte dál prosím. Přezuvky. Káva je tady.",
+          "statement": "Це про гостей.",
+          "answer": true,
+          "why": "Přezuvky — капці для гостей."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Господар",
+              "Dobrý večer, pojďte dál."
+            ],
+            [
+              "Ти",
+              "Děkuju. Zouvat se?"
+            ]
+          ],
+          "right": "Ти питаєш, чи роззуватися.",
+          "wrong": [
+            "Ти питаєш про каву.",
+            "Ти йдеш додому."
+          ],
+          "why": "Zouvat se — роззуватися."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «далі» без діакритики.",
+          "sentence": "Dobrý den, pojďte ___ prosím.",
+          "answers": [
+            "dal"
+          ],
+          "hint": "Три літери, починається на d.",
+          "why": "Dál — далі."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Почувайтеся як удома.",
+          "sentence": "Ahoj, [rozgostěte se|přezuvky].",
+          "why": "Rozgostěte se — почувайтеся як удома."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Відчинити двері.",
+          "right": "Promiňte, otevřít dveře.",
+          "wrong": [
+            "Promiňte, dveře otevřít je.",
+            "Je promiňte otevřít dveře."
+          ],
+          "why": "Otevřít dveře — відчинити двері."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, заходьте будь ласка». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, pojďte dál prosím sem.",
+          "why": "Pojďte dál prosím — заходьте будь ласка."
+        }
+      ]
+    },
+    {
+      "title": "Пригощання",
+      "goal": "Запропонувати гостям їжу й питво.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "Co si dáte",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Co si dáte k pití",
+          "uk": "що вип’єте",
+          "say": "цо сі дате к піті",
+          "exCs": "Dobrý den, co si dáte k pití?",
+          "exUk": "Добрий день, що вип’єте?"
+        },
+        {
+          "cs": "Vezměte si",
+          "uk": "візьміть",
+          "say": "везм’єте сі",
+          "exCs": "Ahoj, vezměte si.",
+          "exUk": "Привіт, візьміть."
+        },
+        {
+          "cs": "Dáte si ještě",
+          "uk": "візьмете ще",
+          "say": "дате сі єщтє",
+          "exCs": "Promiňte, dáte si ještě?",
+          "exUk": "Вибачте, візьмете ще?"
+        },
+        {
+          "cs": "Nemám hlad",
+          "uk": "я не голодний",
+          "say": "нємам глад",
+          "exCs": "Děkuju, nemám hlad.",
+          "exUk": "Дякую, я не голодний."
+        },
+        {
+          "cs": "Přinesu",
+          "uk": "я принесу",
+          "say": "пржінесу",
+          "exCs": "Ahoj, přinesu.",
+          "exUk": "Привіт, я принесу."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш гостя про напій. Що кажеш?",
+          "right": "Co si dáte k pití?",
+          "wrong": [
+            "Vezměte si.",
+            "Nemám hlad."
+          ],
+          "why": "Co si dáte k pití — що вип’єте."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Vezměte si. Přinesu. Káva je tady.",
+          "statement": "Це про пригощання.",
+          "answer": true,
+          "why": "Přinesu — я принесу."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "За столом.",
+          "dialogue": [
+            [
+              "Господиня",
+              "Dáte si ještě?"
+            ],
+            [
+              "Ти",
+              "Děkuju, nemám hlad."
+            ]
+          ],
+          "right": "Ти ввічливо відмовляєшся, бо не голодний.",
+          "wrong": [
+            "Ти просиш ще порцію.",
+            "Ти йдеш додому."
+          ],
+          "why": "Nemám hlad — я не голодний."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «питво» без діакритики.",
+          "sentence": "Co si dáte k ___?",
+          "answers": [
+            "piti"
+          ],
+          "hint": "Чотири літери, починається на p.",
+          "why": "Pití — питво."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Візьміть.",
+          "sentence": "Ahoj, [vezměte si|přinesu].",
+          "why": "Vezměte si — візьміть."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Візьмете ще?",
+          "right": "Promiňte, dáte si ještě?",
+          "wrong": [
+            "Promiňte, ještě si dáte je?",
+            "Je promiňte dáte si ještě?"
+          ],
+          "why": "Dáte si ještě — візьмете ще."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я принесу». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, přinesu čaj i dort.",
+          "why": "Přinesu — я принесу."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "що вип’єте",
+              "Co si dáte k pití"
+            ],
+            [
+              "візьміть",
+              "Vezměte si"
+            ],
+            [
+              "візьмете ще",
+              "Dáte si ještě"
+            ],
+            [
+              "я не голодний",
+              "Nemám hlad"
+            ],
+            [
+              "я принесу",
+              "Přinesu"
+            ]
+          ],
+          "why": "Це фрази для пригощання."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: гості",
+      "goal": "Повторити слова для гостей.",
+      "repeat": [
+        "Pojďte dál prosím",
+        "Rozgostěte se",
+        "Zouvat se",
+        "Přezuvky",
+        "Co si dáte k pití",
+        "Vezměte si",
+        "Dáte si ještě",
+        "Nemám hlad"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "заходьте будь ласка",
+              "Pojďte dál prosím"
+            ],
+            [
+              "роззуватися",
+              "Zouvat se"
+            ],
+            [
+              "що вип’єте",
+              "Co si dáte k pití"
+            ],
+            [
+              "візьмете ще",
+              "Dáte si ještě"
+            ],
+            [
+              "я не голодний",
+              "Nemám hlad"
+            ]
+          ],
+          "why": "Це слова для гостей."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Pojďte dál prosím.",
+            "Host: Děkuju. Zouvat se?",
+            "Ty: Ne, rozgostěte se.",
+            "Host: Dobře."
+          ],
+          "why": "Спершу запрошення, потім питання."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «капці для гостей»?",
+          "right": "Přezuvky",
+          "wrong": [
+            "Vezměte si dnes",
+            "Nemám hlad hned"
+          ],
+          "why": "Přezuvky — капці для гостей."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, vezměte si. Dáte si ještě?",
+          "statement": "Це про гостей.",
+          "answer": true,
+          "why": "Vezměte si — візьміть."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, [co si dáte k pití|přezuvky].",
+          "why": "Co si dáte k pití — що вип’єте."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ще» без діакритики.",
+          "sentence": "Dobrý den, dáte si ___?",
+          "answers": [
+            "jeste"
+          ],
+          "hint": "П’ять літер, починається на j.",
+          "why": "Ještě — ще."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Почувайтеся як удома.",
+          "right": "Ahoj, rozgostěte se.",
+          "wrong": [
+            "Ahoj, se rozgostěte je.",
+            "Je ahoj rozgostěte se."
+          ],
+          "why": "Rozgostěte se — почувайтеся як удома."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, я не голодний». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, nemám hlad ani žízeň.",
+          "why": "Nemám hlad — я не голодний."
+        }
+      ]
+    },
+    {
+      "title": "Подарунок і тост",
+      "goal": "Подякувати й підняти тост.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Dobrý večer",
+        "pozvání"
+      ],
+      "words": [
+        {
+          "cs": "Láhev vína",
+          "uk": "пляшка вина",
+          "say": "лагев віна",
+          "exCs": "Dobrý den, láhev vína.",
+          "exUk": "Добрий день, пляшка вина."
+        },
+        {
+          "cs": "Připít",
+          "uk": "цокнутися",
+          "say": "пржіпіт",
+          "exCs": "Ahoj, připít.",
+          "exUk": "Привіт, цокнутися."
+        },
+        {
+          "cs": "Děkuji za pozvání",
+          "uk": "дякую за запрошення",
+          "say": "д’єкуі за позваній",
+          "exCs": "Promiňte, děkuji za pozvání.",
+          "exUk": "Вибачте, дякую за запрошення."
+        },
+        {
+          "cs": "Prostřít stůl",
+          "uk": "накрити на стіл",
+          "say": "простржіт стул",
+          "exCs": "Děkuju, prostřít stůl.",
+          "exUk": "Дякую, накрити на стіл."
+        },
+        {
+          "cs": "Nebuďte stydlivý",
+          "uk": "не соромтеся",
+          "say": "небуд’єте стидліві",
+          "exCs": "Ahoj, nebuďte stydlivý.",
+          "exUk": "Привіт, не соромтеся."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти дякуєш за запрошення. Що кажеш?",
+          "right": "Děkuji za pozvání.",
+          "wrong": [
+            "Láhev vína.",
+            "Připít."
+          ],
+          "why": "Děkuji za pozvání — дякую за запрошення."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вечірці.",
+          "dialogue": [
+            [
+              "Господар",
+              "Dobrý večer!"
+            ],
+            [
+              "Ти",
+              "Děkuji za pozvání. Láhev vína."
+            ]
+          ],
+          "right": "Ти дякуєш і даєш пляшку вина.",
+          "wrong": [
+            "Ти йдеш додому.",
+            "Ти просиш каву."
+          ],
+          "why": "Láhev vína — пляшка вина."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «запрошення» без діакритики.",
+          "sentence": "Děkuji za ___.",
+          "answers": [
+            "pozvani"
+          ],
+          "hint": "Сім літер, починається на p.",
+          "why": "Pozvání — запрошення."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Накрити на стіл.",
+          "sentence": "Dobrý den, [prostřít stůl|připít].",
+          "why": "Prostřít stůl — накрити на стіл."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не соромтеся.",
+          "right": "Ahoj, nebuďte stydlivý.",
+          "wrong": [
+            "Ahoj, stydlivý nebuďte je.",
+            "Je ahoj nebuďte stydlivý."
+          ],
+          "why": "Nebuďte stydlivý — не соромтеся."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, пляшка вина». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, láhev vína pro vás.",
+          "why": "Láhev vína — пляшка вина."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пляшка вина",
+              "Láhev vína"
+            ],
+            [
+              "цокнутися",
+              "Připít"
+            ],
+            [
+              "дякую за запрошення",
+              "Děkuji za pozvání"
+            ],
+            [
+              "накрити на стіл",
+              "Prostřít stůl"
+            ],
+            [
+              "не соромтеся",
+              "Nebuďte stydlivý"
+            ]
+          ],
+          "why": "Це слова для вечірки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Láhev vína. Připít. Káva je tady.",
+          "statement": "Це про вечірку.",
+          "answer": true,
+          "why": "Připít — цокнутися."
+        }
+      ]
+    },
+    {
+      "title": "Після вечері",
+      "goal": "Сказати про їжу й кімнату.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Chutnalo",
+          "uk": "смакувало",
+          "say": "хутнало",
+          "exCs": "Dobrý den, chutnalo.",
+          "exUk": "Добрий день, смакувало."
+        },
+        {
+          "cs": "Bylo to skvělé",
+          "uk": "це було чудово",
+          "say": "било то сквєле",
+          "exCs": "Ahoj, bylo to skvělé.",
+          "exUk": "Привіт, це було чудово."
+        },
+        {
+          "cs": "Můžu si umýt ruce",
+          "uk": "можна помити руки",
+          "say": "мужу сі умит руце",
+          "exCs": "Promiňte, můžu si umýt ruce?",
+          "exUk": "Вибачте, можна помити руки?"
+        },
+        {
+          "cs": "Je tu teplo",
+          "uk": "тут тепло",
+          "say": "є ту тепло",
+          "exCs": "Děkuju, je tu teplo.",
+          "exUk": "Дякую, тут тепло."
+        },
+        {
+          "cs": "Je tu zima",
+          "uk": "тут холодно",
+          "say": "є ту зіма",
+          "exCs": "Ahoj, je tu zima.",
+          "exUk": "Привіт, тут холодно."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Вечеря була смачна. Що кажеш?",
+          "right": "Bylo to skvělé.",
+          "wrong": [
+            "Je tu zima.",
+            "Je tu teplo."
+          ],
+          "why": "Bylo to skvělé — це було чудово."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «чудово» без діакритики.",
+          "sentence": "Dobrý den, bylo to ___.",
+          "answers": [
+            "skvele"
+          ],
+          "hint": "Шість літер, починається на s.",
+          "why": "Skvělé — чудово."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тут холодно.",
+          "sentence": "Ahoj, [je tu zima|je tu teplo].",
+          "why": "Je tu zima — тут холодно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Можна помити руки?",
+          "right": "Promiňte, můžu si umýt ruce?",
+          "wrong": [
+            "Promiňte, ruce umýt můžu si je?",
+            "Je promiňte můžu si umýt ruce?"
+          ],
+          "why": "Můžu si umýt ruce — можна помити руки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, тут тепло». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, je tu teplo a hezky.",
+          "why": "Je tu teplo — тут тепло."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "смакувало",
+              "Chutnalo"
+            ],
+            [
+              "це було чудово",
+              "Bylo to skvělé"
+            ],
+            [
+              "можна помити руки",
+              "Můžu si umýt ruce"
+            ],
+            [
+              "тут тепло",
+              "Je tu teplo"
+            ],
+            [
+              "тут холодно",
+              "Je tu zima"
+            ]
+          ],
+          "why": "Це фрази для вечора."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Chutnalo. Je tu zima. Káva je tady.",
+          "statement": "Це про вечір.",
+          "answer": true,
+          "why": "Chutnalo — смакувало."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Після вечері.",
+          "dialogue": [
+            [
+              "Господиня",
+              "Chutnalo vám?"
+            ],
+            [
+              "Ти",
+              "Bylo to skvělé, děkuju."
+            ]
+          ],
+          "right": "Ти хвалиш вечерю.",
+          "wrong": [
+            "Ти критикуєш їжу.",
+            "Ти просиш рахунок."
+          ],
+          "why": "Bylo to skvělé — це було чудово."
+        }
+      ]
+    },
+    {
+      "title": "Розмова з гостями",
+      "goal": "Підтримати розмову вдома.",
+      "repeat": [
+        "Pojďte dál prosím",
+        "Rozgostěte se",
+        "Přezuvky",
+        "Co si dáte k pití",
+        "Vezměte si",
+        "Láhev vína",
+        "Chutnalo",
+        "Bylo to skvělé"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Host: Dobrý den, láhev vína pro vás.",
+            "Ty: Děkuju. Pojďte dál prosím.",
+            "Host: Máte přezuvky?",
+            "Ty: Ano, rozgostěte se."
+          ],
+          "why": "Спершу подарунок, потім питання про капці."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Господар",
+              "Co si dáte k pití?"
+            ],
+            [
+              "Ти",
+              "Vezměte si víno. Chutnalo?"
+            ]
+          ],
+          "right": "Ти пригощаєш гостя вином.",
+          "wrong": [
+            "Ти йдеш спати.",
+            "Ти просиш каву."
+          ],
+          "why": "Vezměte si — візьміть."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, почувайтеся як удома». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, rozgostěte se u nás.",
+          "why": "Rozgostěte se — почувайтеся як удома."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Двері",
+              "Pojďte dál prosím."
+            ],
+            [
+              "Напій",
+              "Co si dáte k pití?"
+            ],
+            [
+              "Вечеря",
+              "Bylo to skvělé."
+            ],
+            [
+              "Капці",
+              "Přezuvky."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Заходьте будь ласка.",
+          "right": "Dobrý den, pojďte dál prosím.",
+          "wrong": [
+            "Dobrý den, dál pojďte prosím je.",
+            "Je dobrý den pojďte dál prosím."
+          ],
+          "why": "Pojďte dál prosím — заходьте будь ласка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, bylo to skvělé. Chutnalo.",
+          "statement": "Це про вечерю.",
+          "answer": true,
+          "why": "Chutnalo — смакувало."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «пляшка вина»?",
+          "right": "Láhev vína",
+          "wrong": [
+            "Chutnalo dnes",
+            "Přezuvky hned"
+          ],
+          "why": "Láhev vína — пляшка вина."
+        }
+      ]
+    },
+    {
+      "title": "Ігри й музика",
+      "goal": "Домовитися про розваги.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "Hrát hru",
+          "uk": "грати в гру",
+          "say": "грат гру",
+          "exCs": "Dobrý den, hrát hru.",
+          "exUk": "Добрий день, грати в гру."
+        },
+        {
+          "cs": "Deskovka",
+          "uk": "настільна гра",
+          "say": "дескувка",
+          "exCs": "Ahoj, deskovka.",
+          "exUk": "Привіт, настільна гра."
+        },
+        {
+          "cs": "Pustit hudbu",
+          "uk": "увімкнути музику",
+          "say": "пустіт гудбу",
+          "exCs": "Promiňte, pustit hudbu.",
+          "exUk": "Вибачте, увімкнути музику."
+        },
+        {
+          "cs": "Ztlumit hudbu",
+          "uk": "приглушити музику",
+          "say": "стлуміт гудбу",
+          "exCs": "Děkuju, ztlumit hudbu.",
+          "exUk": "Дякую, приглушити музику."
+        },
+        {
+          "cs": "Vypněte televizi",
+          "uk": "вимкніть телевізор",
+          "say": "випн’єте телевізі",
+          "exCs": "Ahoj, vypněte televizi.",
+          "exUk": "Привіт, вимкніть телевізор."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти пропонуєш настільну гру. Що кажеш?",
+          "right": "Deskovka.",
+          "wrong": [
+            "Pustit hudbu.",
+            "Ztlumit hudbu."
+          ],
+          "why": "Deskovka — настільна гра."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Приглушити музику.",
+          "sentence": "Ahoj, [ztlumit hudbu|pustit hudbu].",
+          "why": "Ztlumit hudbu — приглушити музику."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Увімкнути музику.",
+          "right": "Promiňte, pustit hudbu.",
+          "wrong": [
+            "Promiňte, hudbu pustit je.",
+            "Je promiňte pustit hudbu."
+          ],
+          "why": "Pustit hudbu — увімкнути музику."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, настільна гра». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, deskovka je skvělá hra.",
+          "why": "Deskovka — настільна гра."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "грати в гру",
+              "Hrát hru"
+            ],
+            [
+              "настільна гра",
+              "Deskovka"
+            ],
+            [
+              "увімкнути музику",
+              "Pustit hudbu"
+            ],
+            [
+              "приглушити музику",
+              "Ztlumit hudbu"
+            ],
+            [
+              "вимкніть телевізор",
+              "Vypněte televizi"
+            ]
+          ],
+          "why": "Це про розваги."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Hrát hru. Deskovka. Káva je tady.",
+          "statement": "Це про розваги.",
+          "answer": true,
+          "why": "Deskovka — настільна гра."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Друг",
+              "Co budeme dělat?"
+            ],
+            [
+              "Ти",
+              "Deskovka. Vypněte televizi."
+            ]
+          ],
+          "right": "Ти пропонуєш настільну гру й просиш вимкнути телевізор.",
+          "wrong": [
+            "Ти пропонуєш спати.",
+            "Ти просиш каву."
+          ],
+          "why": "Vypněte televizi — вимкніть телевізор."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «гру» без діакритики.",
+          "sentence": "Dobrý den, hrát ___.",
+          "answers": [
+            "hru"
+          ],
+          "hint": "Три літери, починається на h.",
+          "why": "Hru — гру."
+        }
+      ]
+    },
+    {
+      "title": "Прощання",
+      "goal": "Попрощатися після візиту.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Už půjdu",
+          "uk": "я вже піду",
+          "say": "уж пуйду",
+          "exCs": "Dobrý den, už půjdu.",
+          "exUk": "Добрий день, я вже піду."
+        },
+        {
+          "cs": "Děkuju za návštěvu",
+          "uk": "дякую за візит",
+          "say": "д’єкую за навштєву",
+          "exCs": "Ahoj, děkuju za návštěvu.",
+          "exUk": "Привіт, дякую за візит."
+        },
+        {
+          "cs": "Přijďte zase",
+          "uk": "приходьте ще",
+          "say": "пржійдте засе",
+          "exCs": "Promiňte, přijďte zase.",
+          "exUk": "Вибачте, приходьте ще."
+        },
+        {
+          "cs": "Rád jsem vás viděl",
+          "uk": "радий вас бачити",
+          "say": "рат ємс вас в’їдєл",
+          "exCs": "Děkuju, rád jsem vás viděl.",
+          "exUk": "Дякую, радий вас бачити."
+        },
+        {
+          "cs": "Hezký večer",
+          "uk": "гарного вечора",
+          "say": "гезкі вечер",
+          "exCs": "Ahoj, hezký večer.",
+          "exUk": "Привіт, гарного вечора."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти йдеш додому. Що кажеш?",
+          "right": "Už půjdu.",
+          "wrong": [
+            "Přijďte zase.",
+            "Hezký večer."
+          ],
+          "why": "Už půjdu — я вже піду."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Радий вас бачити.",
+          "right": "Promiňte, rád jsem vás viděl.",
+          "wrong": [
+            "Promiňte, viděl vás jsem rád je.",
+            "Je promiňte rád jsem vás viděl."
+          ],
+          "why": "Rád jsem vás viděl — радий вас бачити."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, гарного вечора». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, hezký večer vám všem.",
+          "why": "Hezký večer — гарного вечора."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я вже піду",
+              "Už půjdu"
+            ],
+            [
+              "дякую за візит",
+              "Děkuju za návštěvu"
+            ],
+            [
+              "приходьте ще",
+              "Přijďte zase"
+            ],
+            [
+              "радий вас бачити",
+              "Rád jsem vás viděl"
+            ],
+            [
+              "гарного вечора",
+              "Hezký večer"
+            ]
+          ],
+          "why": "Це фрази прощання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Už půjdu. Hezký večer. Káva je tady.",
+          "statement": "Це про прощання.",
+          "answer": true,
+          "why": "Hezký večer — гарного вечора."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У дверях.",
+          "dialogue": [
+            [
+              "Господар",
+              "Už půjdete?"
+            ],
+            [
+              "Ти",
+              "Ano, děkuju za návštěvu. Hezký večer."
+            ]
+          ],
+          "right": "Ти дякуєш за візит і прощаєшся.",
+          "wrong": [
+            "Ти залишаєшся ночувати.",
+            "Ти просиш рахунок."
+          ],
+          "why": "Děkuju za návštěvu — дякую за візит."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «вечір» без діакритики.",
+          "sentence": "Ahoj, hezký ___.",
+          "answers": [
+            "vecer"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Večer — вечір."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Приходьте ще.",
+          "sentence": "Dobrý den, [přijďte zase|už půjdu].",
+          "why": "Přijďte zase — приходьте ще."
+        }
+      ]
+    },
+    {
+      "title": "З життя: запрошення",
+      "goal": "Прочитати запрошення в гості.",
+      "repeat": [
+        "Pojďte dál prosím",
+        "Rozgostěte se",
+        "Láhev vína",
+        "Děkuji za pozvání",
+        "Chutnalo",
+        "Hrát hru",
+        "Deskovka",
+        "Hezký večer"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай запрошення.",
+          "title": "Pozvánka na večeři",
+          "fields": [
+            [
+              "Kdy",
+              "v sobotu v sedm"
+            ],
+            [
+              "Co",
+              "večeře a deskovka"
+            ],
+            [
+              "Kde",
+              "u nás doma"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "запрошення на вечерю",
+          "wrong": [
+            "оголошення про розпродаж одягу в магазині",
+            "інструкція до пральної машини для нових власників"
+          ],
+          "why": "Večeře a deskovka u nás doma: запрошення на вечерю."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Kamarád (SMS)",
+          "body": "Ahoj! Pojďte dál prosím, v sobotu máme večeři. Hrát hru a deskovka. Přineseš láhev vína? Díky.",
+          "question": "Що в SMS?",
+          "right": "друг запрошує на вечерю",
+          "wrong": [
+            "друг скасовує зустріч і їде в гори",
+            "друг просить гроші на новий телефон"
+          ],
+          "why": "Hrát hru a deskovka — гра й настільна гра."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Rozgostěte se»?",
+          "right": "почувайтеся як удома",
+          "wrong": [
+            "пляшка вина",
+            "приходьте ще"
+          ],
+          "why": "Rozgostěte se — почувайтеся як удома."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "пляшка вина",
+              "Láhev vína"
+            ],
+            [
+              "смакувало",
+              "Chutnalo"
+            ],
+            [
+              "настільна гра",
+              "Deskovka"
+            ],
+            [
+              "гарного вечора",
+              "Hezký večer"
+            ]
+          ],
+          "why": "Це слова про візит."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дякую за запрошення.",
+          "right": "Ahoj, děkuji za pozvání.",
+          "wrong": [
+            "Ahoj, pozvání za děkuji je.",
+            "Je ahoj děkuji za pozvání."
+          ],
+          "why": "Děkuji za pozvání — дякую за запрошення."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (SMS)",
+          "body": "Ahoj! Děkuji za pozvání. Přijdu v sedm a přinesu láhev vína. Těším se na deskovku. Hezký večer!",
+          "question": "Що в SMS?",
+          "right": "ти приймаєш запрошення",
+          "wrong": [
+            "ти відмовляєшся й просиш рахунок",
+            "ти питаєш дорогу до вокзалу в місті"
+          ],
+          "why": "Děkuji za pozvání — дякую за запрошення."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pojďte dál prosím. Rozgostěte se. Káva je tady.",
+          "statement": "Це про гостей.",
+          "answer": true,
+          "why": "Rozgostěte se — почувайтеся як удома."
+        }
+      ]
+    },
+    {
+      "title": "Гра: вечірка",
+      "goal": "Закріпити слова для гостей у грі.",
+      "repeat": [
+        "Pojďte dál prosím",
+        "Přezuvky",
+        "Co si dáte k pití",
+        "Vezměte si",
+        "Láhev vína",
+        "Chutnalo",
+        "Deskovka",
+        "Hezký večer"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт на вечірці. З’єднай.",
+          "pairs": [
+            [
+              "заходьте будь ласка",
+              "Pojďte dál prosím"
+            ],
+            [
+              "капці для гостей",
+              "Přezuvky"
+            ],
+            [
+              "пляшка вина",
+              "Láhev vína"
+            ],
+            [
+              "настільна гра",
+              "Deskovka"
+            ],
+            [
+              "гарного вечора",
+              "Hezký večer"
+            ]
+          ],
+          "why": "Це фрази для вечірки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Pojďte dál prosím.",
+            "Ty: Co si dáte k pití?",
+            "Host: Vodu, děkuju.",
+            "Ty: Vezměte si a rozgostěte se."
+          ],
+          "why": "Спершу запрошення, потім напій."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «смакувало»?",
+          "right": "Chutnalo",
+          "wrong": [
+            "Přezuvky dnes",
+            "Láhev vína hned"
+          ],
+          "why": "Chutnalo — смакувало."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, vezměte si? Deskovka.",
+          "statement": "Це про гостей.",
+          "answer": true,
+          "why": "Deskovka — настільна гра."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Гарного вечора.",
+          "right": "Dobrý den, hezký večer.",
+          "wrong": [
+            "Dobrý den, večer hezký je.",
+            "Je dobrý den hezký večer."
+          ],
+          "why": "Hezký večer — гарного вечора."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Pojďte} dál prosím.",
+            "{Láhev} vína.",
+            "{Hezký} večer."
+          ],
+          "extra": [
+            "přezuvky"
+          ],
+          "why": "Це фрази для гостей."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, візьміть». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, vezměte si dort prosím.",
+          "why": "Vezměte si — візьміть."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «знову» без діакритики.",
+          "sentence": "Dobrý den, přijďte ___.",
+          "answers": [
+            "zase"
+          ],
+          "hint": "Чотири літери, починається на z.",
+          "why": "Zase — знову."
+        }
+      ]
+    }
+  ]
+}

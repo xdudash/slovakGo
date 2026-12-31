@@ -10,6 +10,9 @@ import type { UserRole } from "../types";
 import { trackMetaPage } from "../../shared/metaPixel";
 import { syncMetaBilling } from "../services/metaConversions";
 import { isNativeApp } from "../services/platform";
+import { brand, brandName } from "../brand";
+import { misc } from "../locales/misc";
+import { currentApp } from "../services/currentApp";
 import { useT } from "../i18n";
 import "../styles/globals.css";
 import "../styles/student-experience.css";
@@ -43,22 +46,23 @@ function EntryRedirect() {
   const { data, currentUserId } = useAppStore();
   const user = selectCurrentUser(data, currentUserId);
   // New iPhone users land on sign-up (Apple first); "Увійти" is one tap away there.
-  if (!user) return isNativeApp ? <Navigate to="/register" replace /> : <LandingPage />;
+  if (!user) return isNativeApp || !currentApp.web ? <Navigate to="/register" replace /> : <LandingPage />;
   if (user.role === "student" && !user.onboardingDone) {
     return <Navigate to="/onboarding" replace />;
   }
   return <Navigate to={roleHome(user.role)} replace />;
 }
 
-function AppLoadingScreen({ message = "Готуємо твій навчальний шлях…" }: { message?: string }) {
+function AppLoadingScreen({ message }: { message?: string }) {
+  const { lang } = useT();
   return (
     <main className="app-loading-screen" role="status" aria-live="polite">
       <div className="app-loading-brand">
         <GuideCharacter className="app-loading-companion" />
-        <strong>SlovakGO</strong>
+        <strong>{brandName(lang)}</strong>
       </div>
       <div className="app-loading-bar" aria-hidden="true"><span /></div>
-      <p>{message}</p>
+      <p>{message ?? misc(lang).loadingPath}</p>
     </main>
   );
 }
@@ -122,10 +126,10 @@ export function App() {
     <>
     {!isNativeApp && <Analytics />}
     {!isNativeApp && <SpeedInsights />}
-    <Suspense fallback={<AppLoadingScreen message="Відкриваємо SlovakGO…" />}>
+    <Suspense fallback={<AppLoadingScreen message={misc(lang).opening} />}>
       <Routes>
         <Route path="/" element={<EntryRedirect />} />
-        <Route path="/demo" element={<DemoLesson />} />
+        <Route path="/demo" element={brand.slovakExtras ? <DemoLesson /> : <Navigate to="/register" replace />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
@@ -134,7 +138,7 @@ export function App() {
         <Route path="/payment/success" element={<PaymentSuccess />} />
         <Route path="/payment/cancel" element={<PaymentCancel />} />
         <Route path="/onboarding" element={<Onboarding />} />
-        <Route path="/placement-test" element={<PlacementTest />} />
+        <Route path="/placement-test" element={brand.slovakExtras ? <PlacementTest /> : <Navigate to="/onboarding" replace />} />
         <Route
           path="/app/*"
           element={

@@ -1,0 +1,1336 @@
+{
+ "id": "pl-a2-u033",
+ "lessons": [
+  {
+   "title": "У касі: який квиток і скільки місць",
+   "goal": "Попросити квиток у касі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Ile wynosi cena biletu",
+     "uk": "скільки коштує квиток",
+     "say": "іле винощі цена білету",
+     "exCs": "Dzień dobry, ile wynosi cena biletu?",
+     "exUk": "Добрий день, скільки коштує квиток?"
+    },
+    {
+     "cs": "Bilet w jedną stronę",
+     "uk": "квиток в один бік",
+     "say": "білет в єднон строне",
+     "exCs": "Dzień dobry, bilet w jedną stronę.",
+     "exUk": "Добрий день, квиток в один бік."
+    },
+    {
+     "cs": "Bilet powrotny",
+     "uk": "квиток туди й назад",
+     "say": "білет повротни",
+     "exCs": "Przepraszam, bilet powrotny.",
+     "exUk": "Вибачте, квиток туди й назад."
+    },
+    {
+     "cs": "Jedno miejsce",
+     "uk": "одне місце",
+     "say": "єдно мєйсце",
+     "exCs": "Przepraszam, jedno miejsce.",
+     "exUk": "Вибачте, одне місце."
+    },
+    {
+     "cs": "Dwa miejsca",
+     "uk": "два місця",
+     "say": "два мєйсца",
+     "exCs": "Dziękuję, dwa miejsca.",
+     "exUk": "Дякую, два місця."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти підійшов до каси. Що питаєш про ціну?",
+     "right": "Ile wynosi cena biletu?",
+     "wrong": [
+      "Jedno miejsce.",
+      "Dwa miejsca."
+     ],
+     "why": "Ile wynosi cena biletu — скільки коштує квиток."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки коштує квиток",
+       "Ile wynosi cena biletu"
+      ],
+      [
+       "квиток в один бік",
+       "Bilet w jedną stronę"
+      ],
+      [
+       "квиток туди й назад",
+       "Bilet powrotny"
+      ],
+      [
+       "одне місце",
+       "Jedno miejsce"
+      ],
+      [
+       "два місця",
+       "Dwa miejsca"
+      ]
+     ],
+     "why": "Це фрази для каси."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Bilet w jedną stronę. Bilet powrotny. Kawa jest tutaj.",
+     "statement": "Це про квитки.",
+     "answer": true,
+     "why": "Bilet powrotny — квиток туди й назад."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У касі.",
+     "dialogue": [
+      [
+       "Kasjerka",
+       "Dzień dobry. Czego pan sobie życzy?"
+      ],
+      [
+       "Ty",
+       "Bilet powrotny. Dwa miejsca."
+      ]
+     ],
+     "right": "Тобі треба два місця туди й назад.",
+     "wrong": [
+      "Тобі треба одне місце в один бік.",
+      "Ти питаєш про ціну."
+     ],
+     "why": "Dwa miejsca — два місця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «місця».",
+     "sentence": "Dziękuję, dwa ___.",
+     "answers": [
+      "miejsca"
+     ],
+     "hint": "Починається на m, сім літер.",
+     "why": "miejsca — місця. Без діакритики miejsca."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі треба одне місце.",
+     "sentence": "Przepraszam, [jedno miejsce|dwa miejsca].",
+     "why": "Jedno miejsce — одне місце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Квиток в один бік.",
+     "right": "Dzień dobry, bilet w jedną stronę.",
+     "wrong": [
+      "Dzień dobry, bilet w jedną stronę jest.",
+      "Jest dzień dobry bilet w jedną stronę."
+     ],
+     "why": "Bilet w jedną stronę — квиток в один бік."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, скільки коштує квиток». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, ile wynosi cena biletu do Poznania?",
+     "why": "Ile wynosi cena biletu — скільки коштує квиток."
+    }
+   ]
+  },
+  {
+   "title": "Відправлення, прибуття, платформа",
+   "goal": "Читати табло на вокзалі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Odjazd o ósmej",
+     "uk": "відправлення о восьмій",
+     "say": "одьязд о усмей",
+     "exCs": "Dzień dobry, odjazd o ósmej.",
+     "exUk": "Добрий день, відправлення о восьмій."
+    },
+    {
+     "cs": "Przyjazd o dziewiątej",
+     "uk": "прибуття о дев’ятій",
+     "say": "пшиязд о джевонтей",
+     "exCs": "Dzień dobry, przyjazd o dziewiątej.",
+     "exUk": "Добрий день, прибуття о дев’ятій."
+    },
+    {
+     "cs": "Peron numer trzy",
+     "uk": "платформа номер три",
+     "say": "перон нумер тши",
+     "exCs": "Przepraszam, peron numer trzy.",
+     "exUk": "Вибачте, платформа номер три."
+    },
+    {
+     "cs": "Peron jest wolny",
+     "uk": "платформа вільна",
+     "say": "перон єст вольни",
+     "exCs": "Przepraszam, peron jest wolny.",
+     "exUk": "Вибачте, платформа вільна."
+    },
+    {
+     "cs": "Automat z biletami",
+     "uk": "автомат для квитків",
+     "say": "аутомат з білетамі",
+     "exCs": "Dziękuję, automat z biletami.",
+     "exUk": "Дякую, автомат для квитків."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На табло час поїзда. Що кажеш про відправлення?",
+     "right": "Odjazd o ósmej.",
+     "wrong": [
+      "Przyjazd o dziewiątej.",
+      "Peron jest wolny."
+     ],
+     "why": "Odjazd o ósmej — відправлення о восьмій."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Odjazd o ósmej. Przyjazd o dziewiątej. Kawa jest tutaj.",
+     "statement": "Це про розклад.",
+     "answer": true,
+     "why": "Przyjazd o dziewiątej — прибуття о дев’ятій."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Turysta",
+       "Dokąd mam iść?"
+      ],
+      [
+       "Ty",
+       "Peron numer trzy. Peron jest wolny."
+      ]
+     ],
+     "right": "Іти треба на третю платформу.",
+     "wrong": [
+      "Іти треба до автомата.",
+      "Поїзд уже приїхав."
+     ],
+     "why": "Peron numer trzy — платформа номер три."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вісім».",
+     "sentence": "Dzień dobry, odjazd o godz. ___.",
+     "answers": [
+      "osiem"
+     ],
+     "hint": "Починається на o, п’ять літер.",
+     "why": "Osiem — вісім."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Платформа вільна.",
+     "sentence": "Dziękuję, [peron jest wolny|odjazd o ósmej].",
+     "why": "Peron jest wolny — платформа вільна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Автомат для квитків.",
+     "right": "Przepraszam, automat z biletami.",
+     "wrong": [
+      "Przepraszam, bilety z automat jest.",
+      "Jest przepraszam automat z biletami."
+     ],
+     "why": "Automat z biletami — автомат для квитків."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, прибуття о дев’ятій». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, przyjazd o dziewiątej na peron.",
+     "why": "Przyjazd o dziewiątej — прибуття о дев’ятій."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відправлення о восьмій",
+       "Odjazd o ósmej"
+      ],
+      [
+       "прибуття о дев’ятій",
+       "Przyjazd o dziewiątej"
+      ],
+      [
+       "платформа номер три",
+       "Peron numer trzy"
+      ],
+      [
+       "платформа вільна",
+       "Peron jest wolny"
+      ],
+      [
+       "автомат для квитків",
+       "Automat z biletami"
+      ]
+     ],
+     "why": "Це фрази для вокзалу."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: каса й табло",
+   "goal": "Повторити фрази про квиток і розклад.",
+   "repeat": [
+    "Ile wynosi cena biletu",
+    "Bilet powrotny",
+    "Jedno miejsce",
+    "Odjazd o ósmej",
+    "Przyjazd o dziewiątej",
+    "Peron numer trzy",
+    "Peron jest wolny",
+    "Automat z biletami"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки коштує квиток",
+       "Ile wynosi cena biletu"
+      ],
+      [
+       "квиток туди й назад",
+       "Bilet powrotny"
+      ],
+      [
+       "одне місце",
+       "Jedno miejsce"
+      ],
+      [
+       "відправлення о восьмій",
+       "Odjazd o ósmej"
+      ],
+      [
+       "прибуття о дев’ятій",
+       "Przyjazd o dziewiątej"
+      ]
+     ],
+     "why": "Це фрази про квиток і розклад."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kasjerka: Dzień dobry. Czego sobie życzycie?",
+      "Ty: Bilet powrotny. Jedno miejsce.",
+      "Kasjerka: Odjazd o ósmej.",
+      "Ty: Peron numer trzy? Dziękuję."
+     ],
+     "why": "Спершу квиток, потім платформа."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «платформа номер три»?",
+     "right": "Peron numer trzy",
+     "wrong": [
+      "Automat z biletami teraz",
+      "Odjazd o ósmej dziś"
+     ],
+     "why": "Peron numer trzy — платформа номер три."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, peron jest wolny. Odjazd o ósmej.",
+     "statement": "Платформа вільна.",
+     "answer": true,
+     "why": "Peron jest wolny — платформа вільна."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Dzień dobry, [ile wynosi cena biletu|automat z biletami].",
+     "why": "Ile wynosi cena biletu — скільки коштує квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вільна». Без діакритики.",
+     "sentence": "Dziękuję, peron jest ___.",
+     "answers": [
+      "dostepny"
+     ],
+     "hint": "Починається на d, вісім літер.",
+     "why": "Dostępny — вільний. Без діакритики dostępny."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Одне місце.",
+     "right": "Dziękuję, jedno miejsce.",
+     "wrong": [
+      "Dziękuję, miejsce jedno jest.",
+      "Jest dziękuję jedno miejsce."
+     ],
+     "why": "Jedno miejsce — одне місце."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, квиток туди й назад». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, bilet powrotny do Warszawy proszę.",
+     "why": "Bilet powrotny — квиток туди й назад."
+    }
+   ]
+  },
+  {
+   "title": "Пересадка, контроль, черга",
+   "goal": "Розібратися з пересадкою й контролем.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Przesiadam się",
+     "uk": "пересаджуюсь",
+     "say": "пшешадам шє",
+     "exCs": "Dzień dobry, przesiadam się.",
+     "exUk": "Добрий день, пересаджуюсь."
+    },
+    {
+     "cs": "Mam przesiadkę",
+     "uk": "в мене пересадка",
+     "say": "мам пшешатку",
+     "exCs": "Dzień dobry, mam przesiadkę.",
+     "exUk": "Добрий день, в мене пересадка."
+    },
+    {
+     "cs": "Kontrola biletów",
+     "uk": "контроль квитків",
+     "say": "контроля білетув",
+     "exCs": "Przepraszam, kontrola biletów.",
+     "exUk": "Вибачте, контроль квитків."
+    },
+    {
+     "cs": "Ważny bilet",
+     "uk": "дійсний квиток",
+     "say": "важни білет",
+     "exCs": "Przepraszam, ważny bilet.",
+     "exUk": "Вибачте, дійсний квиток."
+    },
+    {
+     "cs": "Jest tu kolejka",
+     "uk": "тут є черга",
+     "say": "єст ту колєйка",
+     "exCs": "Dziękuję, jest tu kolejka.",
+     "exUk": "Дякую, тут є черга."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти міняєш поїзд. Що кажеш?",
+     "right": "Przesiadam się.",
+     "wrong": [
+      "Jest tu kolejka.",
+      "Ważny bilet."
+     ],
+     "why": "Przesiadam się — пересаджуюсь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У поїзді.",
+     "dialogue": [
+      [
+       "Konduktor",
+       "Kontrola biletów."
+      ],
+      [
+       "Ty",
+       "Dzień dobry. Ważny bilet."
+      ]
+     ],
+     "right": "Ти показуєш дійсний квиток.",
+     "wrong": [
+      "Ти стоїш у черзі.",
+      "Ти пересаджуєшся."
+     ],
+     "why": "Ważny bilet — дійсний квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «черга».",
+     "sentence": "Dziękuję, jest tu ___.",
+     "answers": [
+      "kolejka"
+     ],
+     "hint": "Починається на k, сім літер.",
+     "why": "Kolejka — черга."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тут є черга.",
+     "sentence": "Przepraszam, [jest tu kolejka|przesiadam się].",
+     "why": "Jest tu kolejka — тут є черга."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "В мене пересадка.",
+     "right": "Dzień dobry, mam przesiadkę.",
+     "wrong": [
+      "Dzień dobry, przesiadkę mam jest.",
+      "Jest dzień dobry mam przesiadkę."
+     ],
+     "why": "Mam przesiadkę — в мене пересадка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, контроль квитків». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, kontrola biletów w pociągu.",
+     "why": "Kontrola biletów — контроль квитків."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пересаджуюсь",
+       "Przesiadam się"
+      ],
+      [
+       "в мене пересадка",
+       "Mam przesiadkę"
+      ],
+      [
+       "контроль квитків",
+       "Kontrola biletów"
+      ],
+      [
+       "дійсний квиток",
+       "Ważny bilet"
+      ],
+      [
+       "тут є черга",
+       "Jest tu kolejka"
+      ]
+     ],
+     "why": "Це фрази для поїздки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przesiadam się. Mam przesiadkę. Kawa jest tutaj.",
+     "statement": "Це про пересадку.",
+     "answer": true,
+     "why": "Mam przesiadkę — в мене пересадка."
+    }
+   ]
+  },
+  {
+   "title": "Встигаю, не встигаю, скасований рейс",
+   "goal": "Сказати, чи встигаєш на поїзд.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Dojedziemy na czas",
+     "uk": "приїдемо вчасно",
+     "say": "дойедзєми на час",
+     "exCs": "Dzień dobry, dojedziemy na czas.",
+     "exUk": "Добрий день, приїдемо вчасно."
+    },
+    {
+     "cs": "Dojedziemy z opóźnieniem",
+     "uk": "приїдемо пізно",
+     "say": "дойедзєми з опужнєнєм",
+     "exCs": "Dzień dobry, dojedziemy z opóźnieniem.",
+     "exUk": "Добрий день, приїдемо пізно."
+    },
+    {
+     "cs": "Nie zdążę",
+     "uk": "я не встигаю",
+     "say": "нє здонже",
+     "exCs": "Przepraszam, nie zdążę.",
+     "exUk": "Вибачте, я не встигаю."
+    },
+    {
+     "cs": "Zdążę",
+     "uk": "я встигаю",
+     "say": "здонже",
+     "exCs": "Przepraszam, zdążę.",
+     "exUk": "Вибачте, я встигаю."
+    },
+    {
+     "cs": "Odwołane połączenie",
+     "uk": "скасований рейс",
+     "say": "одволане поуонченє",
+     "exCs": "Dziękuję, odwołane połączenie.",
+     "exUk": "Дякую, скасований рейс."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти біжиш, поїзд скоро поїде. Що кажеш?",
+     "right": "Nie zdążę.",
+     "wrong": [
+      "Zdążę.",
+      "Dojedziemy na czas."
+     ],
+     "why": "Nie zdążę — я не встигаю."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вчасно».",
+     "sentence": "Dzień dobry, dojedziemy ___.",
+     "answers": [
+      "na czas"
+     ],
+     "hint": "Починається на n, сім літер.",
+     "why": "Na czas — вчасно. Без діакритики na czas."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти встигаєш.",
+     "sentence": "Przepraszam, [zdążę|nie zdążę].",
+     "why": "Zdążę — я встигаю."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Скасований рейс.",
+     "right": "Dziękuję, odwołane połączenie.",
+     "wrong": [
+      "Dziękuję, połączenie odwołane jest.",
+      "Jest dziękuję odwołane połączenie."
+     ],
+     "why": "Odwołane połączenie — скасований рейс."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, приїдемо пізно». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, dojedziemy z opóźnieniem na dworzec.",
+     "why": "Dojedziemy z opóźnieniem — приїдемо пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "приїдемо вчасно",
+       "Dojedziemy na czas"
+      ],
+      [
+       "приїдемо пізно",
+       "Dojedziemy z opóźnieniem"
+      ],
+      [
+       "я не встигаю",
+       "Nie zdążę"
+      ],
+      [
+       "я встигаю",
+       "Zdążę"
+      ],
+      [
+       "скасований рейс",
+       "Odwołane połączenie"
+      ]
+     ],
+     "why": "Це фрази про час у дорозі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dojedziemy z opóźnieniem. Odwołane połączenie. Kawa jest tutaj.",
+     "statement": "Це про запізнення.",
+     "answer": true,
+     "why": "Dojedziemy z opóźnieniem — приїдемо пізно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "По телефону.",
+     "dialogue": [
+      [
+       "Kolega",
+       "Zdążysz?"
+      ],
+      [
+       "Ty",
+       "Nie. Nie zdążę. Odwołane połączenie."
+      ]
+     ],
+     "right": "Ти не встигаєш, рейс скасовано.",
+     "wrong": [
+      "Ти встигаєш.",
+      "Ти приїдеш вчасно."
+     ],
+     "why": "Nie zdążę — я не встигаю."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на вокзалі",
+   "goal": "Закріпити розмову про рейси.",
+   "repeat": [
+    "Przesiadam się",
+    "Mam przesiadkę",
+    "Ważny bilet",
+    "Jest tu kolejka",
+    "Dojedziemy na czas",
+    "Nie zdążę",
+    "Dziękuję",
+    "Przepraszam"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Cześć. Zdążysz?",
+      "Ty: Nie zdążę. Jest tu kolejka.",
+      "Kolega: A przesiadka?",
+      "Ty: Mam przesiadkę. Dojedziemy z opóźnieniem. Dziękuję."
+     ],
+     "why": "Через чергу ти не встигаєш."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Konduktor",
+       "Macie ważny bilet?"
+      ],
+      [
+       "Ty",
+       "Przepraszam, ważny bilet. Przesiadam się."
+      ]
+     ],
+     "right": "Квиток дійсний, ти пересаджуєшся.",
+     "wrong": [
+      "Квиток недійсний.",
+      "Ти стоїш у черзі."
+     ],
+     "why": "Ważny bilet — дійсний квиток."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, приїдемо вчасно». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, dojedziemy na czas na dworzec dziś.",
+     "why": "Dojedziemy na czas — приїдемо вчасно."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Пересаджуєшся",
+       "Przesiadam się."
+      ],
+      [
+       "Пересадка є",
+       "Mam przesiadkę."
+      ],
+      [
+       "Квиток дійсний",
+       "Ważny bilet."
+      ],
+      [
+       "Є черга",
+       "Jest tu kolejka."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я не встигаю.",
+     "right": "Dziękuję, nie zdążę.",
+     "wrong": [
+      "Dziękuję, nie zdążę jest.",
+      "Jest dziękuję nie zdążę."
+     ],
+     "why": "Nie zdążę — я не встигаю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, dojedziemy na czas. Nie zdążę.",
+     "statement": "Ти кажеш обидві фрази.",
+     "answer": true,
+     "why": "Dojedziemy na czas — приїдемо вчасно."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «тут є черга»?",
+     "right": "Jest tu kolejka",
+     "wrong": [
+      "Nie zdążę dziś zaraz",
+      "Przesiadam się tutaj"
+     ],
+     "why": "Jest tu kolejka — тут є черга."
+    }
+   ]
+  },
+  {
+   "title": "Наступний рейс, віконце каси, годинник",
+   "goal": "Орієнтуватися, коли рейсів багато.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Następne połączenie",
+     "uk": "наступний рейс",
+     "say": "настемпне поуонченє",
+     "exCs": "Dzień dobry, następne połączenie.",
+     "exUk": "Добрий день, наступний рейс."
+    },
+    {
+     "cs": "Połączenie jedzie co godzinę",
+     "uk": "рейс їде щогодини",
+     "say": "поуонченє єдзє цо годзіне",
+     "exCs": "Dzień dobry, połączenie jedzie co godzinę.",
+     "exUk": "Добрий день, рейс їде щогодини."
+    },
+    {
+     "cs": "Szybka jest zamknięta",
+     "uk": "віконце зачинене",
+     "say": "шибка йест замкніента",
+     "exCs": "Przepraszam, okienko jest zamknięte.",
+     "exUk": "Вибачте, віконце зачинене."
+    },
+    {
+     "cs": "Okienko jest otwarte",
+     "uk": "віконце відчинене",
+     "say": "окєнко єст отварте",
+     "exCs": "Przepraszam, okienko jest otwarte.",
+     "exUk": "Вибачте, віконце відчинене."
+    },
+    {
+     "cs": "Zegar na dworcu",
+     "uk": "годинник на вокзалі",
+     "say": "зеґар на дворцу",
+     "exCs": "Dziękuję, zegar na dworcu.",
+     "exUk": "Дякую, годинник на вокзалі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Твій рейс поїхав. Що кажеш?",
+     "right": "Następne połączenie.",
+     "wrong": [
+      "Szybka jest zamknięta.",
+      "Zegar na dworcu."
+     ],
+     "why": "Następne połączenie — наступний рейс."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Віконце відчинене.",
+     "sentence": "Dzień dobry, [okienko jest otwarte|okienko jest zamknięte].",
+     "why": "Okienko jest otwarte — віконце відчинене."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Годинник на вокзалі.",
+     "right": "Dziękuję, zegar na dworcu.",
+     "wrong": [
+      "Dziękuję, dworcu zegar na jest.",
+      "Jest dziękuję zegar na dworcu."
+     ],
+     "why": "Zegar na dworcu — годинник на вокзалі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, віконце зачинене». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, okienko jest zamknięte do rana.",
+     "why": "Szybka jest zamknięta — віконце зачинене."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "наступний рейс",
+       "Następne połączenie"
+      ],
+      [
+       "рейс їде щогодини",
+       "Połączenie jedzie co godzinę"
+      ],
+      [
+       "віконце зачинене",
+       "Szybka jest zamknięta"
+      ],
+      [
+       "віконце відчинене",
+       "Okienko jest otwarte"
+      ],
+      [
+       "годинник на вокзалі",
+       "Zegar na dworcu"
+      ]
+     ],
+     "why": "Це фрази про вокзал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Następne połączenie. Okienko jest otwarte. Kawa jest tutaj.",
+     "statement": "Це про вокзал.",
+     "answer": true,
+     "why": "Okienko jest otwarte — віконце відчинене."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вокзалі.",
+     "dialogue": [
+      [
+       "Turysta",
+       "Kiedy jedzie następne połączenie?"
+      ],
+      [
+       "Ty",
+       "Połączenie jedzie co godzinę. Okienko jest zamknięte."
+      ]
+     ],
+     "right": "Рейси щогодини, віконце зачинене.",
+     "wrong": [
+      "Віконце відчинене.",
+      "Рейс скасований."
+     ],
+     "why": "Połączenie jedzie co godzinę — рейс їде щогодини."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «зачинене». Без діакритики.",
+     "sentence": "Przepraszam, okienko jest ___.",
+     "answers": [
+      "zamkniete"
+     ],
+     "hint": "Починається на z, дев’ять літер.",
+     "why": "zamknięte — зачинене. Без діакритики zamknięte."
+    }
+   ]
+  },
+  {
+   "title": "Знижки: діти, пенсіонери, студенти",
+   "goal": "Розуміти знижки на квитки.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Bilet jest tani",
+     "uk": "проїзний дешевий",
+     "say": "білет єст тані",
+     "exCs": "Dzień dobry, bilet jest tani.",
+     "exUk": "Добрий день, проїзний дешевий."
+    },
+    {
+     "cs": "Bilet jest drogi",
+     "uk": "проїзний дорогий",
+     "say": "білет єст дроґі",
+     "exCs": "Dzień dobry, bilet jest drogi.",
+     "exUk": "Добрий день, проїзний дорогий."
+    },
+    {
+     "cs": "Zniżka dla dzieci",
+     "uk": "знижка для дітей",
+     "say": "зьнішка дла джєчі",
+     "exCs": "Przepraszam, zniżka dla dzieci.",
+     "exUk": "Вибачте, знижка для дітей."
+    },
+    {
+     "cs": "Zniżka dla seniorów",
+     "uk": "знижка для пенсіонерів",
+     "say": "зьнішка дла сеньюруф",
+     "exCs": "Przepraszam, zniżka dla seniorów.",
+     "exUk": "Вибачте, знижка для пенсіонерів."
+    },
+    {
+     "cs": "Zniżka studencka",
+     "uk": "знижка для студентів",
+     "say": "зьнішка студенцка",
+     "exCs": "Dziękuję, zniżka studencka.",
+     "exUk": "Дякую, знижка для студентів."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про дешевий проїзний. Що кажеш?",
+     "right": "Bilet jest tani.",
+     "wrong": [
+      "Bilet jest drogi.",
+      "Zniżka dla dzieci."
+     ],
+     "why": "Bilet jest tani — проїзний дешевий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Проїзний дорогий.",
+     "right": "Przepraszam, bilet jest drogi.",
+     "wrong": [
+      "Przepraszam, drogi bilet jest jest.",
+      "Jest przepraszam bilet jest drogi."
+     ],
+     "why": "Bilet jest drogi — проїзний дорогий."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, знижка для дітей». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, zniżka dla dzieci tutaj obowiązuje.",
+     "why": "Zniżka dla dzieci — знижка для дітей."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "проїзний дешевий",
+       "Bilet jest tani"
+      ],
+      [
+       "проїзний дорогий",
+       "Bilet jest drogi"
+      ],
+      [
+       "знижка для дітей",
+       "Zniżka dla dzieci"
+      ],
+      [
+       "знижка для пенсіонерів",
+       "Zniżka dla seniorów"
+      ],
+      [
+       "знижка для студентів",
+       "Zniżka studencka"
+      ]
+     ],
+     "why": "Це фрази про ціни."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zniżka dla dzieci. Zniżka dla seniorów. Kawa jest tutaj.",
+     "statement": "Це про знижки.",
+     "answer": true,
+     "why": "Zniżka dla seniorów — знижка для пенсіонерів."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У касі.",
+     "dialogue": [
+      [
+       "Babcia",
+       "Jest tu zniżka?"
+      ],
+      [
+       "Ty",
+       "Tak. Zniżka dla seniorów. A zniżka dla dzieci."
+      ]
+     ],
+     "right": "Є знижка для пенсіонерів і дітей.",
+     "wrong": [
+      "Є тільки студентська знижка.",
+      "Знижок немає."
+     ],
+     "why": "Zniżka dla dzieci — знижка для дітей."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «дешевий».",
+     "sentence": "Dzień dobry, bilet jest ___.",
+     "answers": [
+      "tani"
+     ],
+     "hint": "Починається на t, чотири літери.",
+     "why": "tani — дешевий. Без діакритики tani."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Знижка для студентів.",
+     "sentence": "Dziękuję, [zniżka studencka|zniżka dla dzieci].",
+     "why": "Zniżka studencka — знижка для студентів."
+    }
+   ]
+  },
+  {
+   "title": "З життя: табло, SMS і розклад",
+   "goal": "Прочитати табло й повідомлення.",
+   "repeat": [
+    "Bilet powrotny",
+    "Odjazd o ósmej",
+    "Peron numer trzy",
+    "Dojedziemy na czas",
+    "Nie zdążę",
+    "Następne połączenie",
+    "Dziękuję",
+    "Cześć"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай табло на вокзалі.",
+     "title": "Odjazdy",
+     "fields": [
+      [
+       "Poznań",
+       "8:00"
+      ],
+      [
+       "Peron główny",
+       "3"
+      ],
+      [
+       "Odwołane połączenie",
+       "9:00"
+      ]
+     ],
+     "question": "Звідки поїзд о восьмій?",
+     "right": "з третьої платформи",
+     "wrong": [
+      "з другої платформи й із запізненням",
+      "з каси біля входу на вокзал"
+     ],
+     "why": "Peron 3: платформа номер три."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Kolega (SMS)",
+     "body": "Cześć! Mam bilet powrotny. Odjazd o ósmej, peron numer trzy. Dojedziemy na czas. Czekam na ciebie.",
+     "question": "Що в SMS?",
+     "right": "друг має квиток туди й назад і чекає на платформі",
+     "wrong": [
+      "друг питає, скільки коштує квиток, і просить гроші",
+      "друг скасував поїздку й їде додому автобусом"
+     ],
+     "why": "Bilet powrotny — квиток туди й назад."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На табло «odjazd». Що це?",
+     "right": "відправлення",
+     "wrong": [
+      "прибуття",
+      "пересадка"
+     ],
+     "why": "Odjazd — відправлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "квиток туди й назад",
+       "Bilet powrotny"
+      ],
+      [
+       "платформа номер три",
+       "Peron numer trzy"
+      ],
+      [
+       "приїдемо вчасно",
+       "Dojedziemy na czas"
+      ],
+      [
+       "я не встигаю",
+       "Nie zdążę"
+      ]
+     ],
+     "why": "Це фрази про поїздку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відправлення о восьмій.",
+     "right": "Cześć, odjazd o ósmej.",
+     "wrong": [
+      "Cześć, o ósmej odjazd jest.",
+      "Jest cześć odjazd o ósmej."
+     ],
+     "why": "Odjazd o ósmej — відправлення о восьмій."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (SMS)",
+     "body": "Cześć! Nie zdążę. Połączenie jedzie co godzinę. Przyjadę późno, następne połączenie jest o dziewiątej. Dziękuję.",
+     "question": "Що в SMS?",
+     "right": "ти спізнюєшся й поїдеш наступним рейсом",
+     "wrong": [
+      "ти скасував поїздку, бо квиток був задорогий",
+      "ти просиш друга купити тобі квиток на потяг"
+     ],
+     "why": "Następne połączenie — наступний рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, nie zdążę. Następne połączenie jedzie za godzinę.",
+     "statement": "Ти їдеш наступним рейсом.",
+     "answer": true,
+     "why": "Następne połączenie — наступний рейс."
+    }
+   ]
+  },
+  {
+   "title": "Гра: на вокзал",
+   "goal": "Закріпити фрази про квиток і розклад у грі.",
+   "repeat": [
+    "Bilet w jedną stronę",
+    "Dwa miejsca",
+    "Przesiadam się",
+    "Dojedziemy z opóźnieniem",
+    "Odwołane połączenie",
+    "Zniżka dla dzieci",
+    "Dziękuję",
+    "Cześć"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт на вокзалі. З’єднай.",
+     "pairs": [
+      [
+       "квиток в один бік",
+       "Bilet w jedną stronę"
+      ],
+      [
+       "два місця",
+       "Dwa miejsca"
+      ],
+      [
+       "пересаджуюсь",
+       "Przesiadam się"
+      ],
+      [
+       "приїдемо пізно",
+       "Dojedziemy z opóźnieniem"
+      ],
+      [
+       "знижка для дітей",
+       "Zniżka dla dzieci"
+      ]
+     ],
+     "why": "Це фрази про вокзал."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kot: Miau. Bilet w jedną stronę.",
+      "Ty: Cześć. Dwa miejsca. Zniżka dla dzieci?",
+      "Kot: Odwołane połączenie. Przesiadam się.",
+      "Ty: Dobrze. Dojedziemy z opóźnieniem. Dziękuję."
+     ],
+     "why": "Спершу квитки, потім скасований рейс."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «скасований рейс»?",
+     "right": "Odwołane połączenie",
+     "wrong": [
+      "Dwa miejsca dziś",
+      "Przesiadam się zaraz"
+     ],
+     "why": "Odwołane połączenie — скасований рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, przesiadam się. Dojedziemy z opóźnieniem.",
+     "statement": "Ти пересаджуєшся.",
+     "answer": true,
+     "why": "Przesiadam się — пересаджуюсь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Два місця.",
+     "right": "Cześć, dwa miejsca.",
+     "wrong": [
+      "Cześć, miejsca dwa jest.",
+      "Jest cześć dwa miejsca."
+     ],
+     "why": "Dwa miejsca — два місця."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{W jedną stronę} bilecik.",
+      "{Przesiadam się} na następne.",
+      "{Odwołane} kurs."
+     ],
+     "extra": [
+      "powrotny"
+     ],
+     "why": "Це фрази про вокзал."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, знижка для дітей». Почни зі слова «Cześć».",
+     "sentence": "Cześć, zniżka dla dzieci obowiązuje dziś.",
+     "why": "Zniżka dla dzieci — знижка для дітей."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рейс».",
+     "sentence": "Cześć, następne ___.",
+     "answers": [
+      "kurs"
+     ],
+     "hint": "Починається на k, чотири літери.",
+     "why": "Kurs — рейс, з’єднання."
+    }
+   ]
+  }
+ ]
+}

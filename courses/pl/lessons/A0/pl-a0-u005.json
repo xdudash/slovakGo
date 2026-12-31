@@ -1,0 +1,1301 @@
+{
+ "id": "pl-a0-u005",
+ "lessons": [
+  {
+   "title": "У магазині: хліб, молоко, вода",
+   "goal": "Попросити хліб, молоко або воду й не загубитися біля прилавка.",
+   "repeat": [
+    "Dzień dobry",
+    "Ile to kosztuje"
+   ],
+   "words": [
+    {
+     "cs": "chleb",
+     "uk": "хліб",
+     "say": "хлеб",
+     "exCs": "Chleb jest tani.",
+     "exUk": "Хліб дешевий."
+    },
+    {
+     "cs": "mleko",
+     "uk": "молоко",
+     "say": "млеко",
+     "exCs": "Mleko, proszę.",
+     "exUk": "Молоко, будь ласка."
+    },
+    {
+     "cs": "woda",
+     "uk": "вода",
+     "say": "вода",
+     "exCs": "Woda jest za darmo.",
+     "exUk": "Вода безкоштовна."
+    },
+    {
+     "cs": "Poproszę",
+     "uk": "візьму",
+     "say": "попрошє",
+     "exCs": "Poproszę wodę.",
+     "exUk": "Візьму воду."
+    },
+    {
+     "cs": "Chleb, proszę",
+     "uk": "хліб будь ласка",
+     "say": "хлеб прошє",
+     "exCs": "Dzień dobry, chleb, proszę.",
+     "exUk": "Добрий день, хліб, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти в магазині й хочеш хліб. Що скажеш?",
+     "right": "Chleb, proszę.",
+     "wrong": [
+      "Woda, proszę.",
+      "Mleko, zero."
+     ],
+     "why": "Chleb — хліб, proszę — будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хліб",
+       "chleb"
+      ],
+      [
+       "молоко",
+       "mleko"
+      ],
+      [
+       "вода",
+       "woda"
+      ],
+      [
+       "візьму",
+       "Poproszę"
+      ]
+     ],
+     "why": "Chleb — хліб, mleko — молоко, woda — вода, poproszę — візьму."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти зайшов у магазин і хочеш молоко.",
+     "right": "Dzień dobry. Mleko, proszę.",
+     "wrong": [
+      "Dzień dobry. Mleko, nie mam.",
+      "Mleko, ile dzień dobry."
+     ],
+     "why": "Привітання, потім mleko, proszę."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, що ти хочеш. Що відповіси?",
+     "dialogue": [
+      [
+       "Sprzedawca",
+       "Dzień dobry. Co podać?"
+      ]
+     ],
+     "right": "Poproszę chleb.",
+     "wrong": [
+      "Chleb kosztuje dwa.",
+      "Ja nie mam chleba."
+     ],
+     "why": "Poproszę chleb — візьму хліб. Co podać питає, що ти візьмеш."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «молоко» без діакритики.",
+     "sentence": "Dzień dobry, ___, proszę.",
+     "answers": [
+      "mleko"
+     ],
+     "hint": "Починається на m, п’ять літер.",
+     "why": "Mleko — молоко. Без діакритики пишемо mleko."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dzień dobry. Poproszę wodę. Ile to kosztuje?",
+     "statement": "Людина хоче купити воду.",
+     "answer": true,
+     "why": "Poproszę wodę — візьму воду, ile to kosztuje — скільки це коштує."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хліб, будь ласка». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, chleb, proszę.",
+     "why": "Привітання, а потім chleb, proszę."
+    }
+   ]
+  },
+  {
+   "title": "Пакет, картка й чек",
+   "goal": "Сказати, що платиш карткою, що пакет не потрібен, і попросити чек.",
+   "repeat": [
+    "Chleb, proszę",
+    "Ile to kosztuje"
+   ],
+   "words": [
+    {
+     "cs": "torba",
+     "uk": "пакет",
+     "say": "торба",
+     "exCs": "Torba, proszę.",
+     "exUk": "Пакет, будь ласка."
+    },
+    {
+     "cs": "Bez torby",
+     "uk": "без пакета",
+     "say": "без торби",
+     "exCs": "Chleb, proszę. Bez torby.",
+     "exUk": "Хліб, будь ласка. Без пакета."
+    },
+    {
+     "cs": "Kartą, proszę",
+     "uk": "карткою будь ласка",
+     "say": "картон прошє",
+     "exCs": "Ile to kosztuje? Kartą, proszę.",
+     "exUk": "Скільки це коштує? Карткою, будь ласка."
+    },
+    {
+     "cs": "gotówką",
+     "uk": "готівкою",
+     "say": "готувкон",
+     "exCs": "Płacę gotówką.",
+     "exUk": "Плачу готівкою."
+    },
+    {
+     "cs": "paragon",
+     "uk": "чек",
+     "say": "парагон",
+     "exCs": "Paragon, proszę.",
+     "exUk": "Чек, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш заплатити карткою. Що скажеш?",
+     "right": "Kartą, proszę.",
+     "wrong": [
+      "Gotówką jest kartą.",
+      "Torba, proszę."
+     ],
+     "why": "Kartą, proszę — карткою, будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "пакет",
+       "torba"
+      ],
+      [
+       "без пакета",
+       "Bez torby"
+      ],
+      [
+       "готівкою",
+       "gotówką"
+      ],
+      [
+       "чек",
+       "paragon"
+      ]
+     ],
+     "why": "Torba — пакет, bez torby — без пакета, gotówką — готівкою, paragon — чек."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає про пакет. Тобі він не потрібен.",
+     "dialogue": [
+      [
+       "Sprzedawca",
+       "Czy chce pan torbę?"
+      ]
+     ],
+     "right": "Nie. Bez torby.",
+     "wrong": [
+      "Tak, bez torby.",
+      "Kartą, torba."
+     ],
+     "why": "Bez torby — без пакета. Czy chce pan torbę питає, чи потрібен пакет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ile to kosztuje? Chleb, proszę. Kartą. Bez torby.",
+     "statement": "Людина платить карткою й пакета не бере.",
+     "answer": true,
+     "why": "Kartą — карткою, bez torby — без пакета."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець питає, як платиш. Ти даєш готівку.",
+     "sentence": "Płacę [gotówką|kartą].",
+     "why": "Gotówką — готівкою. Платиш готівкою, тож gotówką."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «пакет» без діакритики.",
+     "sentence": "Chleb, proszę. ___, proszę.",
+     "answers": [
+      "torba"
+     ],
+     "hint": "Починається на t, п’ять літер.",
+     "why": "Torba — пакет. Без діакритики пишемо torba."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти заплатив і хочеш чек.",
+     "right": "Paragon, proszę.",
+     "wrong": [
+      "Torba, proszę.",
+      "Gotówką, proszę."
+     ],
+     "why": "Paragon — чек, а proszę — будь ласка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Карткою, будь ласка, без пакета». Почни зі слова «Kartą».",
+     "sentence": "Kartą, proszę, bez torby.",
+     "why": "Kartą, proszę — карткою, будь ласка, bez torby — без пакета."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: магазин",
+   "goal": "Повторити слова з магазину й числа.",
+   "repeat": [
+    "Dzień dobry",
+    "chleb",
+    "mleko",
+    "woda",
+    "Poproszę",
+    "torba",
+    "Kartą, proszę",
+    "Ile to kosztuje",
+    "Dwadzieścia złotych"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "хліб",
+       "chleb"
+      ],
+      [
+       "пакет",
+       "torba"
+      ],
+      [
+       "вода",
+       "woda"
+      ],
+      [
+       "чек",
+       "paragon"
+      ],
+      [
+       "молоко",
+       "mleko"
+      ]
+     ],
+     "why": "Це слова, які ти вже знаєш із магазину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dzień dobry. Chleb, proszę.",
+      "Sprzedawca: Dwadzieścia złotych.",
+      "Ty: Kartą, proszę.",
+      "Sprzedawca: Czy chce pan torbę?",
+      "Ty: Nie. Do widzenia."
+     ],
+     "why": "Привітання, прохання, ціна, оплата й пакет, прощання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dzień dobry. Poproszę mleko. Ile to kosztuje? Dwadzieścia złotych.",
+     "statement": "Молоко коштує двадцять крон.",
+     "answer": true,
+     "why": "Dwadzieścia złotych — двадцять крон."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «без пакета»?",
+     "right": "Bez torby",
+     "wrong": [
+      "Kartą, proszę",
+      "Poproszę wodę"
+     ],
+     "why": "Bez torby — без пакета."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Poproszę [wodę|torbę]. Mam pragnienie.",
+     "why": "Woda — це те, що п’ють, коли хочеться пити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «вода».",
+     "sentence": "Ile kosztuje ___? Pięć złotych.",
+     "answers": [
+      "woda"
+     ],
+     "hint": "Починається на w, чотири літери.",
+     "why": "Woda — вода."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш хліб і платиш карткою.",
+     "right": "Chleb, proszę. Kartą.",
+     "wrong": [
+      "Chleb, proszę. Gotówką kartą.",
+      "Kartą, proszę, chleb woda."
+     ],
+     "why": "Спершу товар, потім спосіб оплати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму молоко». Почни зі слова «Poproszę».",
+     "sentence": "Poproszę o mleko.",
+     "why": "Poproszę — візьму, mleko — молоко."
+    }
+   ]
+  },
+  {
+   "title": "Дякую, прошу, вибачте",
+   "goal": "Подякувати, відповісти на подяку й вибачитися.",
+   "repeat": [
+    "Dzień dobry",
+    "Do widzenia"
+   ],
+   "words": [
+    {
+     "cs": "Dziękuję",
+     "uk": "дякую",
+     "say": "дзєнкуйє",
+     "exCs": "Dziękuję, do widzenia.",
+     "exUk": "Дякую, до побачення."
+    },
+    {
+     "cs": "Proszę",
+     "uk": "прошу",
+     "say": "прошє",
+     "exCs": "Proszę, oto chleb.",
+     "exUk": "Прошу, ось хліб."
+    },
+    {
+     "cs": "Nie ma za co",
+     "uk": "нема за що",
+     "say": "нє ма за цо",
+     "exCs": "Dziękuję. Nie ma za co.",
+     "exUk": "Дякую. Нема за що."
+    },
+    {
+     "cs": "Przepraszam",
+     "uk": "вибачте",
+     "say": "пшепрашам",
+     "exCs": "Przepraszam, ile to kosztuje?",
+     "exUk": "Вибачте, скільки це коштує?"
+    },
+    {
+     "cs": "Coś jeszcze",
+     "uk": "ще щось",
+     "say": "цось єшче",
+     "exCs": "Coś jeszcze? Nie, dziękuję.",
+     "exUk": "Ще щось? Ні, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Продавець дав тобі хліб. Що скажеш?",
+     "right": "Dziękuję.",
+     "wrong": [
+      "Przepraszam.",
+      "Nie ma za co."
+     ],
+     "why": "Dziękuję — дякую."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "дякую",
+       "Dziękuję"
+      ],
+      [
+       "прошу",
+       "Proszę"
+      ],
+      [
+       "нема за що",
+       "Nie ma za co"
+      ],
+      [
+       "вибачте",
+       "Przepraszam"
+      ],
+      [
+       "ще щось",
+       "Coś jeszcze"
+      ]
+     ],
+     "why": "Це п’ять коротких слів ввічливості."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти сказав «Dziękuję». Продавець відповідає. Що це означає?",
+     "dialogue": [
+      [
+       "Ty",
+       "Dziękuję."
+      ],
+      [
+       "Sprzedawca",
+       "Nie ma za co."
+      ]
+     ],
+     "right": "Нема за що.",
+     "wrong": [
+      "Вибачте.",
+      "Скільки це коштує?"
+     ],
+     "why": "Nie ma za co — нема за що, відповідь на подяку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти наступив комусь на ногу в черзі.",
+     "right": "Przepraszam!",
+     "wrong": [
+      "Dziękuję!",
+      "Nie ma za co!"
+     ],
+     "why": "Przepraszam — вибачте."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sprzedawca: Proszę, chleb. Ty: Dziękuję. Sprzedawca: Nie ma za co.",
+     "statement": "Покупець подякував.",
+     "answer": true,
+     "why": "Dziękuję — дякую, не za co — відповідь."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець питає, чи ще щось.",
+     "sentence": "[Coś jeszcze|Dobranoc]? Nie, dziękuję.",
+     "why": "Coś jeszcze — ще щось. Це питання продавця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «дякую» без діакритики.",
+     "sentence": "___. Do widzenia.",
+     "answers": [
+      "dziekuje"
+     ],
+     "hint": "Починається на d, вісім літер.",
+     "why": "Dziękuję — дякую. Без діакритики пишемо dziękuję."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, скільки це коштує?». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, ile to kosztuje?",
+     "why": "Przepraszam — вибачте, а далі звичне питання про ціну."
+    }
+   ]
+  },
+  {
+   "title": "Це все. У вас є?",
+   "goal": "Спитати, чи є товар, і сказати, що це все.",
+   "repeat": [
+    "Dziękuję",
+    "Poproszę",
+    "chleb"
+   ],
+   "words": [
+    {
+     "cs": "To wszystko",
+     "uk": "це все",
+     "say": "то фшистко",
+     "exCs": "To wszystko, dziękuję.",
+     "exUk": "Це все, дякую."
+    },
+    {
+     "cs": "Czy jest",
+     "uk": "у вас є",
+     "say": "чи єст",
+     "exCs": "Czy jest mleko?",
+     "exUk": "У вас є молоко?"
+    },
+    {
+     "cs": "Nie mamy",
+     "uk": "у нас немає",
+     "say": "нє мами",
+     "exCs": "Mleka nie mamy.",
+     "exUk": "Молока в нас немає."
+    },
+    {
+     "cs": "ser",
+     "uk": "сир",
+     "say": "сер",
+     "exCs": "Poproszę ser.",
+     "exUk": "Візьму сир."
+    },
+    {
+     "cs": "masło",
+     "uk": "масло",
+     "say": "масуо",
+     "exCs": "Czy jest masło?",
+     "exUk": "У вас є масло?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи є молоко. Що скажеш?",
+     "right": "Czy jest mleko?",
+     "wrong": [
+      "Nie mamy mleka?",
+      "To wszystko?"
+     ],
+     "why": "Czy jest — у вас є."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "це все",
+       "To wszystko"
+      ],
+      [
+       "у вас є",
+       "Czy jest"
+      ],
+      [
+       "у нас немає",
+       "Nie mamy"
+      ],
+      [
+       "сир",
+       "ser"
+      ],
+      [
+       "масло",
+       "masło"
+      ]
+     ],
+     "why": "Це слова й фрази для розмови біля прилавка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про масло. Продавець каже «Nie mamy». Що це означає?",
+     "dialogue": [
+      [
+       "Ty",
+       "Czy jest masło?"
+      ],
+      [
+       "Sprzedawca",
+       "Nie mamy."
+      ]
+     ],
+     "right": "Масла немає.",
+     "wrong": [
+      "Масло є.",
+      "Масло дорого."
+     ],
+     "why": "Nie mamy — у нас немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти купив усе, що хотів.",
+     "right": "To wszystko, dziękuję.",
+     "wrong": [
+      "Ma pan wszystko, dziękuję.",
+      "Nie mamy, dziękuję."
+     ],
+     "why": "To wszystko — це все."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Продавець каже, що молока немає.",
+     "sentence": "Mleka [nie mamy|ma pan].",
+     "why": "Nie mamy — у нас немає."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «сир» без діакритики.",
+     "sentence": "Poproszę ___ i chleb.",
+     "answers": [
+      "ser"
+     ],
+     "hint": "Починається на s, три літери.",
+     "why": "Ser — сир. Без діакритики пишемо ser."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Czy jest ser? — Tak. Poproszę ser. To wszystko.",
+     "statement": "Людина купує сир.",
+     "answer": true,
+     "why": "Poproszę ser — візьму сир."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «У вас є масло й сир?». Почни зі слова «Czy».",
+     "sentence": "Czy jest masło i ser?",
+     "why": "Czy jest masło i ser — у вас є масло й сир."
+    }
+   ]
+  },
+  {
+   "title": "Розмова біля прилавка",
+   "goal": "Пройти всю розмову в магазині від привітання до прощання.",
+   "repeat": [
+    "Dzień dobry",
+    "Poproszę",
+    "Czy jest",
+    "Nie mamy",
+    "To wszystko",
+    "Kartą, proszę",
+    "Dziękuję",
+    "Do widzenia",
+    "chleb"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dzień dobry. Czy jest mleko?",
+      "Sprzedawca: Tak. Co podać?",
+      "Ty: Poproszę mleko i chleb.",
+      "Sprzedawca: To wszystko?",
+      "Ty: Tak, dziękuję. Kartą, proszę."
+     ],
+     "why": "Розмова іде за порядком: привітання, питання, вибір, оплата."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, чи це все.",
+     "dialogue": [
+      [
+       "Sprzedawca",
+       "Coś jeszcze?"
+      ]
+     ],
+     "right": "To wszystko, dziękuję.",
+     "wrong": [
+      "Poproszę kartą.",
+      "To jest tanio."
+     ],
+     "why": "To wszystko — це все."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хто сказав «Nie mamy chleba»?",
+     "right": "Продавець",
+     "wrong": [
+      "Покупець",
+      "Обидва"
+     ],
+     "why": "Nie mamy — у нас немає, так каже продавець про свій магазин."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sprzedawca: Dzień dobry. Ty: Czy jest ser? Sprzedawca: Nie mamy.",
+     "statement": "Сиру в магазині немає.",
+     "answer": true,
+     "why": "Nie mamy — у нас немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Продавець дав тобі здачу й чек.",
+     "right": "Dziękuję. Do widzenia.",
+     "wrong": [
+      "Nie mamy. Do widzenia.",
+      "Jest. Dziękuję."
+     ],
+     "why": "Після покупки дякуємо й прощаємося."
+    },
+    {
+     "type": "matching",
+     "instruction": "Хто що каже?",
+     "pairs": [
+      [
+       "Ти питаєш про товар",
+       "Czy jest masło?"
+      ],
+      [
+       "Продавець: нема",
+       "Nie mamy."
+      ],
+      [
+       "Ти кажеш, що це все",
+       "To wszystko."
+      ],
+      [
+       "Ти дякуєш",
+       "Dziękuję."
+      ]
+     ],
+     "why": "Кожна репліка має свого автора."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму сир, це все». Почни зі слова «Poproszę».",
+     "sentence": "Poproszę ser, to wszystko.",
+     "why": "Poproszę ser — візьму сир, to wszystko — це все."
+    }
+   ]
+  },
+  {
+   "title": "Сіль, цукор, яйця, пиво",
+   "goal": "Назвати ще п’ять товарів із полиці.",
+   "repeat": [
+    "Czy jest",
+    "Poproszę",
+    "Ile to kosztuje"
+   ],
+   "words": [
+    {
+     "cs": "sól",
+     "uk": "сіль",
+     "say": "суль",
+     "exCs": "Czy jest sól?",
+     "exUk": "У вас є сіль?"
+    },
+    {
+     "cs": "cukier",
+     "uk": "цукор",
+     "say": "цукєр",
+     "exCs": "Cukier się skończył.",
+     "exUk": "Цукру в нас немає."
+    },
+    {
+     "cs": "jajka",
+     "uk": "яйця",
+     "say": "яйка",
+     "exCs": "Poproszę jajka.",
+     "exUk": "Візьму яйця."
+    },
+    {
+     "cs": "piwo",
+     "uk": "пиво",
+     "say": "пиво",
+     "exCs": "Piwo jest drogie.",
+     "exUk": "Пиво дороге."
+    },
+    {
+     "cs": "Poproszę sok",
+     "uk": "візьму сік",
+     "say": "попрошє сок",
+     "exCs": "Poproszę sok.",
+     "exUk": "Візьму сік."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Візьму яйця й сік». Почни зі слова «Poproszę».",
+     "sentence": "Poproszę jajka i sok.",
+     "why": "Poproszę jajka i sok — візьму яйця й сік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи є яйця.",
+     "right": "Czy są jajka?",
+     "wrong": [
+      "Czy jest piwo jajka?",
+      "Jajek nie ma?"
+     ],
+     "why": "Czy są jajka — у вас є яйця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «сіль» без діакритики.",
+     "sentence": "Czy jest ___?",
+     "answers": [
+      "sol"
+     ],
+     "hint": "Починається на s, три літери.",
+     "why": "Sól — сіль. Без діакритики пишемо sól."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово до пирога.",
+     "sentence": "Poproszę [jajka|piwo] i cukier.",
+     "why": "Яйця й цукор потрібні для пирога."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poproszę cukier. Ile to kosztuje? Dwadzieścia złotych.",
+     "statement": "Цукор коштує двадцять крон.",
+     "answer": true,
+     "why": "Dwadzieścia złotych — двадцять крон."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про сіль. Продавець не має.",
+     "dialogue": [
+      [
+       "Ty",
+       "Czy jest sól?"
+      ],
+      [
+       "Sprzedawca",
+       "Soli nie mamy."
+      ]
+     ],
+     "right": "Солі немає.",
+     "wrong": [
+      "Сіль дорога.",
+      "Сіль безкоштовна."
+     ],
+     "why": "Soli nie mamy — солі в нас немає."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сіль",
+       "sól"
+      ],
+      [
+       "цукор",
+       "cukier"
+      ],
+      [
+       "яйця",
+       "jajka"
+      ],
+      [
+       "пиво",
+       "piwo"
+      ],
+      [
+       "візьму сік",
+       "Poproszę sok"
+      ]
+     ],
+     "why": "Це товари з полиці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що ти кажеш, якщо хочеш сік?",
+     "right": "Poproszę sok.",
+     "wrong": [
+      "Poproszę sól.",
+      "Poproszę jajka."
+     ],
+     "why": "Sok — сік."
+    }
+   ]
+  },
+  {
+   "title": "Скільки разом?",
+   "goal": "Спитати суму, показати картку й взяти решту.",
+   "repeat": [
+    "Kartą, proszę",
+    "Dwadzieścia złotych"
+   ],
+   "words": [
+    {
+     "cs": "Ile to razem",
+     "uk": "скільки це разом",
+     "say": "іле то разєм",
+     "exCs": "Ile to razem? Czterdzieści.",
+     "exUk": "Скільки це разом? Сорок."
+    },
+    {
+     "cs": "reszta",
+     "uk": "решта",
+     "say": "решта",
+     "exCs": "Reszta, proszę.",
+     "exUk": "Решту, будь ласка."
+    },
+    {
+     "cs": "karta",
+     "uk": "картка",
+     "say": "карта",
+     "exCs": "Mam kartę.",
+     "exUk": "У мене є картка."
+    },
+    {
+     "cs": "Mam kartę",
+     "uk": "у мене є картка",
+     "say": "мам картє",
+     "exCs": "Mam kartę, nie gotówkę.",
+     "exUk": "У мене є картка, не готівка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти купив кілька речей і хочеш знати суму.",
+     "right": "Ile to razem?",
+     "wrong": [
+      "Ile jest reszta?",
+      "Ma pan kartę?"
+     ],
+     "why": "Ile to razem — скільки це разом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «картка» без діакритики.",
+     "sentence": "Mam ___. Kartą, proszę.",
+     "answers": [
+      "karte"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "Mam kartę — у мене є картка. Тут kartę."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Каса показує двадцять крон. Ти питаєш суму.",
+     "right": "Ile to razem?",
+     "wrong": [
+      "Ile to jest tanie?",
+      "Razem ile drogie?"
+     ],
+     "why": "Ile to razem — скільки це разом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «У мене є картка, карткою, будь ласка». Почни зі слова «Mam».",
+     "sentence": "Mam kartę, kartą, proszę.",
+     "why": "Mam kartę — у мене є картка, kartą, proszę — карткою, будь ласка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі дали більшу купюру. Що кажеш?",
+     "sentence": "[Reszta|Torba], proszę.",
+     "why": "Reszta — решта."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ty: Ile to razem? Sprzedawca: Dwadzieścia złotych. Ty: Mam kartę.",
+     "statement": "Покупець платитиме карткою.",
+     "answer": true,
+     "why": "Mam kartę — у мене є картка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай по змісту.",
+     "pairs": [
+      [
+       "скільки це разом",
+       "Ile to razem"
+      ],
+      [
+       "решта",
+       "reszta"
+      ],
+      [
+       "картка",
+       "karta"
+      ],
+      [
+       "у мене є картка",
+       "Mam kartę"
+      ]
+     ],
+     "why": "Це фрази для каси."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавець питає, як платиш.",
+     "dialogue": [
+      [
+       "Sprzedawca",
+       "Gotówką czy kartą?"
+      ]
+     ],
+     "right": "Mam kartę.",
+     "wrong": [
+      "Reszta, proszę.",
+      "Razem dwadzieścia."
+     ],
+     "why": "Mam kartę — у мене є картка."
+    }
+   ]
+  },
+  {
+   "title": "З життя: чек, SMS, чат",
+   "goal": "Прочитати чек, повідомлення від магазину й чат із сусідом.",
+   "repeat": [
+    "chleb",
+    "mleko",
+    "woda",
+    "Czy jest",
+    "torba",
+    "Poproszę",
+    "Dwadzieścia złotych"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай чек.",
+     "title": "Paragon",
+     "fields": [
+      [
+       "Chleb",
+       "20 zł"
+      ],
+      [
+       "Mleko",
+       "20 zł"
+      ],
+      [
+       "Woda",
+       "10 zł"
+      ],
+      [
+       "Torba",
+       "5 zł"
+      ]
+     ],
+     "question": "Що на чеку дешевше за все?",
+     "right": "torba",
+     "wrong": [
+      "chleb",
+      "mleko"
+     ],
+     "why": "Torba — пакет, п’ять крон, найдешевше на чеку."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від магазину.",
+     "sender": "Sklep (SMS)",
+     "body": "Dzień dobry. Chleb mamy. Mleka nie mamy. Dziękujemy.",
+     "question": "Чого в магазині немає?",
+     "right": "молока",
+     "wrong": [
+      "хліба",
+      "води"
+     ],
+     "why": "Mleka nie mamy — молока в нас немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти відповідаєш сусідові, що тобі треба молоко.",
+     "right": "Poproszę mleko, dziękuję.",
+     "wrong": [
+      "Nie mamy mleka, dziękuję.",
+      "Mleko jest paragon."
+     ],
+     "why": "Poproszę — візьму, dziękuję — дякую."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Sąsiad (chat)",
+     "body": "Cześć! Idę do sklepu. Wezmę chleb i wodę. Chcesz coś?",
+     "question": "Що сусід купить?",
+     "right": "хліб і воду",
+     "wrong": [
+      "молоко й сир",
+      "воду й пиво"
+     ],
+     "why": "Poproszę chleb i wodę — візьму хліб і воду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Paragon: chleb 20 zł, woda 10 zł.",
+     "statement": "Хліб дорожчий за воду.",
+     "answer": true,
+     "why": "Двадцять крон більше за десять."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай ціну зі словами.",
+     "pairs": [
+      [
+       "5 zł",
+       "pięć złotych"
+      ],
+      [
+       "10 zł",
+       "dziesięć złotych"
+      ],
+      [
+       "20 zł",
+       "dwadzieścia złotych"
+      ],
+      [
+       "0 zł",
+       "za darmo"
+      ]
+     ],
+     "why": "Це ціни, які ти вже вмієш читати."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях написано «Nie mamy toreb». Що це означає?",
+     "right": "пакетів немає",
+     "wrong": [
+      "пакети безкоштовні",
+      "пакети дорогі"
+     ],
+     "why": "Nie mamy toreb — пакетів у нас немає."
+    }
+   ]
+  },
+  {
+   "title": "Гра: що в кошику?",
+   "goal": "Закріпити все з магазину в грі.",
+   "repeat": [
+    "Dzień dobry",
+    "chleb",
+    "mleko",
+    "woda",
+    "Poproszę",
+    "Czy jest",
+    "Nie mamy",
+    "Kartą, proszę",
+    "Dziękuję",
+    "Ile to razem"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда висипав кошик. З’єднай.",
+     "pairs": [
+      [
+       "сир",
+       "ser"
+      ],
+      [
+       "масло",
+       "masło"
+      ],
+      [
+       "яйця",
+       "jajka"
+      ],
+      [
+       "сік",
+       "sok"
+      ],
+      [
+       "пиво",
+       "piwo"
+      ]
+     ],
+     "why": "Це товари, які ти вчив у цих уроках."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Dzień dobry. Czy jest ser?",
+      "Sprzedawca: Jest. Co podać?",
+      "Ty: Poproszę ser i wodę.",
+      "Sprzedawca: Dwadzieścia pięć złotych.",
+      "Ty: Kartą, proszę."
+     ],
+     "why": "Спершу привітання й питання, потім вибір, ціна й оплата."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш знати суму за все.",
+     "right": "Ile to razem?",
+     "wrong": [
+      "Ile macie razem?",
+      "Razem ile dziękuję?"
+     ],
+     "why": "Ile to razem — скільки це разом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Czy jest masło? — Nie mamy. Poproszę ser.",
+     "statement": "Людина купить сир.",
+     "answer": true,
+     "why": "Poproszę ser — візьму сир."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Продавець каже «Nie mamy». Що це?",
+     "right": "немає в наявності",
+     "wrong": [
+      "це все",
+      "дякую"
+     ],
+     "why": "Nie mamy — у нас немає."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Poproszę} chleb.",
+      "Czy jest {mleko}?",
+      "To jest {wszystko}."
+     ],
+     "extra": [
+      "torba"
+     ],
+     "why": "Poproszę — візьму, czy jest — у вас є, to wszystko — це все."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, візьму хліб і молоко». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, poproszę chleb i mleko.",
+     "why": "Привітання й те, що береш: chleb i mleko."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «дякую» без діакритики.",
+     "sentence": "Kartą, proszę. ___.",
+     "answers": [
+      "dziekuje"
+     ],
+     "hint": "Починається на d, вісім літер.",
+     "why": "Dziękuję — дякую. Без діакритики dziękuję."
+    }
+   ]
+  }
+ ]
+}

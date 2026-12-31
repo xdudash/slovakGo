@@ -1,0 +1,1339 @@
+{
+  "id": "cs-a1-u061",
+  "lessons": [
+    {
+      "title": "Лате, капучино, еспресо, меню",
+      "goal": "Спитати, чи є вільний стіл.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Dám si",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "latte",
+          "uk": "лате",
+          "say": "латте",
+          "exCs": "Dám si latte.",
+          "exUk": "Візьму лате."
+        },
+        {
+          "cs": "cappuccino",
+          "uk": "капучино",
+          "say": "капучіно",
+          "exCs": "Dám si cappuccino.",
+          "exUk": "Візьму капучино."
+        },
+        {
+          "cs": "espresso",
+          "uk": "еспресо",
+          "say": "еспресо",
+          "exCs": "Dám si espresso.",
+          "exUk": "Візьму еспресо."
+        },
+        {
+          "cs": "menu",
+          "uk": "меню",
+          "say": "меню",
+          "exCs": "Menu je tady.",
+          "exUk": "Меню тут."
+        },
+        {
+          "cs": "Máte volný stůl",
+          "uk": "у вас є вільний стіл",
+          "say": "мате волни стул",
+          "exCs": "Dobrý den, máte volný stůl?",
+          "exUk": "Добрий день, у вас є вільний стіл?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Заходиш у кафе. Що питаєш?",
+          "right": "Máte volný stůl?",
+          "wrong": [
+            "Dám si latte a cappuccino.",
+            "Menu je tady a espresso."
+          ],
+          "why": "Máte volný stůl — у вас є вільний стіл."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "лате",
+              "latte"
+            ],
+            [
+              "капучино",
+              "cappuccino"
+            ],
+            [
+              "еспресо",
+              "espresso"
+            ],
+            [
+              "меню",
+              "menu"
+            ],
+            [
+              "у вас є вільний стіл",
+              "Máte volný stůl"
+            ]
+          ],
+          "why": "Це слова про кафе."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Latte, cappuccino, espresso, menu. To je káva.",
+          "statement": "Це про кафе.",
+          "answer": true,
+          "why": "Menu — меню."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Máte volný stůl?"
+            ],
+            [
+              "Číšník",
+              "Ano. Tady."
+            ]
+          ],
+          "right": "Ти питаєш про вільний стіл.",
+          "wrong": [
+            "Ти питаєш, де купити квитки до театру.",
+            "Ти питаєш, чи відкрита пошта."
+          ],
+          "why": "Máte volný stůl — у вас є вільний стіл."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «меню».",
+          "sentence": "___ je tady.",
+          "answers": [
+            "menu"
+          ],
+          "hint": "Чотири літери, починається на m.",
+          "why": "Menu — меню."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти береш лате.",
+          "sentence": "Dám si [latte|menu].",
+          "why": "Latte — лате."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про вільний стіл.",
+          "right": "Dobrý den, máte volný stůl?",
+          "wrong": [
+            "Dobrý den, volný stůl máte je?",
+            "Je dobrý den máte volný stůl."
+          ],
+          "why": "Máte volný stůl — у вас є вільний стіл."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Візьму капучино». Почни зі слів «Dám si».",
+          "sentence": "Dám si cappuccino prosím.",
+          "why": "Cappuccino — капучино."
+        }
+      ]
+    },
+    {
+      "title": "Офіціант, замовлення, вибір",
+      "goal": "Попросити стіл на двох.",
+      "repeat": [
+        "stůl",
+        "Dobrý den",
+        "Prosím",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "číšník",
+          "uk": "офіціант",
+          "say": "чішнік",
+          "exCs": "Číšník je tady.",
+          "exUk": "Офіціант тут."
+        },
+        {
+          "cs": "servírka",
+          "uk": "офіціантка",
+          "say": "сервірка",
+          "exCs": "Servírka je milá.",
+          "exUk": "Офіціантка мила."
+        },
+        {
+          "cs": "objednávka",
+          "uk": "замовлення",
+          "say": "обєднавка",
+          "exCs": "Objednávka je tady.",
+          "exUk": "Замовлення тут."
+        },
+        {
+          "cs": "výběr",
+          "uk": "вибір",
+          "say": "вибер",
+          "exCs": "Výběr je velký.",
+          "exUk": "Вибір великий."
+        },
+        {
+          "cs": "Stůl pro dva",
+          "uk": "стіл на двох",
+          "say": "стул про два",
+          "exCs": "Dobrý den, stůl pro dva.",
+          "exUk": "Добрий день, стіл на двох."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Прийшли вдвох. Що кажеш?",
+          "right": "Stůl pro dva.",
+          "wrong": [
+            "Číšník je tady a milý.",
+            "Výběr je velký a nový."
+          ],
+          "why": "Stůl pro dva — стіл на двох."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Číšník, servírka, objednávka, výběr. Stůl je tam.",
+          "statement": "Це про кафе.",
+          "answer": true,
+          "why": "Číšník — офіціант."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Stůl pro dva."
+            ],
+            [
+              "Servírka",
+              "Prosím. Tady."
+            ]
+          ],
+          "right": "Ти просиш стіл на двох.",
+          "wrong": [
+            "Ти просиш стіл на десятьох.",
+            "Ти просиш рахунок і решту."
+          ],
+          "why": "Stůl pro dva — стіл на двох."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «вибір».",
+          "sentence": "___ je velký.",
+          "answers": [
+            "vyber"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Výběr — вибір. Без діакритики vyber."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що офіціантка мила.",
+          "sentence": "[Servírka|Číšník] je milá.",
+          "why": "Servírka — офіціантка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш стіл на двох.",
+          "right": "Dobrý den, stůl pro dva.",
+          "wrong": [
+            "Dobrý den, pro dva stůl je.",
+            "Je dobrý den stůl pro dva."
+          ],
+          "why": "Stůl pro dva — стіл на двох."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Замовлення тут». Почни зі слова «Objednávka».",
+          "sentence": "Objednávka je už tady.",
+          "why": "Objednávka — замовлення."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "офіціант",
+              "číšník"
+            ],
+            [
+              "офіціантка",
+              "servírka"
+            ],
+            [
+              "замовлення",
+              "objednávka"
+            ],
+            [
+              "вибір",
+              "výběr"
+            ],
+            [
+              "стіл на двох",
+              "Stůl pro dva"
+            ]
+          ],
+          "why": "Це слова про кафе."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: кафе",
+      "goal": "Повторити слова про кафе.",
+      "repeat": [
+        "latte",
+        "cappuccino",
+        "espresso",
+        "menu",
+        "Máte volný stůl",
+        "číšník",
+        "servírka",
+        "Stůl pro dva"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "лате",
+              "latte"
+            ],
+            [
+              "капучино",
+              "cappuccino"
+            ],
+            [
+              "офіціант",
+              "číšník"
+            ],
+            [
+              "офіціантка",
+              "servírka"
+            ],
+            [
+              "у вас є вільний стіл",
+              "Máte volný stůl"
+            ]
+          ],
+          "why": "Це слова про кафе."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Máte volný stůl?",
+            "Číšník: Ano. Pro kolik osob?",
+            "Ty: Stůl pro dva.",
+            "Číšník: Prosím. Tady je menu."
+          ],
+          "why": "Спершу питання, потім замовлення."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «еспресо»?",
+          "right": "espresso",
+          "wrong": [
+            "latte a menu",
+            "číšník a servírka"
+          ],
+          "why": "Espresso — еспресо."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, servírka je tady. Espresso je tam.",
+          "statement": "Офіціантка тут.",
+          "answer": true,
+          "why": "Servírka — офіціантка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Dám si [cappuccino|číšník].",
+          "why": "Cappuccino — капучино."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «офіціант».",
+          "sentence": "___ je tady.",
+          "answers": [
+            "cisnik"
+          ],
+          "hint": "Шість літер, починається на c.",
+          "why": "Číšník — офіціант. Без діакритики cisnik."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш стіл на двох.",
+          "right": "Promiňte, stůl pro dva.",
+          "wrong": [
+            "Promiňte, pro dva stůl je.",
+            "Je promiňte stůl pro dva."
+          ],
+          "why": "Stůl pro dva — стіл на двох."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, у вас є вільний стіл?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, máte volný stůl?",
+          "why": "Máte volný stůl — у вас є вільний стіл."
+        }
+      ]
+    },
+    {
+      "title": "Фірмова страва, рекомендація, смак",
+      "goal": "Спитати, що порадять.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "číšník",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "specialita",
+          "uk": "фірмова страва",
+          "say": "спеціаліта",
+          "exCs": "Specialita je dobrá.",
+          "exUk": "Фірмова страва смачна."
+        },
+        {
+          "cs": "doporučení",
+          "uk": "рекомендація",
+          "say": "допоручені",
+          "exCs": "Doporučení je dobré.",
+          "exUk": "Рекомендація хороша."
+        },
+        {
+          "cs": "chuť",
+          "uk": "смак",
+          "say": "хуть",
+          "exCs": "Chuť je dobrá.",
+          "exUk": "Смак хороший."
+        },
+        {
+          "cs": "nůž",
+          "uk": "ніж",
+          "say": "нуж",
+          "exCs": "Nůž je tady.",
+          "exUk": "Ніж тут."
+        },
+        {
+          "cs": "Co doporučujete",
+          "uk": "що порадите",
+          "say": "цо допоручуєте",
+          "exCs": "Dobrý den, co doporučujete?",
+          "exUk": "Добрий день, що порадите?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Не знаєш, що обрати. Що питаєш?",
+          "right": "Co doporučujete?",
+          "wrong": [
+            "Specialita je dobrá a nová.",
+            "Chuť je dobrá a nůž tady."
+          ],
+          "why": "Co doporučujete — що порадите."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Co doporučujete?"
+            ],
+            [
+              "Číšník",
+              "Specialita je dobrá."
+            ]
+          ],
+          "right": "Ти питаєш, що порадять.",
+          "wrong": [
+            "Ти питаєш, де купити квиток на потяг.",
+            "Ти питаєш, скільки коштує бензин."
+          ],
+          "why": "Co doporučujete — що порадите."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ніж».",
+          "sentence": "___ je tady.",
+          "answers": [
+            "nuz"
+          ],
+          "hint": "Три літери, починається на n.",
+          "why": "Nůž — ніж. Без діакритики nuz."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що смак хороший.",
+          "sentence": "[Chuť|Nůž] je dobrá.",
+          "why": "Chuť — смак."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, що порадять.",
+          "right": "Dobrý den, co doporučujete?",
+          "wrong": [
+            "Dobrý den, doporučujete co je?",
+            "Je dobrý den co doporučujete."
+          ],
+          "why": "Co doporučujete — що порадите."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Рекомендація хороша». Почни зі слова «Doporučení».",
+          "sentence": "Doporučení je docela dobré.",
+          "why": "Doporučení — рекомендація."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "фірмова страва",
+              "specialita"
+            ],
+            [
+              "рекомендація",
+              "doporučení"
+            ],
+            [
+              "смак",
+              "chuť"
+            ],
+            [
+              "ніж",
+              "nůž"
+            ],
+            [
+              "що порадите",
+              "Co doporučujete"
+            ]
+          ],
+          "why": "Це слова про їжу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Specialita, doporučení, chuť, nůž. Káva je tady.",
+          "statement": "Це про їжу.",
+          "answer": true,
+          "why": "Chuť — смак."
+        }
+      ]
+    },
+    {
+      "title": "Рахунок, закуска, стейк",
+      "goal": "Попросити дозволу замовити.",
+      "repeat": [
+        "dort",
+        "Dobrý den",
+        "servírka",
+        "objednat"
+      ],
+      "words": [
+        {
+          "cs": "účet",
+          "uk": "рахунок",
+          "say": "учет",
+          "exCs": "Účet je tady.",
+          "exUk": "Рахунок тут."
+        },
+        {
+          "cs": "předkrm",
+          "uk": "закуска",
+          "say": "пршедкрм",
+          "exCs": "Předkrm je malý.",
+          "exUk": "Закуска мала."
+        },
+        {
+          "cs": "steak",
+          "uk": "стейк",
+          "say": "стейк",
+          "exCs": "Steak je dobrý.",
+          "exUk": "Стейк смачний."
+        },
+        {
+          "cs": "vegetariánský",
+          "uk": "вегетаріанський",
+          "say": "вегетаріанскі",
+          "exCs": "Oběd je vegetariánský.",
+          "exUk": "Обід вегетаріанський."
+        },
+        {
+          "cs": "Můžu si objednat",
+          "uk": "можна замовити",
+          "say": "можу сі обєднат",
+          "exCs": "Dobrý den, můžu si objednat?",
+          "exUk": "Добрий день, можна замовити?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Готовий замовляти. Що кажеш?",
+          "right": "Můžu si objednat?",
+          "wrong": [
+            "Předkrm je malý a dobrý.",
+            "Steak je dobrý a velký."
+          ],
+          "why": "Můžu si objednat — можна замовити."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «стейк».",
+          "sentence": "___ je dobrý.",
+          "answers": [
+            "steak"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Steak — стейк."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що закуска мала.",
+          "sentence": "[Předkrm|Účet] je malý.",
+          "why": "Předkrm — закуска."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш дозволу замовити.",
+          "right": "Dobrý den, můžu si objednat?",
+          "wrong": [
+            "Dobrý den, si můžu objednat je?",
+            "Je dobrý den můžu si objednat."
+          ],
+          "why": "Můžu si objednat — можна замовити."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Рахунок тут». Почни зі слова «Účet».",
+          "sentence": "Účet je už tady.",
+          "why": "Účet — рахунок."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рахунок",
+              "účet"
+            ],
+            [
+              "закуска",
+              "předkrm"
+            ],
+            [
+              "стейк",
+              "steak"
+            ],
+            [
+              "вегетаріанський",
+              "vegetariánský"
+            ],
+            [
+              "можна замовити",
+              "Můžu si objednat"
+            ]
+          ],
+          "why": "Це слова про їжу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Účet, předkrm, steak, vegetariánský. Dort je tady.",
+          "statement": "Це про їжу.",
+          "answer": true,
+          "why": "Steak — стейк."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Můžu si objednat?"
+            ],
+            [
+              "Servírka",
+              "Ano. Prosím."
+            ]
+          ],
+          "right": "Ти просиш дозволу замовити.",
+          "wrong": [
+            "Ти просиш дозволу піти додому.",
+            "Ти просиш дозволу взяти ніж."
+          ],
+          "why": "Můžu si objednat — можна замовити."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в кафе",
+      "goal": "Закріпити фрази кафе в розмові.",
+      "repeat": [
+        "Máte volný stůl",
+        "Stůl pro dva",
+        "Co doporučujete",
+        "Můžu si objednat",
+        "menu",
+        "účet",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Máte volný stůl?",
+            "Servírka: Ano. Pro kolik osob?",
+            "Ty: Stůl pro dva. Co doporučujete?",
+            "Servírka: Specialita je dobrá."
+          ],
+          "why": "Спершу стіл, потім порада."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Servírka",
+              "Dobrý den. Co si dáte?"
+            ],
+            [
+              "Ty",
+              "Můžu si objednat?"
+            ]
+          ],
+          "right": "Ти просиш дозволу замовити.",
+          "wrong": [
+            "Ти просиш дозволу вийти на вулицю.",
+            "Ти просиш дозволу взяти меню додому."
+          ],
+          "why": "Můžu si objednat — можна замовити."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, можна замовити?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, můžu si objednat?",
+          "why": "Můžu si objednat — можна замовити."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Питаєш про вільний стіл",
+              "Máte volný stůl?"
+            ],
+            [
+              "Просиш стіл на двох",
+              "Stůl pro dva."
+            ],
+            [
+              "Питаєш про пораду",
+              "Co doporučujete?"
+            ],
+            [
+              "Хочеш замовити",
+              "Můžu si objednat?"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, що порадять.",
+          "right": "Promiňte, co doporučujete?",
+          "wrong": [
+            "Promiňte, doporučujete co je?",
+            "Je promiňte co doporučujete."
+          ],
+          "why": "Co doporučujete — що порадите."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, menu je tady. Účet je tam.",
+          "statement": "Меню тут.",
+          "answer": true,
+          "why": "Menu — меню."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «стіл на двох»?",
+          "right": "Stůl pro dva",
+          "wrong": [
+            "Máte volný stůl a menu",
+            "Co doporučujete a účet"
+          ],
+          "why": "Stůl pro dva — стіл на двох."
+        }
+      ]
+    },
+    {
+      "title": "Безглютеновий, страва, смачно",
+      "goal": "Сказати, що дуже смачно.",
+      "repeat": [
+        "čaj",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "bezlepkový",
+          "uk": "безглютеновий",
+          "say": "бездлепковий",
+          "exCs": "Oběd je bezlepkový.",
+          "exUk": "Обід безглютеновий."
+        },
+        {
+          "cs": "jídelní lístek",
+          "uk": "перелік страв",
+          "say": "їдельні лістек",
+          "exCs": "Jídelní lístek je tady.",
+          "exUk": "Перелік страв тут."
+        },
+        {
+          "cs": "hlavní jídlo",
+          "uk": "основна страва",
+          "say": "главні їдло",
+          "exCs": "Hlavní jídlo je dobré.",
+          "exUk": "Основна страва смачна."
+        },
+        {
+          "cs": "Je to výborné",
+          "uk": "це дуже смачно",
+          "say": "є то виборне",
+          "exCs": "Dobrý den, je to výborné.",
+          "exUk": "Добрий день, це дуже смачно."
+        },
+        {
+          "cs": "Chutná mi to",
+          "uk": "мені смакує",
+          "say": "хутна мі то",
+          "exCs": "Dobrý den, chutná mi to.",
+          "exUk": "Добрий день, мені смакує."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Дуже смачно. Що кажеш?",
+          "right": "Je to výborné.",
+          "wrong": [
+            "Oběd je bezlepkový a dobrý.",
+            "Hlavní jídlo je dobré a velké."
+          ],
+          "why": "Je to výborné — це дуже смачно."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що перелік страв тут.",
+          "sentence": "[Jídelní lístek|Hlavní jídlo] je tady.",
+          "why": "Jídelní lístek — перелік страв."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що дуже смачно.",
+          "right": "Dobrý den, je to výborné.",
+          "wrong": [
+            "Dobrý den, výborné je to je.",
+            "Je dobrý den je to výborné."
+          ],
+          "why": "Je to výborné — це дуже смачно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Основна страва смачна». Почни зі слів «Hlavní jídlo».",
+          "sentence": "Hlavní jídlo je docela dobré.",
+          "why": "Hlavní jídlo — основна страва."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "безглютеновий",
+              "bezlepkový"
+            ],
+            [
+              "перелік страв",
+              "jídelní lístek"
+            ],
+            [
+              "основна страва",
+              "hlavní jídlo"
+            ],
+            [
+              "це дуже смачно",
+              "Je to výborné"
+            ],
+            [
+              "мені смакує",
+              "Chutná mi to"
+            ]
+          ],
+          "why": "Це слова про їжу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Bezlepkový, jídelní lístek, hlavní jídlo. Čaj je tady.",
+          "statement": "Це про їжу.",
+          "answer": true,
+          "why": "Hlavní jídlo — основна страва."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Chutná mi to."
+            ],
+            [
+              "Servírka",
+              "Děkuju. Prosím."
+            ]
+          ],
+          "right": "Ти кажеш, що тобі смакує.",
+          "wrong": [
+            "Ти кажеш, що тобі не смакує нічого.",
+            "Ти кажеш, що ти вже йдеш додому."
+          ],
+          "why": "Chutná mi to — мені смакує."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «безглютеновий».",
+          "sentence": "Oběd je ___.",
+          "answers": [
+            "bezlepkovy"
+          ],
+          "hint": "Дев’ять літер, починається на b.",
+          "why": "Bezlepkový — безглютеновий. Без діакритики bezlepkovy."
+        }
+      ]
+    },
+    {
+      "title": "Ще, рахунок, платимо разом",
+      "goal": "Попросити рахунок.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "servírka",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "Dáme si ještě",
+          "uk": "візьмемо ще",
+          "say": "даме сі єщтє",
+          "exCs": "Dobrý den, dáme si ještě.",
+          "exUk": "Добрий день, візьмемо ще."
+        },
+        {
+          "cs": "Už nemůžu",
+          "uk": "я більше не можу",
+          "say": "уж немужу",
+          "exCs": "Dobrý den, už nemůžu.",
+          "exUk": "Добрий день, я більше не можу."
+        },
+        {
+          "cs": "Účet prosím",
+          "uk": "рахунок будь ласка",
+          "say": "учет просім",
+          "exCs": "Dobrý den, účet prosím.",
+          "exUk": "Добрий день, рахунок будь ласка."
+        },
+        {
+          "cs": "Je to na mě",
+          "uk": "це за мій рахунок",
+          "say": "є то на мне",
+          "exCs": "Dobrý den, je to na mě.",
+          "exUk": "Добрий день, це за мій рахунок."
+        },
+        {
+          "cs": "Platíme dohromady",
+          "uk": "платимо разом",
+          "say": "платіме догромади",
+          "exCs": "Dobrý den, platíme dohromady.",
+          "exUk": "Добрий день, платимо разом."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Просиш рахунок. Що кажеш?",
+          "right": "Účet prosím.",
+          "wrong": [
+            "Dáme si ještě a už nemůžu.",
+            "Je to na mě a platíme."
+          ],
+          "why": "Účet prosím — рахунок будь ласка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш рахунок.",
+          "right": "Dobrý den, účet prosím.",
+          "wrong": [
+            "Dobrý den, prosím účet je.",
+            "Je dobrý den účet prosím."
+          ],
+          "why": "Účet prosím — рахунок будь ласка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Платимо разом». Почни зі слова «Platíme».",
+          "sentence": "Platíme dohromady dnes.",
+          "why": "Platíme dohromady — платимо разом."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "візьмемо ще",
+              "Dáme si ještě"
+            ],
+            [
+              "я більше не можу",
+              "Už nemůžu"
+            ],
+            [
+              "рахунок будь ласка",
+              "Účet prosím"
+            ],
+            [
+              "це за мій рахунок",
+              "Je to na mě"
+            ],
+            [
+              "платимо разом",
+              "Platíme dohromady"
+            ]
+          ],
+          "why": "Це фрази кафе."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dáme si ještě. Už nemůžu. Káva je tady.",
+          "statement": "Це про кафе.",
+          "answer": true,
+          "why": "Už nemůžu — я більше не можу."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кафе.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Účet prosím."
+            ],
+            [
+              "Servírka",
+              "Ano. Tady."
+            ]
+          ],
+          "right": "Ти просиш рахунок.",
+          "wrong": [
+            "Ти просиш ще одну каву й торт.",
+            "Ти просиш меню й ніж."
+          ],
+          "why": "Účet prosím — рахунок будь ласка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши фразу.",
+          "sentence": "Účet ___.",
+          "answers": [
+            "prosim"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Prosím — будь ласка. Без діакритики prosim."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що платиш за друга.",
+          "sentence": "[Je to na mě|Už nemůžu].",
+          "why": "Je to na mě — це за мій рахунок."
+        }
+      ]
+    },
+    {
+      "title": "З життя: меню, SMS і табличка",
+      "goal": "Прочитати меню, SMS і табличку.",
+      "repeat": [
+        "Stůl pro dva",
+        "Účet prosím",
+        "Promiňte",
+        "vegetariánský",
+        "specialita",
+        "doporučení",
+        "Dobrý den",
+        "sedmdesát"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай меню.",
+          "title": "Menu",
+          "fields": [
+            [
+              "Latte",
+              "sedmdesát korun"
+            ],
+            [
+              "Espresso",
+              "čtyřicet korun"
+            ],
+            [
+              "Dort",
+              "devadesát korun"
+            ]
+          ],
+          "question": "Що найдешевше?",
+          "right": "еспресо",
+          "wrong": [
+            "лате з тортом на десерт",
+            "торт зі свіжою кавою вдень"
+          ],
+          "why": "Espresso — еспресо."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Kavárna (SMS)",
+          "body": "Dobrý den! Stůl pro dva je volný. Prosím, přijďte v pět. Děkujeme.",
+          "question": "Що в SMS?",
+          "right": "є вільний стіл на двох",
+          "wrong": [
+            "стіл зайнятий до кінця тижня",
+            "столу немає, приходьте завтра вранці"
+          ],
+          "why": "Stůl pro dva — стіл на двох."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На афіші «předkrm». Що це?",
+          "right": "закуска",
+          "wrong": [
+            "рахунок біля входу",
+            "ніж біля вікна"
+          ],
+          "why": "Předkrm — закуска."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "фірмова страва",
+              "specialita"
+            ],
+            [
+              "рекомендація",
+              "doporučení"
+            ],
+            [
+              "смак",
+              "chuť"
+            ],
+            [
+              "вибір",
+              "výběr"
+            ]
+          ],
+          "why": "Це слова про їжу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш рахунок.",
+          "right": "Promiňte, účet prosím.",
+          "wrong": [
+            "Je promiňte účet prosím?",
+            "Je prosím účet?"
+          ],
+          "why": "Účet prosím — рахунок будь ласка."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку.",
+          "sender": "Kavárna (tabule)",
+          "body": "Pozor! Vegetariánský steak je dnes. Děkujeme.",
+          "question": "Що це означає?",
+          "right": "сьогодні вегетаріанський стейк",
+          "wrong": [
+            "стейк сьогодні закінчився навіки",
+            "стейк тільки для постійних гостей"
+          ],
+          "why": "Steak — стейк."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, číšník je tady. Servírka je tam.",
+          "statement": "Офіціант тут.",
+          "answer": true,
+          "why": "Číšník — офіціант."
+        }
+      ]
+    },
+    {
+      "title": "Гра: кафе з другом",
+      "goal": "Закріпити фрази кафе в грі.",
+      "repeat": [
+        "Máte volný stůl",
+        "Stůl pro dva",
+        "Co doporučujete",
+        "Můžu si objednat",
+        "Je to výborné",
+        "Účet prosím",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт украв круасан. З’єднай.",
+          "pairs": [
+            [
+              "у вас є вільний стіл",
+              "Máte volný stůl"
+            ],
+            [
+              "що порадите",
+              "Co doporučujete"
+            ],
+            [
+              "можна замовити",
+              "Můžu si objednat"
+            ],
+            [
+              "це дуже смачно",
+              "Je to výborné"
+            ],
+            [
+              "рахунок будь ласка",
+              "Účet prosím"
+            ]
+          ],
+          "why": "Це фрази кафе."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Stůl pro dva.",
+            "Servírka: Prosím. Co si dáte?",
+            "Ty: Co doporučujete?",
+            "Servírka: Specialita je dobrá."
+          ],
+          "why": "Спершу стіл, потім порада."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «мені смакує»?",
+          "right": "Chutná mi to",
+          "wrong": [
+            "Už nemůžu a účet",
+            "Dáme si ještě a menu"
+          ],
+          "why": "Chutná mi to — мені смакує."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, steak je dobrý. Předkrm je malý.",
+          "statement": "Стейк смачний.",
+          "answer": true,
+          "why": "Steak — стейк."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш рахунок.",
+          "right": "Promiňte, účet prosím.",
+          "wrong": [
+            "Promiňte, prosím účet je.",
+            "Je promiňte účet prosím."
+          ],
+          "why": "Účet prosím — рахунок будь ласка."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Máte} volný stůl?",
+            "Stůl {pro} dva.",
+            "{Účet} prosím."
+          ],
+          "extra": [
+            "steak"
+          ],
+          "why": "Це фрази кафе."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, це дуже смачно». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, je to výborné.",
+          "why": "Je to výborné — це дуже смачно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рахунок».",
+          "sentence": "___ je tady.",
+          "answers": [
+            "ucet"
+          ],
+          "hint": "Чотири літери, починається на u.",
+          "why": "Účet — рахунок. Без діакритики ucet."
+        }
+      ]
+    }
+  ]
+}

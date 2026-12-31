@@ -1,0 +1,1196 @@
+{
+ "id": "cs-a0-u001",
+ "lessons": [
+  {
+   "title": "Зайшов і привітався",
+   "goal": "Привітатися в магазині й з другом.",
+   "tip": {
+    "title": "Чужим і своїм",
+    "text": "Не знаєш людину? Кажи Dobrý den, а коли йдеш, Na shledanou. Друзям кажи Ahoj або Čau: і коли прийшов, і коли йдеш.",
+    "examples": [
+     {
+      "cs": "Dobrý den!",
+      "uk": "Добрий день!"
+     },
+     {
+      "cs": "Ahoj!",
+      "uk": "Привіт!"
+     }
+    ],
+    "rule": "Сумніваєшся? Кажи Dobrý den."
+   },
+   "repeat": [],
+   "words": [
+    {
+     "cs": "Dobrý den",
+     "uk": "добрий день",
+     "say": "добри: ден",
+     "exCs": "Dobrý den, máte chleba?",
+     "exUk": "Добрий день, у вас є хліб?"
+    },
+    {
+     "cs": "Na shledanou",
+     "uk": "до побачення",
+     "say": "на схледаноу",
+     "exCs": "Tak na shledanou!",
+     "exUk": "Ну, до побачення!"
+    },
+    {
+     "cs": "Ahoj",
+     "uk": "привіт",
+     "say": "агой",
+     "exCs": "Ahoj, Marku!",
+     "exUk": "Привіт, Мареку!"
+    },
+    {
+     "cs": "Čau",
+     "uk": "бувай",
+     "say": "чау",
+     "exCs": "Čau, Petře!",
+     "exUk": "Бувай, Петре!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заходиш у пекарню. За прилавком незнайома жінка.",
+     "right": "Dobrý den.",
+     "wrong": [
+      "Čau.",
+      "Na shledanou."
+     ],
+     "why": "Незнайомим кажуть Dobrý den."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dobrý den",
+       "добрий день"
+      ],
+      [
+       "Na shledanou",
+       "до побачення"
+      ],
+      [
+       "Ahoj",
+       "привіт"
+      ],
+      [
+       "Čau",
+       "бувай"
+      ]
+     ],
+     "why": "Ahoj і Čau для своїх, решта для всіх."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Друг махає тобі рукою. Відповідай.",
+     "dialogue": [
+      [
+       "Marek",
+       "Ahoj!"
+      ]
+     ],
+     "right": "Ahoj!",
+     "wrong": [
+      "Na shledanou!",
+      "Dobrou chuť!"
+     ],
+     "why": "Другові відповідаємо так само: Ahoj!"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кому що скажеш?",
+     "groups": {
+      "Касирці": [
+       "Dobrý den.",
+       "Na shledanou."
+      ],
+      "Другові": [
+       "Ahoj!",
+       "Čau!",
+       "Čau, Petře!"
+      ]
+     },
+     "why": "Čau і Ahoj тільки для своїх."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши «привіт». Слово починається на A.",
+     "sentence": "___, Marku!",
+     "answers": [
+      "Ahoj"
+     ],
+     "why": "Ahoj: привіт для своїх."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Čau» доречно сказати незнайомому охоронцеві.",
+     "answer": false,
+     "why": "Чужій людині краще Na shledanou."
+    }
+   ]
+  },
+  {
+   "title": "Від ранку до ночі",
+   "goal": "Вітатися зранку, увечері й перед сном.",
+   "repeat": [
+    "Dobrý den",
+    "Na shledanou"
+   ],
+   "words": [
+    {
+     "cs": "Dobré ráno",
+     "uk": "доброго ранку",
+     "say": "добре: ра:но",
+     "exCs": "Dobré ráno, jdeme do práce.",
+     "exUk": "Доброго ранку, йдемо на роботу."
+    },
+    {
+     "cs": "Dobrý večer",
+     "uk": "добрий вечір",
+     "say": "добри: вечер",
+     "exCs": "Dobrý večer, máte volný stůl?",
+     "exUk": "Добрий вечір, є вільний столик?"
+    },
+    {
+     "cs": "Dobrou noc",
+     "uk": "на добраніч",
+     "say": "доброу ноц",
+     "exCs": "Dobrou noc, mami!",
+     "exUk": "На добраніч, мамо!"
+    },
+    {
+     "cs": "Hezký den",
+     "uk": "гарного дня",
+     "say": "гески: ден",
+     "exCs": "Hezký den, na shledanou!",
+     "exUk": "Гарного дня, до побачення!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Сьома ранку, ти приходиш на зміну. Що кажеш?",
+     "right": "Dobré ráno!",
+     "wrong": [
+      "Dobrou noc!",
+      "Dobrý večer!"
+     ],
+     "why": "Ráno означає ранок."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dobré ráno",
+       "доброго ранку"
+      ],
+      [
+       "Dobrý večer",
+       "добрий вечір"
+      ],
+      [
+       "Dobrou noc",
+       "на добраніч"
+      ],
+      [
+       "Hezký den",
+       "гарного дня"
+      ]
+     ],
+     "why": "Hezký den кажуть, коли хтось іде."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дитина йде спати. Що скажеш?",
+     "sentence": "Dobrou [noc|den|ráno]!",
+     "why": "Noc означає ніч."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавчиня прощається. Відповідай.",
+     "dialogue": [
+      [
+       "Prodavačka",
+       "Na shledanou, hezký den!"
+      ]
+     ],
+     "right": "Na shledanou.",
+     "wrong": [
+      "Dobré ráno.",
+      "Dobrý večer."
+     ],
+     "why": "На прощання відповідаємо прощанням."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери все, що кажуть, коли приходять.",
+     "right": [
+      "Dobrý den!",
+      "Dobrý večer!"
+     ],
+     "wrong": [
+      "Dobrou noc!",
+      "Na shledanou!"
+     ],
+     "why": "Hezký den і Dobrou noc кажуть наприкінці."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Побажай гарного дня. Впиши слово «день».",
+     "sentence": "Hezký ___!",
+     "answers": [
+      "den"
+     ],
+     "why": "Den означає день."
+    }
+   ]
+  },
+  {
+   "title": "Привіт на всі випадки",
+   "goal": "Швидко обрати правильне привітання.",
+   "repeat": [
+    "Dobrý den",
+    "Na shledanou",
+    "Ahoj",
+    "Čau",
+    "Dobré ráno",
+    "Dobrý večer",
+    "Dobrou noc",
+    "Hezký den"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Восьма вечора. Ти заходиш у ресторан.",
+     "right": "Dobrý večer.",
+     "wrong": [
+      "Dobré ráno.",
+      "Čau."
+     ],
+     "why": "Уже вечір, а люди незнайомі."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прийшов чи йдеш?",
+     "groups": {
+      "Прийшов": [
+       "Dobré ráno!",
+       "Vítejte!",
+       "Rád tě vidím!"
+      ],
+      "Іду": [
+       "Na shledanou!",
+       "Dobrou noc!",
+       "Tak zatím!"
+      ]
+     },
+     "why": "Dobré ráno, vítejte, rád tě vidím — при зустрічі. Na shledanou, dobrou noc, tak zatím — при розставанні."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Склади розмову в булочній.",
+     "lines": [
+      "Ти: Dobrý den.",
+      "Продавчиня: Dobrý den, co si dáte?",
+      "Ти: Jeden rohlík, prosím.",
+      "Продавчиня: Tady je. Na shledanou."
+     ],
+     "why": "Привітання, покупка, прощання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Dobrou noc» кажуть, коли приходять на роботу.",
+     "answer": false,
+     "why": "Dobrou noc кажуть перед сном."
+    },
+    {
+     "type": "matching",
+     "instruction": "Хто що каже?",
+     "pairs": [
+      [
+       "Другові на вулиці",
+       "Ahoj!"
+      ],
+      [
+       "Колегам о сьомій ранку",
+       "Dobré ráno!"
+      ],
+      [
+       "Дитині перед сном",
+       "Dobrou noc!"
+      ],
+      [
+       "Клієнту на прощання",
+       "Hezký den!"
+      ]
+     ],
+     "why": "Дивись на час доби й на людину."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Друг іде додому. Що йому скажеш?",
+     "right": "Čau!",
+     "wrong": [
+      "Dobré ráno!",
+      "Dobrý den!"
+     ],
+     "why": "Čau підходить, коли прощаєшся зі своїми."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Попрощайся з лікаркою.",
+     "sentence": "Na [shledanou|večer|ráno]!",
+     "why": "Na shledanou: до побачення для всіх."
+    }
+   ]
+  },
+  {
+   "title": "Як справи?",
+   "goal": "Запитати, як справи, і відповісти.",
+   "tip": {
+    "title": "Одна літера для ввічливості",
+    "text": "Другові кажемо Jak se máš? Незнайомій або старшій людині кажемо Jak se máte? Відповідь для всіх однакова: Mám se dobře.",
+    "examples": [
+     {
+      "cs": "Ahoj, jak se máš?",
+      "uk": "Привіт, як справи?"
+     },
+     {
+      "cs": "Dobrý den, jak se máte?",
+      "uk": "Добрий день, як у вас справи?"
+     }
+    ],
+    "rule": "Свій: máš. Чужий: máte."
+   },
+   "repeat": [
+    "Ahoj",
+    "Dobrý den"
+   ],
+   "words": [
+    {
+     "cs": "Jak se máš",
+     "uk": "як справи",
+     "say": "як се ма:ш",
+     "exCs": "Ahoj, jak se máš?",
+     "exUk": "Привіт, як справи?"
+    },
+    {
+     "cs": "Jak se máte",
+     "uk": "як у вас справи",
+     "say": "як се ма:те",
+     "exCs": "Dobrý den, jak se máte?",
+     "exUk": "Добрий день, як у вас справи?"
+    },
+    {
+     "cs": "Mám se dobře",
+     "uk": "у мене все добре",
+     "say": "ма:м се добрже",
+     "exCs": "Mám se dobře, díky.",
+     "exUk": "У мене все добре, дякую."
+    },
+    {
+     "cs": "Jde to",
+     "uk": "нормально",
+     "say": "йде то",
+     "exCs": "Jde to, jsem v práci.",
+     "exUk": "Нормально, я на роботі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай, що все добре.",
+     "dialogue": [
+      [
+       "Marek",
+       "Ahoj, jak se máš?"
+      ]
+     ],
+     "right": "Mám se dobře.",
+     "wrong": [
+      "Dobrou noc.",
+      "Hezký den."
+     ],
+     "why": "Mám se dobře: у мене все добре."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Jak se máš?",
+       "як справи?"
+      ],
+      [
+       "Jak se máte?",
+       "як у вас справи?"
+      ],
+      [
+       "Mám se dobře.",
+       "у мене все добре"
+      ],
+      [
+       "Jde to.",
+       "нормально"
+      ]
+     ],
+     "why": "Máš кажемо другові, máte чужій людині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Як запитаєш, як справи?",
+     "situation": "Ти зустрів сусідку, їй 70 років.",
+     "right": "Jak se máte?",
+     "wrong": [
+      "Jak se máš?",
+      "Jde to."
+     ],
+     "why": "Старшій сусідці кажемо Jak se máte?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади запитання.",
+     "context": "Запитай друга, як справи. Почни з «Jak».",
+     "sentence": "Jak se máš?",
+     "why": "Готова фраза: Jak se máš?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Друг каже «Jde to». Як у нього справи?",
+     "right": "нормально",
+     "wrong": [
+      "жахливо",
+      "найкраще у світі"
+     ],
+     "why": "Jde to: нормально, потихеньку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Скажи, що все добре.",
+     "sentence": "Mám se [dobře|den|ahoj].",
+     "why": "Dobře означає добре."
+    }
+   ]
+  },
+  {
+   "title": "Чудово чи так собі",
+   "goal": "Сказати, як у тебе справи, і запитати у відповідь.",
+   "repeat": [
+    "Mám se dobře",
+    "Jak se máš"
+   ],
+   "words": [
+    {
+     "cs": "Skvěle",
+     "uk": "чудово",
+     "say": "скв’єле",
+     "exCs": "Mám se skvěle!",
+     "exUk": "У мене все чудово!"
+    },
+    {
+     "cs": "Nic moc",
+     "uk": "так собі",
+     "say": "ніц моц",
+     "exCs": "Dneska nic moc.",
+     "exUk": "Сьогодні так собі."
+    },
+    {
+     "cs": "Špatně",
+     "uk": "погано",
+     "say": "шпатнє",
+     "exCs": "Je mi špatně.",
+     "exUk": "Мені погано."
+    },
+    {
+     "cs": "A ty",
+     "uk": "а ти",
+     "say": "а ти",
+     "exCs": "Mám se dobře. A ty?",
+     "exUk": "У мене все добре. А ти?"
+    },
+    {
+     "cs": "A vy",
+     "uk": "а ви",
+     "say": "а ви",
+     "exCs": "Jde to. A vy?",
+     "exUk": "Нормально. А ви?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "drag_to_category",
+     "instruction": "Який настрій?",
+     "groups": {
+      "Усе добре": [
+       "Skvěle!",
+       "Mám se dobře.",
+       "Mám se skvěle!"
+      ],
+      "Не дуже": [
+       "Nic moc.",
+       "Špatně."
+      ]
+     },
+     "why": "Nic moc: так собі, špatně: погано."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Скажи «чудово» і запитай друга у відповідь.",
+     "dialogue": [
+      [
+       "Petr",
+       "Jak se máš?"
+      ]
+     ],
+     "right": "Skvěle! A ty?",
+     "wrong": [
+      "Špatně! A vy?",
+      "Dobrou noc!"
+     ],
+     "why": "A ty? для друга, A vy? для незнайомих."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Skvěle",
+       "чудово"
+      ],
+      [
+       "Nic moc",
+       "так собі"
+      ],
+      [
+       "Špatně",
+       "погано"
+      ],
+      [
+       "A ty?",
+       "а ти?"
+      ],
+      [
+       "A vy?",
+       "а ви?"
+      ]
+     ],
+     "why": "A ty і A vy повертають запитання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Скажи «так собі». Впиши друге слово.",
+     "sentence": "Nic ___.",
+     "answers": [
+      "moc"
+     ],
+     "why": "Nic moc: так собі."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jana",
+     "body": "Ahoj! Dneska nic moc. A ty?",
+     "question": "Як справи в Яни?",
+     "right": "не дуже",
+     "wrong": [
+      "чудово",
+      "вона вже спить"
+     ],
+     "why": "Nic moc: день так собі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Запитай начальника у відповідь.",
+     "sentence": "Mám se dobře. A [vy|ty|den]?",
+     "why": "Начальникові кажемо A vy?"
+    }
+   ]
+  },
+  {
+   "title": "Коротка розмова",
+   "goal": "Провести першу маленьку розмову.",
+   "repeat": [
+    "Dobrý den",
+    "Ahoj",
+    "Jak se máš",
+    "Jak se máte",
+    "Mám se dobře",
+    "Nic moc",
+    "Skvěle",
+    "A vy",
+    "Hezký den"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Склади розмову двох друзів.",
+     "lines": [
+      "Jana: Ahoj, Petře!",
+      "Petr: Ahoj, Jano! Jak se máš?",
+      "Jana: Skvěle! A ty?",
+      "Petr: Nic moc, mám hodně práce."
+     ],
+     "why": "Привітання, питання, відповідь, питання у відповідь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що відповіси?",
+     "situation": "Лікарка питає: «Jak se máte?» У тебе все добре.",
+     "right": "Mám se dobře. A vy?",
+     "wrong": [
+      "Nic moc. A ty?",
+      "Dobrou noc."
+     ],
+     "why": "Лікарці кажемо A vy?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай репліку з відповіддю.",
+     "pairs": [
+      [
+       "Dobrý den!",
+       "Dobrý den!"
+      ],
+      [
+       "Jak se máte?",
+       "Mám se dobře."
+      ],
+      [
+       "Hezký den!",
+       "Děkuju, vám taky."
+      ],
+      [
+       "Skvěle. A ty?",
+       "Taky skvěle."
+      ]
+     ],
+     "why": "На вітання вітаємось, на побажання дякуємо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mám se skvěle» каже людина, якій дуже погано.",
+     "answer": false,
+     "why": "Skvěle: чудово."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади відповідь.",
+     "context": "Скажи «У мене все добре». Почни з «Mám».",
+     "sentence": "Mám se dobře.",
+     "why": "Mám se dobře: готова фраза."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Колега твого віку вітається. Відповідай і запитай у відповідь.",
+     "dialogue": [
+      [
+       "Tomáš",
+       "Ahoj!"
+      ]
+     ],
+     "right": "Ahoj! Jak se máš?",
+     "wrong": [
+      "Dobrou noc! A vy?",
+      "Na shledanou!"
+     ],
+     "why": "Він каже Ahoj, отже ви на «ти»."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Що можна сказати сусідові 70 років?",
+     "right": [
+      "Dobrý den!",
+      "Jak se máte?"
+     ],
+     "wrong": [
+      "Jak se máš?",
+      "Čau!"
+     ],
+     "why": "Старшій людині кажемо на «ви»."
+    }
+   ]
+  },
+  {
+   "title": "Побачимося!",
+   "goal": "Попрощатися по-дружньому.",
+   "repeat": [
+    "Na shledanou",
+    "Čau"
+   ],
+   "words": [
+    {
+     "cs": "Tak zatím",
+     "uk": "до зустрічі",
+     "say": "так заті:м",
+     "exCs": "Tak zatím, Jano!",
+     "exUk": "До зустрічі, Яно!"
+    },
+    {
+     "cs": "Uvidíme se",
+     "uk": "побачимося",
+     "say": "увіді:ме се",
+     "exCs": "Uvidíme se v pátek.",
+     "exUk": "Побачимося в п’ятницю."
+    },
+    {
+     "cs": "Měj se",
+     "uk": "тримайся",
+     "say": "мньей се",
+     "exCs": "Měj se, zavolám ti.",
+     "exUk": "Тримайся, я тобі подзвоню."
+    },
+    {
+     "cs": "Mějte se",
+     "uk": "усього вам доброго",
+     "say": "мньейте се",
+     "exCs": "Mějte se hezky!",
+     "exUk": "Усього вам доброго!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Друг іде на автобус. Він каже «Tak zatím!» Що це означає?",
+     "right": "до зустрічі",
+     "wrong": [
+      "я запізнився",
+      "ходи сюди"
+     ],
+     "why": "Tak zatím: до зустрічі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tak zatím",
+       "до зустрічі"
+      ],
+      [
+       "Uvidíme se",
+       "побачимося"
+      ],
+      [
+       "Měj se",
+       "тримайся"
+      ],
+      [
+       "Mějte se",
+       "усього вам доброго"
+      ]
+     ],
+     "why": "Měj se для друга, Mějte se для «ви»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Як попрощаєшся?",
+     "situation": "Клієнтка забрала замовлення і йде.",
+     "right": "Mějte se hezky!",
+     "wrong": [
+      "Měj se!",
+      "Ahoj, jak se máš?"
+     ],
+     "why": "Клієнтці кажемо на «ви»."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кому це скажеш?",
+     "groups": {
+      "Другові": [
+       "Čau!",
+       "Měj se!",
+       "Tak zatím!"
+      ],
+      "Лікарці": [
+       "Na shledanou!",
+       "Mějte se hezky!"
+      ]
+     },
+     "why": "Čau і Měj se для своїх."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Скажи «побачимося в п’ятницю».",
+     "sentence": "[Uvidíme|Dobrý|Hezký] se v pátek.",
+     "why": "Uvidíme se: побачимося."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Petr",
+     "body": "Tak zatím! Uvidíme se v pátek.",
+     "question": "Що це означає?",
+     "right": "вони зустрінуться в п’ятницю",
+     "wrong": [
+      "Петр захворів",
+      "Петр образився"
+     ],
+     "why": "Uvidíme se v pátek: побачимося в п’ятницю."
+    }
+   ]
+  },
+  {
+   "title": "Заходьте, раді вас бачити",
+   "goal": "Зустріти гостей і зайти в гості.",
+   "repeat": [
+    "Dobrý den",
+    "Jak se máš"
+   ],
+   "words": [
+    {
+     "cs": "Vítejte",
+     "uk": "ласкаво просимо",
+     "say": "ві:тейте",
+     "exCs": "Vítejte u nás!",
+     "exUk": "Ласкаво просимо до нас!"
+    },
+    {
+     "cs": "Pojďte dál",
+     "uk": "заходьте",
+     "say": "пойдьте да:л",
+     "exCs": "Dobrý den, pojďte dál.",
+     "exUk": "Добрий день, заходьте."
+    },
+    {
+     "cs": "Rád tě vidím",
+     "uk": "радий тебе бачити",
+     "say": "ра:д тє віді:м",
+     "exCs": "Ahoj, rád tě vidím!",
+     "exUk": "Привіт, радий тебе бачити!"
+    },
+    {
+     "cs": "Dlouho jsme se neviděli",
+     "uk": "давно не бачилися",
+     "say": "длоуго сме се невідєлі",
+     "exCs": "Jé, dlouho jsme se neviděli!",
+     "exUk": "О, давно не бачилися!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Господар відчиняє двері й каже «Pojďte dál». Що робиш?",
+     "right": "заходжу",
+     "wrong": [
+      "чекаю надворі",
+      "іду додому"
+     ],
+     "why": "Pojďte dál: заходьте."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Vítejte",
+       "ласкаво просимо"
+      ],
+      [
+       "Pojďte dál",
+       "заходьте"
+      ],
+      [
+       "Rád tě vidím",
+       "радий тебе бачити"
+      ],
+      [
+       "Dlouho jsme se neviděli",
+       "давно не бачилися"
+      ]
+     ],
+     "why": "Rád tě vidím каже чоловік, жінка скаже Ráda tě vidím."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Гості прийшли. Склади розмову.",
+     "lines": [
+      "Гість: Dobrý den!",
+      "Господар: Dobrý den, vítejte! Pojďte dál.",
+      "Гість: Děkuju. Jak se máte?",
+      "Господар: Skvěle!"
+     ],
+     "why": "Спершу вітання, потім запрошення зайти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти випадково зустрів друга, якого не бачив рік.",
+     "right": "Jé, dlouho jsme se neviděli!",
+     "wrong": [
+      "Dobrou noc!",
+      "Vítejte u nás!"
+     ],
+     "why": "Ви не бачилися цілий рік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Запроси гостей зайти.",
+     "sentence": "Pojďte [dál|den|noc]!",
+     "why": "Pojďte dál: заходьте."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Привітай друга й запитай, як справи.",
+     "dialogue": [
+      [
+       "Marek",
+       "Ahoj! Dlouho jsme se neviděli!"
+      ]
+     ],
+     "right": "Rád tě vidím! Jak se máš?",
+     "wrong": [
+      "Na shledanou! Jak se máš?",
+      "Rád tě vidím! Dobrou noc!"
+     ],
+     "why": "Зустріч, а не прощання."
+    }
+   ]
+  },
+  {
+   "title": "З життя: двері, чат, вивіска",
+   "goal": "Зрозуміти вітання на вивісках і в чаті.",
+   "repeat": [
+    "Vítejte",
+    "Dobré ráno",
+    "Uvidíme se",
+    "Měj se",
+    "Nic moc",
+    "Jak se máš",
+    "Hezký den",
+    "Rád tě vidím"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Ти бачиш табличку в готелі.",
+     "title": "Hotel Morava",
+     "fields": [
+      [
+       "Vítejte!",
+       "Recepce: 1. patro"
+      ]
+     ],
+     "question": "Про що перший рядок?",
+     "right": "гостей вітають",
+     "wrong": [
+      "готель зачинено",
+      "тут не можна палити"
+     ],
+     "why": "Vítejte: ласкаво просимо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай повідомлення з відповіддю.",
+     "pairs": [
+      [
+       "Jak se máš?",
+       "Nic moc, jsem unavený."
+      ],
+      [
+       "Dobré ráno!",
+       "Dobré ráno i tobě!"
+      ],
+      [
+       "Uvidíme se zítra?",
+       "Ano, zítra v pět."
+      ],
+      [
+       "Měj se!",
+       "Ty taky!"
+      ]
+     ],
+     "why": "Дивись, про що питають."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jana",
+     "body": "Ahoj, dneska nemůžu. Uvidíme se zítra!",
+     "question": "Коли Яна хоче зустрітися?",
+     "right": "завтра",
+     "wrong": [
+      "сьогодні",
+      "ніколи"
+     ],
+     "why": "Zítra: завтра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що відповіси касирові?",
+     "situation": "Касир каже: «Hezký den!»",
+     "right": "Děkuju, vám taky!",
+     "wrong": [
+      "Dobré ráno, mami!",
+      "Nic moc!"
+     ],
+     "why": "Так відповідають на побажання."
+    },
+    {
+     "type": "real_document",
+     "instruction": "Подивись на чек.",
+     "title": "Potraviny U Karla",
+     "fields": [
+      [
+       "Chléb",
+       "42 Kč"
+      ],
+      [
+       "Děkujeme a přejeme",
+       "hezký den"
+      ]
+     ],
+     "question": "Чого бажають унизу чека?",
+     "right": "гарного дня",
+     "wrong": [
+      "загальна ціна",
+      "назва магазину"
+     ],
+     "why": "Hezký den: гарного дня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Напиши другові, що радий його бачити.",
+     "sentence": "Rád tě [vidím|den|dál]!",
+     "why": "Rád tě vidím: радий тебе бачити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "text": "22:30 Jana: Dobré ráno!",
+     "statement": "Яна написала звичне вітання для цієї години.",
+     "answer": false,
+     "why": "Dobré ráno пишуть зранку."
+    }
+   ]
+  },
+  {
+   "title": "Гра: хто це сказав?",
+   "goal": "Повторити всі вітання.",
+   "repeat": [
+    "Dobrý večer",
+    "Čau",
+    "Skvěle",
+    "Špatně",
+    "Tak zatím",
+    "Mějte se",
+    "Pojďte dál",
+    "Dlouho jsme se neviděli",
+    "Jde to"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Хто це сказав?",
+     "pairs": [
+      [
+       "Гість у ресторані ввечері",
+       "Dobrý večer!"
+      ],
+      [
+       "Господар біля дверей",
+       "Pojďte dál!"
+      ],
+      [
+       "Друг біля автобуса",
+       "Tak zatím!"
+      ],
+      [
+       "Однокласник через десять років",
+       "Dlouho jsme se neviděli!"
+      ]
+     ],
+     "why": "Уяви ситуацію: ресторан, двері, автобус, стара дружба."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Петр виграв у лотерею. Як у нього справи?",
+     "right": "Skvěle!",
+     "wrong": [
+      "Špatně.",
+      "Nic moc."
+     ],
+     "why": "Skvěle: чудово."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Усе добре чи не дуже?",
+     "groups": {
+      "Усе добре": [
+       "Skvěle!",
+       "Mám se dobře."
+      ],
+      "Не дуже": [
+       "Nic moc.",
+       "Špatně.",
+       "Je mi špatně."
+      ]
+     },
+     "why": "Skvěle і mám se dobře — усе добре. Nic moc і špatně — не дуже."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Знайди жартівливу, але ввічливу відповідь.",
+     "dialogue": [
+      [
+       "Kolegyně",
+       "Jak se máte?"
+      ]
+     ],
+     "right": "Skvěle, je pátek!",
+     "wrong": [
+      "Na shledanou, je pátek!",
+      "Pojďte dál, je pátek!"
+     ],
+     "why": "Питають про справи, а п’ятниця радує всіх."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Запитай друга «а ти?». Впиши друге слово.",
+     "sentence": "Mám se dobře. A ___?",
+     "answers": [
+      "ty"
+     ],
+     "why": "A ty? для друга."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Хто скаже «Mějte se» на «ви»?",
+     "right": [
+      "продавець клієнтові",
+      "лікар пацієнтові"
+     ],
+     "wrong": [
+      "мама доні (на «ти»)",
+      "друг другові (на «ти»)"
+     ],
+     "why": "Mějte se кажуть людям на «ви»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Закінчи розмову з найкращим другом.",
+     "situation": "Ви випили каву, і тобі час іти.",
+     "right": "Čau, tak zatím!",
+     "wrong": [
+      "Dobrý večer, pane!",
+      "Mějte se, pane!"
+     ],
+     "why": "Своїм: Čau або Tak zatím."
+    }
+   ]
+  }
+ ]
+}

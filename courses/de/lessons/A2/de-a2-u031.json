@@ -1,0 +1,1336 @@
+{
+ "id": "de-a2-u031",
+ "lessons": [
+  {
+   "title": "Іду вулицею, чекаю на зелене",
+   "goal": "Сказати, що робиш на вулиці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich gehe die Straße entlang",
+     "uk": "іду вулицею",
+     "say": "іх ґеє ді штрасе ентлянґ",
+     "exCs": "Guten Tag, ich gehe die Straße entlang.",
+     "exUk": "Добрий день, іду вулицею."
+    },
+    {
+     "cs": "Ich überquere die Straße",
+     "uk": "переходжу вулицю",
+     "say": "іх юберквере ді штрасе",
+     "exCs": "Guten Tag, ich überquere die Straße.",
+     "exUk": "Добрий день, переходжу вулицю."
+    },
+    {
+     "cs": "Ich warte auf Grün",
+     "uk": "чекаю на зелене",
+     "say": "іх варте ауф ґрюн",
+     "exCs": "Entschuldigung, ich warte auf Grün.",
+     "exUk": "Вибачте, чекаю на зелене."
+    },
+    {
+     "cs": "Es ist Rot",
+     "uk": "горить червоне",
+     "say": "ес іст рот",
+     "exCs": "Entschuldigung, es ist Rot.",
+     "exUk": "Вибачте, горить червоне."
+    },
+    {
+     "cs": "Es ist Grün",
+     "uk": "горить зелене",
+     "say": "ес іст ґрюн",
+     "exCs": "Danke, es ist Grün.",
+     "exUk": "Дякую, горить зелене."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Стоїш біля дороги й чекаєш. Що кажеш?",
+     "right": "Ich warte auf Grün.",
+     "wrong": [
+      "Ich gehe die Straße entlang.",
+      "Es ist Grün."
+     ],
+     "why": "Ich warte auf Grün — чекаю на зелене."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "іду вулицею",
+       "Ich gehe die Straße entlang"
+      ],
+      [
+       "переходжу вулицю",
+       "Ich überquere die Straße"
+      ],
+      [
+       "чекаю на зелене",
+       "Ich warte auf Grün"
+      ],
+      [
+       "горить червоне",
+       "Es ist Rot"
+      ],
+      [
+       "горить зелене",
+       "Es ist Grün"
+      ]
+     ],
+     "why": "Це фрази про вулицю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich gehe die Straße entlang. Es ist Rot. Der Kaffee ist hier.",
+     "statement": "Це про вулицю.",
+     "answer": true,
+     "why": "Es ist Rot — горить червоне."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля дороги.",
+     "dialogue": [
+      [
+       "Kind",
+       "Können wir gehen?"
+      ],
+      [
+       "Du",
+       "Nein. Es ist Rot. Ich warte auf Grün."
+      ]
+     ],
+     "right": "Горить червоне, ти чекаєш.",
+     "wrong": [
+      "Горить зелене, ти йдеш.",
+      "Ти вже перейшов вулицю."
+     ],
+     "why": "Es ist Rot — горить червоне."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вулиця». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, ich gehe die ___ entlang.",
+     "answers": [
+      "strasse"
+     ],
+     "hint": "Починається на s, сім літер.",
+     "why": "Straße — вулицею."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Горить зелене.",
+     "sentence": "Danke, [es ist Grün|es ist Rot].",
+     "why": "Es ist Grün — горить зелене."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Переходжу вулицю.",
+     "right": "Guten Tag, ich überquere die Straße.",
+     "wrong": [
+      "Guten Tag, Straße überquere ich ist.",
+      "Ist guten Tag ich überquere die Straße."
+     ],
+     "why": "Ich überquere die Straße — переходжу вулицю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, чекаю на зелене». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich warte am Straßenrand auf Grün.",
+     "why": "Ich warte auf Grün — чекаю на зелене."
+    }
+   ]
+  },
+  {
+   "title": "Перехід, світлофор, тротуар, прямо, ліворуч",
+   "goal": "Орієнтуватися на вулиці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Hier ist ein Zebrastreifen",
+     "uk": "тут є перехід",
+     "say": "гір іст айн цебрашт райфен",
+     "exCs": "Guten Tag, hier ist ein Zebrastreifen.",
+     "exUk": "Добрий день, тут є перехід."
+    },
+    {
+     "cs": "Ich sehe eine Ampel",
+     "uk": "бачу світлофор",
+     "say": "іх зеє айне ампель",
+     "exCs": "Guten Tag, ich sehe eine Ampel.",
+     "exUk": "Добрий день, бачу світлофор."
+    },
+    {
+     "cs": "Ich gehe auf dem Gehweg",
+     "uk": "іду тротуаром",
+     "say": "іх ґеє ауф дем ґевек",
+     "exCs": "Entschuldigung, ich gehe auf dem Gehweg.",
+     "exUk": "Вибачте, іду тротуаром."
+    },
+    {
+     "cs": "Ich gehe geradeaus",
+     "uk": "іду прямо",
+     "say": "іх гехе герадеауз",
+     "exCs": "Entschuldigung, ich gehe geradeaus.",
+     "exUk": "Вибачте, іду прямо."
+    },
+    {
+     "cs": "Ich biege links ab",
+     "uk": "повертаю ліворуч",
+     "say": "іх бізе лінкс аб",
+     "exCs": "Danke, ich biege links ab.",
+     "exUk": "Дякую, повертаю ліворуч."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Бачиш смугасту дорогу. Що кажеш?",
+     "right": "Hier ist ein Zebrastreifen.",
+     "wrong": [
+      "Ich sehe eine Ampel.",
+      "Ich gehe geradeaus."
+     ],
+     "why": "Hier ist ein Zebrastreifen — тут є перехід."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich sehe eine Ampel. Ich gehe geradeaus. Der Kaffee ist hier.",
+     "statement": "Це про дорогу.",
+     "answer": true,
+     "why": "Ich gehe geradeaus — іду прямо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вулиці.",
+     "dialogue": [
+      [
+       "Tourist",
+       "Welchen Weg gehen Sie?"
+      ],
+      [
+       "Du",
+       "Ich gehe auf dem Gehweg. Danach biege ich links ab."
+      ]
+     ],
+     "right": "Ти йдеш тротуаром, потім ліворуч.",
+     "wrong": [
+      "Ти йдеш прямо.",
+      "Ти повертаєш праворуч."
+     ],
+     "why": "Ich biege links ab — повертаю ліворуч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тротуар».",
+     "sentence": "Entschuldigung, ich gehe auf dem ___.",
+     "answers": [
+      "Gehweg"
+     ],
+     "hint": "Починається на G, шість літер.",
+     "why": "Gehweg — тротуаром. Без діакритики Gehweg."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти йдеш прямо.",
+     "sentence": "Guten Tag, [ich gehe geradeaus|ich biege links ab].",
+     "why": "Ich gehe geradeaus — іду прямо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Бачу світлофор.",
+     "right": "Danke, ich sehe eine Ampel.",
+     "wrong": [
+      "Danke, Ampel sehe ich ist.",
+      "Ist danke ich sehe eine Ampel."
+     ],
+     "why": "Ich sehe eine Ampel — бачу світлофор."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, іду тротуаром». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich gehe auf dem Gehweg in die Stadt.",
+     "why": "Ich gehe auf dem Gehweg — іду тротуаром."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тут є перехід",
+       "Hier ist ein Zebrastreifen"
+      ],
+      [
+       "бачу світлофор",
+       "Ich sehe eine Ampel"
+      ],
+      [
+       "іду тротуаром",
+       "Ich gehe auf dem Gehweg"
+      ],
+      [
+       "іду прямо",
+       "Ich gehe geradeaus"
+      ],
+      [
+       "повертаю ліворуч",
+       "Ich biege links ab"
+      ]
+     ],
+     "why": "Це фрази для орієнтації."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: вулиця й повороти",
+   "goal": "Повторити фрази про вулицю.",
+   "repeat": [
+    "Ich gehe die Straße entlang",
+    "Ich überquere die Straße",
+    "Ich warte auf Grün",
+    "Hier ist ein Zebrastreifen",
+    "Ich sehe eine Ampel",
+    "Ich gehe geradeaus",
+    "Ich biege links ab",
+    "Es ist Grün"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "іду вулицею",
+       "Ich gehe die Straße entlang"
+      ],
+      [
+       "переходжу вулицю",
+       "Ich überquere die Straße"
+      ],
+      [
+       "чекаю на зелене",
+       "Ich warte auf Grün"
+      ],
+      [
+       "тут є перехід",
+       "Hier ist ein Zebrastreifen"
+      ],
+      [
+       "бачу світлофор",
+       "Ich sehe eine Ampel"
+      ]
+     ],
+     "why": "Це фрази про вулицю."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Tourist: Guten Tag. Wohin muss ich gehen?",
+      "Du: Ich gehe geradeaus. Es ist Grün.",
+      "Tourist: Und danach?",
+      "Du: Ich biege links ab. Danke."
+     ],
+     "why": "Спершу прямо, потім ліворуч."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «іду прямо»?",
+     "right": "Ich gehe geradeaus",
+     "wrong": [
+      "Ich gehe sofort die Straße entlang",
+      "Ich biege heute links ab"
+     ],
+     "why": "Ich gehe geradeaus — іду прямо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich warte auf Grün. Es ist Grün.",
+     "statement": "Тепер можна йти.",
+     "answer": true,
+     "why": "Es ist Grün — горить зелене."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Guten Tag, [hier ist ein Zebrastreifen|ich sehe eine Ampel].",
+     "why": "Hier ist ein Zebrastreifen — тут є перехід."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «прямо».",
+     "sentence": "Guten Tag, ich gehe ___.",
+     "answers": [
+      "geradeaus"
+     ],
+     "hint": "Починається на g, дев’ять літер.",
+     "why": "Geradeaus — прямо. Без діакритики geradeaus."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Повертаю ліворуч.",
+     "right": "Danke, ich biege links ab.",
+     "wrong": [
+      "Danke, links biege ich ab ist.",
+      "Ist danke ich biege links ab."
+     ],
+     "why": "Ich biege links ab — повертаю ліворуч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, переходжу вулицю». Почни зі слова «Danke».",
+     "sentence": "Danke, ich überquere hier die Straße bei Grün.",
+     "why": "Ich überquere die Straße — переходжу вулицю."
+    }
+   ]
+  },
+  {
+   "title": "Праворуч, перехрестя, ріг, машина",
+   "goal": "Описати рух на вулиці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich biege rechts ab",
+     "uk": "повертаю праворуч",
+     "say": "іх бізе рехтс аб",
+     "exCs": "Guten Tag, ich biege rechts ab.",
+     "exUk": "Добрий день, повертаю праворуч."
+    },
+    {
+     "cs": "Hier ist eine Kreuzung",
+     "uk": "тут є перехрестя",
+     "say": "гір іст айне кройцунґ",
+     "exCs": "Guten Tag, hier ist eine Kreuzung.",
+     "exUk": "Добрий день, тут є перехрестя."
+    },
+    {
+     "cs": "Ich stehe an der Ecke",
+     "uk": "стою на розі",
+     "say": "іх штее ан дер еке",
+     "exCs": "Entschuldigung, ich stehe an der Ecke.",
+     "exUk": "Вибачте, стою на розі."
+    },
+    {
+     "cs": "Das Auto steht",
+     "uk": "машина стоїть",
+     "say": "дас ауто штеєт",
+     "exCs": "Entschuldigung, das Auto steht.",
+     "exUk": "Вибачте, машина стоїть."
+    },
+    {
+     "cs": "Das Auto fährt",
+     "uk": "машина їде",
+     "say": "дас ауто фєрт",
+     "exCs": "Danke, das Auto fährt.",
+     "exUk": "Дякую, машина їде."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На перехресті ти повертаєш вправо. Що кажеш?",
+     "right": "Ich biege rechts ab.",
+     "wrong": [
+      "Das Auto fährt.",
+      "Ich stehe an der Ecke."
+     ],
+     "why": "Ich biege rechts ab — повертаю праворуч."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На розі.",
+     "dialogue": [
+      [
+       "Freund",
+       "Wo bist du?"
+      ],
+      [
+       "Du",
+       "Ich stehe an der Ecke. Hier ist eine Kreuzung."
+      ]
+     ],
+     "right": "Ти стоїш на розі біля перехрестя.",
+     "wrong": [
+      "Ти йдеш прямо.",
+      "Ти повертаєш праворуч."
+     ],
+     "why": "Hier ist eine Kreuzung — тут є перехрестя."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «ріг».",
+     "sentence": "Entschuldigung, ich stehe an der ___.",
+     "answers": [
+      "Ecke"
+     ],
+     "hint": "Починається на E, чотири літери.",
+     "why": "Ecke — розі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Машина стоїть.",
+     "sentence": "Entschuldigung, [das Auto steht|das Auto fährt].",
+     "why": "Das Auto steht — машина стоїть."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Повертаю праворуч.",
+     "right": "Guten Tag, ich biege rechts ab.",
+     "wrong": [
+      "Guten Tag, rechts biege ich ab ist.",
+      "Ist guten Tag ich biege rechts ab."
+     ],
+     "why": "Ich biege rechts ab — повертаю праворуч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, машина їде». Почни зі слова «Danke».",
+     "sentence": "Danke, das Auto fährt auf der Landstraße.",
+     "why": "Das Auto fährt — машина їде."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "повертаю праворуч",
+       "Ich biege rechts ab"
+      ],
+      [
+       "тут є перехрестя",
+       "Hier ist eine Kreuzung"
+      ],
+      [
+       "стою на розі",
+       "Ich stehe an der Ecke"
+      ],
+      [
+       "машина стоїть",
+       "Das Auto steht"
+      ],
+      [
+       "машина їде",
+       "Das Auto fährt"
+      ]
+     ],
+     "why": "Це фрази про вулицю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das Auto steht. Das Auto fährt. Der Kaffee ist hier.",
+     "statement": "Це про машини.",
+     "answer": true,
+     "why": "Das Auto fährt — машина їде."
+    }
+   ]
+  },
+  {
+   "title": "Площа, церква, ратуша, міст, лавка",
+   "goal": "Назвати місця в центрі.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Hier ist ein Marktplatz",
+     "uk": "тут є площа",
+     "say": "гір іст айн маркт плац",
+     "exCs": "Guten Tag, hier ist ein Marktplatz.",
+     "exUk": "Добрий день, тут є площа."
+    },
+    {
+     "cs": "Ich sehe eine Kirche",
+     "uk": "бачу церкву",
+     "say": "іх зеє айне кірхе",
+     "exCs": "Guten Tag, ich sehe eine Kirche.",
+     "exUk": "Добрий день, бачу церкву."
+    },
+    {
+     "cs": "Ich sehe das Rathaus",
+     "uk": "бачу ратушу",
+     "say": "іх зеє дас ратгаус",
+     "exCs": "Entschuldigung, ich sehe das Rathaus.",
+     "exUk": "Вибачте, бачу ратушу."
+    },
+    {
+     "cs": "Hier ist eine Brücke",
+     "uk": "тут є міст",
+     "say": "гір іст айне брюке",
+     "exCs": "Entschuldigung, hier ist eine Brücke.",
+     "exUk": "Вибачте, тут є міст."
+    },
+    {
+     "cs": "Hier ist eine Sitzbank",
+     "uk": "тут є лавка",
+     "say": "гір іст айне зіцбанк",
+     "exCs": "Danke, hier ist eine Sitzbank.",
+     "exUk": "Дякую, тут є лавка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти прийшов у центр. Що кажеш про площу?",
+     "right": "Hier ist ein Marktplatz.",
+     "wrong": [
+      "Hier ist eine Brücke.",
+      "Ich sehe eine Kirche."
+     ],
+     "why": "Hier ist ein Marktplatz — тут є площа."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «церква».",
+     "sentence": "Guten Tag, ich sehe ___.",
+     "answers": [
+      "Kirche"
+     ],
+     "hint": "Починається на K, шість літер.",
+     "why": "Kirche — церква."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти бачиш ратушу.",
+     "sentence": "Entschuldigung, [ich sehe das Rathaus|ich sehe eine Kirche].",
+     "why": "Ich sehe das Rathaus — бачу ратушу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тут є лавка.",
+     "right": "Danke, hier ist eine Sitzbank.",
+     "wrong": [
+      "Danke, Sitzbank ist hier ist.",
+      "Ist danke hier ist eine Sitzbank."
+     ],
+     "why": "Hier ist eine Sitzbank — тут є лавка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, тут є площа». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, hier ist ein Marktplatz mit einer Sitzbank.",
+     "why": "Hier ist ein Marktplatz — тут є площа."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тут є площа",
+       "Hier ist ein Marktplatz"
+      ],
+      [
+       "бачу церкву",
+       "Ich sehe eine Kirche"
+      ],
+      [
+       "бачу ратушу",
+       "Ich sehe das Rathaus"
+      ],
+      [
+       "тут є міст",
+       "Hier ist eine Brücke"
+      ],
+      [
+       "тут є лавка",
+       "Hier ist eine Sitzbank"
+      ]
+     ],
+     "why": "Це місця в центрі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich sehe eine Kirche. Hier ist eine Brücke. Der Kaffee ist hier.",
+     "statement": "Це про місто.",
+     "answer": true,
+     "why": "Hier ist eine Brücke — тут є міст."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У центрі.",
+     "dialogue": [
+      [
+       "Tourist",
+       "Was sehen Sie hier?"
+      ],
+      [
+       "Du",
+       "Ich sehe das Rathaus. Und hier ist eine Sitzbank."
+      ]
+     ],
+     "right": "Ти бачиш ратушу й лавку.",
+     "wrong": [
+      "Ти бачиш церкву.",
+      "Ти бачиш міст."
+     ],
+     "why": "Ich sehe das Rathaus — бачу ратушу."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в центрі",
+   "goal": "Закріпити розмову про місто.",
+   "repeat": [
+    "Ich biege rechts ab",
+    "Hier ist eine Kreuzung",
+    "Ich stehe an der Ecke",
+    "Hier ist ein Marktplatz",
+    "Ich sehe eine Kirche",
+    "Hier ist eine Sitzbank",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Tourist: Guten Tag. Wo sind Sie?",
+      "Du: Ich stehe an der Ecke. Hier ist eine Kreuzung.",
+      "Tourist: Und was sehen Sie?",
+      "Du: Ich sehe eine Kirche. Danke."
+     ],
+     "why": "Спершу ріг і перехрестя, потім церква."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У центрі.",
+     "dialogue": [
+      [
+       "Tourist",
+       "Wo ist der Marktplatz?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ich biege rechts ab. Hier ist ein Marktplatz."
+      ]
+     ],
+     "right": "Праворуч буде площа.",
+     "wrong": [
+      "Прямо буде міст.",
+      "Ліворуч буде ратуша."
+     ],
+     "why": "Hier ist ein Marktplatz — тут є площа."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, бачу церкву». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich sehe hier auf dem Marktplatz eine Kirche.",
+     "why": "Ich sehe eine Kirche — бачу церкву."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Повертаєш праворуч",
+       "Ich biege rechts ab."
+      ],
+      [
+       "Є перехрестя",
+       "Hier ist eine Kreuzung."
+      ],
+      [
+       "Є площа",
+       "Hier ist ein Marktplatz."
+      ],
+      [
+       "Є лавка",
+       "Hier ist eine Sitzbank."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Стою на розі.",
+     "right": "Danke, ich stehe an der Ecke.",
+     "wrong": [
+      "Danke, an der Ecke stehe ich ist.",
+      "Ist danke ich stehe an der Ecke."
+     ],
+     "why": "Ich stehe an der Ecke — стою на розі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich sehe eine Kirche. Hier ist eine Kreuzung.",
+     "statement": "Поруч церква й перехрестя.",
+     "answer": true,
+     "why": "Ich sehe eine Kirche — бачу церкву."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «тут є лавка»?",
+     "right": "Hier ist eine Sitzbank",
+     "wrong": [
+      "Ich sehe heute eine Kirche",
+      "Ich stehe sofort an der Ecke"
+     ],
+     "why": "Hier ist eine Sitzbank — тут є лавка."
+    }
+   ]
+  },
+  {
+   "title": "Фонтан, пошта, аптека, банк, школа",
+   "goal": "Назвати місця для справ.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Hier ist ein Springbrunnen",
+     "uk": "тут є фонтан",
+     "say": "гір іст айн шпрінґбруннен",
+     "exCs": "Guten Tag, hier ist ein Springbrunnen.",
+     "exUk": "Добрий день, тут є фонтан."
+    },
+    {
+     "cs": "Hier ist eine Postfiliale",
+     "uk": "тут є пошта",
+     "say": "гір іст айне постфіліале",
+     "exCs": "Guten Tag, hier ist eine Postfiliale.",
+     "exUk": "Добрий день, тут є пошта."
+    },
+    {
+     "cs": "Hier ist eine Apotheke",
+     "uk": "тут є аптека",
+     "say": "гір іст айне апотеке",
+     "exCs": "Entschuldigung, hier ist eine Apotheke.",
+     "exUk": "Вибачте, тут є аптека."
+    },
+    {
+     "cs": "Hier ist eine Bankfiliale",
+     "uk": "тут є банк",
+     "say": "гір іст айне банкфіліале",
+     "exCs": "Entschuldigung, hier ist eine Bankfiliale.",
+     "exUk": "Вибачте, тут є банк."
+    },
+    {
+     "cs": "Hier ist eine Schule",
+     "uk": "тут є школа",
+     "say": "гір іст айне шуле",
+     "exCs": "Danke, hier ist eine Schule.",
+     "exUk": "Дякую, тут є школа."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі треба до аптеки. Що кажеш?",
+     "right": "Hier ist eine Apotheke.",
+     "wrong": [
+      "Hier ist eine Postfiliale.",
+      "Hier ist eine Bankfiliale."
+     ],
+     "why": "Hier ist eine Apotheke — тут є аптека."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тут є фонтан.",
+     "sentence": "Guten Tag, [hier ist ein Springbrunnen|hier ist eine Postfiliale].",
+     "why": "Hier ist ein Springbrunnen — тут є фонтан."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тут є аптека.",
+     "right": "Entschuldigung, hier ist eine Apotheke.",
+     "wrong": [
+      "Entschuldigung, Apotheke ist hier ist.",
+      "Ist Entschuldigung hier ist eine Apotheke."
+     ],
+     "why": "Hier ist eine Apotheke — тут є аптека."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, тут є банк». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, am Marktplatz ist eine Bankfiliale.",
+     "why": "Hier ist eine Bankfiliale — тут є банк."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тут є фонтан",
+       "Hier ist ein Springbrunnen"
+      ],
+      [
+       "тут є пошта",
+       "Hier ist eine Postfiliale"
+      ],
+      [
+       "тут є аптека",
+       "Hier ist eine Apotheke"
+      ],
+      [
+       "тут є банк",
+       "Hier ist eine Bankfiliale"
+      ],
+      [
+       "тут є школа",
+       "Hier ist eine Schule"
+      ]
+     ],
+     "why": "Це місця в місті."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hier ist eine Postfiliale. Hier ist eine Bankfiliale. Der Kaffee ist hier.",
+     "statement": "Це про місця.",
+     "answer": true,
+     "why": "Hier ist eine Bankfiliale — тут є банк."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вулиці.",
+     "dialogue": [
+      [
+       "Tourist",
+       "Wo ist die Post?"
+      ],
+      [
+       "Du",
+       "Hier ist eine Postfiliale. Und daneben ist eine Bankfiliale."
+      ]
+     ],
+     "right": "Тут пошта, а поруч банк.",
+     "wrong": [
+      "Тут аптека й школа.",
+      "Тут тільки фонтан."
+     ],
+     "why": "Hier ist eine Postfiliale — тут є пошта."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «школа».",
+     "sentence": "Danke, hier ist eine ___.",
+     "answers": [
+      "Schule"
+     ],
+     "hint": "Починається на S, шість літер.",
+     "why": "Schule — школа. Без діакритики Schule."
+    }
+   ]
+  },
+  {
+   "title": "Дитячий майданчик, довга вулиця, тиша",
+   "goal": "Описати місто й вулицю.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Hier ist ein Spielplatz",
+     "uk": "тут є майданчик",
+     "say": "гір іст айн шпільплац",
+     "exCs": "Guten Tag, hier ist ein Spielplatz.",
+     "exUk": "Добрий день, тут є майданчик."
+    },
+    {
+     "cs": "Die Straße ist lang",
+     "uk": "вулиця довга",
+     "say": "ді штрасе іст ланґ",
+     "exCs": "Guten Tag, die Straße ist lang.",
+     "exUk": "Добрий день, вулиця довга."
+    },
+    {
+     "cs": "Die Straße ist ruhig",
+     "uk": "вулиця тиха",
+     "say": "ді штрасе іст руіх",
+     "exCs": "Entschuldigung, die Straße ist ruhig.",
+     "exUk": "Вибачте, вулиця тиха."
+    },
+    {
+     "cs": "Die Stadt ist groß",
+     "uk": "місто велике",
+     "say": "ді штат іст ґрос",
+     "exCs": "Entschuldigung, die Stadt ist groß.",
+     "exUk": "Вибачте, місто велике."
+    },
+    {
+     "cs": "Hier herrscht Ruhe",
+     "uk": "тут тихо",
+     "say": "гір херрщт руе",
+     "exCs": "Danke, hier ist es still.",
+     "exUk": "Дякую, тут тихо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Діти бігають. Що кажеш?",
+     "right": "Hier ist ein Spielplatz.",
+     "wrong": [
+      "Hier herrscht Ruhe.",
+      "Die Straße ist ruhig."
+     ],
+     "why": "Hier ist ein Spielplatz — тут є майданчик."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Місто велике.",
+     "right": "Entschuldigung, die Stadt ist groß.",
+     "wrong": [
+      "Entschuldigung, große Stadt ist ist.",
+      "Ist Entschuldigung die Stadt ist groß."
+     ],
+     "why": "Die Stadt ist groß — місто велике."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, тут є майданчик». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, an der Schule ist ein Spielplatz.",
+     "why": "Hier ist ein Spielplatz — тут є майданчик."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тут є майданчик",
+       "Hier ist ein Spielplatz"
+      ],
+      [
+       "вулиця довга",
+       "Die Straße ist lang"
+      ],
+      [
+       "вулиця тиха",
+       "Die Straße ist ruhig"
+      ],
+      [
+       "місто велике",
+       "Die Stadt ist groß"
+      ],
+      [
+       "тут тихо",
+       "Hier herrscht Ruhe"
+      ]
+     ],
+     "why": "Це опис міста."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Straße ist lang. Die Stadt ist groß. Der Kaffee ist hier.",
+     "statement": "Це про місто.",
+     "answer": true,
+     "why": "Die Stadt ist groß — місто велике."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Увечері.",
+     "dialogue": [
+      [
+       "Freund",
+       "Wie ist die Straße?"
+      ],
+      [
+       "Du",
+       "Die Straße ist ruhig. Hier herrscht Ruhe."
+      ]
+     ],
+     "right": "Вулиця тиха, тут спокійно.",
+     "wrong": [
+      "Вулиця довга.",
+      "Місто велике."
+     ],
+     "why": "Die Straße ist ruhig — вулиця тиха."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тиша».",
+     "sentence": "Danke, hier ist eine ___.",
+     "answers": [
+      "Ruhe"
+     ],
+     "hint": "Починається на R, чотири літери.",
+     "why": "Ruhe — тиша, спокій."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вулиця довга.",
+     "sentence": "Guten Tag, [die Straße ist lang|die Straße ist ruhig].",
+     "why": "Die Straße ist lang — вулиця довга."
+    }
+   ]
+  },
+  {
+   "title": "З життя: план міста, SMS від друга",
+   "goal": "Прочитати план міста й повідомлення.",
+   "repeat": [
+    "Hier ist ein Zebrastreifen",
+    "Ich biege rechts ab",
+    "Hier ist ein Marktplatz",
+    "Ich sehe eine Kirche",
+    "Hier ist ein Springbrunnen",
+    "Hier ist eine Apotheke",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай план міста.",
+     "title": "Stadtplan",
+     "fields": [
+      [
+       "Post",
+       "links"
+      ],
+      [
+       "Apotheke",
+       "rechts"
+      ],
+      [
+       "Schule",
+       "geradeaus"
+      ]
+     ],
+     "question": "Де аптека?",
+     "right": "праворуч",
+     "wrong": [
+      "ліворуч і дуже далеко звідси",
+      "прямо через два мости"
+     ],
+     "why": "Apotheke — rechts: аптека праворуч."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Hallo! Ich bin auf dem Marktplatz. Ich sehe eine Kirche und das Rathaus. Hier ist ein Springbrunnen und eine Sitzbank. Ich warte auf dich.",
+     "question": "Що в SMS?",
+     "right": "друг чекає на площі біля церкви й фонтана",
+     "wrong": [
+      "друг питає, де аптека, і просить принести квитки",
+      "друг скасовує зустріч, бо йде до школи на майданчик"
+     ],
+     "why": "Ich warte auf dich — чекаю на тебе."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На плані «links». Що це?",
+     "right": "ліворуч",
+     "wrong": [
+      "праворуч",
+      "прямо"
+     ],
+     "why": "Links — ліворуч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "тут є площа",
+       "Hier ist ein Marktplatz"
+      ],
+      [
+       "бачу церкву",
+       "Ich sehe eine Kirche"
+      ],
+      [
+       "тут є фонтан",
+       "Hier ist ein Springbrunnen"
+      ],
+      [
+       "тут є аптека",
+       "Hier ist eine Apotheke"
+      ]
+     ],
+     "why": "Це місця в місті."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тут є перехід.",
+     "right": "Hallo, hier ist ein Zebrastreifen.",
+     "wrong": [
+      "Hallo, Zebrastreifen ist hier ist.",
+      "Ist hallo hier ist ein Zebrastreifen."
+     ],
+     "why": "Hier ist ein Zebrastreifen — тут є перехід."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Hallo! Danke. Ich überquere die Straße. Danach gehe ich geradeaus. Hier ist eine Apotheke, dann biege ich rechts ab.",
+     "question": "Що в SMS?",
+     "right": "ти йдеш до друга через вулицю, повертаєш праворуч",
+     "wrong": [
+      "ти просиш друга самому прийти до аптеки на площу",
+      "ти пишеш, що заблукав і чекаєш біля мосту"
+     ],
+     "why": "Ich gehe geradeaus — іду прямо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, hier ist ein Zebrastreifen. Ich biege rechts ab.",
+     "statement": "Ти повертаєш праворуч.",
+     "answer": true,
+     "why": "Ich biege rechts ab — повертаю праворуч."
+    }
+   ]
+  },
+  {
+   "title": "Гра: прогулянка містом",
+   "goal": "Закріпити фрази про місто в грі.",
+   "repeat": [
+    "Ich gehe die Straße entlang",
+    "Ich warte auf Grün",
+    "Ich biege links ab",
+    "Das Auto fährt",
+    "Ich sehe das Rathaus",
+    "Hier ist eine Brücke",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт у місті. З’єднай.",
+     "pairs": [
+      [
+       "іду вулицею",
+       "Ich gehe die Straße entlang"
+      ],
+      [
+       "чекаю на зелене",
+       "Ich warte auf Grün"
+      ],
+      [
+       "повертаю ліворуч",
+       "Ich biege links ab"
+      ],
+      [
+       "машина їде",
+       "Das Auto fährt"
+      ],
+      [
+       "бачу ратушу",
+       "Ich sehe das Rathaus"
+      ]
+     ],
+     "why": "Це фрази про місто."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Ich gehe die Straße entlang.",
+      "Du: Hallo. Ich warte auf Grün.",
+      "Katze: Das Auto fährt. Hier ist eine Brücke.",
+      "Du: Gut. Ich biege links ab. Danke."
+     ],
+     "why": "Спершу вулиця, потім міст і поворот."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «бачу ратушу»?",
+     "right": "Ich sehe das Rathaus",
+     "wrong": [
+      "Ich gehe heute die Straße entlang",
+      "Hier ist sofort eine Brücke"
+     ],
+     "why": "Ich sehe das Rathaus — бачу ратушу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich warte auf Grün. Das Auto fährt.",
+     "statement": "Машина їде.",
+     "answer": true,
+     "why": "Das Auto fährt — машина їде."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тут є міст.",
+     "right": "Hallo, hier ist eine Brücke.",
+     "wrong": [
+      "Hallo, Brücke ist hier ist.",
+      "Ist hallo hier ist eine Brücke."
+     ],
+     "why": "Hier ist eine Brücke — тут є міст."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich gehe} die Straße entlang.",
+      "{Ich warte} auf Grün.",
+      "{Biege} nach links."
+     ],
+     "extra": [
+      "Ich fahre"
+     ],
+     "why": "Це фрази про місто."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, іду вулицею». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich gehe die Straße entlang ins Zentrum.",
+     "why": "Ich gehe die Straße entlang — іду вулицею."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «міст». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, hier ist eine ___.",
+     "answers": [
+      "Bruecke"
+     ],
+     "hint": "Починається на B, сім літер.",
+     "why": "Brücke — міст."
+    }
+   ]
+  }
+ ]
+}

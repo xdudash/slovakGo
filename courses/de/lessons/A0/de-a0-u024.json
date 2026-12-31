@@ -1,0 +1,1335 @@
+{
+ "id": "de-a0-u024",
+ "lessons": [
+  {
+   "title": "Добре чи погано",
+   "goal": "Сказати, що добре, що погано і як тобі.",
+   "repeat": [
+    "Entschuldigung",
+    "Guten Tag",
+    "Mir ist schlecht",
+    "Schlecht"
+   ],
+   "words": [
+    {
+     "cs": "ein guter Tag",
+     "uk": "добрий",
+     "say": "айн ґутер таґ",
+     "exCs": "Ein guter Tag, bitte.",
+     "exUk": "Добрий день, будь ласка."
+    },
+    {
+     "cs": "ein schlechter Tag",
+     "uk": "поганий",
+     "say": "айн шлехтер таґ",
+     "exCs": "Es ist ein schlechter Tag.",
+     "exUk": "Це поганий день."
+    },
+    {
+     "cs": "Das ist gut",
+     "uk": "це добре",
+     "say": "дас іст ґут",
+     "exCs": "Danke, das ist gut.",
+     "exUk": "Дякую, це добре."
+    },
+    {
+     "cs": "Das ist schlecht",
+     "uk": "це погано",
+     "say": "дас іст шлехт",
+     "exCs": "Entschuldigung, das ist schlecht.",
+     "exUk": "Вибачте, це погано."
+    },
+    {
+     "cs": "Mir geht es gut",
+     "uk": "мені добре",
+     "say": "мір ґеєт ес ґут",
+     "exCs": "Danke, mir geht es gut.",
+     "exUk": "Дякую, мені добре."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тебе питають, як ти. Тобі добре. Що кажеш?",
+     "right": "Mir geht es gut.",
+     "wrong": [
+      "Mir ist schlecht.",
+      "Das ist schlecht."
+     ],
+     "why": "Mir geht es gut — мені добре."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "добрий",
+       "ein guter Tag"
+      ],
+      [
+       "поганий",
+       "ein schlechter Tag"
+      ],
+      [
+       "це добре",
+       "Das ist gut"
+      ],
+      [
+       "це погано",
+       "Das ist schlecht"
+      ],
+      [
+       "мені добре",
+       "Mir geht es gut"
+      ]
+     ],
+     "why": "Це слова про оцінку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, heute ist ein schlechter Tag. Das ist schlecht.",
+     "statement": "Людина каже, що це погано.",
+     "answer": true,
+     "why": "Das ist schlecht — це погано."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про каву.",
+     "dialogue": [
+      [
+       "Du",
+       "Es ist gut?"
+      ],
+      [
+       "Nachbar",
+       "Ja, das ist gut."
+      ]
+     ],
+     "right": "Це добре.",
+     "wrong": [
+      "Це погано.",
+      "Це дорого."
+     ],
+     "why": "Das ist gut — це добре."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «добре» без діакритики.",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "gut"
+     ],
+     "hint": "Починається на g, три літери.",
+     "why": "Gut — добре. Без діакритики gut."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що це погано.",
+     "sentence": "Das ist [schlecht|gut], Entschuldigung.",
+     "why": "Das ist schlecht — це погано."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Тобі добре.",
+     "right": "Mir geht es gut.",
+     "wrong": [
+      "Mir ist gut ist.",
+      "Gut ist mir ist."
+     ],
+     "why": "Mir geht es gut — мені добре."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, мені добре». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, mir geht es gut.",
+     "why": "Mir geht es gut — мені добре."
+    }
+   ]
+  },
+  {
+   "title": "Великий і малий",
+   "goal": "Сказати, що велике, що мале і що завелике.",
+   "repeat": [
+    "Entschuldigung",
+    "neu"
+   ],
+   "words": [
+    {
+     "cs": "groß",
+     "uk": "великий",
+     "say": "ґросс",
+     "exCs": "Ich habe eine große Wohnung.",
+     "exUk": "У мене велика квартира."
+    },
+    {
+     "cs": "klein",
+     "uk": "маленький",
+     "say": "клайн",
+     "exCs": "Ich habe eine kleine Wohnung.",
+     "exUk": "У мене маленька квартира."
+    },
+    {
+     "cs": "Das ist groß",
+     "uk": "це велике",
+     "say": "даз ішт грос",
+     "exCs": "Danke, das ist groß.",
+     "exUk": "Дякую, це велике."
+    },
+    {
+     "cs": "Das ist klein",
+     "uk": "це мале",
+     "say": "дас іст клайн",
+     "exCs": "Entschuldigung, das ist klein.",
+     "exUk": "Вибачте, це мале."
+    },
+    {
+     "cs": "Das ist zu groß",
+     "uk": "це завелике",
+     "say": "дас іст цу ґросс",
+     "exCs": "Entschuldigung, das ist zu groß.",
+     "exUk": "Вибачте, це завелике."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі показують квартиру: вона дуже велика. Що кажеш?",
+     "right": "Das ist groß.",
+     "wrong": [
+      "Das ist klein.",
+      "Das ist neu."
+     ],
+     "why": "Das ist groß — це велике."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe eine große Wohnung. Sie ist nicht klein.",
+     "statement": "У людини велика квартира.",
+     "answer": true,
+     "why": "Groß — великий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про куртку.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, es ist groß?"
+      ],
+      [
+       "Nachbar",
+       "Ja, das ist zu groß."
+      ]
+     ],
+     "right": "Куртка завелика.",
+     "wrong": [
+      "Куртка замала.",
+      "Куртка нова."
+     ],
+     "why": "Das ist zu groß — це завелике."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «велике» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "gross"
+     ],
+     "hint": "Починається на g, п’ять літер.",
+     "why": "Groß — велике. Без діакритики groß."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі замале.",
+     "sentence": "Es ist mir [zu klein|zu groß].",
+     "why": "klein — мале."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це завелике.",
+     "right": "Das ist zu groß.",
+     "wrong": [
+      "Zu ist das groß ist.",
+      "Ist groß das zu."
+     ],
+     "why": "Das ist zu groß — це завелике."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, це занадто велике». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das ist zu groß.",
+     "why": "Das ist zu groß — це завелике."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "великий",
+       "groß"
+      ],
+      [
+       "маленький",
+       "klein"
+      ],
+      [
+       "це велике",
+       "Das ist groß"
+      ],
+      [
+       "це мале",
+       "Das ist klein"
+      ],
+      [
+       "це завелике",
+       "Das ist zu groß"
+      ]
+     ],
+     "why": "Це слова про розмір."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: добрий, поганий, великий",
+   "goal": "Повторити «добре, погано, велике, мале» в сценках.",
+   "repeat": [
+    "Das ist gut",
+    "Das ist schlecht",
+    "Entschuldigung",
+    "Mir geht es gut",
+    "Das ist groß",
+    "Das ist klein",
+    "Danke",
+    "Gut"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це добре",
+       "Das ist gut"
+      ],
+      [
+       "це погано",
+       "Das ist schlecht"
+      ],
+      [
+       "це велике",
+       "Das ist groß"
+      ],
+      [
+       "це мале",
+       "Das ist klein"
+      ],
+      [
+       "мені добре",
+       "Mir geht es gut"
+      ]
+     ],
+     "why": "Це короткі оцінки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, ist das gut?",
+      "Nachbar: Ja, das ist gut.",
+      "Du: Und ist es groß?",
+      "Nachbar: Nein, das ist klein."
+     ],
+     "why": "Спершу якість, потім розмір."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це погано»?",
+     "right": "Das ist schlecht",
+     "wrong": [
+      "Das ist gut",
+      "Das ist klein"
+     ],
+     "why": "Das ist schlecht — це погано."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das ist groß. Es ist nicht klein.",
+     "statement": "Людина каже, що це велике.",
+     "answer": true,
+     "why": "Das ist groß — це велике."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Das ist [gut|schlecht], danke.",
+     "why": "Das ist gut — це добре."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «мале» без діакритики.",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "klein"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "klein — мале. Без діакритики klein."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це добре.",
+     "right": "Das ist gut.",
+     "wrong": [
+      "Gut das ist ist.",
+      "Das gut ist ist."
+     ],
+     "why": "Das ist gut — це добре."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, це мале». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das ist klein.",
+     "why": "Das ist klein — це мале."
+    }
+   ]
+  },
+  {
+   "title": "Втомлений і щасливий",
+   "goal": "Сказати, як ти почуваєшся.",
+   "repeat": [
+    "Entschuldigung",
+    "Ich bin zu Hause",
+    "Ich fahre mit der Straßenbahn",
+    "Wie geht es Ihnen"
+   ],
+   "words": [
+    {
+     "cs": "müde",
+     "uk": "втомлений",
+     "say": "мюде",
+     "exCs": "Ich bin müde.",
+     "exUk": "Я втомлений."
+    },
+    {
+     "cs": "Ich bin müde",
+     "uk": "я втомлений",
+     "say": "іх бін мюде",
+     "exCs": "Heute bin ich müde.",
+     "exUk": "Сьогодні я втомлений."
+    },
+    {
+     "cs": "Ich bin so müde",
+     "uk": "я втомлена",
+     "say": "іх бін зо мюде",
+     "exCs": "Entschuldigung, ich bin so müde.",
+     "exUk": "Вибачте, я втомлена."
+    },
+    {
+     "cs": "Ich bin glücklich",
+     "uk": "я щасливий",
+     "say": "іх бін ґлюклих",
+     "exCs": "Heute bin ich glücklich.",
+     "exUk": "Сьогодні я щасливий."
+    },
+    {
+     "cs": "Ich bin in Ordnung",
+     "uk": "я в порядку",
+     "say": "іх бін ін орднунґ",
+     "exCs": "Danke, ich bin in Ordnung.",
+     "exUk": "Дякую, я в порядку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти після роботи. Що кажеш?",
+     "right": "Ich bin müde.",
+     "wrong": [
+      "Ich bin zu Hause.",
+      "Ich fahre mit der Straßenbahn."
+     ],
+     "why": "Ich bin müde — я втомлений."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Подруга питає, як ти.",
+     "dialogue": [
+      [
+       "Freundin",
+       "Wie geht es Ihnen?"
+      ],
+      [
+       "Du",
+       "Ich bin in Ordnung. Ich bin glücklich, danke."
+      ]
+     ],
+     "right": "Ти щасливий.",
+     "wrong": [
+      "Ти хворий.",
+      "Ти втомлений."
+     ],
+     "why": "Ich bin glücklich — я щасливий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «втомлений» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Ich bin ___.",
+     "answers": [
+      "muede"
+     ],
+     "hint": "Починається на m, п’ять літер.",
+     "why": "Müde — втомлений. Без діакритики müde."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти щасливий.",
+     "sentence": "Heute [bin ich glücklich|bin ich müde].",
+     "why": "Ich bin glücklich — я щасливий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що ти втомлений.",
+     "right": "Ich bin müde.",
+     "wrong": [
+      "Müde bin ich ist.",
+      "Bin ich ist müde."
+     ],
+     "why": "Ich bin müde — я втомлений."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я втомлена». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich bin so müde.",
+     "why": "Ich bin so müde — я втомлена."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "втомлений",
+       "müde"
+      ],
+      [
+       "я втомлений",
+       "Ich bin müde"
+      ],
+      [
+       "я втомлена",
+       "Ich bin so müde"
+      ],
+      [
+       "я щасливий",
+       "Ich bin glücklich"
+      ],
+      [
+       "я в порядку",
+       "Ich bin in Ordnung"
+      ]
+     ],
+     "why": "Це фрази про самопочуття."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich bin so müde. Ich gehe nach Hause.",
+     "statement": "Людина каже, що втомилась.",
+     "answer": true,
+     "why": "Ich bin so müde — я втомлена."
+    }
+   ]
+  },
+  {
+   "title": "Новий і старий",
+   "goal": "Сказати, що нове, що старе і що гарне.",
+   "repeat": [
+    "Entschuldigung",
+    "Handy",
+    "Das ist schlecht",
+    "neu"
+   ],
+   "words": [
+    {
+     "cs": "ein neues Handy",
+     "uk": "новий",
+     "say": "айн нойес генді",
+     "exCs": "Ich habe ein neues Handy.",
+     "exUk": "У мене новий телефон."
+    },
+    {
+     "cs": "ein altes Handy",
+     "uk": "старий",
+     "say": "айн альтес генді",
+     "exCs": "Ich habe ein altes Handy.",
+     "exUk": "У мене старий телефон."
+    },
+    {
+     "cs": "Das ist neu",
+     "uk": "це нове",
+     "say": "дас іст ной",
+     "exCs": "Entschuldigung, das ist neu.",
+     "exUk": "Вибачте, це нове."
+    },
+    {
+     "cs": "Das ist alt",
+     "uk": "це старе",
+     "say": "дас іст альт",
+     "exCs": "Danke, das ist alt.",
+     "exUk": "Дякую, це старе."
+    },
+    {
+     "cs": "Das ist schön",
+     "uk": "це гарне",
+     "say": "дас іст шьон",
+     "exCs": "Danke, das ist schön.",
+     "exUk": "Дякую, це гарне."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти купив новий телефон. Що кажеш?",
+     "right": "Das ist neu.",
+     "wrong": [
+      "Das ist alt.",
+      "Das ist schlecht."
+     ],
+     "why": "Das ist neu — це нове."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «нове» без діакритики.",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "neu"
+     ],
+     "hint": "Починається на n, три літери.",
+     "why": "Neu — нове. Без діакритики neu."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що телефон старий.",
+     "sentence": "Das ist [alt|neu], Entschuldigung.",
+     "why": "Das ist alt — це старе."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це гарне.",
+     "right": "Das ist schön.",
+     "wrong": [
+      "Schön das ist ist.",
+      "Das schön ist ist."
+     ],
+     "why": "Das ist schön — це гарне."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, це нове». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das ist neu.",
+     "why": "Das ist neu — це нове."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "новий",
+       "ein neues Handy"
+      ],
+      [
+       "старий",
+       "ein altes Handy"
+      ],
+      [
+       "це нове",
+       "Das ist neu"
+      ],
+      [
+       "це старе",
+       "Das ist alt"
+      ],
+      [
+       "це гарне",
+       "Das ist schön"
+      ]
+     ],
+     "why": "Це слова про вік речей."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe ein neues Handy. Es ist nicht alt.",
+     "statement": "У людини новий телефон.",
+     "answer": true,
+     "why": "Ein neues Handy — новий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про куртку.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, es ist neu?"
+      ],
+      [
+       "Nachbar",
+       "Nein, das ist alt."
+      ]
+     ],
+     "right": "Куртка стара.",
+     "wrong": [
+      "Куртка нова.",
+      "Куртка дорога."
+     ],
+     "why": "Das ist alt — це старе."
+    }
+   ]
+  },
+  {
+   "title": "Сценка: питаю про річ",
+   "goal": "Закріпити слова про якість, розмір і самопочуття в розмові.",
+   "repeat": [
+    "Das ist groß",
+    "Ich bin müde",
+    "Ich bin in Ordnung",
+    "Mir geht es gut",
+    "Entschuldigung",
+    "Danke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, ist das neu?",
+      "Nachbar: Nein, das ist alt.",
+      "Du: Und ist es gut?",
+      "Nachbar: Ja. Danke."
+     ],
+     "why": "Спершу нове чи старе, потім якість."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Сусід питає, як ти.",
+     "dialogue": [
+      [
+       "Nachbar",
+       "Wie geht es Ihnen?"
+      ]
+     ],
+     "right": "Danke, ich bin in Ordnung.",
+     "wrong": [
+      "Es ist abgeschlossen.",
+      "Ich nehme Hähnchen."
+     ],
+     "why": "Ich bin in Ordnung — я в порядку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені добре». Почни зі слова «Danke».",
+     "sentence": "Danke, mir geht es gut.",
+     "why": "Mir geht es gut — мені добре."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Тобі добре",
+       "Mir geht es gut."
+      ],
+      [
+       "Ти втомлений",
+       "Ich bin müde."
+      ],
+      [
+       "Це велике",
+       "Das ist groß."
+      ],
+      [
+       "Це нове",
+       "Das ist neu."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це старе.",
+     "right": "Das ist alt.",
+     "wrong": [
+      "Alt das ist ist.",
+      "Das alt ist ist."
+     ],
+     "why": "Das ist alt — це старе."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich bin müde. Das ist schlecht.",
+     "statement": "Людина втомилась.",
+     "answer": true,
+     "why": "Ich bin müde — я втомлений."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це велике»?",
+     "right": "Das ist groß",
+     "wrong": [
+      "Das ist klein",
+      "Das ist alt"
+     ],
+     "why": "Das ist groß — це велике."
+    }
+   ]
+  },
+  {
+   "title": "Легко, важко, цікаво",
+   "goal": "Сказати, що просто, що важко і що цікаво.",
+   "repeat": [
+    "Entschuldigung",
+    "Gut",
+    "Das ist groß",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Das ist leicht",
+     "uk": "це легке",
+     "say": "дас іст лайхт",
+     "exCs": "Danke, das ist leicht.",
+     "exUk": "Дякую, це легке."
+    },
+    {
+     "cs": "Das ist schwer",
+     "uk": "це важке",
+     "say": "дас іст шфер",
+     "exCs": "Entschuldigung, das ist schwer.",
+     "exUk": "Вибачте, це важке."
+    },
+    {
+     "cs": "Das ist einfach",
+     "uk": "це просто",
+     "say": "дас іст айнфах",
+     "exCs": "Gut, das ist einfach.",
+     "exUk": "Добре, це просто."
+    },
+    {
+     "cs": "Das ist interessant",
+     "uk": "це цікаво",
+     "say": "дас іст інтересант",
+     "exCs": "Danke, das ist interessant.",
+     "exUk": "Дякую, це цікаво."
+    },
+    {
+     "cs": "Das ist super",
+     "uk": "це чудово",
+     "say": "дас іст зупер",
+     "exCs": "Danke, das ist super.",
+     "exUk": "Дякую, це чудово."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Задача дуже проста. Що кажеш?",
+     "right": "Das ist einfach.",
+     "wrong": [
+      "Das ist schwer.",
+      "Das ist groß."
+     ],
+     "why": "Das ist einfach — це просто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що це цікаво.",
+     "sentence": "Das ist [interessant|schwer], danke.",
+     "why": "Das ist interessant — це цікаво."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це чудово.",
+     "right": "Das ist super.",
+     "wrong": [
+      "Super das ist ist.",
+      "Das super ist ist."
+     ],
+     "why": "Das ist super — це чудово."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добре, це просто». Почни зі слова «Gut».",
+     "sentence": "Gut, das ist einfach.",
+     "why": "Das ist einfach — це просто."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це легке",
+       "Das ist leicht"
+      ],
+      [
+       "це важке",
+       "Das ist schwer"
+      ],
+      [
+       "це просто",
+       "Das ist einfach"
+      ],
+      [
+       "це цікаво",
+       "Das ist interessant"
+      ],
+      [
+       "це чудово",
+       "Das ist super"
+      ]
+     ],
+     "why": "Це слова про складність."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das ist schwer. Es ist nicht leicht.",
+     "statement": "Людині це важко.",
+     "answer": true,
+     "why": "Das ist schwer — це важке."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про урок.",
+     "dialogue": [
+      [
+       "Du",
+       "Es ist schwer?"
+      ],
+      [
+       "Nachbar",
+       "Nein, das ist leicht."
+      ]
+     ],
+     "right": "Урок легкий.",
+     "wrong": [
+      "Урок важкий.",
+      "Урок нудний."
+     ],
+     "why": "Das ist leicht — це легке."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «легке» без діакритики.",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "leicht"
+     ],
+     "hint": "Починається на l, шість літер.",
+     "why": "leicht — легке. Без діакритики leicht."
+    }
+   ]
+  },
+  {
+   "title": "Чистий і брудний",
+   "goal": "Сказати, що чисте, що брудне і що не погане.",
+   "repeat": [
+    "Entschuldigung",
+    "Handy",
+    "Danke",
+    "Wohnung"
+   ],
+   "words": [
+    {
+     "cs": "sauber",
+     "uk": "чистий",
+     "say": "заубер",
+     "exCs": "Die Wohnung ist sauber.",
+     "exUk": "Квартира чиста."
+    },
+    {
+     "cs": "schmutzig",
+     "uk": "брудний",
+     "say": "шмуцих",
+     "exCs": "Das Handy ist schmutzig.",
+     "exUk": "Телефон брудний."
+    },
+    {
+     "cs": "Es ist sauber",
+     "uk": "це чисте",
+     "say": "ез ішт заубер",
+     "exCs": "Danke, es ist sauber.",
+     "exUk": "Дякую, це чисте."
+    },
+    {
+     "cs": "Es ist schmutzig",
+     "uk": "це брудне",
+     "say": "ес іст шмуцих",
+     "exCs": "Entschuldigung, es ist schmutzig.",
+     "exUk": "Вибачте, це брудне."
+    },
+    {
+     "cs": "Es ist nicht schlecht",
+     "uk": "це непогано",
+     "say": "ес іст ніхт шлехт",
+     "exCs": "Danke, es ist nicht schlecht.",
+     "exUk": "Дякую, це непогано."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти прибрав. Що кажеш?",
+     "right": "Es ist sauber.",
+     "wrong": [
+      "Es ist schmutzig.",
+      "Es ist klein."
+     ],
+     "why": "Es ist sauber — це чисте."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це непогано.",
+     "right": "Es ist nicht schlecht.",
+     "wrong": [
+      "Das nicht schlecht ist ist.",
+      "Schlecht nicht das ist ist."
+     ],
+     "why": "Es ist nicht schlecht — це непогано."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Це чисте, дякую». Почни зі слова «Es».",
+     "sentence": "Es ist sauber, danke.",
+     "why": "Es ist sauber — це чисте."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чистий",
+       "sauber"
+      ],
+      [
+       "брудний",
+       "schmutzig"
+      ],
+      [
+       "це чисте",
+       "Es ist sauber"
+      ],
+      [
+       "це брудне",
+       "Es ist schmutzig"
+      ],
+      [
+       "це непогано",
+       "Es ist nicht schlecht"
+      ]
+     ],
+     "why": "Це слова про чистоту."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das Handy ist schmutzig. Es ist nicht sauber.",
+     "statement": "Телефон брудний.",
+     "answer": true,
+     "why": "Schmutzig — брудний."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про квартиру.",
+     "dialogue": [
+      [
+       "Du",
+       "Ist die Wohnung sauber?"
+      ],
+      [
+       "Nachbar",
+       "Ja, die Wohnung ist sauber."
+      ]
+     ],
+     "right": "Квартира чиста.",
+     "wrong": [
+      "Квартира брудна.",
+      "Квартира мала."
+     ],
+     "why": "Sauber — чистий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «брудне» без діакритики.",
+     "sentence": "Das ist ein ___.",
+     "answers": [
+      "schmutzig"
+     ],
+     "hint": "Починається на s, дев’ять літер.",
+     "why": "schmutzig — брудне. Без діакритики schmutzig."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що тут брудно.",
+     "sentence": "Entschuldigung, hier [ist es schmutzig|ist es sauber].",
+     "why": "Es ist schmutzig — це брудне."
+    }
+   ]
+  },
+  {
+   "title": "З життя: оголошення, SMS, чат",
+   "goal": "Прочитати оголошення, SMS і чат про речі й самопочуття.",
+   "repeat": [
+    "ein neues Handy",
+    "Ich bin glücklich",
+    "Entschuldigung",
+    "Ich bin müde",
+    "Ich bin in Ordnung",
+    "Das ist schwer",
+    "Freundin",
+    "Ich bin"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Information",
+     "fields": [
+      [
+       "Wohnung",
+       "groß"
+      ],
+      [
+       "Handy",
+       "ein neues Handy"
+      ],
+      [
+       "Auto",
+       "alt"
+      ]
+     ],
+     "question": "Що нове?",
+     "right": "телефон",
+     "wrong": [
+      "квартира",
+      "машина"
+     ],
+     "why": "Ein neues Handy — новий."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від сусіда.",
+     "sender": "Nachbar (SMS)",
+     "body": "Hallo! Ich habe eine neue Wohnung. Sie ist groß und sauber. Ich bin glücklich!",
+     "question": "Що пише сусід?",
+     "right": "у нього нова велика квартира",
+     "wrong": [
+      "у нього стара мала квартира",
+      "він втомлений і хворий"
+     ],
+     "why": "Ich bin glücklich — я щасливий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "В оголошенні «Ein neues Handy». Що це?",
+     "right": "новий",
+     "wrong": [
+      "старий",
+      "брудний"
+     ],
+     "why": "Ein neues Handy — новий."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "добрий",
+       "ein guter Tag"
+      ],
+      [
+       "поганий",
+       "ein schlechter Tag"
+      ],
+      [
+       "великий",
+       "groß"
+      ],
+      [
+       "маленький",
+       "klein"
+      ]
+     ],
+     "why": "Це чотири головні слова."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що в тебе все гаразд.",
+     "right": "Ich bin in Ordnung.",
+     "wrong": [
+      "In Ordnung bin ich ist.",
+      "Ist bin ich in Ordnung."
+     ],
+     "why": "Ich bin in Ordnung — я в порядку."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із подругою.",
+     "sender": "Freundin (Chat)",
+     "body": "Hallo! Das Handy ist alt und schmutzig. Ich möchte ein neues Handy!",
+     "question": "Що хоче подруга?",
+     "right": "новий телефон",
+     "wrong": [
+      "чистий телефон",
+      "старий телефон"
+     ],
+     "why": "Ich möchte ein neues Handy — хочу новий телефон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich bin müde. Das ist schwer.",
+     "statement": "Людині важко.",
+     "answer": true,
+     "why": "Das ist schwer — це важке."
+    }
+   ]
+  },
+  {
+   "title": "Гра: який він?",
+   "goal": "Закріпити слова про якість у грі.",
+   "repeat": [
+    "ein guter Tag",
+    "ein schlechter Tag",
+    "groß",
+    "klein",
+    "müde",
+    "Das ist gut",
+    "Das ist groß",
+    "Ich bin müde",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда пошарпав записку. З’єднай.",
+     "pairs": [
+      [
+       "добрий",
+       "ein guter Tag"
+      ],
+      [
+       "поганий",
+       "ein schlechter Tag"
+      ],
+      [
+       "великий",
+       "groß"
+      ],
+      [
+       "маленький",
+       "klein"
+      ],
+      [
+       "втомлений",
+       "müde"
+      ]
+     ],
+     "why": "Це п’ять головних слів."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Wie geht es Ihnen?",
+      "Nachbar: Ich bin müde.",
+      "Du: Entschuldigung. Ist das schlecht?",
+      "Nachbar: Nein, ich bin in Ordnung."
+     ],
+     "why": "Спершу питаєш, як справи, потім уточнюєш."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це нове»?",
+     "right": "Das ist neu",
+     "wrong": [
+      "Das ist alt",
+      "Das ist klein"
+     ],
+     "why": "Das ist neu — це нове."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das ist groß. Es ist zu groß.",
+     "statement": "Людина каже, що це завелике.",
+     "answer": true,
+     "why": "Das ist zu groß — це завелике."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що це старе.",
+     "right": "Das ist alt.",
+     "wrong": [
+      "Alt ist das ist.",
+      "Ist das alt ist."
+     ],
+     "why": "Das ist alt — це старе."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Das ist {gut}.",
+      "Das ist {groß}.",
+      "Ich bin {müde}."
+     ],
+     "extra": [
+      "schmutzig"
+     ],
+     "why": "Das ist gut — це добре, das ist groß — це велике, ich bin müde — я втомлений."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, це добре». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das ist gut.",
+     "why": "Das ist gut — це добре."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «погане» без діакритики.",
+     "sentence": "Das ist die ___.",
+     "answers": [
+      "schlecht"
+     ],
+     "hint": "Починається на s, вісім літер.",
+     "why": "schlecht — погане. Без діакритики schlecht."
+    }
+   ]
+  }
+ ]
+}

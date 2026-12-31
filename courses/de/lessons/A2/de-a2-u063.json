@@ -1,0 +1,1339 @@
+{
+ "id": "de-a2-u063",
+ "lessons": [
+  {
+   "title": "У зубного",
+   "goal": "Сказати, що йдеш до зубного.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Wohin gehen Sie",
+    "Notdienst"
+   ],
+   "words": [
+    {
+     "cs": "Zahnarzt",
+     "uk": "зубний лікар",
+     "say": "цанарцт",
+     "exCs": "Hallo, Zahnarzt.",
+     "exUk": "Привіт, зубний лікар."
+    },
+    {
+     "cs": "Zahnarztpraxis",
+     "uk": "зубний кабінет",
+     "say": "цанарцтпраксіс",
+     "exCs": "Guten Tag, Zahnarztpraxis.",
+     "exUk": "Добрий день, зубний кабінет."
+    },
+    {
+     "cs": "Kontrolle beim Zahnarzt",
+     "uk": "огляд зубів",
+     "say": "контроле бай цанарцт",
+     "exCs": "Entschuldigung, Kontrolle beim Zahnarzt.",
+     "exUk": "Вибачте, огляд зубів."
+    },
+    {
+     "cs": "Kinderzahnarzt",
+     "uk": "дитячий зубний лікар",
+     "say": "кіндерцанарцт",
+     "exCs": "Danke, Kinderzahnarzt.",
+     "exUk": "Дякую, дитячий зубний лікар."
+    },
+    {
+     "cs": "Zahnärztlicher Notdienst",
+     "uk": "черговий зубний лікар",
+     "say": "цанерцтліхер нотдінст",
+     "exCs": "Hallo, zahnärztlicher Notdienst.",
+     "exUk": "Привіт, черговий зубний лікар."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш кабінет зубного. Що кажеш?",
+     "right": "Zahnarztpraxis.",
+     "wrong": [
+      "Zahnarzt.",
+      "Zahnärztlicher Notdienst."
+     ],
+     "why": "Zahnarztpraxis — зубний кабінет."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зубний лікар",
+       "Zahnarzt"
+      ],
+      [
+       "зубний кабінет",
+       "Zahnarztpraxis"
+      ],
+      [
+       "огляд зубів",
+       "Kontrolle beim Zahnarzt"
+      ],
+      [
+       "дитячий зубний лікар",
+       "Kinderzahnarzt"
+      ],
+      [
+       "черговий зубний лікар",
+       "Zahnärztlicher Notdienst"
+      ]
+     ],
+     "why": "Це слова про зубного."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zahnarzt. Kontrolle beim Zahnarzt. Der Kaffee ist hier.",
+     "statement": "Це про зубного.",
+     "answer": true,
+     "why": "Zahnarzt — зубний лікар."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У реєстратурі.",
+     "dialogue": [
+      [
+       "Schwester",
+       "Wohin gehen Sie?"
+      ],
+      [
+       "Ти",
+       "Zur Kontrolle beim Zahnarzt. Der Kinderzahnarzt ist hier?"
+      ]
+     ],
+     "right": "Ти питаєш про дитячого зубного.",
+     "wrong": [
+      "Ти йдеш до кардіолога.",
+      "Ти нікуди не йдеш."
+     ],
+     "why": "Kinderzahnarzt — дитячий зубний лікар."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кабінет» без діакритики.",
+     "sentence": "Guten Tag, Zahn___.",
+     "answers": [
+      "Arztpraxis"
+     ],
+     "hint": "Починається на A, 10 літер.",
+     "why": "Arztpraxis — кабінет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Черговий зубний лікар.",
+     "sentence": "Hallo, [zahnärztlicher Notdienst|Zahnarzt].",
+     "why": "Zahnärztlicher Notdienst — черговий зубний лікар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Огляд зубів.",
+     "right": "Entschuldigung, Kontrolle beim Zahnarzt.",
+     "wrong": [
+      "Entschuldigung, Kontrolle Zahn ist.",
+      "Ist Entschuldigung Kontrolle beim Zahnarzt."
+     ],
+     "why": "Kontrolle beim Zahnarzt — огляд зубів."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, зубний лікар». Почни зі слова «Hallo».",
+     "sentence": "Hallo, der Zahnarzt ist in der Praxis.",
+     "why": "Zahnarzt — зубний лікар."
+    }
+   ]
+  },
+  {
+   "title": "Що з зубом",
+   "goal": "Розповісти про проблему із зубом.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich habe Karies",
+     "uk": "у мене карієс",
+     "say": "іх габе карієс",
+     "exCs": "Guten Tag, ich habe Karies.",
+     "exUk": "Добрий день, у мене карієс."
+    },
+    {
+     "cs": "Ich habe ein Loch im Zahn",
+     "uk": "у мене дірка в зубі",
+     "say": "іх хабе айн лох ім цахн",
+     "exCs": "Hallo, ich habe ein Loch im Zahn.",
+     "exUk": "Привіт, у мене дірка в зубі."
+    },
+    {
+     "cs": "Ein Zahn ist abgebrochen",
+     "uk": "зуб відколовся",
+     "say": "айн цан іст абґеброхен",
+     "exCs": "Entschuldigung, ein Zahn ist abgebrochen.",
+     "exUk": "Вибачте, зуб відколовся."
+    },
+    {
+     "cs": "Mir ist ein Zahn ausgefallen",
+     "uk": "у мене випав зуб",
+     "say": "мір іст айн цан аусґефаллен",
+     "exCs": "Danke, mir ist ein Zahn ausgefallen.",
+     "exUk": "Дякую, у мене випав зуб."
+    },
+    {
+     "cs": "Ein Zahn wackelt",
+     "uk": "зуб хитається",
+     "say": "айн цан вакельт",
+     "exCs": "Hallo, ein Zahn wackelt.",
+     "exUk": "Привіт, зуб хитається."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У дитини випав зуб. Що вона каже?",
+     "right": "Mir ist ein Zahn ausgefallen.",
+     "wrong": [
+      "Ich habe Karies.",
+      "Ein Zahn wackelt."
+     ],
+     "why": "Mir ist ein Zahn ausgefallen — у мене випав зуб."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe Karies. Ein Zahn wackelt. Der Kaffee ist hier.",
+     "statement": "Це про зуби.",
+     "answer": true,
+     "why": "Ein Zahn wackelt — зуб хитається."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Zahnarzt",
+       "Was ist passiert?"
+      ],
+      [
+       "Ти",
+       "Ein Zahn ist abgebrochen. Ich habe ein Loch im Zahn."
+      ]
+     ],
+     "right": "Зуб відколовся й є дірка.",
+     "wrong": [
+      "Зуб випав.",
+      "Зуби здорові."
+     ],
+     "why": "Ein Zahn ist abgebrochen — зуб відколовся."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «зубі» без діакритики.",
+     "sentence": "Hallo, ich habe ein Loch im ___.",
+     "answers": [
+      "Zahn"
+     ],
+     "hint": "Починається на Z, чотири літери.",
+     "why": "Zahn — зубі у фразі «ich habe ein Loch im Zahn»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Карієс.",
+     "sentence": "Guten Tag, [ich habe Karies|mir ist ein Zahn ausgefallen].",
+     "why": "Ich habe Karies — у мене карієс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зуб хитається.",
+     "right": "Entschuldigung, ein Zahn wackelt.",
+     "wrong": [
+      "Entschuldigung, sich Zahn wackelt ist.",
+      "Ist Entschuldigung ein Zahn wackelt."
+     ],
+     "why": "Ein Zahn wackelt — зуб хитається."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, у мене випав зуб». Почни зі слова «Danke».",
+     "sentence": "Danke, mir ist am Morgen ein Zahn ausgefallen.",
+     "why": "Mir ist ein Zahn ausgefallen — у мене випав зуб."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у мене карієс",
+       "Ich habe Karies"
+      ],
+      [
+       "у мене дірка в зубі",
+       "Ich habe ein Loch im Zahn"
+      ],
+      [
+       "зуб відколовся",
+       "Ein Zahn ist abgebrochen"
+      ],
+      [
+       "у мене випав зуб",
+       "Mir ist ein Zahn ausgefallen"
+      ],
+      [
+       "зуб хитається",
+       "Ein Zahn wackelt"
+      ]
+     ],
+     "why": "Це фрази про зуб."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: зуби",
+   "goal": "Повторити фрази про зуби.",
+   "repeat": [
+    "Zahnarzt",
+    "Zahnarztpraxis",
+    "Kontrolle beim Zahnarzt",
+    "Kinderzahnarzt",
+    "Ich habe Karies",
+    "Ich habe ein Loch im Zahn",
+    "Ein Zahn ist abgebrochen",
+    "Mir ist ein Zahn ausgefallen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зубний лікар",
+       "Zahnarzt"
+      ],
+      [
+       "зубний кабінет",
+       "Zahnarztpraxis"
+      ],
+      [
+       "у мене карієс",
+       "Ich habe Karies"
+      ],
+      [
+       "зуб відколовся",
+       "Ein Zahn ist abgebrochen"
+      ],
+      [
+       "у мене випав зуб",
+       "Mir ist ein Zahn ausgefallen"
+      ]
+     ],
+     "why": "Це фрази про зуби."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich habe ein Loch im Zahn.",
+      "Schwester: Die Zahnarztpraxis ist rechts.",
+      "Du: Danke. Ein Zahn ist abgebrochen.",
+      "Zahnarzt: Kommen Sie herein."
+     ],
+     "why": "Спершу проблема, потім кабінет."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «огляд зубів»?",
+     "right": "Kontrolle beim Zahnarzt",
+     "wrong": [
+      "Ich habe heute Karies",
+      "Mir ist sofort ein Zahn ausgefallen"
+     ],
+     "why": "Kontrolle beim Zahnarzt — огляд зубів."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zahnarzt. Der Kinderzahnarzt ist hier.",
+     "statement": "Це про зубного.",
+     "answer": true,
+     "why": "Kinderzahnarzt — дитячий зубний лікар."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [ich habe ein Loch im Zahn|Zahnarztpraxis].",
+     "why": "Ich habe ein Loch im Zahn — у мене дірка в зубі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «карієс» без діакритики.",
+     "sentence": "Guten Tag, ich habe ___.",
+     "answers": [
+      "Karies"
+     ],
+     "hint": "Починається на K, шість літер.",
+     "why": "Karies — карієс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Зубний лікар.",
+     "right": "Hallo, Zahnarzt.",
+     "wrong": [
+      "Hallo, Zahnarzt ist ist.",
+      "Ist hallo Zahnarzt."
+     ],
+     "why": "Zahnarzt — зубний лікар."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, зуб відколовся». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ein Zahn ist heute abgebrochen.",
+     "why": "Ein Zahn ist abgebrochen — зуб відколовся."
+    }
+   ]
+  },
+  {
+   "title": "У кріслі",
+   "goal": "Зрозуміти прохання зубного.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Bitte den Mund öffnen",
+     "uk": "відкрийте рот",
+     "say": "бітте ден мунд ефнен",
+     "exCs": "Guten Tag, bitte den Mund öffnen.",
+     "exUk": "Добрий день, відкрийте рот."
+    },
+    {
+     "cs": "Schließen Sie den Mund",
+     "uk": "закрийте рот",
+     "say": "шлізен зі ден мунд",
+     "exCs": "Hallo, schließen Sie den Mund.",
+     "exUk": "Привіт, закрийте рот."
+    },
+    {
+     "cs": "Spülen Sie aus",
+     "uk": "полощіть рот",
+     "say": "шпюлен зі аус",
+     "exCs": "Entschuldigung, spülen Sie aus.",
+     "exUk": "Вибачте, полощіть рот."
+    },
+    {
+     "cs": "Das tut nicht weh",
+     "uk": "це зовсім не болить",
+     "say": "дас тут ніхт ве",
+     "exCs": "Danke, das tut nicht weh.",
+     "exUk": "Дякую, це зовсім не болить."
+    },
+    {
+     "cs": "Es ist geschafft",
+     "uk": "готово",
+     "say": "ес іст ґешафт",
+     "exCs": "Hallo, es ist geschafft.",
+     "exUk": "Привіт, готово."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Зубний просить показати зуби. Що він каже?",
+     "right": "Bitte den Mund öffnen.",
+     "wrong": [
+      "Schließen Sie den Mund.",
+      "Es ist geschafft."
+     ],
+     "why": "Bitte den Mund öffnen — відкрийте рот."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кріслі.",
+     "dialogue": [
+      [
+       "Zahnarzt",
+       "Bitte den Mund öffnen. Das tut nicht weh."
+      ],
+      [
+       "Ти",
+       "Gut. Danke."
+      ]
+     ],
+     "right": "Зубний просить відкрити рот і заспокоює.",
+     "wrong": [
+      "Зубний просить піти.",
+      "Зубний просить зачинити двері."
+     ],
+     "why": "Das tut nicht weh — це зовсім не болить."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рот» без діакритики.",
+     "sentence": "Hallo, schließen Sie den ___.",
+     "answers": [
+      "Mund"
+     ],
+     "hint": "Починається на M, чотири літери.",
+     "why": "Mund — рот."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Готово.",
+     "sentence": "Guten Tag, [es ist geschafft|spülen Sie aus].",
+     "why": "Es ist geschafft — готово."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Відкрийте рот.",
+     "right": "Entschuldigung, bitte den Mund öffnen.",
+     "wrong": [
+      "Entschuldigung, Mund öffnen Sie ist.",
+      "Ist Entschuldigung bitte den Mund öffnen."
+     ],
+     "why": "Bitte den Mund öffnen — відкрийте рот."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, закрийте рот». Почни зі слова «Hallo».",
+     "sentence": "Hallo, schließen Sie den Mund und spülen Sie aus.",
+     "why": "Schließen Sie den Mund — закрийте рот."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "відкрийте рот",
+       "Bitte den Mund öffnen"
+      ],
+      [
+       "закрийте рот",
+       "Schließen Sie den Mund"
+      ],
+      [
+       "полощіть рот",
+       "Spülen Sie aus"
+      ],
+      [
+       "це зовсім не болить",
+       "Das tut nicht weh"
+      ],
+      [
+       "готово",
+       "Es ist geschafft"
+      ]
+     ],
+     "why": "Це слова зубного."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Spülen Sie aus. Schließen Sie den Mund. Der Kaffee ist hier.",
+     "statement": "Це слова зубного.",
+     "answer": true,
+     "why": "Spülen Sie aus — полощіть рот."
+    }
+   ]
+  },
+  {
+   "title": "Пломба й рентген",
+   "goal": "Назвати лікування зубів.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Eine Zahnfüllung",
+     "uk": "пломба",
+     "say": "цанфюлунґ",
+     "exCs": "Hallo, eine Zahnfüllung.",
+     "exUk": "Привіт, пломба."
+    },
+    {
+     "cs": "Bohren",
+     "uk": "свердління",
+     "say": "борен",
+     "exCs": "Guten Tag, Bohren.",
+     "exUk": "Добрий день, свердління."
+    },
+    {
+     "cs": "Betäubung",
+     "uk": "знеболення",
+     "say": "бетойбунґ",
+     "exCs": "Entschuldigung, Betäubung.",
+     "exUk": "Вибачте, знеболення."
+    },
+    {
+     "cs": "Zahnröntgen",
+     "uk": "рентген зубів",
+     "say": "цанрентґен",
+     "exCs": "Danke, Zahnröntgen.",
+     "exUk": "Дякую, рентген зубів."
+    },
+    {
+     "cs": "Weisheitszahn",
+     "uk": "зуб мудрості",
+     "say": "вайсгайтсцан",
+     "exCs": "Hallo, Weisheitszahn.",
+     "exUk": "Привіт, зуб мудрості."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Дірку в зубі закривають. Що це?",
+     "right": "Eine Zahnfüllung.",
+     "wrong": [
+      "Bohren.",
+      "Betäubung."
+     ],
+     "why": "Eine Zahnfüllung — пломба."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рентген» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Entschuldigung, Zahn___.",
+     "answers": [
+      "roentgen"
+     ],
+     "hint": "Починається на r, вісім літер.",
+     "why": "Röntgen — рентген."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зуб мудрості.",
+     "sentence": "Guten Tag, [Weisheitszahn|Bohren].",
+     "why": "Weisheitszahn — зуб мудрості."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Свердління.",
+     "right": "Hallo, Bohren.",
+     "wrong": [
+      "Hallo, Bohren ist ist.",
+      "Ist hallo Bohren."
+     ],
+     "why": "Bohren — свердління."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, рентген зубів». Почни зі слова «Danke».",
+     "sentence": "Danke, das Zahnröntgen ist fertig.",
+     "why": "Zahnröntgen — рентген зубів."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пломба",
+       "Eine Zahnfüllung"
+      ],
+      [
+       "свердління",
+       "Bohren"
+      ],
+      [
+       "знеболення",
+       "Betäubung"
+      ],
+      [
+       "рентген зубів",
+       "Zahnröntgen"
+      ],
+      [
+       "зуб мудрості",
+       "Weisheitszahn"
+      ]
+     ],
+     "why": "Це слова про лікування зубів."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Eine Zahnfüllung. Bohren. Betäubung. Der Kaffee ist hier.",
+     "statement": "Це про зуби.",
+     "answer": true,
+     "why": "Betäubung — знеболення."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Zahnarzt",
+       "Heute machen wir Zahnröntgen und eine Zahnfüllung."
+      ],
+      [
+       "Ти",
+       "Gut. Es gibt eine Betäubung?"
+      ]
+     ],
+     "right": "Тобі зроблять рентген і пломбу.",
+     "wrong": [
+      "Тобі видалять усі зуби.",
+      "Нічого не буде."
+     ],
+     "why": "Zahnröntgen — рентген зубів."
+    }
+   ]
+  },
+  {
+   "title": "Розмова в кабінеті",
+   "goal": "Закріпити розмову в кабінеті зубного.",
+   "repeat": [
+    "Zahnarzt",
+    "Zahnarztpraxis",
+    "Ich habe Karies",
+    "Bitte den Mund öffnen",
+    "Schließen Sie den Mund",
+    "Das tut nicht weh",
+    "Es ist geschafft",
+    "Eine Zahnfüllung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich habe Karies.",
+      "Zahnarzt: Bitte den Mund öffnen.",
+      "Du: Tut es weh?",
+      "Zahnarzt: Das tut nicht weh. Eine Zahnfüllung.",
+      "Zahnarzt: Es ist geschafft. Schließen Sie den Mund."
+     ],
+     "why": "Спершу огляд, потім пломба."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Zahnarzt",
+       "Guten Tag. Was ist los?"
+      ],
+      [
+       "Du",
+       "Ich habe Karies. Die Zahnarztpraxis ist hübsch."
+      ]
+     ],
+     "right": "Ти кажеш, що в тебе карієс.",
+     "wrong": [
+      "Ти питаєш про аптеку.",
+      "Ти кажеш, що зуби здорові."
+     ],
+     "why": "Ich habe Karies — у мене карієс."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, у мене карієс». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich habe Karies und ein Loch.",
+     "why": "Ich habe Karies — у мене карієс."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Лікар",
+       "Zahnarzt."
+      ],
+      [
+       "Кабінет",
+       "Zahnarztpraxis."
+      ],
+      [
+       "Пломба",
+       "Eine Zahnfüllung."
+      ],
+      [
+       "Не болить",
+       "Das tut nicht weh."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Закрийте рот.",
+     "right": "Guten Tag, schließen Sie den Mund.",
+     "wrong": [
+      "Guten Tag, Mund schließen Sie ist.",
+      "Ist guten Tag schließen Sie den Mund."
+     ],
+     "why": "Schließen Sie den Mund — закрийте рот."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zahnarzt. Bitte den Mund öffnen.",
+     "statement": "Це слова в кабінеті.",
+     "answer": true,
+     "why": "Bitte den Mund öffnen — відкрийте рот."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «готово»?",
+     "right": "Es ist geschafft",
+     "wrong": [
+      "Bitte heute den Mund öffnen",
+      "Das tut sofort nicht weh"
+     ],
+     "why": "Es ist geschafft — готово."
+    }
+   ]
+  },
+  {
+   "title": "Чистка зубів",
+   "goal": "Назвати речі для чистки зубів.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Zahnbürste",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Zähneputzen",
+     "uk": "чищення зубів",
+     "say": "ценепуцен",
+     "exCs": "Hallo, Zähneputzen.",
+     "exUk": "Привіт, чищення зубів."
+    },
+    {
+     "cs": "Meine Zahnbürste",
+     "uk": "зубна щітка",
+     "say": "майне цанбюрсте",
+     "exCs": "Guten Tag, meine Zahnbürste.",
+     "exUk": "Добрий день, зубна щітка."
+    },
+    {
+     "cs": "Zahnseide",
+     "uk": "зубна нитка",
+     "say": "цанзайде",
+     "exCs": "Entschuldigung, Zahnseide.",
+     "exUk": "Вибачте, зубна нитка."
+    },
+    {
+     "cs": "Mundspülung",
+     "uk": "ополіскувач для рота",
+     "say": "мундшпюлунґ",
+     "exCs": "Danke, Mundspülung.",
+     "exUk": "Дякую, ополіскувач для рота."
+    },
+    {
+     "cs": "Zahnstein",
+     "uk": "зубний камінь",
+     "say": "цанштайн",
+     "exCs": "Hallo, Zahnstein.",
+     "exUk": "Привіт, зубний камінь."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш щітку для зубів. Що кажеш?",
+     "right": "Meine Zahnbürste.",
+     "wrong": [
+      "Zahnseide.",
+      "Mundspülung."
+     ],
+     "why": "Meine Zahnbürste — зубна щітка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Зубний камінь.",
+     "sentence": "Hallo, [Zahnstein|Zähneputzen].",
+     "why": "Zahnstein — зубний камінь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чищення зубів.",
+     "right": "Entschuldigung, Zähneputzen.",
+     "wrong": [
+      "Entschuldigung, Zähne Putzen ist.",
+      "Ist Entschuldigung Zähneputzen."
+     ],
+     "why": "Zähneputzen — чищення зубів."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, зубна щітка». Почни зі слова «Hallo».",
+     "sentence": "Hallo, meine Zahnbürste ist neu.",
+     "why": "Meine Zahnbürste — зубна щітка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чищення зубів",
+       "Zähneputzen"
+      ],
+      [
+       "зубна щітка",
+       "Meine Zahnbürste"
+      ],
+      [
+       "зубна нитка",
+       "Zahnseide"
+      ],
+      [
+       "ополіскувач для рота",
+       "Mundspülung"
+      ],
+      [
+       "зубний камінь",
+       "Zahnstein"
+      ]
+     ],
+     "why": "Це слова про гігієну зубів."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zahnseide. Mundspülung. Der Kaffee ist hier.",
+     "statement": "Це про зуби.",
+     "answer": true,
+     "why": "Mundspülung — ополіскувач для рота."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ванній.",
+     "dialogue": [
+      [
+       "Мама",
+       "Was brauchst du?"
+      ],
+      [
+       "Ти",
+       "Meine Zahnbürste und Zahnseide."
+      ]
+     ],
+     "right": "Ти просиш щітку й нитку.",
+     "wrong": [
+      "Ти просиш ополіскувач.",
+      "Тобі нічого не треба."
+     ],
+     "why": "Zahnseide — зубна нитка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «щітка» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, Zahn___.",
+     "answers": [
+      "Meine Zahnbuerste"
+     ],
+     "hint": "Починається на M, 17 літер.",
+     "why": "Zahnbürste — щітка."
+    }
+   ]
+  },
+  {
+   "title": "Брекети й молочні зуби",
+   "goal": "Говорити про зуби дітей і підлітків.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Zahnspange",
+     "uk": "брекети",
+     "say": "цаншпанґе",
+     "exCs": "Hallo, Zahnspange.",
+     "exUk": "Привіт, брекети."
+    },
+    {
+     "cs": "Gerade Zähne",
+     "uk": "рівні зуби",
+     "say": "ґераде цене",
+     "exCs": "Guten Tag, gerade Zähne.",
+     "exUk": "Добрий день, рівні зуби."
+    },
+    {
+     "cs": "Milchzähne",
+     "uk": "молочні зуби",
+     "say": "мільхцене",
+     "exCs": "Entschuldigung, Milchzähne.",
+     "exUk": "Вибачте, молочні зуби."
+    },
+    {
+     "cs": "Das Zahnfleisch blutet",
+     "uk": "ясна кровоточать",
+     "say": "дас цанфлайш блутет",
+     "exCs": "Danke, das Zahnfleisch blutet.",
+     "exUk": "Дякую, ясна кровоточать."
+    },
+    {
+     "cs": "Empfindliche Zähne",
+     "uk": "чутливі зуби",
+     "say": "емпфіндліхе цене",
+     "exCs": "Hallo, empfindliche Zähne.",
+     "exUk": "Привіт, чутливі зуби."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Підліток носить брекети. Що це?",
+     "right": "Zahnspange.",
+     "wrong": [
+      "Milchzähne.",
+      "Empfindliche Zähne."
+     ],
+     "why": "Zahnspange — брекети."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чутливі зуби.",
+     "right": "Entschuldigung, empfindliche Zähne.",
+     "wrong": [
+      "Entschuldigung, Zähne empfindlich ist.",
+      "Ist Entschuldigung empfindliche Zähne."
+     ],
+     "why": "Empfindliche Zähne — чутливі зуби."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, брекети». Почни зі слова «Danke».",
+     "sentence": "Danke, die Zahnspange habe ich seit September.",
+     "why": "Zahnspange — брекети."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "брекети",
+       "Zahnspange"
+      ],
+      [
+       "рівні зуби",
+       "Gerade Zähne"
+      ],
+      [
+       "молочні зуби",
+       "Milchzähne"
+      ],
+      [
+       "ясна кровоточать",
+       "Das Zahnfleisch blutet"
+      ],
+      [
+       "чутливі зуби",
+       "Empfindliche Zähne"
+      ]
+     ],
+     "why": "Це слова про зуби."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zahnspange. Gerade Zähne. Der Kaffee ist hier.",
+     "statement": "Це про зуби.",
+     "answer": true,
+     "why": "Gerade Zähne — рівні зуби."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кабінеті.",
+     "dialogue": [
+      [
+       "Zahnarzt",
+       "Haben Sie empfindliche Zähne?"
+      ],
+      [
+       "Ти",
+       "Ja, empfindliche Zähne. Und das Zahnfleisch blutet."
+      ]
+     ],
+     "right": "Зуби чутливі й ясна кровоточать.",
+     "wrong": [
+      "Зуби дуже міцні.",
+      "Ти носиш брекети."
+     ],
+     "why": "Das Zahnfleisch blutet — ясна кровоточать."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «зуби» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, Milch___.",
+     "answers": [
+      "Zaehne"
+     ],
+     "hint": "Починається на Z, шість літер.",
+     "why": "Zähne — зуби."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Молочні зуби.",
+     "sentence": "Guten Tag, [Milchzähne|Zahnspange].",
+     "why": "Milchzähne — молочні зуби."
+    }
+   ]
+  },
+  {
+   "title": "З життя: SMS від зубного",
+   "goal": "Прочитати повідомлення від зубного.",
+   "repeat": [
+    "Zahnarzt",
+    "Kontrolle beim Zahnarzt",
+    "Ich habe Karies",
+    "Eine Zahnfüllung",
+    "Meine Zahnbürste",
+    "Es ist geschafft",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення біля кабінету.",
+     "title": "Zahnarztpraxis",
+     "fields": [
+      [
+       "Wartesaal",
+       "warten Sie auf den Aufruf"
+      ],
+      [
+       "Kinderzahnarzt",
+       "am Mittwoch"
+      ],
+      [
+       "Vorsicht",
+       "schalten Sie das Handy aus"
+      ]
+     ],
+     "question": "Що треба зробити?",
+     "right": "чекати виклику й вимкнути телефон",
+     "wrong": [
+      "зайти без виклику й говорити по телефону",
+      "піти й не повертатися цілий місяць"
+     ],
+     "why": "Wartezimmer, schalten Sie das Handy aus: чекати виклику й вимкнути телефон."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Zahnarzt (SMS)",
+     "body": "Guten Tag. Sie haben am Donnerstag eine Kontrolle beim Zahnarzt. Nehmen Sie Ihre Zahnbürste mit. Die Kinder gehen am Freitag zum Kinderzahnarzt.",
+     "question": "Що в SMS?",
+     "right": "нагадування про огляд зубів",
+     "wrong": [
+      "відмова від прийому на цілий рік",
+      "реклама зубної пасти та щітки"
+     ],
+     "why": "Kontrolle beim Zahnarzt — огляд зубів."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Zahnärztlicher Notdienst»?",
+     "right": "черговий зубний лікар",
+     "wrong": [
+      "зубна щітка",
+      "брекети"
+     ],
+     "why": "Zahnärztlicher Notdienst — черговий зубний лікар."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "зубний лікар",
+       "Zahnarzt"
+      ],
+      [
+       "зубна щітка",
+       "Meine Zahnbürste"
+      ],
+      [
+       "готово",
+       "Es ist geschafft"
+      ],
+      [
+       "у мене карієс",
+       "Ich habe Karies"
+      ]
+     ],
+     "why": "Це слова про зуби."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пломба.",
+     "right": "Hallo, eine Zahnfüllung.",
+     "wrong": [
+      "Hallo, ist eine Zahnfüllung ist.",
+      "Ist hallo eine Zahnfüllung."
+     ],
+     "why": "Eine Zahnfüllung — пломба."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Guten Tag. Danke. Ich komme zur Kontrolle beim Zahnarzt. Ich habe Karies und ein Loch im Zahn. Meine Zahnbürste habe ich.",
+     "question": "Що в SMS?",
+     "right": "ти підтверджуєш, що прийдеш на огляд",
+     "wrong": [
+      "ти скасовуєш огляд і просиш пломбу вдома",
+      "ти питаєш, де купити брекети"
+     ],
+     "why": "Kontrolle beim Zahnarzt — огляд зубів."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zahnarzt. Ich habe Karies.",
+     "statement": "Це про зубного.",
+     "answer": true,
+     "why": "Ich habe Karies — у мене карієс."
+    }
+   ]
+  },
+  {
+   "title": "Гра: день у зубного",
+   "goal": "Закріпити фрази про зуби у грі.",
+   "repeat": [
+    "Zahnarzt",
+    "Ich habe Karies",
+    "Bitte den Mund öffnen",
+    "Eine Zahnfüllung",
+    "Meine Zahnbürste",
+    "Zahnseide",
+    "Gerade Zähne",
+    "Es ist geschafft"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт іде до зубного. З’єднай.",
+     "pairs": [
+      [
+       "зубний лікар",
+       "Zahnarzt"
+      ],
+      [
+       "у мене карієс",
+       "Ich habe Karies"
+      ],
+      [
+       "відкрийте рот",
+       "Bitte den Mund öffnen"
+      ],
+      [
+       "пломба",
+       "Eine Zahnfüllung"
+      ],
+      [
+       "зубна щітка",
+       "Meine Zahnbürste"
+      ]
+     ],
+     "why": "Це фрази зубного."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Zahnarzt.",
+      "Du: Ich habe Karies.",
+      "Zahnarzt: Bitte den Mund öffnen. Eine Zahnfüllung.",
+      "Du: Es ist geschafft. Gerade Zähne. Danke."
+     ],
+     "why": "Спершу лікар, потім пломба."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «зубна нитка»?",
+     "right": "Zahnseide",
+     "wrong": [
+      "Eine Zahnfüllung heute",
+      "Bitte sofort den Mund öffnen"
+     ],
+     "why": "Zahnseide — зубна нитка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Zahnarzt. Meine Zahnbürste.",
+     "statement": "Це про зуби.",
+     "answer": true,
+     "why": "Meine Zahnbürste — зубна щітка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Рівні зуби.",
+     "right": "Guten Tag, gerade Zähne.",
+     "wrong": [
+      "Guten Tag, Zähne gerade ist.",
+      "Ist guten Tag gerade Zähne."
+     ],
+     "why": "Gerade Zähne — рівні зуби."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Mir} Karies.",
+      "{Bitte öffnen} Mund.",
+      "{Zahn} Nähgarn."
+     ],
+     "extra": [
+      "Eine Zahnfüllung"
+     ],
+     "why": "Це фрази про зуби."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, готово». Почни зі слова «Hallo».",
+     "sentence": "Hallo, es ist geschafft und das tut nicht weh.",
+     "why": "Es ist geschafft — готово."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Закінчи фразу словом «готово».",
+     "sentence": "Guten Tag, das schmeckt ___.",
+     "answers": [
+      "fertig"
+     ],
+     "hint": "Починається на f, шість літер.",
+     "why": "Fertig — готово."
+    }
+   ]
+  }
+ ]
+}

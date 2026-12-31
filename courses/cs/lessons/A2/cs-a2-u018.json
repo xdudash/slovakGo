@@ -1,0 +1,1337 @@
+{
+  "id": "cs-a2-u018",
+  "lessons": [
+    {
+      "title": "В аптеці: щось від болю, кашлю, нежитю",
+      "goal": "Спитати в аптеці, чи є потрібне.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Máte něco na bolest",
+          "uk": "чи є щось від болю",
+          "say": "мате нєцо на болест",
+          "exCs": "Dobrý den, máte něco na bolest.",
+          "exUk": "Добрий день, чи є щось від болю."
+        },
+        {
+          "cs": "Máte něco na kašel",
+          "uk": "чи є щось від кашлю",
+          "say": "мате нєцо на кашел",
+          "exCs": "Dobrý den, máte něco na kašel.",
+          "exUk": "Добрий день, чи є щось від кашлю."
+        },
+        {
+          "cs": "Máte něco na rýmu",
+          "uk": "чи є щось від нежитю",
+          "say": "мате нєцо на ріму",
+          "exCs": "Promiňte, máte něco na rýmu.",
+          "exUk": "Вибачте, чи є щось від нежитю."
+        },
+        {
+          "cs": "Máte vitamíny",
+          "uk": "чи є вітаміни",
+          "say": "мате вітаміни",
+          "exCs": "Promiňte, máte vitamíny.",
+          "exUk": "Вибачте, чи є вітаміни."
+        },
+        {
+          "cs": "Máte pastilky",
+          "uk": "чи є пастилки",
+          "say": "мате пастилкі",
+          "exCs": "Děkuju, máte pastilky.",
+          "exUk": "Дякую, чи є пастилки."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Питаєш в аптеці про кашель. Що кажеш?",
+          "right": "Máte něco na kašel.",
+          "wrong": [
+            "Máte vitamíny.",
+            "Máte pastilky."
+          ],
+          "why": "Máte něco na kašel — чи є щось від кашлю."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чи є щось від болю",
+              "Máte něco na bolest"
+            ],
+            [
+              "чи є щось від кашлю",
+              "Máte něco na kašel"
+            ],
+            [
+              "чи є щось від нежитю",
+              "Máte něco na rýmu"
+            ],
+            [
+              "чи є вітаміни",
+              "Máte vitamíny"
+            ],
+            [
+              "чи є пастилки",
+              "Máte pastilky"
+            ]
+          ],
+          "why": "Це фрази для аптеки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Máte vitamíny. Máte pastilky. Káva je tady.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Máte pastilky — чи є пастилки."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den, máte něco na bolest."
+            ],
+            [
+              "Lékárnice",
+              "Ano, tady je to."
+            ]
+          ],
+          "right": "Ти питаєш щось від болю.",
+          "wrong": [
+            "Ти питаєш щось від кашлю.",
+            "Ти питаєш вітаміни."
+          ],
+          "why": "Máte něco na bolest — чи є щось від болю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «кашель».",
+          "sentence": "Dobrý den, máte něco na ___.",
+          "answers": [
+            "kasel"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Kašel — кашель. Без діакритики kasel."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про нежить.",
+          "sentence": "Promiňte, [máte něco na rýmu|máte vitamíny].",
+          "why": "Máte něco na rýmu — чи є щось від нежитю."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про пастилки.",
+          "right": "Děkuju, máte pastilky.",
+          "wrong": [
+            "Děkuju, pastilky máte je.",
+            "Je děkuju máte pastilky."
+          ],
+          "why": "Máte pastilky — чи є пастилки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, чи є щось від болю». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, máte něco na bolest dnes.",
+          "why": "Máte něco na bolest — чи є щось від болю."
+        }
+      ]
+    },
+    {
+      "title": "Крем, краплі, пластир, дезінфекція",
+      "goal": "Спитати про засоби першої потреби.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Máte krém",
+          "uk": "чи є крем",
+          "say": "мате крем",
+          "exCs": "Dobrý den, máte krém.",
+          "exUk": "Добрий день, чи є крем."
+        },
+        {
+          "cs": "Máte kapky do nosu",
+          "uk": "чи є краплі для носа",
+          "say": "мате капкі до носу",
+          "exCs": "Dobrý den, máte kapky do nosu.",
+          "exUk": "Добрий день, чи є краплі для носа."
+        },
+        {
+          "cs": "Máte kapky do očí",
+          "uk": "чи є краплі для очей",
+          "say": "мате капкі до очі",
+          "exCs": "Promiňte, máte kapky do očí.",
+          "exUk": "Вибачте, чи є краплі для очей."
+        },
+        {
+          "cs": "Máte leukoplast",
+          "uk": "чи є пластир",
+          "say": "мате лейкопласт",
+          "exCs": "Promiňte, máte leukoplast.",
+          "exUk": "Вибачте, чи є пластир."
+        },
+        {
+          "cs": "Máte dezinfekci",
+          "uk": "чи є дезінфекція",
+          "say": "мате дезінфекци",
+          "exCs": "Děkuju, máte dezinfekci.",
+          "exUk": "Дякую, чи є дезінфекція."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Шукаєш пластир. Що кажеш?",
+          "right": "Máte leukoplast.",
+          "wrong": [
+            "Máte krém.",
+            "Máte dezinfekci."
+          ],
+          "why": "Máte leukoplast — чи є пластир."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Máte krém. Máte dezinfekci. Káva je tady.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Máte dezinfekci — чи є дезінфекція."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, máte kapky do očí."
+            ],
+            [
+              "Lékárnice",
+              "Ano, jedny máme."
+            ]
+          ],
+          "right": "Ти питаєш краплі для очей.",
+          "wrong": [
+            "Ти питаєш краплі для носа.",
+            "Ти питаєш крем."
+          ],
+          "why": "Máte kapky do očí — чи є краплі для очей."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «крем».",
+          "sentence": "Dobrý den, máte ___.",
+          "answers": [
+            "krem"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Krém — крем. Без діакритики krem."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш краплі для носа.",
+          "sentence": "Promiňte, [máte kapky do nosu|máte krém].",
+          "why": "Máte kapky do nosu — чи є краплі для носа."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про дезінфекцію.",
+          "right": "Děkuju, máte dezinfekci.",
+          "wrong": [
+            "Děkuju, dezinfekci máte je.",
+            "Je děkuju máte dezinfekci."
+          ],
+          "why": "Máte dezinfekci — чи є дезінфекція."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, чи є пластир». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, máte leukoplast dnes.",
+          "why": "Máte leukoplast — чи є пластир."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чи є крем",
+              "Máte krém"
+            ],
+            [
+              "чи є краплі для носа",
+              "Máte kapky do nosu"
+            ],
+            [
+              "чи є краплі для очей",
+              "Máte kapky do očí"
+            ],
+            [
+              "чи є пластир",
+              "Máte leukoplast"
+            ],
+            [
+              "чи є дезінфекція",
+              "Máte dezinfekci"
+            ]
+          ],
+          "why": "Це фрази для аптеки."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: аптека",
+      "goal": "Повторити, що спитати в аптеці.",
+      "repeat": [
+        "Máte něco na bolest",
+        "Máte něco na kašel",
+        "Máte něco na rýmu",
+        "Máte vitamíny",
+        "Máte krém",
+        "Máte kapky do nosu",
+        "Máte leukoplast",
+        "Máte dezinfekci"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чи є щось від кашлю",
+              "Máte něco na kašel"
+            ],
+            [
+              "чи є вітаміни",
+              "Máte vitamíny"
+            ],
+            [
+              "чи є крем",
+              "Máte krém"
+            ],
+            [
+              "чи є краплі для носа",
+              "Máte kapky do nosu"
+            ],
+            [
+              "чи є дезінфекція",
+              "Máte dezinfekci"
+            ]
+          ],
+          "why": "Це фрази для аптеки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, máte něco na bolest.",
+            "Lékárnice: Ano. Ještě něco?",
+            "Ty: Máte krém. A máte leukoplast.",
+            "Lékárnice: Ano. Prosím."
+          ],
+          "why": "Спершу біль, потім крем."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «чи є щось від нежитю»?",
+          "right": "Máte něco na rýmu",
+          "wrong": [
+            "Máte vitamíny dnes",
+            "Máte krém hned"
+          ],
+          "why": "Máte něco na rýmu — чи є щось від нежитю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, máte kapky do nosu. Máte krém.",
+          "statement": "Питаєш краплі для носа.",
+          "answer": true,
+          "why": "Máte kapky do nosu — чи є краплі для носа."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Dobrý den, [máte leukoplast|máte vitamíny].",
+          "why": "Máte leukoplast — чи є пластир."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «вітаміни».",
+          "sentence": "Promiňte, máte ___.",
+          "answers": [
+            "vitaminy"
+          ],
+          "hint": "Вісім літер, починається на v.",
+          "why": "Vitamíny — вітаміни. Без діакритики vitaminy."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш щось від кашлю.",
+          "right": "Dobrý den, máte něco na kašel.",
+          "wrong": [
+            "Dobrý den, na kašel něco máte je.",
+            "Je dobrý den máte něco na kašel."
+          ],
+          "why": "Máte něco na kašel — чи є щось від кашлю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, чи є дезінфекція». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, máte dezinfekci prosím dnes.",
+          "why": "Máte dezinfekci — чи є дезінфекція."
+        }
+      ]
+    },
+    {
+      "title": "Порошок, таблетка, сироп, мазь, термометр",
+      "goal": "Сказати, що саме потрібно.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Potřebuju prášek",
+          "uk": "мені потрібен порошок",
+          "say": "потржебую прашек",
+          "exCs": "Dobrý den, potřebuju prášek.",
+          "exUk": "Добрий день, мені потрібен порошок."
+        },
+        {
+          "cs": "Potřebuju tabletu",
+          "uk": "мені потрібна таблетка",
+          "say": "потржебую таблету",
+          "exCs": "Dobrý den, potřebuju tabletu.",
+          "exUk": "Добрий день, мені потрібна таблетка."
+        },
+        {
+          "cs": "Potřebuju sirup",
+          "uk": "мені потрібен сироп",
+          "say": "потржебую сіруп",
+          "exCs": "Promiňte, potřebuju sirup.",
+          "exUk": "Вибачте, мені потрібен сироп."
+        },
+        {
+          "cs": "Potřebuju mast",
+          "uk": "мені потрібна мазь",
+          "say": "потржебую маст",
+          "exCs": "Promiňte, potřebuju mast.",
+          "exUk": "Вибачте, мені потрібна мазь."
+        },
+        {
+          "cs": "Potřebuju teploměr",
+          "uk": "мені потрібен термометр",
+          "say": "потржебую теплом’єр",
+          "exCs": "Děkuju, potřebuju teploměr.",
+          "exUk": "Дякую, мені потрібен термометр."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Тобі потрібна мазь. Що кажеш?",
+          "right": "Potřebuju mast.",
+          "wrong": [
+            "Potřebuju sirup.",
+            "Potřebuju tabletu."
+          ],
+          "why": "Potřebuju mast — мені потрібна мазь."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárnice",
+              "Dobrý den. Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Potřebuju teploměr. Děkuju."
+            ]
+          ],
+          "right": "Ти просиш термометр.",
+          "wrong": [
+            "Ти просиш сироп.",
+            "Ти просиш мазь."
+          ],
+          "why": "Potřebuju teploměr — мені потрібен термометр."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «мазь».",
+          "sentence": "Promiňte, potřebuju ___.",
+          "answers": [
+            "mast"
+          ],
+          "hint": "Чотири літери, починається на m.",
+          "why": "Mast — мазь."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі потрібна таблетка.",
+          "sentence": "Dobrý den, [potřebuju tabletu|potřebuju sirup].",
+          "why": "Potřebuju tabletu — мені потрібна таблетка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Тобі потрібен порошок.",
+          "right": "Dobrý den, potřebuju prášek.",
+          "wrong": [
+            "Dobrý den, prášek potřebuju je.",
+            "Je dobrý den potřebuju prášek."
+          ],
+          "why": "Potřebuju prášek — мені потрібен порошок."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, мені потрібен термометр». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, potřebuju teploměr dnes.",
+          "why": "Potřebuju teploměr — мені потрібен термометр."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "мені потрібен порошок",
+              "Potřebuju prášek"
+            ],
+            [
+              "мені потрібна таблетка",
+              "Potřebuju tabletu"
+            ],
+            [
+              "мені потрібен сироп",
+              "Potřebuju sirup"
+            ],
+            [
+              "мені потрібна мазь",
+              "Potřebuju mast"
+            ],
+            [
+              "мені потрібен термометр",
+              "Potřebuju teploměr"
+            ]
+          ],
+          "why": "Це фрази про ліки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Potřebuju sirup. Potřebuju mast. Káva je tady.",
+          "statement": "Це про ліки.",
+          "answer": true,
+          "why": "Potřebuju sirup — мені потрібен сироп."
+        }
+      ]
+    },
+    {
+      "title": "Кашляю, чхаю, закладений ніс, дере в горлі",
+      "goal": "Сказати про застуду.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "Kašlu",
+          "uk": "я кашляю",
+          "say": "кашлу",
+          "exCs": "Dobrý den, kašlu.",
+          "exUk": "Добрий день, я кашляю."
+        },
+        {
+          "cs": "Kýchám",
+          "uk": "я чхаю",
+          "say": "кіхам",
+          "exCs": "Dobrý den, kýchám.",
+          "exUk": "Добрий день, я чхаю."
+        },
+        {
+          "cs": "Mám ucpaný nos",
+          "uk": "маю закладений ніс",
+          "say": "мам уцпаний нос",
+          "exCs": "Promiňte, mám ucpaný nos.",
+          "exUk": "Вибачте, маю закладений ніс."
+        },
+        {
+          "cs": "Mám suchý kašel",
+          "uk": "маю сухий кашель",
+          "say": "мам сухі кашел",
+          "exCs": "Promiňte, mám suchý kašel.",
+          "exUk": "Вибачте, маю сухий кашель."
+        },
+        {
+          "cs": "Škrábe mě v krku",
+          "uk": "дере в горлі",
+          "say": "шкрабе мне в крку",
+          "exCs": "Děkuju, škrábe mě v krku.",
+          "exUk": "Дякую, дере в горлі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти без кінця чхаєш. Що кажеш?",
+          "right": "Kýchám.",
+          "wrong": [
+            "Kašlu.",
+            "Mám ucpaný nos."
+          ],
+          "why": "Kýchám — я чхаю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «чхаю».",
+          "sentence": "Dobrý den, ___.",
+          "answers": [
+            "kycham"
+          ],
+          "hint": "Шість літер, починається на k.",
+          "why": "Kýchám — я чхаю. Без діакритики kycham."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти маєш закладений ніс.",
+          "sentence": "Promiňte, [mám ucpaný nos|kašlu].",
+          "why": "Mám ucpaný nos — маю закладений ніс."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти маєш сухий кашель.",
+          "right": "Promiňte, mám suchý kašel.",
+          "wrong": [
+            "Promiňte, suchý kašel mám je.",
+            "Je promiňte mám suchý kašel."
+          ],
+          "why": "Mám suchý kašel — маю сухий кашель."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, я кашляю». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, kašlu dnes ráno.",
+          "why": "Kašlu — я кашляю."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я кашляю",
+              "Kašlu"
+            ],
+            [
+              "я чхаю",
+              "Kýchám"
+            ],
+            [
+              "маю закладений ніс",
+              "Mám ucpaný nos"
+            ],
+            [
+              "маю сухий кашель",
+              "Mám suchý kašel"
+            ],
+            [
+              "дере в горлі",
+              "Škrábe mě v krku"
+            ]
+          ],
+          "why": "Це фрази про застуду."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kašlu. Kýchám. Káva je tady.",
+          "statement": "Це про застуду.",
+          "answer": true,
+          "why": "Kašlu — я кашляю."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárnice",
+              "Dobrý den. Co vás trápí?"
+            ],
+            [
+              "Ty",
+              "Kašlu. Škrábe mě v krku."
+            ]
+          ],
+          "right": "Ти кашляєш, і в горлі дере.",
+          "wrong": [
+            "Ти чхаєш.",
+            "Ти маєш закладений ніс."
+          ],
+          "why": "Škrábe mě v krku — дере в горлі."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в аптеці",
+      "goal": "Закріпити розмову в аптеці.",
+      "repeat": [
+        "Máte něco na kašel",
+        "Potřebuju sirup",
+        "Potřebuju teploměr",
+        "Kašlu",
+        "Kýchám",
+        "Mám suchý kašel",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Lékárnice: Dobrý den. Co potřebujete?",
+            "Ty: Kašlu. Mám suchý kašel.",
+            "Lékárnice: Máme sirup.",
+            "Ty: Děkuju. Potřebuju ještě teploměr."
+          ],
+          "why": "Спершу кашель, потім сироп."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárnice",
+              "Dobrý den. Co vás trápí?"
+            ],
+            [
+              "Ty",
+              "Kýchám. Káva je tady."
+            ]
+          ],
+          "right": "Ти кажеш, що чхаєш, кава поруч.",
+          "wrong": [
+            "Ти кажеш, що кашляєш.",
+            "Ти кажеш, що тобі потрібен сироп."
+          ],
+          "why": "Kýchám — я чхаю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, мені потрібен сироп». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, potřebuju sirup prosím.",
+          "why": "Potřebuju sirup — мені потрібен сироп."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Кашляєш",
+              "Kašlu."
+            ],
+            [
+              "Чхаєш",
+              "Kýchám."
+            ],
+            [
+              "Потрібен термометр",
+              "Potřebuju teploměr."
+            ],
+            [
+              "Дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш щось від кашлю.",
+          "right": "Promiňte, máte něco na kašel.",
+          "wrong": [
+            "Promiňte, na kašel něco máte je.",
+            "Je promiňte máte něco na kašel."
+          ],
+          "why": "Máte něco na kašel — чи є щось від кашлю."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, mám suchý kašel. Kašlu.",
+          "statement": "Я кашляю.",
+          "answer": true,
+          "why": "Kašlu — я кашляю."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «мені потрібен сироп»?",
+          "right": "Potřebuju sirup",
+          "wrong": [
+            "Kašlu dnes",
+            "Máte krém hned"
+          ],
+          "why": "Potřebuju sirup — мені потрібен сироп."
+        }
+      ]
+    },
+    {
+      "title": "Синець, рана, пухир, висип, опік",
+      "goal": "Сказати про дрібні травми.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Mám modřinu",
+          "uk": "маю синець",
+          "say": "мам модржину",
+          "exCs": "Dobrý den, mám modřinu.",
+          "exUk": "Добрий день, маю синець."
+        },
+        {
+          "cs": "Mám řeznou ránu",
+          "uk": "маю різану рану",
+          "say": "мам ржезну рану",
+          "exCs": "Dobrý den, mám řeznou ránu.",
+          "exUk": "Добрий день, маю різану рану."
+        },
+        {
+          "cs": "Mám puchýř",
+          "uk": "маю пухир",
+          "say": "мам пухірж",
+          "exCs": "Promiňte, mám puchýř.",
+          "exUk": "Вибачте, маю пухир."
+        },
+        {
+          "cs": "Mám vyrážku",
+          "uk": "маю висип",
+          "say": "мам віражку",
+          "exCs": "Promiňte, mám vyrážku.",
+          "exUk": "Вибачте, маю висип."
+        },
+        {
+          "cs": "Mám spáleninu",
+          "uk": "маю опік",
+          "say": "мам спаленіну",
+          "exCs": "Děkuju, mám spáleninu.",
+          "exUk": "Дякую, маю опік."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "На шкірі висип. Що кажеш?",
+          "right": "Mám vyrážku.",
+          "wrong": [
+            "Mám puchýř.",
+            "Mám modřinu."
+          ],
+          "why": "Mám vyrážku — маю висип."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти маєш пухир.",
+          "sentence": "Promiňte, [mám puchýř|mám vyrážku].",
+          "why": "Mám puchýř — маю пухир."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти маєш синець.",
+          "right": "Promiňte, mám modřinu.",
+          "wrong": [
+            "Promiňte, modřinu mám je.",
+            "Je promiňte mám modřinu."
+          ],
+          "why": "Mám modřinu — маю синець."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, маю опік». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, mám spáleninu dnes.",
+          "why": "Mám spáleninu — маю опік."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "маю синець",
+              "Mám modřinu"
+            ],
+            [
+              "маю різану рану",
+              "Mám řeznou ránu"
+            ],
+            [
+              "маю пухир",
+              "Mám puchýř"
+            ],
+            [
+              "маю висип",
+              "Mám vyrážku"
+            ],
+            [
+              "маю опік",
+              "Mám spáleninu"
+            ]
+          ],
+          "why": "Це фрази про дрібні травми."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Mám modřinu. Mám puchýř. Káva je tady.",
+          "statement": "Це про шкіру.",
+          "answer": true,
+          "why": "Mám puchýř — маю пухир."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárnice",
+              "Dobrý den. Co máte?"
+            ],
+            [
+              "Ty",
+              "Mám řeznou ránu. Mám modřinu."
+            ]
+          ],
+          "right": "Ти маєш рану й синець.",
+          "wrong": [
+            "Ти маєш лише опік.",
+            "Ти маєш висип."
+          ],
+          "why": "Mám řeznou ránu — маю різану рану."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «опік».",
+          "sentence": "Děkuju, mám ___.",
+          "answers": [
+            "spaleninu"
+          ],
+          "hint": "Дев’ять літер, починається на s.",
+          "why": "Spálenina — опік. Без діакритики spaleninu."
+        }
+      ]
+    },
+    {
+      "title": "Рецепт, порада, приймати",
+      "goal": "Зрозуміти слова про рецепт і прийом.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Je to na recept",
+          "uk": "це за рецептом",
+          "say": "є то на рецепт",
+          "exCs": "Dobrý den, je to na recept.",
+          "exUk": "Добрий день, це за рецептом."
+        },
+        {
+          "cs": "Bez receptu",
+          "uk": "без рецепта",
+          "say": "без рецепту",
+          "exCs": "Dobrý den, bez receptu.",
+          "exUk": "Добрий день, без рецепта."
+        },
+        {
+          "cs": "Mám recept",
+          "uk": "маю рецепт",
+          "say": "мам рецепт",
+          "exCs": "Promiňte, mám recept.",
+          "exUk": "Вибачте, маю рецепт."
+        },
+        {
+          "cs": "Co mi doporučíte",
+          "uk": "що мені порадите",
+          "say": "цо мі допоручіте",
+          "exCs": "Promiňte, co mi doporučíte.",
+          "exUk": "Вибачте, що мені порадите."
+        },
+        {
+          "cs": "Mám to užívat",
+          "uk": "маю це приймати",
+          "say": "мам то ужіват",
+          "exCs": "Děkuju, mám to užívat.",
+          "exUk": "Дякую, маю це приймати."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Лікар дав рецепт. Що кажеш?",
+          "right": "Mám recept.",
+          "wrong": [
+            "Bez receptu.",
+            "Je to na recept."
+          ],
+          "why": "Mám recept — маю рецепт."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш пораду.",
+          "right": "Promiňte, co mi doporučíte.",
+          "wrong": [
+            "Promiňte, mi doporučíte co je.",
+            "Je promiňte co mi doporučíte."
+          ],
+          "why": "Co mi doporučíte — що мені порадите."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, маю це приймати». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, mám to užívat dnes.",
+          "why": "Mám to užívat — маю це приймати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "це за рецептом",
+              "Je to na recept"
+            ],
+            [
+              "без рецепта",
+              "Bez receptu"
+            ],
+            [
+              "маю рецепт",
+              "Mám recept"
+            ],
+            [
+              "що мені порадите",
+              "Co mi doporučíte"
+            ],
+            [
+              "маю це приймати",
+              "Mám to užívat"
+            ]
+          ],
+          "why": "Це фрази про рецепти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Je to na recept. Mám recept. Káva je tady.",
+          "statement": "Це про рецепт.",
+          "answer": true,
+          "why": "Mám recept — маю рецепт."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Lékárnice",
+              "Dobrý den. Je to na recept."
+            ],
+            [
+              "Ty",
+              "Mám recept. Děkuju."
+            ]
+          ],
+          "right": "Ти маєш рецепт.",
+          "wrong": [
+            "Ти не маєш рецепта.",
+            "Ти питаєш пораду."
+          ],
+          "why": "Mám recept — маю рецепт."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рецепт».",
+          "sentence": "Promiňte, mám ___.",
+          "answers": [
+            "recept"
+          ],
+          "hint": "Шість літер, починається на r.",
+          "why": "Recept — рецепт."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ліки без рецепта.",
+          "sentence": "Dobrý den, [bez receptu|je to na recept].",
+          "why": "Bez receptu — без рецепта."
+        }
+      ]
+    },
+    {
+      "title": "З життя: список, SMS, інструкція",
+      "goal": "Прочитати список, SMS і табличку в аптеці.",
+      "repeat": [
+        "Máte krém",
+        "Potřebuju sirup",
+        "Mám recept",
+        "Mám řeznou ránu",
+        "Kašlu",
+        "Mám suchý kašel",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай список.",
+          "title": "Seznam z lékárny",
+          "fields": [
+            [
+              "krém",
+              "Máte krém"
+            ],
+            [
+              "sirup",
+              "Potřebuju sirup"
+            ],
+            [
+              "teploměr",
+              "Potřebuju teploměr"
+            ]
+          ],
+          "question": "Що треба купити?",
+          "right": "крем, сироп і термометр",
+          "wrong": [
+            "пластир, дезінфекцію та краплі для очей",
+            "лише вітаміни й пастилки від болю в горлі"
+          ],
+          "why": "У списку: крем, сироп і термометр."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS.",
+          "sender": "Maminka (SMS)",
+          "body": "Ahoj! Kašlu a mám suchý kašel. Potřebuju sirup. Děkuju.",
+          "question": "Що в SMS?",
+          "right": "мамі треба сироп, бо вона кашляє",
+          "wrong": [
+            "мама купила термометр і дезінфекцію для дому",
+            "мамі потрібна мазь, бо в неї синець на нозі"
+          ],
+          "why": "Potřebuju sirup — мені потрібен сироп."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У SMS «Potřebuju sirup». Що це?",
+          "right": "мені потрібен сироп",
+          "wrong": [
+            "я шукаю свій ключ від дверей",
+            "мені потрібна нова куртка до зими"
+          ],
+          "why": "Potřebuju sirup — мені потрібен сироп."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "маю синець",
+              "Mám modřinu"
+            ],
+            [
+              "це за рецептом",
+              "Je to na recept"
+            ],
+            [
+              "я кашляю",
+              "Kašlu"
+            ],
+            [
+              "що мені порадите",
+              "Co mi doporučíte"
+            ]
+          ],
+          "why": "Це фрази для аптеки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти маєш різану рану.",
+          "right": "Promiňte, mám řeznou ránu.",
+          "wrong": [
+            "Promiňte, řeznou ránu mám je.",
+            "Je promiňte mám řeznou ránu."
+          ],
+          "why": "Mám řeznou ránu — маю різану рану."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку.",
+          "sender": "Lékárna (cedule)",
+          "body": "Bez receptu: krém, kapky, vitamíny. Na recept: u okénka.",
+          "question": "Що це?",
+          "right": "ліки без рецепта окремо, за рецептом — біля віконця",
+          "wrong": [
+            "усі ліки продають лише за рецептом і за картою",
+            "аптека зачинена, а ліки можна купити в магазині"
+          ],
+          "why": "Bez receptu — без рецепта."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, mám recept. Káva je tady.",
+          "statement": "Маю рецепт.",
+          "answer": true,
+          "why": "Mám recept — маю рецепт."
+        }
+      ]
+    },
+    {
+      "title": "Гра: аптека",
+      "goal": "Закріпити фрази аптеки в грі.",
+      "repeat": [
+        "Máte něco na bolest",
+        "Máte krém",
+        "Potřebuju tabletu",
+        "Potřebuju mast",
+        "Mám puchýř",
+        "Mám vyrážku",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт у аптеці. З’єднай.",
+          "pairs": [
+            [
+              "чи є щось від болю",
+              "Máte něco na bolest"
+            ],
+            [
+              "чи є крем",
+              "Máte krém"
+            ],
+            [
+              "мені потрібна таблетка",
+              "Potřebuju tabletu"
+            ],
+            [
+              "мені потрібна мазь",
+              "Potřebuju mast"
+            ],
+            [
+              "маю пухир",
+              "Mám puchýř"
+            ]
+          ],
+          "why": "Це фрази для аптеки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kočka: Mňau. Mám vyrážku.",
+            "Ty: Promiňte, máte krém.",
+            "Lékárnice: Ano.",
+            "Ty: Děkuju. Potřebuju mast."
+          ],
+          "why": "Спершу крем, потім мазь."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «маю висип»?",
+          "right": "Mám vyrážku",
+          "wrong": [
+            "Potřebuju tabletu dnes",
+            "Máte krém hned"
+          ],
+          "why": "Mám vyrážku — маю висип."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, potřebuju mast. Mám puchýř.",
+          "statement": "Мені потрібна мазь.",
+          "answer": true,
+          "why": "Potřebuju mast — мені потрібна мазь."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Тобі потрібна таблетка.",
+          "right": "Dobrý den, potřebuju tabletu.",
+          "wrong": [
+            "Dobrý den, tabletu potřebuju je.",
+            "Je dobrý den potřebuju tabletu."
+          ],
+          "why": "Potřebuju tabletu — мені потрібна таблетка."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Máte} krém.",
+            "{Potřebuju} mast.",
+            "{Mám} puchýř."
+          ],
+          "extra": [
+            "kašlu"
+          ],
+          "why": "Це фрази для аптеки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, чи є щось від болю». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, máte něco na bolest prosím.",
+          "why": "Máte něco na bolest — чи є щось від болю."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «таблетка».",
+          "sentence": "Dobrý den, potřebuju ___.",
+          "answers": [
+            "tabletu"
+          ],
+          "hint": "Сім літер, починається на t.",
+          "why": "Tabletu — таблетка."
+        }
+      ]
+    }
+  ]
+}

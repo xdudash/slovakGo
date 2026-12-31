@@ -1,0 +1,1339 @@
+{
+ "id": "de-a2-u067",
+ "lessons": [
+  {
+   "title": "Без чогось",
+   "goal": "Попросити страву без інгредієнта.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "dazugeben"
+   ],
+   "words": [
+    {
+     "cs": "Ohne Gewürze",
+     "uk": "без приправ",
+     "say": "оне ґевюрце",
+     "exCs": "Guten Tag, ohne Gewürze.",
+     "exUk": "Добрий день, без приправ."
+    },
+    {
+     "cs": "Ohne Sahne",
+     "uk": "без вершків",
+     "say": "оне зане",
+     "exCs": "Hallo, ohne Sahne.",
+     "exUk": "Привіт, без вершків."
+    },
+    {
+     "cs": "Ohne Öl",
+     "uk": "без олії",
+     "say": "оне ель",
+     "exCs": "Entschuldigung, ohne Öl.",
+     "exUk": "Вибачте, без олії."
+    },
+    {
+     "cs": "Ohne Käse",
+     "uk": "без сиру",
+     "say": "оне кеце",
+     "exCs": "Danke, ohne Käse.",
+     "exUk": "Дякую, без сиру."
+    },
+    {
+     "cs": "Ohne Mayo",
+     "uk": "без майонезу",
+     "say": "оне майо",
+     "exCs": "Hallo, ohne Mayo.",
+     "exUk": "Привіт, без майонезу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти не хочеш вершків. Що кажеш?",
+     "right": "Ohne Sahne.",
+     "wrong": [
+      "Ohne Käse.",
+      "Ohne Öl."
+     ],
+     "why": "Ohne Sahne — без вершків."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "без приправ",
+       "Ohne Gewürze"
+      ],
+      [
+       "без вершків",
+       "Ohne Sahne"
+      ],
+      [
+       "без олії",
+       "Ohne Öl"
+      ],
+      [
+       "без сиру",
+       "Ohne Käse"
+      ],
+      [
+       "без майонезу",
+       "Ohne Mayo"
+      ]
+     ],
+     "why": "Так просять страву без чогось."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ohne Gewürze. Ohne Öl. Der Kaffee ist hier.",
+     "statement": "Це прохання про страву.",
+     "answer": true,
+     "why": "Ohne Öl — без олії."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Soll ich etwas dazugeben?"
+      ],
+      [
+       "Ти",
+       "Ohne Käse und ohne Mayo, bitte."
+      ]
+     ],
+     "right": "Ти просиш без сиру й майонезу.",
+     "wrong": [
+      "Ти просиш більше сиру.",
+      "Ти просиш лише чай."
+     ],
+     "why": "Ohne Käse — без сиру."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сиру» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Guten Tag, ohne ___.",
+     "answers": [
+      "Kaese"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Käse — сиру."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Без вершків.",
+     "sentence": "Hallo, [ohne Sahne|ohne Öl].",
+     "why": "Ohne Sahne — без вершків."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Без приправ.",
+     "right": "Entschuldigung, ohne Gewürze.",
+     "wrong": [
+      "Entschuldigung, Gewürze ohne ist.",
+      "Ist Entschuldigung ohne Gewürze."
+     ],
+     "why": "Ohne Gewürze — без приправ."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, без майонезу». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ohne Mayo und ohne Käse.",
+     "why": "Ohne Mayo — без майонезу."
+    }
+   ]
+  },
+  {
+   "title": "Додатки до страви",
+   "goal": "Попросити додаток.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Mit extra Käse",
+     "uk": "з додатковим сиром",
+     "say": "міт екстра кеце",
+     "exCs": "Guten Tag, mit extra Käse.",
+     "exUk": "Добрий день, з додатковим сиром."
+    },
+    {
+     "cs": "Mit Senf",
+     "uk": "з гірчицею",
+     "say": "міт зенф",
+     "exCs": "Hallo, mit Senf.",
+     "exUk": "Привіт, з гірчицею."
+    },
+    {
+     "cs": "Mit Ketchup",
+     "uk": "з кетчупом",
+     "say": "міт кечап",
+     "exCs": "Entschuldigung, mit Ketchup.",
+     "exUk": "Вибачте, з кетчупом."
+    },
+    {
+     "cs": "Extra Beilage",
+     "uk": "додатковий гарнір",
+     "say": "екстра байлаґе",
+     "exCs": "Danke, extra Beilage.",
+     "exUk": "Дякую, додатковий гарнір."
+    },
+    {
+     "cs": "Statt Pommes",
+     "uk": "замість картоплі фрі",
+     "say": "штатт помес",
+     "exCs": "Hallo, statt Pommes.",
+     "exUk": "Привіт, замість картоплі фрі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш гірчицю. Що кажеш?",
+     "right": "Mit Senf.",
+     "wrong": [
+      "Mit Ketchup.",
+      "Statt Pommes."
+     ],
+     "why": "Mit Senf — з гірчицею."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Mit Ketchup. Mit Senf. Der Kaffee ist hier.",
+     "statement": "Це про додатки.",
+     "answer": true,
+     "why": "Mit Ketchup — з кетчупом."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У фастфуді.",
+     "dialogue": [
+      [
+       "Касир",
+       "Was dazu?"
+      ],
+      [
+       "Ти",
+       "Mit Ketchup und statt Pommes Salat."
+      ]
+     ],
+     "right": "Ти хочеш кетчуп і салат замість картоплі фрі.",
+     "wrong": [
+      "Ти хочеш картоплю фрі.",
+      "Ти не хочеш їсти."
+     ],
+     "why": "Statt Pommes — замість картоплі фрі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «додатково» без діакритики.",
+     "sentence": "Danke, extra ___.",
+     "answers": [
+      "Beilage"
+     ],
+     "hint": "Починається на B, сім літер.",
+     "why": "Beilage — додатково."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "З додатковим сиром.",
+     "sentence": "Guten Tag, [mit extra Käse|mit Senf].",
+     "why": "Mit extra Käse — з додатковим сиром."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Додатковий гарнір.",
+     "right": "Entschuldigung, extra Beilage.",
+     "wrong": [
+      "Entschuldigung, extra Beilage ist.",
+      "Ist Entschuldigung extra Beilage."
+     ],
+     "why": "Extra Beilage — додатковий гарнір."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, з гірчицею». Почни зі слова «Hallo».",
+     "sentence": "Hallo, mit Senf und mit Ketchup.",
+     "why": "Mit Senf — з гірчицею."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "з додатковим сиром",
+       "Mit extra Käse"
+      ],
+      [
+       "з гірчицею",
+       "Mit Senf"
+      ],
+      [
+       "з кетчупом",
+       "Mit Ketchup"
+      ],
+      [
+       "додатковий гарнір",
+       "Extra Beilage"
+      ],
+      [
+       "замість картоплі фрі",
+       "Statt Pommes"
+      ]
+     ],
+     "why": "Так просять додаток."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: без і з",
+   "goal": "Повторити прохання до страви.",
+   "repeat": [
+    "Ohne Gewürze",
+    "Ohne Sahne",
+    "Ohne Öl",
+    "Ohne Käse",
+    "Mit extra Käse",
+    "Mit Ketchup",
+    "Extra Beilage",
+    "Statt Pommes"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "без приправ",
+       "Ohne Gewürze"
+      ],
+      [
+       "без вершків",
+       "Ohne Sahne"
+      ],
+      [
+       "з кетчупом",
+       "Mit Ketchup"
+      ],
+      [
+       "додатковий гарнір",
+       "Extra Beilage"
+      ],
+      [
+       "замість картоплі фрі",
+       "Statt Pommes"
+      ]
+     ],
+     "why": "Це прохання до страви."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ohne Sahne, bitte.",
+      "Kellner: Und ohne Käse?",
+      "Du: Nein, mit extra Käse.",
+      "Kellner: In Ordnung."
+     ],
+     "why": "Спершу прохання, потім уточнення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «без олії»?",
+     "right": "Ohne Öl",
+     "wrong": [
+      "Mit Ketchup heute",
+      "Extra Beilage sofort"
+     ],
+     "why": "Ohne Öl — без олії."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ohne Gewürze. Mit Ketchup.",
+     "statement": "Це про страву.",
+     "answer": true,
+     "why": "Ohne Gewürze — без приправ."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [statt Pommes|ohne Käse].",
+     "why": "Statt Pommes — замість картоплі фрі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вершків» без діакритики.",
+     "sentence": "Guten Tag, ohne ___.",
+     "answers": [
+      "Sahne"
+     ],
+     "hint": "Починається на S, п’ять літер.",
+     "why": "Sahne — вершків."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "З додатковим сиром.",
+     "right": "Hallo, mit extra Käse.",
+     "wrong": [
+      "Hallo, Käse extra mit ist.",
+      "Ist hallo mit extra Käse."
+     ],
+     "why": "Mit extra Käse — з додатковим сиром."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, додатковий гарнір». Почни зі слова «Danke».",
+     "sentence": "Danke, extra Beilage und mit Ketchup.",
+     "why": "Extra Beilage — додатковий гарнір."
+    }
+   ]
+  },
+  {
+   "title": "Смак страви",
+   "goal": "Сказати про смак.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "heiß"
+   ],
+   "words": [
+    {
+     "cs": "Wenig Salz",
+     "uk": "мало солі",
+     "say": "венік зальц",
+     "exCs": "Guten Tag, wenig Salz.",
+     "exUk": "Добрий день, мало солі."
+    },
+    {
+     "cs": "Viel Salz",
+     "uk": "багато солі",
+     "say": "філь зальц",
+     "exCs": "Hallo, viel Salz.",
+     "exUk": "Привіт, багато солі."
+    },
+    {
+     "cs": "Nicht zu scharf",
+     "uk": "не дуже гостре",
+     "say": "ніхт цу шарф",
+     "exCs": "Entschuldigung, nicht zu scharf.",
+     "exUk": "Вибачте, не дуже гостре."
+    },
+    {
+     "cs": "Ich mag es würzig",
+     "uk": "я люблю гостре",
+     "say": "іх маґ ес вюрціх",
+     "exCs": "Danke, ich mag es würzig.",
+     "exUk": "Дякую, я люблю гостре."
+    },
+    {
+     "cs": "Das ist noch heiß",
+     "uk": "воно гаряче",
+     "say": "дас іст нох гайс",
+     "exCs": "Hallo, das ist noch heiß.",
+     "exUk": "Привіт, воно гаряче."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Суп занадто гарячий. Що кажеш?",
+     "right": "Das ist noch heiß.",
+     "wrong": [
+      "Wenig Salz.",
+      "Viel Salz."
+     ],
+     "why": "Das ist noch heiß — воно гаряче."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Wie schmeckt es?"
+      ],
+      [
+       "Ти",
+       "Wenig Salz, aber ich mag es würzig."
+      ]
+     ],
+     "right": "Ти кажеш, що мало солі, і любиш гостре.",
+     "wrong": [
+      "Ти кажеш, що все погано.",
+      "Ти просиш рахунок."
+     ],
+     "why": "Ich mag es würzig — я люблю гостре."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «солі» без діакритики.",
+     "sentence": "Guten Tag, viel ___.",
+     "answers": [
+      "Salz"
+     ],
+     "hint": "Починається на S, чотири літери.",
+     "why": "Salz — солі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Не дуже гостре.",
+     "sentence": "Hallo, [nicht zu scharf|wenig Salz].",
+     "why": "Nicht zu scharf — не дуже гостре."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Воно гаряче.",
+     "right": "Entschuldigung, das ist noch heiß.",
+     "wrong": [
+      "Entschuldigung, heiß es ist ist.",
+      "Ist Entschuldigung das ist noch heiß."
+     ],
+     "why": "Das ist noch heiß — воно гаряче."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, багато солі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, viel Salz und nicht zu scharf.",
+     "why": "Viel Salz — багато солі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мало солі",
+       "Wenig Salz"
+      ],
+      [
+       "багато солі",
+       "Viel Salz"
+      ],
+      [
+       "не дуже гостре",
+       "Nicht zu scharf"
+      ],
+      [
+       "я люблю гостре",
+       "Ich mag es würzig"
+      ],
+      [
+       "воно гаряче",
+       "Das ist noch heiß"
+      ]
+     ],
+     "why": "Це про смак страви."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wenig Salz. Das ist noch heiß. Der Kaffee ist hier.",
+     "statement": "Це про смак.",
+     "answer": true,
+     "why": "Wenig Salz — мало солі."
+    }
+   ]
+  },
+  {
+   "title": "М’ясо й прожарка",
+   "goal": "Замовити м’ясо за смаком.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Gut durchgebraten",
+     "uk": "добре прожарене",
+     "say": "ґут дурхґебратен",
+     "exCs": "Guten Tag, gut durchgebraten.",
+     "exUk": "Добрий день, добре прожарене."
+    },
+    {
+     "cs": "Medium gebraten",
+     "uk": "середньої прожарки",
+     "say": "мідіум ґебратен",
+     "exCs": "Hallo, medium gebraten.",
+     "exUk": "Привіт, середньої прожарки."
+    },
+    {
+     "cs": "Blutig gebraten",
+     "uk": "з кров’ю",
+     "say": "блутіх ґебратен",
+     "exCs": "Entschuldigung, blutig gebraten.",
+     "exUk": "Вибачте, з кров’ю."
+    },
+    {
+     "cs": "Frisch vom Grill",
+     "uk": "на грилі",
+     "say": "фріш фом ґріль",
+     "exCs": "Danke, frisch vom Grill.",
+     "exUk": "Дякую, на грилі."
+    },
+    {
+     "cs": "Bitte wärmen Sie es auf",
+     "uk": "підігрійте це",
+     "say": "бітте вермен зі ес ауф",
+     "exCs": "Hallo, bitte wärmen Sie es auf.",
+     "exUk": "Привіт, підігрійте це, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш добре прожарене м’ясо. Що кажеш?",
+     "right": "Gut durchgebraten.",
+     "wrong": [
+      "Blutig gebraten.",
+      "Frisch vom Grill."
+     ],
+     "why": "Gut durchgebraten — добре прожарене."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «на грилі» як «Grill».",
+     "sentence": "Guten Tag, ___.",
+     "answers": [
+      "Grill"
+     ],
+     "hint": "Починається на G, п’ять літер.",
+     "why": "Frisch vom Grill — на грилі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Підігрійте це.",
+     "sentence": "Hallo, [bitte wärmen Sie es auf|blutig gebraten], bitte.",
+     "why": "Bitte wärmen Sie es auf — підігрійте це."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Добре прожарене.",
+     "right": "Entschuldigung, gut durchgebraten.",
+     "wrong": [
+      "Entschuldigung, durchgebraten gut ist.",
+      "Ist Entschuldigung gut durchgebraten."
+     ],
+     "why": "Gut durchgebraten — добре прожарене."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, на грилі». Почни зі слова «Danke».",
+     "sentence": "Danke, frisch vom Grill und gut durchgebraten.",
+     "why": "Frisch vom Grill — на грилі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "добре прожарене",
+       "Gut durchgebraten"
+      ],
+      [
+       "середньої прожарки",
+       "Medium gebraten"
+      ],
+      [
+       "з кров’ю",
+       "Blutig gebraten"
+      ],
+      [
+       "на грилі",
+       "Frisch vom Grill"
+      ],
+      [
+       "підігрійте це",
+       "Bitte wärmen Sie es auf"
+      ]
+     ],
+     "why": "Це про м’ясо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Blutig gebraten. Frisch vom Grill. Der Kaffee ist hier.",
+     "statement": "Це про м’ясо.",
+     "answer": true,
+     "why": "Blutig gebraten — з кров’ю."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Wie möchten Sie das Steak?"
+      ],
+      [
+       "Ти",
+       "Medium gebraten, bitte."
+      ]
+     ],
+     "right": "Ти хочеш стейк середньої прожарки.",
+     "wrong": [
+      "Ти хочеш сирий стейк.",
+      "Ти не хочеш м’яса."
+     ],
+     "why": "Medium gebraten — середньої прожарки."
+    }
+   ]
+  },
+  {
+   "title": "Розмова: замовлення",
+   "goal": "Замовити зі своїми побажаннями.",
+   "repeat": [
+    "Ohne Gewürze",
+    "Mit Ketchup",
+    "Extra Beilage",
+    "Wenig Salz",
+    "Nicht zu scharf",
+    "Gut durchgebraten",
+    "Medium gebraten",
+    "Statt Pommes"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kellner: Guten Tag, was nehmen Sie?",
+      "Du: Steak, medium gebraten.",
+      "Kellner: Die Beilage?",
+      "Du: Statt Pommes Salat, ohne Gewürze."
+     ],
+     "why": "Спершу страва, потім додаток."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Wie möchten Sie es?"
+      ],
+      [
+       "Ти",
+       "Gut durchgebraten und nicht zu scharf."
+      ]
+     ],
+     "right": "Ти хочеш добре прожарене й не дуже гостре.",
+     "wrong": [
+      "Ти хочеш сире й дуже гостре.",
+      "Ти хочеш лише воду."
+     ],
+     "why": "Nicht zu scharf — не дуже гостре."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, з кетчупом». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, mit Ketchup und ohne Gewürze.",
+     "why": "Mit Ketchup — з кетчупом."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Без приправ",
+       "Ohne Gewürze."
+      ],
+      [
+       "Мало солі",
+       "Wenig Salz."
+      ],
+      [
+       "Прожарка",
+       "Medium gebraten."
+      ],
+      [
+       "Гарнір",
+       "Extra Beilage."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замість картоплі фрі.",
+     "right": "Guten Tag, statt Pommes.",
+     "wrong": [
+      "Guten Tag, Pommes statt ist.",
+      "Ist guten Tag statt Pommes."
+     ],
+     "why": "Statt Pommes — замість картоплі фрі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, mit Ketchup. Wenig Salz.",
+     "statement": "Це про замовлення.",
+     "answer": true,
+     "why": "Mit Ketchup — з кетчупом."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «додатковий гарнір»?",
+     "right": "Extra Beilage",
+     "wrong": [
+      "Wenig Salz heute",
+      "Mit Ketchup sofort"
+     ],
+     "why": "Extra Beilage — додатковий гарнір."
+    }
+   ]
+  },
+  {
+   "title": "Дієта й алергія",
+   "goal": "Сказати про дієту й алергію.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Soße"
+   ],
+   "words": [
+    {
+     "cs": "Vegetarisches Gericht",
+     "uk": "вегетаріанська страва",
+     "say": "веґетаріше ґеріхт",
+     "exCs": "Guten Tag, vegetarisches Gericht.",
+     "exUk": "Добрий день, вегетаріанська страва."
+    },
+    {
+     "cs": "Ich habe eine Allergie",
+     "uk": "у мене алергія",
+     "say": "іх габе айне аллерґі",
+     "exCs": "Hallo, ich habe eine Allergie.",
+     "exUk": "Привіт, у мене алергія."
+    },
+    {
+     "cs": "Ich bin kein Allergiker",
+     "uk": "я не алергік",
+     "say": "іх бін кайн аллерґікер",
+     "exCs": "Entschuldigung, ich bin kein Allergiker.",
+     "exUk": "Вибачте, я не алергік."
+    },
+    {
+     "cs": "Ich frage den Koch",
+     "uk": "я спитаю кухаря",
+     "say": "іх фраґе ден кох",
+     "exCs": "Danke, ich frage den Koch.",
+     "exUk": "Дякую, я спитаю кухаря."
+    },
+    {
+     "cs": "Ohne Soße",
+     "uk": "без соусу",
+     "say": "оне зосе",
+     "exCs": "Hallo, ohne Soße.",
+     "exUk": "Привіт, без соусу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти їси без м’яса. Що кажеш?",
+     "right": "Vegetarisches Gericht.",
+     "wrong": [
+      "Ohne Soße.",
+      "Ich habe eine Allergie."
+     ],
+     "why": "Vegetarisches Gericht — вегетаріанська страва."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я спитаю кухаря.",
+     "sentence": "Guten Tag, [ich frage den Koch|ich bin kein Allergiker].",
+     "why": "Ich frage den Koch — я спитаю кухаря."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "У мене алергія.",
+     "right": "Entschuldigung, ich habe eine Allergie.",
+     "wrong": [
+      "Entschuldigung, Allergie habe ich ist.",
+      "Ist Entschuldigung ich habe eine Allergie."
+     ],
+     "why": "Ich habe eine Allergie — у мене алергія."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, без соусу». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ohne Soße und ohne Käse.",
+     "why": "Ohne Soße — без соусу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вегетаріанська страва",
+       "Vegetarisches Gericht"
+      ],
+      [
+       "у мене алергія",
+       "Ich habe eine Allergie"
+      ],
+      [
+       "я не алергік",
+       "Ich bin kein Allergiker"
+      ],
+      [
+       "я спитаю кухаря",
+       "Ich frage den Koch"
+      ],
+      [
+       "без соусу",
+       "Ohne Soße"
+      ]
+     ],
+     "why": "Це про дієту."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich habe eine Allergie. Ohne Soße. Der Kaffee ist hier.",
+     "statement": "Це про їжу.",
+     "answer": true,
+     "why": "Ohne Soße — без соусу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Haben Sie einen Wunsch?"
+      ],
+      [
+       "Ти",
+       "Vegetarisches Gericht und ohne Soße."
+      ]
+     ],
+     "right": "Ти хочеш вегетаріанську страву без соусу.",
+     "wrong": [
+      "Ти хочеш стейк.",
+      "Ти хочеш лише десерт."
+     ],
+     "why": "Vegetarisches Gericht — вегетаріанська страва."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «соусу» без діакритики. Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, ohne ___.",
+     "answers": [
+      "Sosse"
+     ],
+     "hint": "Починається на S, п’ять літер.",
+     "why": "Soße — соусу."
+    }
+   ]
+  },
+  {
+   "title": "Порції",
+   "goal": "Замовити розмір порції.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Kleine Portion",
+     "uk": "мала порція",
+     "say": "клайне портіон",
+     "exCs": "Guten Tag, kleine Portion.",
+     "exUk": "Добрий день, мала порція."
+    },
+    {
+     "cs": "Große Portion",
+     "uk": "велика порція",
+     "say": "ґросе порціон",
+     "exCs": "Hallo, große Portion.",
+     "exUk": "Привіт, велика порція."
+    },
+    {
+     "cs": "Kinderportion",
+     "uk": "дитяча порція",
+     "say": "кіндерпорціон",
+     "exCs": "Entschuldigung, Kinderportion.",
+     "exUk": "Вибачте, дитяча порція."
+    },
+    {
+     "cs": "Halbe Portion",
+     "uk": "половину порції",
+     "say": "гальбе порціон",
+     "exCs": "Danke, halbe Portion.",
+     "exUk": "Дякую, половину порції."
+    },
+    {
+     "cs": "Essen zum Mitnehmen",
+     "uk": "їжа з собою",
+     "say": "есен цум мітнемен",
+     "exCs": "Hallo, Essen zum Mitnehmen.",
+     "exUk": "Привіт, їжа з собою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш велику порцію. Що кажеш?",
+     "right": "Große Portion.",
+     "wrong": [
+      "Kleine Portion.",
+      "Halbe Portion."
+     ],
+     "why": "Große Portion — велика порція."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Їжа з собою.",
+     "right": "Entschuldigung, Essen zum Mitnehmen.",
+     "wrong": [
+      "Entschuldigung, Mitnehmen Essen ist.",
+      "Ist Entschuldigung Essen zum Mitnehmen."
+     ],
+     "why": "Essen zum Mitnehmen — їжа з собою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, велика порція». Почни зі слова «Danke».",
+     "sentence": "Danke, große Portion und Essen zum Mitnehmen.",
+     "why": "Große Portion — велика порція."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мала порція",
+       "Kleine Portion"
+      ],
+      [
+       "велика порція",
+       "Große Portion"
+      ],
+      [
+       "дитяча порція",
+       "Kinderportion"
+      ],
+      [
+       "половину порції",
+       "Halbe Portion"
+      ],
+      [
+       "їжа з собою",
+       "Essen zum Mitnehmen"
+      ]
+     ],
+     "why": "Це про порції."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kleine Portion. Große Portion. Der Kaffee ist hier.",
+     "statement": "Це про порції.",
+     "answer": true,
+     "why": "Kleine Portion — мала порція."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кафе.",
+     "dialogue": [
+      [
+       "Касир",
+       "Welche Portion?"
+      ],
+      [
+       "Ти",
+       "Kinderportion und Essen zum Mitnehmen."
+      ]
+     ],
+     "right": "Ти хочеш дитячу порцію з собою.",
+     "wrong": [
+      "Ти хочеш велику порцію тут.",
+      "Ти нічого не хочеш."
+     ],
+     "why": "Essen zum Mitnehmen — їжа з собою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «порція» без діакритики.",
+     "sentence": "Guten Tag, kleine ___.",
+     "answers": [
+      "Portion"
+     ],
+     "hint": "Починається на P, сім літер.",
+     "why": "Portion — порція."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Половину порції.",
+     "sentence": "Hallo, [halbe Portion|große Portion].",
+     "why": "Halbe Portion — половину порції."
+    }
+   ]
+  },
+  {
+   "title": "З життя: онлайн-замовлення",
+   "goal": "Прочитати замовлення в застосунку.",
+   "repeat": [
+    "Ohne Gewürze",
+    "Ohne Käse",
+    "Mit Ketchup",
+    "Extra Beilage",
+    "Wenig Salz",
+    "Gut durchgebraten",
+    "Kleine Portion",
+    "Essen zum Mitnehmen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай замовлення в застосунку.",
+     "title": "Ihre Bestellung",
+     "fields": [
+      [
+       "Burger",
+       "ohne Käse, mit Ketchup"
+      ],
+      [
+       "Portion",
+       "kleine Portion"
+      ],
+      [
+       "Lieferung",
+       "Essen zum Mitnehmen"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "замовлення бургера на винос",
+     "wrong": [
+      "список покупок для великого святкового столу на двадцять осіб",
+      "розклад автобусів на сьогодні по всьому місту"
+     ],
+     "why": "Ohne Käse, mit Ketchup: замовлення бургера на винос."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Hallo! Ich bestelle Essen zum Mitnehmen. Gut durchgebraten, ohne Gewürze und extra Beilage. Willst du eine kleine Portion? Schreib.",
+     "question": "Що в SMS?",
+     "right": "друг питає, яку порцію тобі замовити",
+     "wrong": [
+      "друг скасовує обід і йде додому",
+      "друг просить позичити гроші на квиток"
+     ],
+     "why": "Essen zum Mitnehmen — їжа з собою."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Extra Beilage»?",
+     "right": "додатковий гарнір",
+     "wrong": [
+      "без соусу",
+      "мала порція"
+     ],
+     "why": "Extra Beilage — додатковий гарнір."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "мало солі",
+       "Wenig Salz"
+      ],
+      [
+       "добре прожарене",
+       "Gut durchgebraten"
+      ],
+      [
+       "мала порція",
+       "Kleine Portion"
+      ],
+      [
+       "їжа з собою",
+       "Essen zum Mitnehmen"
+      ]
+     ],
+     "why": "Це слова про замовлення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Без приправ.",
+     "right": "Hallo, ohne Gewürze.",
+     "wrong": [
+      "Hallo, Gewürze ohne ist.",
+      "Ist hallo ohne Gewürze."
+     ],
+     "why": "Ohne Gewürze — без приправ."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Hallo! Danke. Kleine Portion und ohne Käse, bitte. Mit Ketchup, wenig Salz. Extra Beilage will ich nicht, nur Essen zum Mitnehmen.",
+     "question": "Що в SMS?",
+     "right": "ти уточнюєш своє замовлення",
+     "wrong": [
+      "ти відмовляєшся від обіду й просиш рахунок",
+      "ти питаєш, як дістатися до вокзалу в місті"
+     ],
+     "why": "Ohne Käse — без сиру."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Essen zum Mitnehmen. Ohne Käse. Der Kaffee ist hier.",
+     "statement": "Це про замовлення на винос.",
+     "answer": true,
+     "why": "Essen zum Mitnehmen — їжа з собою."
+    }
+   ]
+  },
+  {
+   "title": "Гра: ідеальний обід",
+   "goal": "Закріпити побажання в грі.",
+   "repeat": [
+    "Ohne Gewürze",
+    "Ohne Käse",
+    "Mit Ketchup",
+    "Extra Beilage",
+    "Wenig Salz",
+    "Gut durchgebraten",
+    "Kleine Portion",
+    "Essen zum Mitnehmen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт замовляє обід. З’єднай.",
+     "pairs": [
+      [
+       "без приправ",
+       "Ohne Gewürze"
+      ],
+      [
+       "з кетчупом",
+       "Mit Ketchup"
+      ],
+      [
+       "мало солі",
+       "Wenig Salz"
+      ],
+      [
+       "добре прожарене",
+       "Gut durchgebraten"
+      ],
+      [
+       "мала порція",
+       "Kleine Portion"
+      ]
+     ],
+     "why": "Це побажання до страви."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Kleine Portion.",
+      "Du: Ohne Gewürze, bitte.",
+      "Kellner: Gut durchgebraten?",
+      "Du: Ja, und Essen zum Mitnehmen."
+     ],
+     "why": "Спершу порція, потім побажання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «їжа з собою»?",
+     "right": "Essen zum Mitnehmen",
+     "wrong": [
+      "Wenig Salz heute",
+      "Ohne Käse sofort"
+     ],
+     "why": "Essen zum Mitnehmen — їжа з собою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ohne Käse? Mit Ketchup.",
+     "statement": "Це про замовлення.",
+     "answer": true,
+     "why": "Ohne Käse — без сиру."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Додатковий гарнір.",
+     "right": "Guten Tag, extra Beilage.",
+     "wrong": [
+      "Guten Tag, extra Beilage ist.",
+      "Ist guten Tag extra Beilage."
+     ],
+     "why": "Extra Beilage — додатковий гарнір."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ohne} Gewürz.",
+      "{Kleine} Portion.",
+      "{S} Ketchup."
+     ],
+     "extra": [
+      "wenig"
+     ],
+     "why": "Це фрази для замовлення."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, мало солі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wenig Salz und ohne Gewürze.",
+     "why": "Wenig Salz — мало солі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «з собою» без діакритики.",
+     "sentence": "Guten Tag, Essen zum ___.",
+     "answers": [
+      "Mitnehmen"
+     ],
+     "hint": "Починається на M, дев’ять літер.",
+     "why": "Mitnehmen — з собою."
+    }
+   ]
+  }
+ ]
+}

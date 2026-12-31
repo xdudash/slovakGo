@@ -1,8 +1,12 @@
+import { brand, brandName } from "../brand";
+import { misc } from "../locales/misc";
+
 export interface ShareCardData {
   xp: number;
   label: string;
   streakDays: number;
   userName: string;
+  lang: string;
   correctCount?: number;
   totalCount?: number;
 }
@@ -17,8 +21,8 @@ export async function generateShareCard(data: ShareCardData): Promise<Blob> {
 
   // Background gradient
   const bg = ctx.createLinearGradient(0, 0, W, H);
-  bg.addColorStop(0, "#6f57e8");
-  bg.addColorStop(1, "#2b17a8");
+  bg.addColorStop(0, brand.colors.main);
+  bg.addColorStop(1, brand.colors.deep);
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, W, H);
 
@@ -39,7 +43,7 @@ export async function generateShareCard(data: ShareCardData): Promise<Blob> {
   // App name
   ctx.font = `bold 48px ${family}`;
   ctx.fillStyle = "rgba(255,255,255,0.65)";
-  ctx.fillText("SlovakGO", 80, 110);
+  ctx.fillText(brandName(data.lang), 80, 110);
 
   // XP number — dynamic size by digit count
   const xpStr = `+${data.xp}`;
@@ -56,11 +60,11 @@ export async function generateShareCard(data: ShareCardData): Promise<Blob> {
   // Streak
   ctx.font = `bold 56px ${family}`;
   ctx.fillStyle = "#fff";
-  ctx.fillText(`Серія: ${data.streakDays} днів`, 80, 570);
+  ctx.fillText(misc(data.lang).streakLine(data.streakDays), 80, 570);
 
   // Score (lesson mode)
   if (data.correctCount !== undefined && data.totalCount !== undefined) {
-    ctx.fillText(`${data.correctCount}/${data.totalCount} правильно`, 80, 660);
+    ctx.fillText(misc(data.lang).correctLine(data.correctCount, data.totalCount), 80, 660);
   }
 
   // User name
@@ -72,7 +76,7 @@ export async function generateShareCard(data: ShareCardData): Promise<Blob> {
   // — a user id is too long to retype from a picture, and there it stays clickable.
   ctx.font = `36px ${family}`;
   ctx.fillStyle = "rgba(255,255,255,0.35)";
-  ctx.fillText("slovakgo.sk", 80, 980);
+  ctx.fillText(brand.site, 80, 980);
 
   return new Promise<Blob>((resolve, reject) => {
     canvas.toBlob((blob) => {
@@ -83,14 +87,14 @@ export async function generateShareCard(data: ShareCardData): Promise<Blob> {
 }
 
 export async function shareOrDownloadCard(blob: Blob, shareText: string): Promise<void> {
-  const file = new File([blob], "slovakgo-progress.png", { type: "image/png" });
+  const file = new File([blob], `${brand.file}-progress.png`, { type: "image/png" });
   if (navigator.share && navigator.canShare?.({ files: [file] })) {
     await navigator.share({ files: [file], text: shareText });
   } else {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "slovakgo-progress.png";
+    a.download = `${brand.file}-progress.png`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);

@@ -1,0 +1,1340 @@
+{
+  "id": "cs-a1-u044",
+  "lessons": [
+    {
+      "title": "Таксист, лічильник, замовити, багажник",
+      "goal": "Назвати адресу.",
+      "repeat": [
+        "taxi",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "taxikář",
+          "uk": "таксист",
+          "say": "таксікарж",
+          "exCs": "Taxikář je milý.",
+          "exUk": "Таксист привітний."
+        },
+        {
+          "cs": "taxametr",
+          "uk": "таксометр",
+          "say": "таксаметр",
+          "exCs": "Taxametr běží.",
+          "exUk": "Таксометр рахує."
+        },
+        {
+          "cs": "objednat",
+          "uk": "замовити",
+          "say": "обєднат",
+          "exCs": "Chci objednat taxi.",
+          "exUk": "Хочу замовити таксі."
+        },
+        {
+          "cs": "kufr",
+          "uk": "багажник",
+          "say": "куфр",
+          "exCs": "Kufr je otevřený.",
+          "exUk": "Багажник відкритий."
+        },
+        {
+          "cs": "Na tuto adresu",
+          "uk": "на цю адресу",
+          "say": "на туто адресу",
+          "exCs": "Dobrý den, na tuto adresu prosím.",
+          "exUk": "Добрий день, на цю адресу будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти називаєш адресу. Що кажеш?",
+          "right": "Na tuto adresu prosím.",
+          "wrong": [
+            "Taxikář je milý.",
+            "Kufr je otevřený."
+          ],
+          "why": "Na tuto adresu — на цю адресу."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "таксист",
+              "taxikář"
+            ],
+            [
+              "таксометр",
+              "taxametr"
+            ],
+            [
+              "замовити",
+              "objednat"
+            ],
+            [
+              "багажник",
+              "kufr"
+            ],
+            [
+              "на цю адресу",
+              "Na tuto adresu"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Objednat, taxikář, taxametr, kufr. To je taxi.",
+          "statement": "Це про таксі.",
+          "answer": true,
+          "why": "Taxametr — таксометр."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У таксі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Na tuto adresu prosím."
+            ],
+            [
+              "Taxikář",
+              "Děkuju. Jedeme."
+            ]
+          ],
+          "right": "Таксист їде.",
+          "wrong": [
+            "Таксист відмовляє.",
+            "Таксист спить."
+          ],
+          "why": "Na tuto adresu — на цю адресу."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «багажник».",
+          "sentence": "___ je otevřený.",
+          "answers": [
+            "kufr"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Kufr — багажник."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що таксист привітний.",
+          "sentence": "[Taxikář|Taxametr] je milý.",
+          "why": "Taxikář — таксист."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти називаєш адресу.",
+          "right": "Na tuto adresu prosím.",
+          "wrong": [
+            "Prosím na tuto adresu je.",
+            "Je na tuto adresu prosím."
+          ],
+          "why": "Na tuto adresu — на цю адресу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Таксометр рахує». Почни зі слова «Taxametr».",
+          "sentence": "Taxametr už běží.",
+          "why": "Taxametr — таксометр."
+        }
+      ]
+    },
+    {
+      "title": "Багаж, ремінь, пристебнути, прискорити",
+      "goal": "Попросити відвезти.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "nádraží",
+        "taxikář"
+      ],
+      "words": [
+        {
+          "cs": "zavazadla",
+          "uk": "багаж",
+          "say": "завазадла",
+          "exCs": "Zavazadla jsou vzadu.",
+          "exUk": "Багаж позаду."
+        },
+        {
+          "cs": "pás",
+          "uk": "ремінь",
+          "say": "пас",
+          "exCs": "Pás je u sedadla.",
+          "exUk": "Ремінь біля сидіння."
+        },
+        {
+          "cs": "připoutat",
+          "uk": "пристебнути",
+          "say": "пржіпоутат",
+          "exCs": "Chci se připoutat.",
+          "exUk": "Хочу пристебнутися."
+        },
+        {
+          "cs": "zrychlit",
+          "uk": "прискоритися",
+          "say": "зрихліт",
+          "exCs": "Můžete zrychlit?",
+          "exUk": "Можете прискоритися?"
+        },
+        {
+          "cs": "Odvezte mě",
+          "uk": "відвезіть мене",
+          "say": "одвезте мне",
+          "exCs": "Dobrý den, odvezte mě na nádraží.",
+          "exUk": "Добрий день, відвезіть мене на вокзал."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти просиш відвезти. Що кажеш?",
+          "right": "Odvezte mě na nádraží.",
+          "wrong": [
+            "Zavazadla jsou vzadu.",
+            "Pás je u sedadla."
+          ],
+          "why": "Odvezte mě — відвезіть мене."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zavazadla, pás, zrychlit. To je jízda.",
+          "statement": "Це про поїздку.",
+          "answer": true,
+          "why": "Pás — ремінь."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У таксі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Odvezte mě na nádraží."
+            ],
+            [
+              "Taxikář",
+              "Děkuju. Nastupte."
+            ]
+          ],
+          "right": "Таксист просить сісти.",
+          "wrong": [
+            "Таксист просить вийти.",
+            "Таксист їде геть."
+          ],
+          "why": "Odvezte mě — відвезіть мене."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «ремінь».",
+          "sentence": "___ je u sedadla.",
+          "answers": [
+            "pas"
+          ],
+          "hint": "Три літери, починається на p.",
+          "why": "Pás — ремінь."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що багаж позаду.",
+          "sentence": "[Zavazadla|Pás] jsou vzadu.",
+          "why": "Zavazadla — багаж."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш відвезти.",
+          "right": "Odvezte mě.",
+          "wrong": [
+            "Mě odvezte je.",
+            "Je odvezte mě."
+          ],
+          "why": "Odvezte mě — відвезіть мене."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Хочу пристебнутися». Почни зі слова «Chci».",
+          "sentence": "Chci se připoutat.",
+          "why": "Připoutat — пристебнути."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "багаж",
+              "zavazadla"
+            ],
+            [
+              "ремінь",
+              "pás"
+            ],
+            [
+              "пристебнути",
+              "připoutat"
+            ],
+            [
+              "прискоритися",
+              "zrychlit"
+            ],
+            [
+              "відвезіть мене",
+              "Odvezte mě"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: таксі",
+      "goal": "Повторити слова про таксі.",
+      "repeat": [
+        "taxikář",
+        "taxametr",
+        "objednat",
+        "kufr",
+        "zavazadla",
+        "pás",
+        "Na tuto adresu",
+        "Odvezte mě"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "таксист",
+              "taxikář"
+            ],
+            [
+              "замовити",
+              "objednat"
+            ],
+            [
+              "багаж",
+              "zavazadla"
+            ],
+            [
+              "на цю адресу",
+              "Na tuto adresu"
+            ],
+            [
+              "відвезіть мене",
+              "Odvezte mě"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Chci objednat taxi.",
+            "Dispečer: Kam pojedete?",
+            "Ty: Na tuto adresu.",
+            "Dispečer: Přijedeme."
+          ],
+          "why": "Спершу замовлення, потім адреса."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яке слово означає «таксометр»?",
+          "right": "taxametr",
+          "wrong": [
+            "kufr",
+            "pás"
+          ],
+          "why": "Taxametr — таксометр."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, taxikář je milý. Zavazadla jsou vzadu.",
+          "statement": "Багаж позаду.",
+          "answer": true,
+          "why": "Zavazadla — багаж."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "[Kufr|Taxametr] je otevřený.",
+          "why": "Kufr — багажник."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «замовити».",
+          "sentence": "Chci ___ taxi.",
+          "answers": [
+            "objednat"
+          ],
+          "hint": "Вісім літер, починається на o.",
+          "why": "Objednat — замовити."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти називаєш адресу.",
+          "right": "Na tuto adresu.",
+          "wrong": [
+            "Je na tuto adresu.",
+            "Na je tuto adresu."
+          ],
+          "why": "Na tuto adresu — на цю адресу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де таксі?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je taxi?",
+          "why": "Taxi — таксі."
+        }
+      ]
+    },
+    {
+      "title": "Сповільнити, зупинити, повернути, задній хід",
+      "goal": "Попросити зупинитися тут.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "zrychlit",
+        "taxikář"
+      ],
+      "words": [
+        {
+          "cs": "zpomalit",
+          "uk": "сповільнитися",
+          "say": "зпомалит",
+          "exCs": "Můžete zpomalit?",
+          "exUk": "Можете сповільнитися?"
+        },
+        {
+          "cs": "zastavit",
+          "uk": "зупинитися",
+          "say": "заставіт",
+          "exCs": "Můžete zastavit?",
+          "exUk": "Можете зупинитися?"
+        },
+        {
+          "cs": "odbočit",
+          "uk": "повернути",
+          "say": "одбочіт",
+          "exCs": "Musíte odbočit.",
+          "exUk": "Треба повернути."
+        },
+        {
+          "cs": "zpátečka",
+          "uk": "задній хід",
+          "say": "зпатечка",
+          "exCs": "Zpátečka je tady.",
+          "exUk": "Задній хід тут."
+        },
+        {
+          "cs": "Zastavte tady",
+          "uk": "зупиніться тут",
+          "say": "заствте таді",
+          "exCs": "Dobrý den, zastavte tady.",
+          "exUk": "Добрий день, зупиніться тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти просиш зупинитися. Що кажеш?",
+          "right": "Zastavte tady.",
+          "wrong": [
+            "Můžete zpomalit?",
+            "Musíte odbočit."
+          ],
+          "why": "Zastavte tady — зупиніться тут."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У таксі.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Zastavte tady."
+            ],
+            [
+              "Taxikář",
+              "Děkuju. Zastavuju."
+            ]
+          ],
+          "right": "Таксист зупиняється.",
+          "wrong": [
+            "Таксист їде далі.",
+            "Таксист спить."
+          ],
+          "why": "Zastavte tady — зупиніться тут."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «повернути».",
+          "sentence": "Musíte ___.",
+          "answers": [
+            "odbocit"
+          ],
+          "hint": "Сім літер, починається на o.",
+          "why": "Odbočit — повернути. Без діакритики odbocit."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що можна сповільнитися.",
+          "sentence": "Můžete [zpomalit|zrychlit]?",
+          "why": "Zpomalit — сповільнитися."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш зупинитися.",
+          "right": "Zastavte tady.",
+          "wrong": [
+            "Tady zastavte je.",
+            "Je zastavte tady."
+          ],
+          "why": "Zastavte tady — зупиніться тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Задній хід тут». Почни зі слова «Zpátečka».",
+          "sentence": "Zpátečka je právě tady.",
+          "why": "Zpátečka — задній хід."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "сповільнитися",
+              "zpomalit"
+            ],
+            [
+              "зупинитися",
+              "zastavit"
+            ],
+            [
+              "повернути",
+              "odbočit"
+            ],
+            [
+              "задній хід",
+              "zpátečka"
+            ],
+            [
+              "зупиніться тут",
+              "Zastavte tady"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zpomalit, zastavit, odbočit. To je jízda.",
+          "statement": "Це про поїздку.",
+          "answer": true,
+          "why": "Odbočit — повернути."
+        }
+      ]
+    },
+    {
+      "title": "Супутник, автокрісло, віконце, радіо",
+      "goal": "Попросити почекати.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "taxikář",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "spolujezdec",
+          "uk": "супутник",
+          "say": "сполуєздец",
+          "exCs": "Spolujezdec sedí vpředu.",
+          "exUk": "Супутник сидить спереду."
+        },
+        {
+          "cs": "autosedačka",
+          "uk": "автокрісло",
+          "say": "аутоседачка",
+          "exCs": "Autosedačka je pro dítě.",
+          "exUk": "Автокрісло для дитини."
+        },
+        {
+          "cs": "okénko",
+          "uk": "віконце",
+          "say": "окенко",
+          "exCs": "Okénko je zavřené.",
+          "exUk": "Віконце зачинене."
+        },
+        {
+          "cs": "rádio",
+          "uk": "радіо",
+          "say": "радіо",
+          "exCs": "Rádio hraje.",
+          "exUk": "Радіо грає."
+        },
+        {
+          "cs": "Počkejte tady",
+          "uk": "зачекайте тут",
+          "say": "почкейте таді",
+          "exCs": "Dobrý den, počkejte tady.",
+          "exUk": "Добрий день, зачекайте тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти просиш зачекати. Що кажеш?",
+          "right": "Počkejte tady.",
+          "wrong": [
+            "Rádio hraje.",
+            "Okénko je zavřené."
+          ],
+          "why": "Počkejte tady — зачекайте тут."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «радіо».",
+          "sentence": "___ hraje.",
+          "answers": [
+            "radio"
+          ],
+          "hint": "П’ять літер, починається на r.",
+          "why": "Rádio — радіо. Без діакритики radio."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що віконце зачинене.",
+          "sentence": "[Okénko|Rádio] je zavřené.",
+          "why": "Okénko — віконце."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш зачекати.",
+          "right": "Počkejte tady.",
+          "wrong": [
+            "Tady počkejte je.",
+            "Je počkejte tady."
+          ],
+          "why": "Počkejte tady — зачекайте тут."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Автокрісло для дитини». Почни зі слова «Autosedačka».",
+          "sentence": "Autosedačka je jen pro dítě.",
+          "why": "Autosedačka — автокрісло."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "супутник",
+              "spolujezdec"
+            ],
+            [
+              "автокрісло",
+              "autosedačka"
+            ],
+            [
+              "віконце",
+              "okénko"
+            ],
+            [
+              "радіо",
+              "rádio"
+            ],
+            [
+              "зачекайте тут",
+              "Počkejte tady"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Spolujezdec, autosedačka, okénko, rádio. To je auto.",
+          "statement": "Це про авто.",
+          "answer": true,
+          "why": "Rádio — радіо."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля дому.",
+          "dialogue": [
+            [
+              "Ty",
+              "Dobrý den. Počkejte tady."
+            ],
+            [
+              "Taxikář",
+              "Děkuju. Počkám."
+            ]
+          ],
+          "right": "Таксист чекає.",
+          "wrong": [
+            "Таксист їде.",
+            "Таксист не хоче."
+          ],
+          "why": "Počkejte tady — зачекайте тут."
+        }
+      ]
+    },
+    {
+      "title": "Розмова з таксистом",
+      "goal": "Закріпити фрази про таксі в розмові.",
+      "repeat": [
+        "Na tuto adresu",
+        "Odvezte mě",
+        "Zastavte tady",
+        "Počkejte tady",
+        "kufr",
+        "taxametr",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Odvezte mě na tuto adresu.",
+            "Taxikář: Jedeme.",
+            "Ty: Zastavte tady.",
+            "Taxikář: Děkuju."
+          ],
+          "why": "Спершу адреса, потім зупинка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Таксист питає.",
+          "dialogue": [
+            [
+              "Taxikář",
+              "Kam pojedeme?"
+            ],
+            [
+              "Ty",
+              "Na tuto adresu."
+            ]
+          ],
+          "right": "Ти називаєш адресу.",
+          "wrong": [
+            "Ти просиш воду.",
+            "Ти просиш ключ."
+          ],
+          "why": "Na tuto adresu — на цю адресу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, я вже виходжу». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, už vystupuju.",
+          "why": "Zastavte tady — зупиніться тут."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Називаєш адресу",
+              "Na tuto adresu."
+            ],
+            [
+              "Просиш відвезти",
+              "Odvezte mě."
+            ],
+            [
+              "Просиш зупинитися",
+              "Zastavte tady."
+            ],
+            [
+              "Просиш зачекати",
+              "Počkejte tady."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш відвезти.",
+          "right": "Odvezte mě.",
+          "wrong": [
+            "Je odvezte mě.",
+            "Odvezte je mě."
+          ],
+          "why": "Odvezte mě — відвезіть мене."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, taxametr běží. Kufr je otevřený.",
+          "statement": "Багажник відкритий.",
+          "answer": true,
+          "why": "Kufr — багажник."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «зачекайте тут»?",
+          "right": "Počkejte tady",
+          "wrong": [
+            "Zastavte tady",
+            "Odvezte mě"
+          ],
+          "why": "Počkejte tady — зачекайте тут."
+        }
+      ]
+    },
+    {
+      "title": "Скорочення, доплата, фіксована ціна, бронь",
+      "goal": "Залишити решту.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "taxikář",
+        "padesát"
+      ],
+      "words": [
+        {
+          "cs": "zkratka",
+          "uk": "скорочений шлях",
+          "say": "зкратка",
+          "exCs": "Zkratka je kratší.",
+          "exUk": "Скорочений шлях коротший."
+        },
+        {
+          "cs": "příplatek",
+          "uk": "доплата",
+          "say": "пржіплатек",
+          "exCs": "Příplatek je za noc.",
+          "exUk": "Доплата за ніч."
+        },
+        {
+          "cs": "paušál",
+          "uk": "фіксована ціна",
+          "say": "паушал",
+          "exCs": "Paušál je levný.",
+          "exUk": "Фіксована ціна дешева."
+        },
+        {
+          "cs": "rezervace",
+          "uk": "бронь",
+          "say": "резерваце",
+          "exCs": "Rezervace je na jméno.",
+          "exUk": "Бронь на ім’я."
+        },
+        {
+          "cs": "Drobné si nechte",
+          "uk": "решту залиште собі",
+          "say": "дробне сі нехте",
+          "exCs": "Dobrý den, drobné si nechte.",
+          "exUk": "Добрий день, решту залиште собі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти залишаєш решту. Що кажеш?",
+          "right": "Drobné si nechte.",
+          "wrong": [
+            "Zkratka je kratší.",
+            "Příplatek je za noc."
+          ],
+          "why": "Drobné si nechte — решту залиште собі."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що фіксована ціна дешева.",
+          "sentence": "[Paušál|Zkratka] je levný.",
+          "why": "Paušál — фіксована ціна."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти залишаєш решту.",
+          "right": "Drobné si nechte.",
+          "wrong": [
+            "Si nechte drobné je.",
+            "Je drobné si nechte."
+          ],
+          "why": "Drobné si nechte — решту залиште собі."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Бронь на ім’я». Почни зі слова «Rezervace».",
+          "sentence": "Rezervace je na mé jméno.",
+          "why": "Rezervace — бронь."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "скорочений шлях",
+              "zkratka"
+            ],
+            [
+              "доплата",
+              "příplatek"
+            ],
+            [
+              "фіксована ціна",
+              "paušál"
+            ],
+            [
+              "бронь",
+              "rezervace"
+            ],
+            [
+              "решту залиште собі",
+              "Drobné si nechte"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zkratka, příplatek, paušál, rezervace. To je cesta.",
+          "statement": "Це про поїздку.",
+          "answer": true,
+          "why": "Paušál — фіксована ціна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля дому.",
+          "dialogue": [
+            [
+              "Taxikář",
+              "Dobrý den. To je sto padesát."
+            ],
+            [
+              "Ty",
+              "Děkuju. Drobné si nechte."
+            ]
+          ],
+          "right": "Ти залишаєш решту.",
+          "wrong": [
+            "Ти просиш решту.",
+            "Ти не платиш."
+          ],
+          "why": "Drobné si nechte — решту залиште собі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «доплата».",
+          "sentence": "___ je za noc.",
+          "answers": [
+            "priplatek"
+          ],
+          "hint": "Дев’ять літер, починається на p.",
+          "why": "Příplatek — доплата. Без діакритики priplatek."
+        }
+      ]
+    },
+    {
+      "title": "Підтвердження, черга, дешево, дорого",
+      "goal": "Сказати, що замовлено.",
+      "repeat": [
+        "Dobrý den",
+        "Děkuju",
+        "taxikář",
+        "dobrý"
+      ],
+      "words": [
+        {
+          "cs": "potvrzení",
+          "uk": "підтвердження",
+          "say": "потвржені",
+          "exCs": "Potvrzení je v telefonu.",
+          "exUk": "Підтвердження в телефоні."
+        },
+        {
+          "cs": "fronta",
+          "uk": "черга",
+          "say": "фронта",
+          "exCs": "Fronta je dlouhá.",
+          "exUk": "Черга довга."
+        },
+        {
+          "cs": "levné",
+          "uk": "дешеве",
+          "say": "левне",
+          "exCs": "Taxi je levné.",
+          "exUk": "Таксі дешеве."
+        },
+        {
+          "cs": "drahé",
+          "uk": "дороге",
+          "say": "драге",
+          "exCs": "Taxi je drahé.",
+          "exUk": "Таксі дороге."
+        },
+        {
+          "cs": "Mám objednáno",
+          "uk": "маю замовлення",
+          "say": "мам обєднано",
+          "exCs": "Dobrý den, mám objednáno.",
+          "exUk": "Добрий день, маю замовлення."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти вже замовив таксі. Що кажеш?",
+          "right": "Mám objednáno.",
+          "wrong": [
+            "Fronta je dlouhá.",
+            "Taxi je levné."
+          ],
+          "why": "Mám objednáno — маю замовлення."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти кажеш, що маєш замовлення.",
+          "right": "Mám objednáno.",
+          "wrong": [
+            "Objednáno mám je.",
+            "Je mám objednáno."
+          ],
+          "why": "Mám objednáno — маю замовлення."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Підтвердження в телефоні». Почни зі слова «Potvrzení».",
+          "sentence": "Potvrzení je už v telefonu.",
+          "why": "Potvrzení — підтвердження."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "підтвердження",
+              "potvrzení"
+            ],
+            [
+              "черга",
+              "fronta"
+            ],
+            [
+              "дешеве",
+              "levné"
+            ],
+            [
+              "дороге",
+              "drahé"
+            ],
+            [
+              "маю замовлення",
+              "Mám objednáno"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Potvrzení, fronta, levné, drahé. To je taxi.",
+          "statement": "Це про таксі.",
+          "answer": true,
+          "why": "Fronta — черга."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля дому.",
+          "dialogue": [
+            [
+              "Taxikář",
+              "Dobrý den. Máte objednáno?"
+            ],
+            [
+              "Ty",
+              "Děkuju. Mám objednáno."
+            ]
+          ],
+          "right": "У тебе є замовлення.",
+          "wrong": [
+            "У тебе немає замовлення.",
+            "Ти не знаєш."
+          ],
+          "why": "Mám objednáno — маю замовлення."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «черга».",
+          "sentence": "___ je dlouhá.",
+          "answers": [
+            "fronta"
+          ],
+          "hint": "Шість літер, починається на f.",
+          "why": "Fronta — черга."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що таксі дороге.",
+          "sentence": "Taxi je [drahé|levné].",
+          "why": "Drahé — дороге."
+        }
+      ]
+    },
+    {
+      "title": "З життя: SMS, чек і табличка",
+      "goal": "Прочитати SMS, чек і табличку.",
+      "repeat": [
+        "Děkuju",
+        "Promiňte",
+        "Dvacet korun",
+        "autosedačka",
+        "Dobrý den",
+        "rezervace",
+        "příplatek",
+        "zavazadla"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай чек.",
+          "title": "Taxi",
+          "fields": [
+            [
+              "Jízda",
+              "dvě stě korun"
+            ],
+            [
+              "Příplatek",
+              "padesát korun"
+            ],
+            [
+              "Zavazadla",
+              "dvacet korun"
+            ]
+          ],
+          "question": "Що найдешевше?",
+          "right": "багаж",
+          "wrong": [
+            "доплата за ніч",
+            "поїздка"
+          ],
+          "why": "Zavazadla — багаж."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від таксиста.",
+          "sender": "Taxikář (SMS)",
+          "body": "Dobrý den! Jsem před domem. Auto je bílé. Počkám pět minut. Děkuju.",
+          "question": "Яке авто?",
+          "right": "біле",
+          "wrong": [
+            "чорне",
+            "червоне"
+          ],
+          "why": "Auto — авто."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На чеку «příplatek». Що це?",
+          "right": "доплата",
+          "wrong": [
+            "багаж",
+            "черга"
+          ],
+          "why": "Příplatek — доплата."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "сповільнитися",
+              "zpomalit"
+            ],
+            [
+              "зупинитися",
+              "zastavit"
+            ],
+            [
+              "повернути",
+              "odbočit"
+            ],
+            [
+              "задній хід",
+              "zpátečka"
+            ]
+          ],
+          "why": "Це слова про таксі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш про таксі.",
+          "right": "Kde je taxi?",
+          "wrong": [
+            "Je kde taxi?",
+            "Taxi kde je?"
+          ],
+          "why": "Taxi — таксі."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай табличку в авто.",
+          "sender": "Taxi (tabule)",
+          "body": "Pozor! Připoutejte se. Autosedačka je pro děti. Rádio je tiché. Děkujeme.",
+          "question": "Для кого автокрісло?",
+          "right": "для дітей",
+          "wrong": [
+            "для собак",
+            "для багажу"
+          ],
+          "why": "Autosedačka — автокрісло."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, rezervace je na jméno. Potvrzení je v telefonu.",
+          "statement": "Підтвердження в телефоні.",
+          "answer": true,
+          "why": "Potvrzení — підтвердження."
+        }
+      ]
+    },
+    {
+      "title": "Гра: таксі",
+      "goal": "Закріпити фрази про таксі в грі.",
+      "repeat": [
+        "Na tuto adresu",
+        "Odvezte mě",
+        "Zastavte tady",
+        "Počkejte tady",
+        "Drobné si nechte",
+        "Mám objednáno",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сів на заднє сидіння. З’єднай.",
+          "pairs": [
+            [
+              "на цю адресу",
+              "Na tuto adresu"
+            ],
+            [
+              "відвезіть мене",
+              "Odvezte mě"
+            ],
+            [
+              "зупиніться тут",
+              "Zastavte tady"
+            ],
+            [
+              "зачекайте тут",
+              "Počkejte tady"
+            ],
+            [
+              "маю замовлення",
+              "Mám objednáno"
+            ]
+          ],
+          "why": "Це фрази про таксі."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Mám objednáno.",
+            "Taxikář: Nastupte.",
+            "Ty: Na tuto adresu prosím.",
+            "Taxikář: Jedeme."
+          ],
+          "why": "Спершу замовлення, потім адреса."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «решту залиште собі»?",
+          "right": "Drobné si nechte",
+          "wrong": [
+            "Zastavte tady",
+            "Mám objednáno"
+          ],
+          "why": "Drobné si nechte — решту залиште собі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, zkratka je kratší. Taxi je levné.",
+          "statement": "Таксі дешеве.",
+          "answer": true,
+          "why": "Levné — дешеве."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш зупинитися.",
+          "right": "Zastavte tady.",
+          "wrong": [
+            "Je zastavte tady.",
+            "Zastavte je tady."
+          ],
+          "why": "Zastavte tady — зупиніться тут."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Odvezte {mě}.",
+            "Zastavte {tady}.",
+            "Drobné si {nechte}."
+          ],
+          "extra": [
+            "fronta"
+          ],
+          "why": "Odvezte mě — відвезіть мене."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де багажник?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je kufr?",
+          "why": "Kufr — багажник."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «підтвердження».",
+          "sentence": "___ je v telefonu.",
+          "answers": [
+            "potvrzeni"
+          ],
+          "hint": "Дев’ять літер, починається на p.",
+          "why": "Potvrzení — підтвердження. Без діакритики potvrzeni."
+        }
+      ]
+    }
+  ]
+}

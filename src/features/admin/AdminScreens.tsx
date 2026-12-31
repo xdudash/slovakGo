@@ -310,7 +310,7 @@ function LessonsScreen() {
             <LevelPill level={lesson.level} />
             <div className="admin-lesson-info">
               <strong>{toPlainText(lesson.title)}</strong>
-              <span>{toPlainText(lesson.topic)} · {lesson.words.length} слів · {lesson.exercises.length} вправ · {lesson.xpReward} XP</span>
+              <span>{toPlainText(lesson.topic)} · {lesson.wordsCount ?? lesson.words.length} слів · {lesson.exercises.length} вправ · {lesson.xpReward} XP</span>
             </div>
             <div className="admin-lesson-actions">
               <button type="button" className="admin-icon-btn" title="Відкрити урок"
@@ -413,6 +413,43 @@ type CourseRun =
   | { phase: "done"; deleted: number; lessons: number; backupId: string }
   | { phase: "error"; message: string };
 
+/** Packed courses arrive hidden; whole levels are opened and closed for learners here. */
+function CourseLevels({ app, plan, disabled, onChange }: { app: AppId; plan: CoursePlan; disabled: boolean; onChange: () => void }) {
+  const [saving, setSaving] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function publish(level: string, published: boolean) {
+    setSaving(level); setError(null);
+    try {
+      await apiClient.courseStep(app, { step: "publish", level, published });
+      await useAppStore.getState().refreshLessons();
+      onChange();
+    } catch (e) { setError((e as Error).message); }
+    finally { setSaving(null); }
+  }
+
+  return (
+    <>
+      <table className="admin-apps-table">
+        <thead><tr><th scope="col">Рівень</th><th scope="col">Уроків у курсі</th><th scope="col">Завантажено</th><th scope="col">Бачать учні</th><th scope="col"><span className="sr-only">Дія</span></th></tr></thead>
+        <tbody>
+          {Object.entries(plan.state).map(([level, { loaded, published }]) => (
+            <tr key={level}>
+              <th scope="row"><LevelPill level={level as UserLevel} /></th><td>{plan.levels[level]}</td><td>{loaded}</td><td>{published}</td>
+              <td>
+                <button type="button" className="chip chip--sm" disabled={disabled || saving !== null || loaded === 0} onClick={() => publish(level, published < loaded)}>
+                  {saving === level ? "Зберігаємо…" : loaded > 0 && published === loaded ? "Приховати" : "Опублікувати"}
+                </button>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {error && <p className="error-text">{error}</p>}
+    </>
+  );
+}
+
 function CourseDeployCard() {
   // Fixed for the whole run: switching apps mid-deploy must not redirect the remaining steps.
   const [app] = useState(getAdminLessonApp);
@@ -429,9 +466,13 @@ function CourseDeployCard() {
   }, [app]);
   useEffect(() => { load(); }, [load]);
 
-  async function deploy() {
+  async function deploy(open = false) {
     setConfirming(false);
     try {
+      if (app !== "sk" && plan && !plan.prepared) {
+        setRun({ phase: "running", label: "Готуємо базу: зберігаємо копію користувачів…", done: 0, total: 0 });
+        await apiClient.courseStep(app, { step: "prepare" });
+      }
       setRun({ phase: "running", label: "Резервна копія поточних уроків…", done: 0, total: plan?.course ?? 0 });
       const backup = await apiClient.courseStep(app, { step: "backup" });
       let offset = 0;
@@ -443,6 +484,13 @@ function CourseDeployCard() {
       }
       setRun({ phase: "running", label: "Прибираємо старі уроки…", done: offset, total: offset });
       const cleanup = await apiClient.courseStep(app, { step: "cleanup" });
+      if (open) {
+        const levels = Object.keys(plan?.levels ?? {});
+        for (const [i, level] of levels.entries()) {
+          setRun({ phase: "running", label: "Відкриваємо рівні учням…", done: i, total: levels.length });
+          await apiClient.courseStep(app, { step: "publish", level, published: true });
+        }
+      }
       setRun({ phase: "done", deleted: cleanup.deleted ?? 0, lessons: cleanup.lessons ?? 0, backupId: backup.backupId ?? "" });
       await useAppStore.getState().refreshLessons().catch(() => undefined);
       load();
@@ -469,6 +517,7 @@ function CourseDeployCard() {
             <li>Старих уроків, яких немає в курсі: <strong>{plan.toDelete}</strong> (спершу збережуться в резервну копію)</li>
             {plan.lastBackup && <li>Остання резервна копія: {new Date(plan.lastBackup.at).toLocaleString()} · {plan.lastBackup.lessons} уроків</li>}
           </ul>
+          {app !== "sk" && <CourseLevels app={app} plan={plan} disabled={busy} onChange={load} />}
           {plan.toInsert === 0 && plan.toDelete === 0 && run.phase !== "done" && <p>✓ Курс уже розгорнуто.</p>}
           {(plan.toInsert > 0 || plan.toDelete > 0 || plan.toUpdate > 0) && (
             <Button disabled={busy} onClick={() => setConfirming(true)}>Розгорнути курс</Button>
@@ -489,8 +538,9 @@ function CourseDeployCard() {
           <Card className="modal-card">
             <h2>Розгорнути курс «{APPS[app].name}»?</h2>
             <p>Буде завантажено {plan.course} уроків курсу. {plan.toDelete > 0 ? `${plan.toDelete} старих уроків буде видалено після резервної копії.` : ""}</p>
-            <p>Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт.</p>
-            <Button onClick={deploy}>Так, розгорнути</Button>
+            <p>{app !== "sk" && !plan.prepared && "Спочатку збережемо копію користувачів і дозволимо одному email мати акаунт у кількох застосунках. "}{app !== "sk" && "Уроки можна одразу відкрити учням або завантажити прихованими. "}{app === "sk" && "Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт."}</p>
+            {app !== "sk" && <Button onClick={() => void deploy(true)}>Завантажити й відкрити учням</Button>}
+            <Button variant={app === "sk" ? "primary" : "secondary"} onClick={() => void deploy()}>{app === "sk" ? "Так, розгорнути" : "Завантажити прихованими"}</Button>
             <Button variant="secondary" onClick={() => setConfirming(false)}>Скасувати</Button>
           </Card>
         </Modal>

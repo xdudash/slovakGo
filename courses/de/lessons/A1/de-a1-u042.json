@@ -1,0 +1,1340 @@
+{
+ "id": "de-a1-u042",
+ "lessons": [
+  {
+   "title": "Разовий, часовий, пільговий, карткою",
+   "goal": "Купити квиток.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Ich zahle mit Karte"
+   ],
+   "words": [
+    {
+     "cs": "Einzelticket",
+     "uk": "разовий",
+     "say": "айнцельтікет",
+     "exCs": "Das Einzelticket ist billig.",
+     "exUk": "Разовий квиток дешевий."
+    },
+    {
+     "cs": "Stundenticket",
+     "uk": "часовий",
+     "say": "штундентікет",
+     "exCs": "Das Stundenticket gilt eine Stunde.",
+     "exUk": "Часовий квиток діє годину."
+    },
+    {
+     "cs": "ermäßigtes Ticket",
+     "uk": "пільговий",
+     "say": "ермесіґтес тікет",
+     "exCs": "Das ermäßigte Ticket ist für Kinder.",
+     "exUk": "Пільговий квиток для дітей."
+    },
+    {
+     "cs": "mit EC-Karte",
+     "uk": "карткою",
+     "say": "міт еце карте",
+     "exCs": "Ich zahle mit Karte.",
+     "exUk": "Плачу карткою."
+    },
+    {
+     "cs": "Ein Ticket bitte",
+     "uk": "один квиток будь ласка",
+     "say": "айн тікет біте",
+     "exCs": "Guten Tag, ein Ticket bitte.",
+     "exUk": "Добрий день, один квиток будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти купуєш квиток. Що кажеш?",
+     "right": "Ein Ticket bitte.",
+     "wrong": [
+      "Ich zahle mit Karte.",
+      "Das Stundenticket gilt eine Stunde."
+     ],
+     "why": "Ein Ticket bitte — один квиток будь ласка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "разовий",
+       "Einzelticket"
+      ],
+      [
+       "часовий",
+       "Stundenticket"
+      ],
+      [
+       "пільговий",
+       "ermäßigtes Ticket"
+      ],
+      [
+       "карткою",
+       "mit EC-Karte"
+      ],
+      [
+       "один квиток будь ласка",
+       "Ein Ticket bitte"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Einzelticket, Stundenticket, ermäßigtes Ticket. Das sind Fahrkarten.",
+     "statement": "Це види квитків.",
+     "answer": true,
+     "why": "Stundenticket — часовий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Ein Ticket bitte."
+      ],
+      [
+       "Verkäuferin",
+       "Danke. Hier ist er."
+      ]
+     ],
+     "right": "Ти купуєш квиток.",
+     "wrong": [
+      "Ти повертаєш квиток.",
+      "Ти губиш квиток."
+     ],
+     "why": "Ein Ticket bitte — один квиток будь ласка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «карткою».",
+     "sentence": "Ich zahle ___.",
+     "answers": [
+      "mit EC-Karte"
+     ],
+     "hint": "Починається на m, 12 літер.",
+     "why": "Mit Karte — карткою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що платиш карткою.",
+     "sentence": "Ich zahle [mit EC-Karte|Einzelticket].",
+     "why": "Mit Karte — карткою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш квиток.",
+     "right": "Ein Ticket bitte.",
+     "wrong": [
+      "Bitte ein Ticket ist.",
+      "Ist ein Ticket bitte."
+     ],
+     "why": "Ein Ticket bitte — один квиток будь ласка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Плачу карткою». Почни зі слова «Ich».",
+     "sentence": "Ich zahle hier mit EC-Karte.",
+     "why": "Mit Karte — карткою."
+    }
+   ]
+  },
+  {
+   "title": "Студент, дитина, пенсіонер, абонемент",
+   "goal": "Спитати, чи діє весь день.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "billiger",
+    "Monat"
+   ],
+   "words": [
+    {
+     "cs": "Studententicket",
+     "uk": "студентський",
+     "say": "штудентентікет",
+     "exCs": "Das Studententicket ist billiger.",
+     "exUk": "Студентський квиток дешевший."
+    },
+    {
+     "cs": "Kinderticket",
+     "uk": "дитячий",
+     "say": "кіндертікет",
+     "exCs": "Das Kinderticket ist klein.",
+     "exUk": "Дитячий квиток малий."
+    },
+    {
+     "cs": "Seniorenticket",
+     "uk": "для пенсіонерів",
+     "say": "зеніорентікет",
+     "exCs": "Das Seniorenticket ist blau.",
+     "exUk": "Квиток для пенсіонерів синій."
+    },
+    {
+     "cs": "Abo",
+     "uk": "абонемент",
+     "say": "або",
+     "exCs": "Das Abo ist für einen Monat.",
+     "exUk": "Абонемент на місяць."
+    },
+    {
+     "cs": "Das gilt den ganzen Tag",
+     "uk": "це діє весь день",
+     "say": "дас ґільт ден ґанцен таґ",
+     "exCs": "Guten Tag, das gilt den ganzen Tag?",
+     "exUk": "Добрий день, це діє весь день?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи діє весь день. Що кажеш?",
+     "right": "Das gilt den ganzen Tag?",
+     "wrong": [
+      "Das Studententicket ist billiger.",
+      "Das Abo ist für einen Monat."
+     ],
+     "why": "Das gilt den ganzen Tag — це діє весь день."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Studententicket, Kinderticket, Seniorenticket. Das sind Fahrkarten.",
+     "statement": "Це види квитків.",
+     "answer": true,
+     "why": "Kinderticket — дитячий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Gilt das den ganzen Tag?"
+      ],
+      [
+       "Verkäuferin",
+       "Danke. Ja, es gilt."
+      ]
+     ],
+     "right": "Квиток діє весь день.",
+     "wrong": [
+      "Квиток діє годину.",
+      "Квиток не діє."
+     ],
+     "why": "Das gilt den ganzen Tag — це діє весь день."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «абонемент».",
+     "sentence": "Das ___ ist für einen Monat.",
+     "answers": [
+      "Abo"
+     ],
+     "hint": "Починається на A, три літери.",
+     "why": "Abo — абонемент. Без діакритики Abo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що дитячий квиток малий.",
+     "sentence": "[Das Kinderticket|Das Studententicket] ist klein.",
+     "why": "Kinderticket — дитячий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи діє весь день.",
+     "right": "Das gilt den ganzen Tag?",
+     "wrong": [
+      "Den ganzen Tag gilt das?",
+      "Ist gilt das den ganzen Tag?"
+     ],
+     "why": "Das gilt den ganzen Tag — це діє весь день."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Абонемент на місяць». Почни зі слова «Das».",
+     "sentence": "Das Abo ist für einen ganzen Monat.",
+     "why": "Abo — абонемент."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "студентський",
+       "Studententicket"
+      ],
+      [
+       "дитячий",
+       "Kinderticket"
+      ],
+      [
+       "для пенсіонерів",
+       "Seniorenticket"
+      ],
+      [
+       "абонемент",
+       "Abo"
+      ],
+      [
+       "це діє весь день",
+       "Das gilt den ganzen Tag"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: квитки",
+   "goal": "Повторити слова про квитки.",
+   "repeat": [
+    "Einzelticket",
+    "Stundenticket",
+    "ermäßigtes Ticket",
+    "mit EC-Karte",
+    "Studententicket",
+    "Kinderticket",
+    "Ein Ticket bitte",
+    "Das gilt den ganzen Tag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "разовий",
+       "Einzelticket"
+      ],
+      [
+       "пільговий",
+       "ermäßigtes Ticket"
+      ],
+      [
+       "дитячий",
+       "Kinderticket"
+      ],
+      [
+       "один квиток будь ласка",
+       "Ein Ticket bitte"
+      ],
+      [
+       "це діє весь день",
+       "Das gilt den ganzen Tag"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ein Ticket bitte.",
+      "Verkäuferin: Hier ist es.",
+      "Du: Gilt das den ganzen Tag?",
+      "Verkäuferin: Ja."
+     ],
+     "why": "Спершу квиток, потім питання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «карткою»?",
+     "right": "mit EC-Karte",
+     "wrong": [
+      "Stundenticket",
+      "Kinderticket"
+     ],
+     "why": "Mit Karte — карткою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, das Studententicket ist billiger. Ich zahle mit EC-Karte.",
+     "statement": "Плачу карткою.",
+     "answer": true,
+     "why": "Mit Karte — карткою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Das Stundenticket|Mit EC-Karte] gilt eine Stunde.",
+     "why": "Stundenticket — часовий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пільговий». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Das ___ ist für Kinder.",
+     "answers": [
+      "ermaessigtes Ticket"
+     ],
+     "hint": "Починається на e, 19 літер.",
+     "why": "Ermäßigtes Ticket — пільговий. Без діакритики ermäßigtes Ticket."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш квиток.",
+     "right": "Ein Ticket bitte.",
+     "wrong": [
+      "Ist ein Ticket bitte.",
+      "Ein ist Ticket bitte."
+     ],
+     "why": "Ein Ticket bitte — один квиток будь ласка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де каса?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist die Kasse?",
+     "why": "Kasse — каса."
+    }
+   ]
+  },
+  {
+   "title": "Валідатор, посвідчення, термін, зона",
+   "goal": "Спитати, де компостувати.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Fahrkarte",
+    "Fahrschein"
+   ],
+   "words": [
+    {
+     "cs": "Entwerter",
+     "uk": "валідатор",
+     "say": "ентвертер",
+     "exCs": "Der Entwerter ist an der Tür.",
+     "exUk": "Валідатор біля дверей."
+    },
+    {
+     "cs": "Fahrausweis",
+     "uk": "посвідчення",
+     "say": "фарауссвайс",
+     "exCs": "Den Fahrausweis habe ich in der Tasche.",
+     "exUk": "Посвідчення маю в кишені."
+    },
+    {
+     "cs": "Gültigkeit",
+     "uk": "термін дії",
+     "say": "ґюльтіхкайт",
+     "exCs": "Die Gültigkeit ist bis Freitag.",
+     "exUk": "Термін дії до п’ятниці."
+    },
+    {
+     "cs": "Tarifzone",
+     "uk": "зона",
+     "say": "тарифцоне",
+     "exCs": "Die Tarifzone ist die erste.",
+     "exUk": "Зона перша."
+    },
+    {
+     "cs": "Wo wird entwertet",
+     "uk": "де це компостують",
+     "say": "во вірд ентвертет",
+     "exCs": "Guten Tag, wo wird der Fahrschein entwertet?",
+     "exUk": "Добрий день, де компостують квиток?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де компостувати. Що кажеш?",
+     "right": "Wo wird der Fahrschein entwertet?",
+     "wrong": [
+      "Der Entwerter ist an der Tür.",
+      "Die Tarifzone ist die erste."
+     ],
+     "why": "Wo wird entwertet — де це компостують."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Wo wird der Fahrschein entwertet?"
+      ],
+      [
+       "Fahrer",
+       "Danke. An der Tür."
+      ]
+     ],
+     "right": "Компостер біля дверей.",
+     "wrong": [
+      "Компостер у кабіні.",
+      "Компостера немає."
+     ],
+     "why": "Wo wird entwertet — де це компостують."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «зона».",
+     "sentence": "Die ___ ist die erste.",
+     "answers": [
+      "Tarifzone"
+     ],
+     "hint": "Починається на T, дев’ять літер.",
+     "why": "Tarifzone — зона. Без діакритики Tarifzone."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що валідатор біля дверей.",
+     "sentence": "[Der Entwerter|Der Fahrausweis] ist an der Tür.",
+     "why": "Entwerter — валідатор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де компостувати.",
+     "right": "Wo wird der Fahrschein entwertet?",
+     "wrong": [
+      "Wird wo entwertet Fahrschein?",
+      "Ist wo wird Fahrschein entwertet?"
+     ],
+     "why": "Wo wird entwertet — де це компостують."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Термін дії до п’ятниці». Почни зі слова «Die».",
+     "sentence": "Die Gültigkeit ist nur bis Freitag.",
+     "why": "Gültigkeit — термін дії."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "валідатор",
+       "Entwerter"
+      ],
+      [
+       "посвідчення",
+       "Fahrausweis"
+      ],
+      [
+       "термін дії",
+       "Gültigkeit"
+      ],
+      [
+       "зона",
+       "Tarifzone"
+      ],
+      [
+       "де це компостують",
+       "Wo wird entwertet"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entwerter, Fahrausweis, Gültigkeit, Tarifzone. Das gehört zur Fahrkarte.",
+     "statement": "Це про квиток.",
+     "answer": true,
+     "why": "Gültigkeit — термін дії."
+    }
+   ]
+  },
+  {
+   "title": "Пояс, пересадочний, цілодобовий, сімейний",
+   "goal": "Сказати, що маєш знижку.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Fahrkarte",
+    "Ich habe"
+   ],
+   "words": [
+    {
+     "cs": "Preisstufe",
+     "uk": "пояс",
+     "say": "прайсштуфе",
+     "exCs": "Die Preisstufe ist zwei.",
+     "exUk": "Пояс другий."
+    },
+    {
+     "cs": "Umsteigeticket",
+     "uk": "пересадочний",
+     "say": "умштайґтікет",
+     "exCs": "Das Umsteigeticket ist teurer.",
+     "exUk": "Пересадочний квиток дорожчий."
+    },
+    {
+     "cs": "Tagesticket",
+     "uk": "цілодобовий",
+     "say": "таґестікет",
+     "exCs": "Das Tagesticket ist günstig.",
+     "exUk": "Цілодобовий квиток вигідний."
+    },
+    {
+     "cs": "Familienticket",
+     "uk": "сімейний",
+     "say": "фамілієнтікет",
+     "exCs": "Das Familienticket ist für vier.",
+     "exUk": "Сімейний квиток на чотирьох."
+    },
+    {
+     "cs": "Ich habe eine Ermäßigung",
+     "uk": "маю знижку",
+     "say": "іх габе айне ермесіґунґ",
+     "exCs": "Guten Tag, ich habe eine Ermäßigung.",
+     "exUk": "Добрий день, маю знижку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти маєш знижку. Що кажеш?",
+     "right": "Ich habe eine Ermäßigung.",
+     "wrong": [
+      "Die Preisstufe ist zwei.",
+      "Das Familienticket ist für vier."
+     ],
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пояс».",
+     "sentence": "Die ___ ist zwei.",
+     "answers": [
+      "Preisstufe"
+     ],
+     "hint": "Починається на P, 10 літер.",
+     "why": "Preisstufe — пояс. Без діакритики Preisstufe."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що цілодобовий вигідний.",
+     "sentence": "[Das Tagesticket|Das Umsteigeticket] ist günstig.",
+     "why": "Tagesticket — цілодобовий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що маєш знижку.",
+     "right": "Ich habe eine Ermäßigung.",
+     "wrong": [
+      "Ermäßigung habe ich ist.",
+      "Ist habe ich Ermäßigung."
+     ],
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Сімейний квиток на чотирьох». Почни зі слова «Das».",
+     "sentence": "Das Familienticket ist für vier.",
+     "why": "Familienticket — сімейний."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "пояс",
+       "Preisstufe"
+      ],
+      [
+       "пересадочний",
+       "Umsteigeticket"
+      ],
+      [
+       "цілодобовий",
+       "Tagesticket"
+      ],
+      [
+       "сімейний",
+       "Familienticket"
+      ],
+      [
+       "маю знижку",
+       "Ich habe eine Ermäßigung"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Preisstufe, Umsteigeticket, Tagesticket, Familienticket. Das gehört zur Fahrkarte.",
+     "statement": "Це про квиток.",
+     "answer": true,
+     "why": "Preisstufe — пояс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Verkäuferin",
+       "Guten Tag. Bitte?"
+      ],
+      [
+       "Du",
+       "Danke. Ich habe eine Ermäßigung."
+      ]
+     ],
+     "right": "У тебе є знижка.",
+     "wrong": [
+      "У тебе немає знижки.",
+      "Ти платиш більше."
+     ],
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на касі",
+   "goal": "Закріпити фрази про квитки в розмові.",
+   "repeat": [
+    "Ein Ticket bitte",
+    "Das gilt den ganzen Tag",
+    "Wo wird entwertet",
+    "Ich habe eine Ermäßigung",
+    "mit EC-Karte",
+    "Entwerter",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ein Ticket bitte.",
+      "Verkäuferin: Haben Sie eine Ermäßigung?",
+      "Du: Ich habe eine Ermäßigung. Ich zahle mit EC-Karte.",
+      "Verkäuferin: Danke."
+     ],
+     "why": "Спершу квиток, потім знижка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Касирка питає.",
+     "dialogue": [
+      [
+       "Verkäuferin",
+       "Haben Sie einen Rabatt?"
+      ],
+      [
+       "Du",
+       "Ich habe eine Ermäßigung."
+      ]
+     ],
+     "right": "У тебе є знижка.",
+     "wrong": [
+      "У тебе немає знижки.",
+      "Ти не знаєш."
+     ],
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я вже маю знижку». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich habe schon eine Ermäßigung.",
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Просиш квиток",
+       "Ein Ticket bitte."
+      ],
+      [
+       "Питаєш про термін",
+       "Das gilt den ganzen Tag?"
+      ],
+      [
+       "Питаєш про компостер",
+       "Wo wird entwertet?"
+      ],
+      [
+       "Кажеш про знижку",
+       "Ich habe eine Ermäßigung."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш квиток.",
+     "right": "Ein Ticket bitte.",
+     "wrong": [
+      "Bitte ein Ticket.",
+      "Ein bitte Ticket."
+     ],
+     "why": "Ein Ticket bitte — один квиток будь ласка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Entwerter ist an der Tür. Die Gültigkeit ist bis Freitag.",
+     "statement": "Термін дії до п’ятниці.",
+     "answer": true,
+     "why": "Gültigkeit — термін дії."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «де це компостують»?",
+     "right": "Wo wird entwertet",
+     "wrong": [
+      "Ich habe eine Ermäßigung",
+      "Das gilt den ganzen Tag"
+     ],
+     "why": "Wo wird entwertet — де це компостують."
+    }
+   ]
+  },
+  {
+   "title": "Груповий, повернення, контролер, штраф",
+   "goal": "Сказати, що квиток дійсний.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Fahrkarte",
+    "Familienticket"
+   ],
+   "words": [
+    {
+     "cs": "Gruppenticket",
+     "uk": "груповий",
+     "say": "ґруппентікет",
+     "exCs": "Das Gruppenticket ist für fünf.",
+     "exUk": "Груповий квиток на п’ятьох."
+    },
+    {
+     "cs": "Erstattung",
+     "uk": "повернення",
+     "say": "ерштаттунґ",
+     "exCs": "Die Erstattung ist möglich.",
+     "exUk": "Повернення грошей можливе."
+    },
+    {
+     "cs": "Prüfer",
+     "uk": "перевіряльник",
+     "say": "прюфер",
+     "exCs": "Der Prüfer ist im Bus.",
+     "exUk": "Перевіряльник в автобусі."
+    },
+    {
+     "cs": "Bußgeld",
+     "uk": "штраф",
+     "say": "буссґельд",
+     "exCs": "Das Bußgeld ist hoch.",
+     "exUk": "Штраф високий."
+    },
+    {
+     "cs": "Ist das gültig",
+     "uk": "це дійсне",
+     "say": "іст дас ґюльтіх",
+     "exCs": "Guten Tag, ist das gültig.",
+     "exUk": "Добрий день, це дійсне."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти показуєш квиток. Що кажеш?",
+     "right": "Ist das gültig.",
+     "wrong": [
+      "Das Gruppenticket ist für fünf.",
+      "Das Bußgeld ist hoch."
+     ],
+     "why": "Ist das gültig — це дійсне."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що груповий квиток на п’ятьох.",
+     "sentence": "[Das Gruppenticket|Das Familienticket] ist für fünf.",
+     "why": "Gruppenticket — груповий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти показуєш квиток.",
+     "right": "Ist das gültig.",
+     "wrong": [
+      "Das ist gültig ist.",
+      "Ist gültig das."
+     ],
+     "why": "Ist das gültig — це дійсне."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Штраф високий». Почни зі слова «Das».",
+     "sentence": "Das Bußgeld ist wirklich hoch.",
+     "why": "Bußgeld — штраф."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "груповий",
+       "Gruppenticket"
+      ],
+      [
+       "повернення",
+       "Erstattung"
+      ],
+      [
+       "перевіряльник",
+       "Prüfer"
+      ],
+      [
+       "штраф",
+       "Bußgeld"
+      ],
+      [
+       "це дійсне",
+       "Ist das gültig"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gruppenticket, Erstattung, Prüfer, Bußgeld. Das gehört zur Fahrkarte.",
+     "statement": "Це про квитки.",
+     "answer": true,
+     "why": "Bußgeld — штраф."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Prüfer",
+       "Guten Tag. Den Fahrschein bitte."
+      ],
+      [
+       "Du",
+       "Danke. Es ist gültig."
+      ]
+     ],
+     "right": "Квиток дійсний.",
+     "wrong": [
+      "Квиток недійсний.",
+      "Квитка немає."
+     ],
+     "why": "Ist das gültig — це дійсне."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «штраф». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Das ___ ist hoch.",
+     "answers": [
+      "Bussgeld"
+     ],
+     "hint": "Починається на B, вісім літер.",
+     "why": "Bußgeld — штраф."
+    }
+   ]
+  },
+  {
+   "title": "Компостувати, загублений, знижка, тариф",
+   "goal": "Сказати, що загубив квиток.",
+   "repeat": [
+    "Guten Tag",
+    "Danke",
+    "Fahrschein",
+    "Januar"
+   ],
+   "words": [
+    {
+     "cs": "entwerten",
+     "uk": "компостувати",
+     "say": "ентвертен",
+     "exCs": "Den Fahrschein entwerten ist wichtig.",
+     "exUk": "Компостувати квиток важливо."
+    },
+    {
+     "cs": "verloren",
+     "uk": "загублений",
+     "say": "ферлорен",
+     "exCs": "Der verlorene Fahrschein ist weg.",
+     "exUk": "Загублений квиток зник."
+    },
+    {
+     "cs": "Preisnachlass",
+     "uk": "подешевшання",
+     "say": "прайснахлас",
+     "exCs": "Der Preisnachlass gilt ab Montag.",
+     "exUk": "Подешевшання з понеділка."
+    },
+    {
+     "cs": "Tarif",
+     "uk": "тариф",
+     "say": "тарифф",
+     "exCs": "Der Tarif ist neu.",
+     "exUk": "Тариф новий."
+    },
+    {
+     "cs": "Ich habe den Fahrschein verloren",
+     "uk": "я загубив квиток",
+     "say": "іх габе ден фаршайн ферлорен",
+     "exCs": "Guten Tag, ich habe den Fahrschein verloren.",
+     "exUk": "Добрий день, я загубив квиток."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти загубив квиток. Що кажеш?",
+     "right": "Ich habe den Fahrschein verloren.",
+     "wrong": [
+      "Den Fahrschein entwerten ist wichtig.",
+      "Der Tarif ist neu."
+     ],
+     "why": "Ich habe den Fahrschein verloren — я загубив квиток."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти кажеш, що загубив квиток.",
+     "right": "Ich habe den Fahrschein verloren.",
+     "wrong": [
+      "Habe verloren Fahrschein ist.",
+      "Ist verloren habe ich Fahrschein."
+     ],
+     "why": "Ich habe den Fahrschein verloren — я загубив квиток."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Тариф новий». Почни зі слова «Der».",
+     "sentence": "Der Tarif ist seit Januar neu.",
+     "why": "Tarif — тариф."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "компостувати",
+       "entwerten"
+      ],
+      [
+       "загублений",
+       "verloren"
+      ],
+      [
+       "подешевшання",
+       "Preisnachlass"
+      ],
+      [
+       "тариф",
+       "Tarif"
+      ],
+      [
+       "я загубив квиток",
+       "Ich habe den Fahrschein verloren"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entwerten, verloren, Preisnachlass, Tarif. Das gehört zur Fahrkarte.",
+     "statement": "Це про квитки.",
+     "answer": true,
+     "why": "Tarif — тариф."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag. Ich habe den Fahrschein verloren."
+      ],
+      [
+       "Verkäuferin",
+       "Danke. Schade."
+      ]
+     ],
+     "right": "Касирка співчуває.",
+     "wrong": [
+      "Касирка сміється.",
+      "Касирка йде."
+     ],
+     "why": "Ich habe den Fahrschein verloren — я загубив квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «тариф».",
+     "sentence": "Das ___ ist neu.",
+     "answers": [
+      "Tarif"
+     ],
+     "hint": "Починається на T, п’ять літер.",
+     "why": "Tarif — тариф."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти кажеш, що загублений квиток зник.",
+     "sentence": "[Der verlorene|Entwerten] Fahrschein ist weg.",
+     "why": "Verloren — загублений."
+    }
+   ]
+  },
+  {
+   "title": "З життя: табличка, чек і SMS",
+   "goal": "Прочитати табличку, чек і SMS.",
+   "repeat": [
+    "Danke",
+    "Entschuldigung",
+    "Einzelticket",
+    "Abo",
+    "neunzig",
+    "Prüfer",
+    "Entwerter",
+    "Guten Tag"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай ціни на касі.",
+     "title": "Preisliste",
+     "fields": [
+      [
+       "Einzelticket",
+       "dreißig Euro"
+      ],
+      [
+       "Tagesticket",
+       "neunzig Euro"
+      ],
+      [
+       "Familienticket",
+       "hundertfünfzig Euro"
+      ]
+     ],
+     "question": "Що найдешевше?",
+     "right": "разовий",
+     "wrong": [
+      "цілодобовий за дев’яносто",
+      "сімейний за сто п’ятдесят"
+     ],
+     "why": "Einzelticket — разовий."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від друга.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Den Fahrschein habe ich im Handy. Ich muss ihn an der Tür entwerten. Die Gültigkeit ist zwei Stunden. Danke.",
+     "question": "Скільки діє квиток?",
+     "right": "дві години",
+     "wrong": [
+      "один цілий день",
+      "два дні поспіль"
+     ],
+     "why": "Gültigkeit — термін дії."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На квитку «Gültigkeit». Що це?",
+     "right": "термін дії",
+     "wrong": [
+      "тарифна зона",
+      "штраф в автобусі"
+     ],
+     "why": "Gültigkeit — термін дії."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "сімейний",
+       "Familienticket"
+      ],
+      [
+       "пояс",
+       "Preisstufe"
+      ],
+      [
+       "абонемент",
+       "Abo"
+      ],
+      [
+       "посвідчення",
+       "Fahrausweis"
+      ]
+     ],
+     "why": "Це слова про квитки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про касу.",
+     "right": "Wo ist die Kasse?",
+     "wrong": [
+      "Ist wo Kasse?",
+      "Kasse wo ist?"
+     ],
+     "why": "Kasse — каса."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай табличку.",
+     "sender": "Bus (Tafel)",
+     "body": "Achtung! Entwerten Sie den Fahrschein gleich nach dem Einsteigen. Der Prüfer ist im Bus. Das Bußgeld ist hoch. Vielen Dank.",
+     "question": "Коли компостувати?",
+     "right": "одразу після посадки",
+     "wrong": [
+      "на кінцевій зупинці",
+      "вдома ввечері"
+     ],
+     "why": "Entwerten — компостувати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Entwerter ist an der Tür. Die Tarifzone ist die erste.",
+     "statement": "Зона перша.",
+     "answer": true,
+     "why": "Tarifzone — зона."
+    }
+   ]
+  },
+  {
+   "title": "Гра: квитки",
+   "goal": "Закріпити фрази про квитки в грі.",
+   "repeat": [
+    "Ein Ticket bitte",
+    "Das gilt den ganzen Tag",
+    "Wo wird entwertet",
+    "Ich habe eine Ermäßigung",
+    "Ist das gültig",
+    "Ich habe den Fahrschein verloren",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт з’їв квиток. З’єднай.",
+     "pairs": [
+      [
+       "один квиток будь ласка",
+       "Ein Ticket bitte"
+      ],
+      [
+       "це діє весь день",
+       "Das gilt den ganzen Tag"
+      ],
+      [
+       "де це компостують",
+       "Wo wird entwertet"
+      ],
+      [
+       "маю знижку",
+       "Ich habe eine Ermäßigung"
+      ],
+      [
+       "я загубив квиток",
+       "Ich habe den Fahrschein verloren"
+      ]
+     ],
+     "why": "Це фрази про квитки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Ich habe den Fahrschein verloren.",
+      "Verkäuferin: Schade.",
+      "Du: Ein Ticket bitte.",
+      "Verkäuferin: Hier ist es."
+     ],
+     "why": "Спершу проблема, потім новий квиток."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це дійсне»?",
+     "right": "Ist das gültig",
+     "wrong": [
+      "Ich habe eine Ermäßigung",
+      "Wo wird entwertet"
+     ],
+     "why": "Ist das gültig — це дійсне."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, der Tarif ist neu. Das Bußgeld ist hoch.",
+     "statement": "Штраф високий.",
+     "answer": true,
+     "why": "Bußgeld — штраф."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти маєш знижку.",
+     "right": "Ich habe eine Ermäßigung.",
+     "wrong": [
+      "Ist habe ich Ermäßigung.",
+      "Habe ist ich Ermäßigung."
+     ],
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Mir {Rabatt}.",
+      "Das ist {gültig}.",
+      "Wo wird {entwertet}?"
+     ],
+     "extra": [
+      "Preisstufe"
+     ],
+     "why": "Ich habe eine Ermäßigung — маю знижку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де валідатор?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist der Entwerter?",
+     "why": "Entwerter — валідатор."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «груповий».",
+     "sentence": "Das ___ ist für fünf.",
+     "answers": [
+      "Gruppenticket"
+     ],
+     "hint": "Починається на G, 13 літер.",
+     "why": "Gruppenticket — груповий. Без діакритики Gruppenticket."
+    }
+   ]
+  }
+ ]
+}

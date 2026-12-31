@@ -1,0 +1,1341 @@
+{
+ "id": "de-b1-u002",
+ "lessons": [
+  {
+   "title": "Родичі",
+   "goal": "Назвати родичів і показати їх на фото.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Wer ist das",
+    "Meine Tante"
+   ],
+   "words": [
+    {
+     "cs": "Verwandte",
+     "uk": "родичі",
+     "say": "фервандте",
+     "exCs": "Guten Tag, die Verwandten sind hier.",
+     "exUk": "Добрий день, родичі тут."
+    },
+    {
+     "cs": "Neffe",
+     "uk": "племінник",
+     "say": "нефе",
+     "exCs": "Hallo, der Neffe ist hier.",
+     "exUk": "Привіт, племінник тут."
+    },
+    {
+     "cs": "Nichte",
+     "uk": "племінниця",
+     "say": "ніхте",
+     "exCs": "Entschuldigung, die Nichte ist hier.",
+     "exUk": "Вибачте, племінниця тут."
+    },
+    {
+     "cs": "Enkelkind",
+     "uk": "онук або онучка",
+     "say": "енкелькінд",
+     "exCs": "Danke, das Enkelkind ist hier.",
+     "exUk": "Дякую, онук або онучка тут."
+    },
+    {
+     "cs": "Das ist meine Tante",
+     "uk": "це моя тітка",
+     "say": "дас іст майне танте",
+     "exCs": "Hallo, das ist meine Tante.",
+     "exUk": "Привіт, це моя тітка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти показуєш фото. Що кажеш про тітку?",
+     "right": "Das ist meine Tante.",
+     "wrong": [
+      "Verwandte.",
+      "Neffe."
+     ],
+     "why": "Das ist meine Tante — це моя тітка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "родичі",
+       "Verwandte"
+      ],
+      [
+       "племінник",
+       "Neffe"
+      ],
+      [
+       "племінниця",
+       "Nichte"
+      ],
+      [
+       "онук або онучка",
+       "Enkelkind"
+      ],
+      [
+       "це моя тітка",
+       "Das ist meine Tante"
+      ]
+     ],
+     "why": "Це слова про родину."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Neffe. Nichte. Der Kaffee ist hier.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Nichte — племінниця."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На святі.",
+     "dialogue": [
+      [
+       "Друг",
+       "Wer ist das?"
+      ],
+      [
+       "Ти",
+       "Das ist meine Tante. Die Verwandten sind hier."
+      ]
+     ],
+     "right": "Ти показуєш тітку й родичів.",
+     "wrong": [
+      "Ти не знаєш цих людей.",
+      "Ти йдеш додому."
+     ],
+     "why": "Verwandte — родичі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «племінник» без діакритики.",
+     "sentence": "Hallo, ___.",
+     "answers": [
+      "Neffe"
+     ],
+     "hint": "Починається на N, п’ять літер.",
+     "why": "Neffe — племінник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Племінниця.",
+     "sentence": "Guten Tag, [Nichte|Neffe].",
+     "why": "Nichte — племінниця."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Онук або онучка.",
+     "right": "Entschuldigung, Enkelkind.",
+     "wrong": [
+      "Entschuldigung, Enkelkind ist ist.",
+      "Ist Entschuldigung Enkelkind."
+     ],
+     "why": "Enkelkind — онук або онучка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, родичі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Verwandten sind hier.",
+     "why": "Verwandte — родичі."
+    }
+   ]
+  },
+  {
+   "title": "Яка в мене родина",
+   "goal": "Розповісти про схожість, братів і сестер.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Bruder",
+    "Ähnlich"
+   ],
+   "words": [
+    {
+     "cs": "Wir sehen uns ähnlich",
+     "uk": "ми схожі",
+     "say": "вір зеєн унс еенліх",
+     "exCs": "Hallo, wir sehen uns ähnlich.",
+     "exUk": "Привіт, ми схожі."
+    },
+    {
+     "cs": "Ich habe Geschwister",
+     "uk": "у мене є брати й сестри",
+     "say": "іх габе ґешвістер",
+     "exCs": "Guten Tag, ich habe Geschwister.",
+     "exUk": "Добрий день, у мене є брати й сестри."
+    },
+    {
+     "cs": "Wir haben Gemeinsamkeiten",
+     "uk": "у нас спільне",
+     "say": "вір габен ґемайнзамкайтен",
+     "exCs": "Entschuldigung, wir haben Gemeinsamkeiten.",
+     "exUk": "Вибачте, у нас спільне."
+    },
+    {
+     "cs": "Er stammt aus",
+     "uk": "родом з",
+     "say": "ер штамт аус",
+     "exCs": "Danke, er stammt aus einer kleinen Stadt.",
+     "exUk": "Дякую, родом з маленького міста."
+    },
+    {
+     "cs": "Halb-",
+     "uk": "зведений",
+     "say": "гальб",
+     "exCs": "Hallo, der Halbbruder ist hier.",
+     "exUk": "Привіт, зведений брат тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе є брати й сестри. Що кажеш?",
+     "right": "Ich habe Geschwister.",
+     "wrong": [
+      "Halb-.",
+      "Er stammt aus."
+     ],
+     "why": "Ich habe Geschwister — у мене є брати й сестри."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wir sehen uns ähnlich. Wir haben Gemeinsamkeiten. Der Kaffee ist hier.",
+     "statement": "Це про схожість.",
+     "answer": true,
+     "why": "Wir haben Gemeinsamkeiten — у нас спільне."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про брата.",
+     "dialogue": [
+      [
+       "Друг",
+       "Sie sehen sich ähnlich?"
+      ],
+      [
+       "Ти",
+       "Ja. Wir sehen uns ähnlich und haben Gemeinsamkeiten."
+      ]
+     ],
+     "right": "Ти кажеш, що ви схожі.",
+     "wrong": [
+      "Ти кажеш, що ви різні.",
+      "Ти не маєш брата."
+     ],
+     "why": "Wir sehen uns ähnlich — ми схожі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «зведений» без діакритики.",
+     "sentence": "Guten Tag, ___ Bruder.",
+     "answers": [
+      "Halb"
+     ],
+     "hint": "Починається на H, чотири літери.",
+     "why": "Halb- — зведений."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Родом з.",
+     "sentence": "Hallo, [er stammt aus|Halb-].",
+     "why": "Er stammt aus — родом з."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "У мене є брати й сестри.",
+     "right": "Guten Tag, ich habe Geschwister.",
+     "wrong": [
+      "Guten Tag, habe ich ist Geschwister.",
+      "Ist guten Tag ich habe Geschwister."
+     ],
+     "why": "Ich habe Geschwister — у мене є брати й сестри."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ми схожі». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wir sehen uns ähnlich, mein Bruder und ich.",
+     "why": "Wir sehen uns ähnlich — ми схожі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ми схожі",
+       "Wir sehen uns ähnlich"
+      ],
+      [
+       "у мене є брати й сестри",
+       "Ich habe Geschwister"
+      ],
+      [
+       "у нас спільне",
+       "Wir haben Gemeinsamkeiten"
+      ],
+      [
+       "родом з",
+       "Er stammt aus"
+      ],
+      [
+       "зведений",
+       "Halb-"
+      ]
+     ],
+     "why": "Це про родину."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: родина",
+   "goal": "Повторити слова про родичів і схожість.",
+   "repeat": [
+    "Verwandte",
+    "Neffe",
+    "Nichte",
+    "Das ist meine Tante",
+    "Wir sehen uns ähnlich",
+    "Ich habe Geschwister",
+    "Wir haben Gemeinsamkeiten",
+    "Er stammt aus"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "родичі",
+       "Verwandte"
+      ],
+      [
+       "племінник",
+       "Neffe"
+      ],
+      [
+       "племінниця",
+       "Nichte"
+      ],
+      [
+       "ми схожі",
+       "Wir sehen uns ähnlich"
+      ],
+      [
+       "у мене є брати й сестри",
+       "Ich habe Geschwister"
+      ]
+     ],
+     "why": "Це слова про родину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo. Das ist meine Tante.",
+      "Freund: Das ist dein Neffe?",
+      "Du: Nein, Nichte. Sie stammt aus der Stadt.",
+      "Freund: Wir haben gemeinsame Verwandte."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «у нас спільне»?",
+     "right": "Wir haben Gemeinsamkeiten",
+     "wrong": [
+      "Das ist meine Tante",
+      "Er stammt aus"
+     ],
+     "why": "Wir haben Gemeinsamkeiten — у нас спільне."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Neffe. Nichte.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Neffe — племінник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Entschuldigung, [Verwandte|Neffe].",
+     "why": "Verwandte — родичі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «племінниця» без діакритики.",
+     "sentence": "Hallo, ___.",
+     "answers": [
+      "Nichte"
+     ],
+     "hint": "Починається на N, шість літер.",
+     "why": "Nichte — племінниця."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Родом з.",
+     "right": "Guten Tag, er stammt aus.",
+     "wrong": [
+      "Guten Tag, aus stammt ist.",
+      "Ist guten Tag er stammt aus."
+     ],
+     "why": "Er stammt aus — родом з."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, у мене є брати й сестри». Почни зі слова «Danke».",
+     "sentence": "Danke, ich habe Geschwister.",
+     "why": "Ich habe Geschwister — у мене є брати й сестри."
+    }
+   ]
+  },
+  {
+   "title": "Живемо разом",
+   "goal": "Сказати, хто з вами живе і як ви ладнаєте.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "helfen"
+   ],
+   "words": [
+    {
+     "cs": "Sie wohnt bei uns",
+     "uk": "живе з нами",
+     "say": "зі вонт баі унс",
+     "exCs": "Hallo, Oma wohnt bei uns.",
+     "exUk": "Привіт, бабуся живе з нами."
+    },
+    {
+     "cs": "Ich kümmere mich um",
+     "uk": "я дбаю про",
+     "say": "іх кюммере міх ум",
+     "exCs": "Guten Tag, ich kümmere mich um die Kinder.",
+     "exUk": "Добрий день, я дбаю про дітей."
+    },
+    {
+     "cs": "Wir verstehen uns gut miteinander",
+     "uk": "ми ладнаємо",
+     "say": "вір ферштеєн унс ґут майнандер",
+     "exCs": "Entschuldigung, wir kommen gut miteinander aus.",
+     "exUk": "Вибачте, ми ладнаємо."
+    },
+    {
+     "cs": "Wir helfen uns gegenseitig",
+     "uk": "ми допомагаємо одне одному",
+     "say": "вір гельфен унс ґеґензайтіґ",
+     "exCs": "Danke, wir helfen uns gegenseitig.",
+     "exUk": "Дякую, ми допомагаємо одне одному."
+    },
+    {
+     "cs": "Wir halten zusammen",
+     "uk": "ми тримаємося разом",
+     "say": "вір гальтен цузаммен",
+     "exCs": "Hallo, wir halten zusammen.",
+     "exUk": "Привіт, ми тримаємося разом."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Бабуся живе у вас. Що кажеш?",
+     "right": "Oma wohnt bei uns.",
+     "wrong": [
+      "Wir helfen uns gegenseitig.",
+      "Wir halten zusammen."
+     ],
+     "why": "Sie wohnt bei uns — живе з нами."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У сусіда.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Wie geht es euch zu Hause?"
+      ],
+      [
+       "Ти",
+       "Wir kommen gut miteinander aus. Wir helfen uns gegenseitig."
+      ]
+     ],
+     "right": "Ти кажеш, що вдома добре й ви допомагаєте одне одному.",
+     "wrong": [
+      "Ти кажеш, що вдома сваритеся.",
+      "Ти живеш сам."
+     ],
+     "why": "Wir verstehen uns gut miteinander — ми ладнаємо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «живе» без діакритики.",
+     "sentence": "Hallo, Oma ___ bei uns.",
+     "answers": [
+      "wohnt"
+     ],
+     "hint": "Починається на w, п’ять літер.",
+     "why": "Sie wohnt bei uns — живе з нами."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Я дбаю про.",
+     "sentence": "Guten Tag, [ich kümmere mich um|sie wohnt bei uns] Kinder.",
+     "why": "Ich kümmere mich um — я дбаю про."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ми допомагаємо одне одному.",
+     "right": "Entschuldigung, wir helfen uns gegenseitig.",
+     "wrong": [
+      "Entschuldigung, uns helfen wir ist.",
+      "Ist Entschuldigung wir helfen uns gegenseitig."
+     ],
+     "why": "Wir helfen uns gegenseitig — ми допомагаємо одне одному."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ми тримаємося разом». Почни зі слова «Hallo».",
+     "sentence": "Hallo, zu Hause halten wir zusammen.",
+     "why": "Wir halten zusammen — ми тримаємося разом."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "живе з нами",
+       "Sie wohnt bei uns"
+      ],
+      [
+       "я дбаю про",
+       "Ich kümmere mich um"
+      ],
+      [
+       "ми ладнаємо",
+       "Wir verstehen uns gut miteinander"
+      ],
+      [
+       "ми допомагаємо одне одному",
+       "Wir helfen uns gegenseitig"
+      ],
+      [
+       "ми тримаємося разом",
+       "Wir halten zusammen"
+      ]
+     ],
+     "why": "Це про життя вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wir helfen uns gegenseitig. Wir halten zusammen. Der Kaffee ist hier.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Wir halten zusammen — ми тримаємося разом."
+    }
+   ]
+  },
+  {
+   "title": "Родинні зустрічі",
+   "goal": "Домовитися про родинний обід і відвідини.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "am Sonntag",
+    "Was machst du"
+   ],
+   "words": [
+    {
+     "cs": "Wir treffen uns jeden Sonntag",
+     "uk": "ми збираємося щонеділі",
+     "say": "вір треффен унс єден зонтаґ",
+     "exCs": "Hallo, wir treffen uns jeden Sonntag.",
+     "exUk": "Привіт, ми збираємося щонеділі."
+    },
+    {
+     "cs": "Ich besuche Verwandte",
+     "uk": "я відвідую родичів",
+     "say": "іх безухе фервандте",
+     "exCs": "Guten Tag, ich besuche Verwandte.",
+     "exUk": "Добрий день, я відвідую родичів."
+    },
+    {
+     "cs": "Familienessen",
+     "uk": "родинний обід",
+     "say": "фамілієнессен",
+     "exCs": "Entschuldigung, das Familienessen ist heute.",
+     "exUk": "Вибачте, родинний обід сьогодні."
+    },
+    {
+     "cs": "Feier im Familienkreis",
+     "uk": "свято в родині",
+     "say": "файер ім фамілієнкрайс",
+     "exCs": "Danke, die Feier im Familienkreis ist heute.",
+     "exUk": "Дякую, свято в родині сьогодні."
+    },
+    {
+     "cs": "Zu Hause anrufen",
+     "uk": "зателефонувати додому",
+     "say": "цу гаузе анруфен",
+     "exCs": "Hallo, ich möchte zu Hause anrufen.",
+     "exUk": "Привіт, хочу зателефонувати додому."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Родина збирається кожної неділі. Що кажеш?",
+     "right": "Wir treffen uns jeden Sonntag.",
+     "wrong": [
+      "Familienessen.",
+      "Zu Hause anrufen."
+     ],
+     "why": "Wir treffen uns jeden Sonntag — ми збираємося щонеділі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «додому» без діакритики.",
+     "sentence": "Hallo, zu Hause ___.",
+     "answers": [
+      "anrufen"
+     ],
+     "hint": "Починається на a, сім літер.",
+     "why": "Zu Hause anrufen — зателефонувати додому."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Свято в родині.",
+     "sentence": "Guten Tag, [Feier im Familienkreis|Familienessen].",
+     "why": "Feier im Familienkreis — свято в родині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я відвідую родичів.",
+     "right": "Entschuldigung, ich besuche Verwandte.",
+     "wrong": [
+      "Entschuldigung, Verwandte besuche ich ist.",
+      "Ist Entschuldigung ich besuche Verwandte."
+     ],
+     "why": "Ich besuche Verwandte — я відвідую родичів."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, родинний обід». Почни зі слова «Hallo».",
+     "sentence": "Hallo, heute haben wir Familienessen.",
+     "why": "Familienessen — родинний обід."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ми збираємося щонеділі",
+       "Wir treffen uns jeden Sonntag"
+      ],
+      [
+       "я відвідую родичів",
+       "Ich besuche Verwandte"
+      ],
+      [
+       "родинний обід",
+       "Familienessen"
+      ],
+      [
+       "свято в родині",
+       "Feier im Familienkreis"
+      ],
+      [
+       "зателефонувати додому",
+       "Zu Hause anrufen"
+      ]
+     ],
+     "why": "Це про родинні зустрічі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Familienessen. Feier im Familienkreis. Der Kaffee ist hier.",
+     "statement": "Це про свято.",
+     "answer": true,
+     "why": "Feier im Familienkreis — свято в родині."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Після роботи.",
+     "dialogue": [
+      [
+       "Друг",
+       "Was machst du am Sonntag?"
+      ],
+      [
+       "Ти",
+       "Wir treffen uns jeden Sonntag. Familienessen."
+      ]
+     ],
+     "right": "Ти кажеш, що в неділю родинний обід.",
+     "wrong": [
+      "Ти кажеш, що в неділю працюєш.",
+      "Ти не маєш планів."
+     ],
+     "why": "Familienessen — родинний обід."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про родину",
+   "goal": "Розповісти сусідові про родину.",
+   "repeat": [
+    "Verwandte",
+    "Das ist meine Tante",
+    "Wir haben Gemeinsamkeiten",
+    "Sie wohnt bei uns",
+    "Ich kümmere mich um",
+    "Wir helfen uns gegenseitig",
+    "Wir treffen uns jeden Sonntag",
+    "Familienessen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Guten Tag. Das ist meine Tante.",
+      "Nachbar: Das ist Familie?",
+      "Du: Ja. Sie wohnt bei uns. Ich kümmere mich um sie.",
+      "Nachbar: Gut. Wir helfen uns gegenseitig."
+     ],
+     "why": "Спершу ти, потім сусід."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У сусідів.",
+     "dialogue": [
+      [
+       "Сусід",
+       "Wann trefft ihr euch?"
+      ],
+      [
+       "Ти",
+       "Wir treffen uns jeden Sonntag. Familienessen."
+      ]
+     ],
+     "right": "Ти кажеш, що родина збирається щонеділі на обід.",
+     "wrong": [
+      "Ти кажеш, що ніколи не збираєтесь.",
+      "Ти не знаєш."
+     ],
+     "why": "Wir treffen uns jeden Sonntag — ми збираємося щонеділі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, це моя тітка». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das ist meine Tante.",
+     "why": "Das ist meine Tante — це моя тітка."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Родичі",
+       "Verwandte."
+      ],
+      [
+       "У нас спільне",
+       "Wir haben Gemeinsamkeiten."
+      ],
+      [
+       "Допомагаємо",
+       "Wir helfen uns gegenseitig."
+      ],
+      [
+       "Це моя тітка",
+       "Das ist meine Tante."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я дбаю про.",
+     "right": "Guten Tag, ich kümmere mich um die Kinder.",
+     "wrong": [
+      "Guten Tag, kümmere um mich Kinder.",
+      "Ist guten Tag ich kümmere mich um die Kinder."
+     ],
+     "why": "Ich kümmere mich um — я дбаю про."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Verwandte. Wir haben Gemeinsamkeiten.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Verwandte — родичі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «ми допомагаємо одне одному»?",
+     "right": "Wir helfen uns gegenseitig",
+     "wrong": [
+      "Sie wohnt bei uns",
+      "Familienessen"
+     ],
+     "why": "Wir helfen uns gegenseitig — ми допомагаємо одне одному."
+    }
+   ]
+  },
+  {
+   "title": "Мир і сварки",
+   "goal": "Сказати про повагу, сварки й примирення.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Familie"
+   ],
+   "words": [
+    {
+     "cs": "Die Familie ist wichtig",
+     "uk": "родина важлива",
+     "say": "ді фаміліе іст віхтіґ",
+     "exCs": "Hallo, die Familie ist wichtig.",
+     "exUk": "Привіт, родина важлива."
+    },
+    {
+     "cs": "Wir verstehen uns",
+     "uk": "ми розуміємо одне одного",
+     "say": "вір ферштеєн унс",
+     "exCs": "Guten Tag, wir verstehen uns gut.",
+     "exUk": "Добрий день, ми добре розуміємо одне одного."
+    },
+    {
+     "cs": "Wir streiten uns",
+     "uk": "ми сваримося",
+     "say": "вір штрайтен унс",
+     "exCs": "Entschuldigung, wir streiten uns wenig.",
+     "exUk": "Вибачте, ми сваримося мало."
+    },
+    {
+     "cs": "Sich versöhnen",
+     "uk": "помиритися",
+     "say": "зіх ферзьонен",
+     "exCs": "Danke, es ist Zeit, sich zu versöhnen.",
+     "exUk": "Дякую, час помиритися."
+    },
+    {
+     "cs": "Ich habe Heimweh",
+     "uk": "я сумую за домом",
+     "say": "іх габе гаймве",
+     "exCs": "Hallo, ich habe Heimweh.",
+     "exUk": "Привіт, я сумую за домом."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти сумуєш за домом. Що кажеш?",
+     "right": "Ich habe Heimweh.",
+     "wrong": [
+      "Wir streiten uns.",
+      "Sich versöhnen."
+     ],
+     "why": "Ich habe Heimweh — я сумую за домом."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Помиритися.",
+     "sentence": "Guten Tag, [sich versöhnen|wir streiten uns].",
+     "why": "Sich versöhnen — помиритися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Я сумую за домом.",
+     "right": "Entschuldigung, ich habe Heimweh.",
+     "wrong": [
+      "Entschuldigung, mir Heimweh ist.",
+      "Ist Entschuldigung ich habe Heimweh."
+     ],
+     "why": "Ich habe Heimweh — я сумую за домом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ми розуміємо одне одного». Почни зі слова «Hallo».",
+     "sentence": "Hallo, wir verstehen uns gut, danke.",
+     "why": "Wir verstehen uns — ми розуміємо одне одного."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "родина важлива",
+       "Die Familie ist wichtig"
+      ],
+      [
+       "ми розуміємо одне одного",
+       "Wir verstehen uns"
+      ],
+      [
+       "ми сваримося",
+       "Wir streiten uns"
+      ],
+      [
+       "помиритися",
+       "Sich versöhnen"
+      ],
+      [
+       "я сумую за домом",
+       "Ich habe Heimweh"
+      ]
+     ],
+     "why": "Це про почуття в родині."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Die Familie ist wichtig. Wir verstehen uns. Der Kaffee ist hier.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Wir verstehen uns — ми розуміємо одне одного."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Streitet ihr euch?"
+      ],
+      [
+       "Ти",
+       "Manchmal. Aber wir verstehen uns."
+      ]
+     ],
+     "right": "Ти кажеш, що іноді сваритесь, але розумієте одне одного.",
+     "wrong": [
+      "Ти кажеш, що ніколи не говорите.",
+      "Ти кажеш, що ви вороги."
+     ],
+     "why": "Wir verstehen uns — ми розуміємо одне одного."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «родина» без діакритики.",
+     "sentence": "Hallo, die ___ ist wichtig.",
+     "answers": [
+      "Familie"
+     ],
+     "hint": "Починається на F, сім літер.",
+     "why": "Die Familie ist wichtig — родина важлива."
+    }
+   ]
+  },
+  {
+   "title": "Родинні традиції",
+   "goal": "Розповісти про традиції, рецепти й гордість.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Ich bin stolz auf"
+   ],
+   "words": [
+    {
+     "cs": "Familientradition",
+     "uk": "родинна традиція",
+     "say": "фамілієнтрадіціон",
+     "exCs": "Hallo, das ist eine Familientradition.",
+     "exUk": "Привіт, це родинна традиція."
+    },
+    {
+     "cs": "Familienrezept",
+     "uk": "родинний рецепт",
+     "say": "фамілієнрецепт",
+     "exCs": "Guten Tag, das ist ein Familienrezept.",
+     "exUk": "Добрий день, це родинний рецепт."
+    },
+    {
+     "cs": "Stammbaum",
+     "uk": "родинне дерево",
+     "say": "штамбаум",
+     "exCs": "Entschuldigung, der Stammbaum ist groß.",
+     "exUk": "Вибачте, родинне дерево велике."
+    },
+    {
+     "cs": "Ich bin stolz auf sie",
+     "uk": "я пишаюся ними",
+     "say": "іх бін штольц ауф зі",
+     "exCs": "Danke, ich bin stolz auf sie.",
+     "exUk": "Дякую, я пишаюся ними."
+    },
+    {
+     "cs": "An die Familie schreiben",
+     "uk": "написати родині",
+     "say": "ан ді фаміліе шрайбен",
+     "exCs": "Hallo, ich möchte an die Familie schreiben.",
+     "exUk": "Привіт, хочу написати родині."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пишаєшся родиною. Що кажеш?",
+     "right": "Ich bin stolz auf sie.",
+     "wrong": [
+      "Stammbaum.",
+      "An die Familie schreiben."
+     ],
+     "why": "Ich bin stolz auf sie — я пишаюся ними."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Написати родині.",
+     "right": "Entschuldigung, an die Familie schreiben.",
+     "wrong": [
+      "Entschuldigung, Familie schreiben an ist.",
+      "Ist Entschuldigung an die Familie schreiben."
+     ],
+     "why": "An die Familie schreiben — написати родині."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, родинний рецепт». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist ein Familienrezept.",
+     "why": "Familienrezept — родинний рецепт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "родинна традиція",
+       "Familientradition"
+      ],
+      [
+       "родинний рецепт",
+       "Familienrezept"
+      ],
+      [
+       "родинне дерево",
+       "Stammbaum"
+      ],
+      [
+       "я пишаюся ними",
+       "Ich bin stolz auf sie"
+      ],
+      [
+       "написати родині",
+       "An die Familie schreiben"
+      ]
+     ],
+     "why": "Це про родинні традиції."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Familientradition. Familienrezept. Der Kaffee ist hier.",
+     "statement": "Це про традиції.",
+     "answer": true,
+     "why": "Familienrezept — родинний рецепт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Мама",
+       "Das ist ein altes Rezept."
+      ],
+      [
+       "Ти",
+       "Familienrezept. Ich bin stolz auf sie."
+      ]
+     ],
+     "right": "Ти пишаєшся родиною.",
+     "wrong": [
+      "Ти не любиш готувати.",
+      "Ти хочеш купити рецепт."
+     ],
+     "why": "Ich bin stolz auf sie — я пишаюся ними."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «дерево» без діакритики.",
+     "sentence": "Hallo, ein ___.",
+     "answers": [
+      "Baum"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Stammbaum — родинне дерево."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Родинна традиція.",
+     "sentence": "Guten Tag, [Familientradition|Familienrezept].",
+     "why": "Familientradition — родинна традиція."
+    }
+   ]
+  },
+  {
+   "title": "З життя: запрошення на обід",
+   "goal": "Прочитати запрошення й повідомлення родини.",
+   "repeat": [
+    "Verwandte",
+    "Neffe",
+    "Sie wohnt bei uns",
+    "Familienessen",
+    "Zu Hause anrufen",
+    "Sich versöhnen",
+    "Ich bin stolz auf sie"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай запрошення.",
+     "title": "Familienessen",
+     "fields": [
+      [
+       "Wann",
+       "Sonntag"
+      ],
+      [
+       "Wo",
+       "bei Oma"
+      ],
+      [
+       "Wer",
+       "Verwandte"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "запрошення на родинний обід",
+     "wrong": [
+      "оголошення про продаж меблів у сусідньому будинку",
+      "розклад автобусів до гір на цілий тиждень"
+     ],
+     "why": "Familienessen, Verwandte: запрошення на родинний обід."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Tante (Nachricht)",
+     "body": "Hallo! Am Sonntag treffen wir uns zum Familienessen. Der Neffe und die Nichte sind auch da. Oma wohnt bei uns. Bitte zu Hause anrufen.",
+     "question": "Що пише тітка?",
+     "right": "що в неділю родинний обід",
+     "wrong": [
+      "що обід скасовано через хворобу бабусі",
+      "що вся родина їде у відпустку цього тижня"
+     ],
+     "why": "Familienessen: тітка пише, що в неділю родинний обід."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Sie wohnt bei uns»?",
+     "right": "живе з нами",
+     "wrong": [
+      "живе далеко від нас",
+      "жив з нами торік"
+     ],
+     "why": "Sie wohnt bei uns — живе з нами."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "родичі",
+       "Verwandte"
+      ],
+      [
+       "племінниця",
+       "Nichte"
+      ],
+      [
+       "помиритися",
+       "Sich versöhnen"
+      ],
+      [
+       "родинна традиція",
+       "Familientradition"
+      ]
+     ],
+     "why": "Це слова про родину."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Родинне дерево.",
+     "right": "Entschuldigung, Stammbaum.",
+     "wrong": [
+      "Entschuldigung, Baum Familien ist.",
+      "Ist Entschuldigung Stammbaum."
+     ],
+     "why": "Stammbaum — родинне дерево."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Hallo, Tante! Ich komme zum Familienessen. Ich habe Heimweh. Ich bin stolz auf sie, die Familie ist wichtig.",
+     "question": "Що відповідаєш ти?",
+     "right": "що прийдеш і сумуєш",
+     "wrong": [
+      "що не прийдеш, бо сваришся з усіма",
+      "що просиш скасувати обід через погоду"
+     ],
+     "why": "Ich komme, ich habe Heimweh: ти прийдеш і сумуєш."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wir streiten uns. Sich versöhnen. Der Kaffee ist hier.",
+     "statement": "Це про сварку.",
+     "answer": true,
+     "why": "Sich versöhnen — помиритися."
+    }
+   ]
+  },
+  {
+   "title": "Гра: родинне дерево",
+   "goal": "Закріпити слова про родину у грі.",
+   "repeat": [
+    "Verwandte",
+    "Neffe",
+    "Ich habe Geschwister",
+    "Sie wohnt bei uns",
+    "Familienessen",
+    "Wir verstehen uns",
+    "Familienrezept",
+    "helfen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як на гілках дерева.",
+     "pairs": [
+      [
+       "родичі",
+       "Verwandte"
+      ],
+      [
+       "племінник",
+       "Neffe"
+      ],
+      [
+       "живе з нами",
+       "Sie wohnt bei uns"
+      ],
+      [
+       "родинний обід",
+       "Familienessen"
+      ],
+      [
+       "ми розуміємо одне одного",
+       "Wir verstehen uns"
+      ]
+     ],
+     "why": "Це слова про родину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Ich habe Geschwister.",
+      "Du: Wir helfen uns zu Hause.",
+      "Freund: Wir haben ein Familienrezept.",
+      "Du: Die Familie ist wichtig."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «родичі»?",
+     "right": "Verwandte",
+     "wrong": [
+      "Neffe",
+      "Ich habe Heimweh"
+     ],
+     "why": "Verwandte — родичі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, wir verstehen uns. Der Neffe ist hier.",
+     "statement": "Це про родину.",
+     "answer": true,
+     "why": "Wir verstehen uns — ми розуміємо одне одного."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ми розуміємо одне одного.",
+     "right": "Guten Tag, wir verstehen uns.",
+     "wrong": [
+      "Guten Tag, uns verstehen wir ist.",
+      "Ist guten Tag wir verstehen uns."
+     ],
+     "why": "Wir verstehen uns — ми розуміємо одне одного."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Verwandte} sind hier.",
+      "{Neffe} ist hier.",
+      "{Familien-} Essen ist heute."
+     ],
+     "extra": [
+      "wohnt"
+     ],
+     "why": "Це фрази про родину."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, родичі тут». Почни зі слова «Danke».",
+     "sentence": "Danke, die Verwandten sind hier.",
+     "why": "Verwandte — родичі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «разом» без діакритики.",
+     "sentence": "Hallo, wir halten ___.",
+     "answers": [
+      "zusammen"
+     ],
+     "hint": "Починається на z, вісім літер.",
+     "why": "Wir halten zusammen — ми тримаємося разом."
+    }
+   ]
+  }
+ ]
+}

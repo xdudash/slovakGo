@@ -207,7 +207,7 @@ async function run() {
 
   for (const sql of [
     "CREATE UNIQUE INDEX IF NOT EXISTS idx_users_app_email ON users(app, email)",
-    "CREATE INDEX IF NOT EXISTS idx_lessons_app ON lessons(app, published)",
+    "CREATE INDEX IF NOT EXISTS idx_lessons_app ON lessons(app, published, updated_at)",
   ]) await db.execute(sql);
 
   console.log("✓ Schema applied");

@@ -1,0 +1,1336 @@
+{
+  "id": "cs-b1-u024",
+  "lessons": [
+    {
+      "title": "Транспорт стоїть",
+      "goal": "Сказати, що транспорт не їде.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Tramvaj nejede",
+          "uk": "трамвай не їде",
+          "say": "трамвай нєєде",
+          "exCs": "Ahoj, tramvaj nejede.",
+          "exUk": "Привіт, трамвай не їде."
+        },
+        {
+          "cs": "Metro stojí",
+          "uk": "метро стоїть",
+          "say": "метро стої",
+          "exCs": "Dobrý den, metro stojí.",
+          "exUk": "Добрий день, метро стоїть."
+        },
+        {
+          "cs": "Náhradní doprava",
+          "uk": "заміна транспорту",
+          "say": "награжні доправа",
+          "exCs": "Promiňte, je tu náhradní doprava?",
+          "exUk": "Вибачте, тут є заміна транспорту?"
+        },
+        {
+          "cs": "Uzavřená ulice",
+          "uk": "перекрита вулиця",
+          "say": "узаврженаулице",
+          "exCs": "Děkuju, to je uzavřená ulice.",
+          "exUk": "Дякую, це перекрита вулиця."
+        },
+        {
+          "cs": "Dopravní zácpa",
+          "uk": "затор",
+          "say": "доправні зацпа",
+          "exCs": "Ahoj, je tu dopravní zácpa.",
+          "exUk": "Привіт, тут затор."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що трамвай не їде. Що кажеш?",
+          "right": "Tramvaj nejede.",
+          "wrong": [
+            "Metro stojí.",
+            "Je tu dopravní zácpa."
+          ],
+          "why": "Tramvaj nejede — трамвай не їде."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "трамвай не їде",
+              "Tramvaj nejede"
+            ],
+            [
+              "метро стоїть",
+              "Metro stojí"
+            ],
+            [
+              "заміна транспорту",
+              "Náhradní doprava"
+            ],
+            [
+              "перекрита вулиця",
+              "Uzavřená ulice"
+            ],
+            [
+              "затор",
+              "Dopravní zácpa"
+            ]
+          ],
+          "why": "Це про транспорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Metro stojí. Tramvaj nejede. Káva je tady.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Metro stojí — метро стоїть."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На зупинці.",
+          "dialogue": [
+            [
+              "Турист",
+              "Co se děje?"
+            ],
+            [
+              "Ти",
+              "Promiňte, je tu náhradní doprava?"
+            ]
+          ],
+          "right": "Ти питаєш про заміну транспорту.",
+          "wrong": [
+            "Ти питаєш, де купити хліб.",
+            "Ти кажеш, що транспорту нема на планеті."
+          ],
+          "why": "Náhradní doprava — заміна транспорту."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вулиця» без діакритики.",
+          "sentence": "Děkuju, to je uzavřená ___.",
+          "answers": [
+            "ulice"
+          ],
+          "hint": "П’ять літер, починається на u.",
+          "why": "Uzavřená ulice — перекрита вулиця."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Затор.",
+          "sentence": "Ahoj, je tu [dopravní zácpa|uzavřená ulice].",
+          "why": "Dopravní zácpa — затор."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Трамвай не їде.",
+          "right": "Dobrý den, tramvaj nejede.",
+          "wrong": [
+            "Dobrý den, nejede tramvaj je.",
+            "Je dobrý den tramvaj nejede."
+          ],
+          "why": "Tramvaj nejede — трамвай не їде."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, метро стоїть». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, metro stojí.",
+          "why": "Metro stojí — метро стоїть."
+        }
+      ]
+    },
+    {
+      "title": "Запізнююся",
+      "goal": "Сказати, що не встигаю на рейс.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Stát v koloně",
+          "uk": "стояти в заторі",
+          "say": "стат в колоне",
+          "exCs": "Ahoj, nechci stát v koloně.",
+          "exUk": "Привіт, не хочу стояти в заторі."
+        },
+        {
+          "cs": "Zmeškat spoj",
+          "uk": "пропустити рейс",
+          "say": "змешкат спой",
+          "exCs": "Dobrý den, nechci zmeškat spoj.",
+          "exUk": "Добрий день, не хочу пропустити рейс."
+        },
+        {
+          "cs": "Uteklo mi metro",
+          "uk": "я не встиг на метро",
+          "say": "утекло мі метро",
+          "exCs": "Promiňte, uteklo mi metro.",
+          "exUk": "Вибачте, я не встиг на метро."
+        },
+        {
+          "cs": "Špatná zastávka",
+          "uk": "не та зупинка",
+          "say": "шпатна заставка",
+          "exCs": "Děkuju, to je špatná zastávka.",
+          "exUk": "Дякую, це не та зупинка."
+        },
+        {
+          "cs": "Přestoupit",
+          "uk": "пересісти",
+          "say": "пржестоупіт",
+          "exCs": "Ahoj, musím přestoupit.",
+          "exUk": "Привіт, мушу пересісти."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що не хочеш стояти в заторі. Що кажеш?",
+          "right": "Nechci stát v koloně.",
+          "wrong": [
+            "Uteklo mi metro.",
+            "To je špatná zastávka."
+          ],
+          "why": "Stát v koloně — стояти в заторі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zmeškat spoj. Stát v koloně. Káva je tady.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Zmeškat spoj — пропустити рейс."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля метро.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kde jsi?"
+            ],
+            [
+              "Ty",
+              "Promiňte, uteklo mi metro."
+            ]
+          ],
+          "right": "Ти кажеш, що не встиг на метро.",
+          "wrong": [
+            "Ти кажеш, що вже вдома й спиш.",
+            "Ти кажеш, що метро ніколи не було."
+          ],
+          "why": "Uteklo mi metro — я не встиг на метро."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «зупинка» без діакритики.",
+          "sentence": "Děkuju, to je špatná ___.",
+          "answers": [
+            "zastavka"
+          ],
+          "hint": "Вісім літер, починається на z.",
+          "why": "Špatná zastávka — не та зупинка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пересісти.",
+          "sentence": "Ahoj, musím [přestoupit|zmeškat spoj].",
+          "why": "Přestoupit — пересісти."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Пропустити рейс.",
+          "right": "Dobrý den, zmeškat spoj.",
+          "wrong": [
+            "Dobrý den, spoj zmeškat je.",
+            "Je dobrý den zmeškat spoj."
+          ],
+          "why": "Zmeškat spoj — пропустити рейс."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, не хочу стояти в заторі». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, nechci stát v koloně.",
+          "why": "Stát v koloně — стояти в заторі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "стояти в заторі",
+              "Stát v koloně"
+            ],
+            [
+              "пропустити рейс",
+              "Zmeškat spoj"
+            ],
+            [
+              "я не встиг на метро",
+              "Uteklo mi metro"
+            ],
+            [
+              "не та зупинка",
+              "Špatná zastávka"
+            ],
+            [
+              "пересісти",
+              "Přestoupit"
+            ]
+          ],
+          "why": "Це про запізнення."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: транспорт",
+      "goal": "Повторити слова про транспорт.",
+      "repeat": [
+        "Tramvaj nejede",
+        "Metro stojí",
+        "Náhradní doprava",
+        "Uzavřená ulice",
+        "Dopravní zácpa",
+        "Stát v koloně",
+        "Zmeškat spoj",
+        "Špatná zastávka"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "трамвай не їде",
+              "Tramvaj nejede"
+            ],
+            [
+              "метро стоїть",
+              "Metro stojí"
+            ],
+            [
+              "затор",
+              "Dopravní zácpa"
+            ],
+            [
+              "пропустити рейс",
+              "Zmeškat spoj"
+            ],
+            [
+              "не та зупинка",
+              "Špatná zastávka"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Co se děje?",
+            "Ty: Náhradní doprava jede jinudy.",
+            "Kamarád: Proč?",
+            "Ty: Uzavřená ulice a nechci stát v koloně."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «перекрита вулиця»?",
+          "right": "Uzavřená ulice",
+          "wrong": [
+            "Metro stojí",
+            "Dopravní zácpa"
+          ],
+          "why": "Uzavřená ulice — перекрита вулиця."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, tramvaj nejede. Špatná zastávka.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Špatná zastávka — не та зупинка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Dobrý den, [dopravní zácpa|náhradní doprava] je tady.",
+          "why": "Dopravní zácpa — затор."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «рейс» без діакритики.",
+          "sentence": "Dobrý den, nechci zmeškat ___.",
+          "answers": [
+            "spoj"
+          ],
+          "hint": "Чотири літери, починається на s.",
+          "why": "Zmeškat spoj — пропустити рейс."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Метро стоїть.",
+          "right": "Promiňte, metro stojí.",
+          "wrong": [
+            "Promiňte, stojí metro je.",
+            "Je promiňte metro stojí."
+          ],
+          "why": "Metro stojí — метро стоїть."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це перекрита вулиця». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je uzavřená ulice.",
+          "why": "Uzavřená ulice — перекрита вулиця."
+        }
+      ]
+    },
+    {
+      "title": "Переповнений автобус",
+      "goal": "Сказати, що в автобусі тісно.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Čekat na zastávce",
+          "uk": "чекати на зупинці",
+          "say": "чекат на заставце",
+          "exCs": "Ahoj, budu čekat na zastávce.",
+          "exUk": "Привіт, я буду чекати на зупинці."
+        },
+        {
+          "cs": "Přeplněný autobus",
+          "uk": "переповнений автобус",
+          "say": "пржеплнєні аутобус",
+          "exCs": "Dobrý den, to je přeplněný autobus.",
+          "exUk": "Добрий день, це переповнений автобус."
+        },
+        {
+          "cs": "Stát v davu",
+          "uk": "стояти в натовпі",
+          "say": "стат в давоу",
+          "exCs": "Promiňte, nechci stát v davu.",
+          "exUk": "Вибачте, не хочу стояти в натовпі."
+        },
+        {
+          "cs": "Zapomenout jízdenku",
+          "uk": "забути квиток",
+          "say": "запомеоут ядзенку",
+          "exCs": "Děkuju, nechci zapomenout jízdenku.",
+          "exUk": "Дякую, не хочу забути квиток."
+        },
+        {
+          "cs": "Elektrokoloběžka",
+          "uk": "електросамокат",
+          "say": "електроколобєжка",
+          "exCs": "Ahoj, to je elektrokoloběžka.",
+          "exUk": "Привіт, це електросамокат."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що чекатимеш на зупинці. Що кажеш?",
+          "right": "Budu čekat na zastávce.",
+          "wrong": [
+            "To je přeplněný autobus.",
+            "Nechci stát v davu."
+          ],
+          "why": "Čekat na zastávce — чекати на зупинці."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В автобусі.",
+          "dialogue": [
+            [
+              "Пасажир",
+              "Je tu místo?"
+            ],
+            [
+              "Ти",
+              "Promiňte, nechci stát v davu."
+            ]
+          ],
+          "right": "Ти кажеш, що не хочеш стояти в натовпі.",
+          "wrong": [
+            "Ти кажеш, що любиш натовп понад усе.",
+            "Ти кажеш, що вже вийшов."
+          ],
+          "why": "Stát v davu — стояти в натовпі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «квиток» без діакритики.",
+          "sentence": "Děkuju, nechci zapomenout ___.",
+          "answers": [
+            "jizdenku"
+          ],
+          "hint": "Вісім літер, починається на j.",
+          "why": "Zapomenout jízdenku — забути квиток."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Електросамокат.",
+          "sentence": "Ahoj, to je [elektrokoloběžka|přeplněný autobus].",
+          "why": "Elektrokoloběžka — електросамокат."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Чекати на зупинці.",
+          "right": "Dobrý den, čekat na zastávce.",
+          "wrong": [
+            "Dobrý den, na zastávce čekat je.",
+            "Je dobrý den čekat na zastávce."
+          ],
+          "why": "Čekat na zastávce — чекати на зупинці."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, це переповнений автобус». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, to je přeplněný autobus.",
+          "why": "Přeplněný autobus — переповнений автобус."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "чекати на зупинці",
+              "Čekat na zastávce"
+            ],
+            [
+              "переповнений автобус",
+              "Přeplněný autobus"
+            ],
+            [
+              "стояти в натовпі",
+              "Stát v davu"
+            ],
+            [
+              "забути квиток",
+              "Zapomenout jízdenku"
+            ],
+            [
+              "електросамокат",
+              "Elektrokoloběžka"
+            ]
+          ],
+          "why": "Це про автобус."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Přeplněný autobus. Stát v davu. Káva je tady.",
+          "statement": "Це про автобус.",
+          "answer": true,
+          "why": "Přeplněný autobus — переповнений автобус."
+        }
+      ]
+    },
+    {
+      "title": "Квиток і контролер",
+      "goal": "Купити квиток і не потрапити на штраф.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Pokuta za jízdu",
+          "uk": "штраф за проїзд",
+          "say": "покута за яздоу",
+          "exCs": "Ahoj, to je pokuta za jízdu.",
+          "exUk": "Привіт, це штраф за проїзд."
+        },
+        {
+          "cs": "Revizor kontroluje",
+          "uk": "контролер перевіряє",
+          "say": "ревізор контролує",
+          "exCs": "Dobrý den, revizor kontroluje.",
+          "exUk": "Добрий день, контролер перевіряє."
+        },
+        {
+          "cs": "Koupit jízdenku v aplikaci",
+          "uk": "купити квиток у застосунку",
+          "say": "коупіт ядзенку в аплікаці",
+          "exCs": "Promiňte, chci koupit jízdenku v aplikaci.",
+          "exUk": "Вибачте, хочу купити квиток у застосунку."
+        },
+        {
+          "cs": "Nabít kartu",
+          "uk": "поповнити картку",
+          "say": "набіт карту",
+          "exCs": "Děkuju, musím nabít kartu.",
+          "exUk": "Дякую, мушу поповнити картку."
+        },
+        {
+          "cs": "Ztratit kartu",
+          "uk": "загубити картку",
+          "say": "стратіт карту",
+          "exCs": "Ahoj, nechci ztratit kartu.",
+          "exUk": "Привіт, не хочу загубити картку."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що контролер перевіряє. Що кажеш?",
+          "right": "Revizor kontroluje.",
+          "wrong": [
+            "To je pokuta za jízdu.",
+            "Musím nabít kartu."
+          ],
+          "why": "Revizor kontroluje — контролер перевіряє."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «картку» без діакритики.",
+          "sentence": "Děkuju, musím nabít ___.",
+          "answers": [
+            "kartu"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Nabít kartu — поповнити картку."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Загубити картку.",
+          "sentence": "Ahoj, nechci [ztratit kartu|nabít kartu].",
+          "why": "Ztratit kartu — загубити картку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Штраф за проїзд.",
+          "right": "Dobrý den, pokuta za jízdu.",
+          "wrong": [
+            "Dobrý den, za jízdu pokuta je.",
+            "Je dobrý den pokuta za jízdu."
+          ],
+          "why": "Pokuta za jízdu — штраф за проїзд."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, хочу купити квиток у застосунку». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, chci koupit jízdenku v aplikaci.",
+          "why": "Koupit jízdenku v aplikaci — купити квиток."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "штраф за проїзд",
+              "Pokuta za jízdu"
+            ],
+            [
+              "контролер перевіряє",
+              "Revizor kontroluje"
+            ],
+            [
+              "купити квиток у застосунку",
+              "Koupit jízdenku v aplikaci"
+            ],
+            [
+              "поповнити картку",
+              "Nabít kartu"
+            ],
+            [
+              "загубити картку",
+              "Ztratit kartu"
+            ]
+          ],
+          "why": "Це про квиток."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pokuta za jízdu. Revizor kontroluje. Káva je tady.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Pokuta za jízdu — штраф за проїзд."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В автобусі.",
+          "dialogue": [
+            [
+              "Ти",
+              "Promiňte, chci koupit jízdenku v aplikaci."
+            ],
+            [
+              "Водій",
+              "Dobře, ještě stíháte."
+            ]
+          ],
+          "right": "Ти кажеш, що хочеш купити квиток у застосунку.",
+          "wrong": [
+            "Ти кажеш, що квитків не існує.",
+            "Ти питаєш, де аптека."
+          ],
+          "why": "Koupit jízdenku v aplikaci — купити квиток у застосунку."
+        }
+      ]
+    },
+    {
+      "title": "Розмова на зупинці",
+      "goal": "Поговорити на зупинці про рейси.",
+      "repeat": [
+        "Tramvaj nejede",
+        "Náhradní doprava",
+        "Přestoupit",
+        "Čekat na zastávce",
+        "Přeplněný autobus",
+        "Zapomenout jízdenku",
+        "Revizor kontroluje",
+        "Nabít kartu"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Turista: Dobrý den!",
+            "Ty: Dobrý den. Tramvaj nejede, ale náhradní doprava jede.",
+            "Turista: A kde přestoupit?",
+            "Ty: Přestoupit u kostela. Čekat na zastávce."
+          ],
+          "why": "Спершу турист, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В автобусі.",
+          "dialogue": [
+            [
+              "Пасажир",
+              "Máte jízdenku?"
+            ],
+            [
+              "Ty",
+              "Promiňte, revizor kontroluje?"
+            ]
+          ],
+          "right": "Ти питаєш, чи контролер перевіряє.",
+          "wrong": [
+            "Ти питаєш, котра година в Празі.",
+            "Ти кажеш, що автобуса нема."
+          ],
+          "why": "Revizor kontroluje — контролер перевіряє."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, мушу пересісти». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, musím přestoupit.",
+          "why": "Přestoupit — пересісти."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Трамвай не їде",
+              "Tramvaj nejede."
+            ],
+            [
+              "Заміна транспорту",
+              "Náhradní doprava."
+            ],
+            [
+              "Пересісти",
+              "Přestoupit."
+            ],
+            [
+              "Чекати на зупинці",
+              "Čekat na zastávce."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Поповнити картку.",
+          "right": "Dobrý den, nabít kartu.",
+          "wrong": [
+            "Dobrý den, kartu nabít je.",
+            "Je dobrý den nabít kartu."
+          ],
+          "why": "Nabít kartu — поповнити картку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, zapomenout jízdenku. Čekat na zastávce.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Zapomenout jízdenku — забути квиток."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «переповнений автобус»?",
+          "right": "Přeplněný autobus",
+          "wrong": [
+            "Nabít kartu",
+            "Přestoupit"
+          ],
+          "why": "Přeplněný autobus — переповнений автобус."
+        }
+      ]
+    },
+    {
+      "title": "Нічний рейс",
+      "goal": "Знайти останній рейс уночі.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Hledat spoj",
+          "uk": "шукати рейс",
+          "say": "глєдат спой",
+          "exCs": "Ahoj, musím hledat spoj.",
+          "exUk": "Привіт, мушу шукати рейс."
+        },
+        {
+          "cs": "Chybí mi spoj",
+          "uk": "мені бракує рейсу",
+          "say": "хіби мі спой",
+          "exCs": "Dobrý den, chybí mi spoj.",
+          "exUk": "Добрий день, мені бракує рейсу."
+        },
+        {
+          "cs": "Poslední spoj",
+          "uk": "останній рейс",
+          "say": "послєдні спой",
+          "exCs": "Promiňte, poslední spoj je v jedenáct.",
+          "exUk": "Вибачте, останній рейс об одинадцятій."
+        },
+        {
+          "cs": "Řidič zavřel dveře",
+          "uk": "водій зачинив двері",
+          "say": "ржидіч заврел дверже",
+          "exCs": "Děkuju, řidič zavřel dveře.",
+          "exUk": "Дякую, водій зачинив двері."
+        },
+        {
+          "cs": "Noční autobus",
+          "uk": "нічний автобус",
+          "say": "ночні аутобус",
+          "exCs": "Ahoj, noční autobus jede v noci.",
+          "exUk": "Привіт, нічний автобус їде вночі."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що мусиш шукати рейс. Що кажеш?",
+          "right": "Musím hledat spoj.",
+          "wrong": [
+            "Chybí mi spoj.",
+            "Poslední spoj je v jedenáct."
+          ],
+          "why": "Hledat spoj — шукати рейс."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Нічний автобус.",
+          "sentence": "Ahoj, [noční autobus|poslední spoj] jede v noci.",
+          "why": "Noční autobus — нічний автобус."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мені бракує рейсу.",
+          "right": "Dobrý den, chybí mi spoj.",
+          "wrong": [
+            "Dobrý den, spoj mi chybí je.",
+            "Je dobrý den chybí mi spoj."
+          ],
+          "why": "Chybí mi spoj — мені бракує рейсу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мушу шукати рейс». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, musím hledat spoj.",
+          "why": "Hledat spoj — шукати рейс."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "шукати рейс",
+              "Hledat spoj"
+            ],
+            [
+              "мені бракує рейсу",
+              "Chybí mi spoj"
+            ],
+            [
+              "останній рейс",
+              "Poslední spoj"
+            ],
+            [
+              "водій зачинив двері",
+              "Řidič zavřel dveře"
+            ],
+            [
+              "нічний автобус",
+              "Noční autobus"
+            ]
+          ],
+          "why": "Це про нічний рейс."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Poslední spoj. Noční autobus. Káva je tady.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Poslední spoj — останній рейс."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Увечері.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kdy jede poslední?"
+            ],
+            [
+              "Ty",
+              "Promiňte, poslední spoj je v jedenáct."
+            ]
+          ],
+          "right": "Ти кажеш, що останній рейс об одинадцятій.",
+          "wrong": [
+            "Ти кажеш, що рейсів нема у світі.",
+            "Ти кажеш, що він ранком."
+          ],
+          "why": "Poslední spoj — останній рейс."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «двері» без діакритики.",
+          "sentence": "Děkuju, řidič zavřel ___.",
+          "answers": [
+            "dvere"
+          ],
+          "hint": "П’ять літер, починається на d.",
+          "why": "Řidič zavřel dveře — водій зачинив двері."
+        }
+      ]
+    },
+    {
+      "title": "Іншим шляхом",
+      "goal": "Добратися без громадського транспорту.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Dveře se nezavírají",
+          "uk": "двері не зачиняються",
+          "say": "двержє се незавіраі",
+          "exCs": "Ahoj, dveře se nezavírají.",
+          "exUk": "Привіт, двері не зачиняються."
+        },
+        {
+          "cs": "Jít po chodníku",
+          "uk": "йти тротуаром",
+          "say": "ійт по ходнікоу",
+          "exCs": "Dobrý den, musíte jít po chodníku.",
+          "exUk": "Добрий день, ви мусите йти тротуаром."
+        },
+        {
+          "cs": "Zavolat taxík",
+          "uk": "викликати таксі",
+          "say": "заволат таксік",
+          "exCs": "Promiňte, musím zavolat taxík.",
+          "exUk": "Вибачте, мушу викликати таксі."
+        },
+        {
+          "cs": "Sdílené kolo",
+          "uk": "спільний велосипед",
+          "say": "сділене коло",
+          "exCs": "Děkuju, chci sdílené kolo.",
+          "exUk": "Дякую, хочу спільний велосипед."
+        },
+        {
+          "cs": "Přecházet silnici",
+          "uk": "переходити дорогу",
+          "say": "пржехазет сільніці",
+          "exCs": "Ahoj, musíme přecházet silnici.",
+          "exUk": "Привіт, нам треба переходити дорогу."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що двері не зачиняються. Що кажеш?",
+          "right": "Dveře se nezavírají.",
+          "wrong": [
+            "Musím zavolat taxík.",
+            "Chci sdílené kolo."
+          ],
+          "why": "Dveře se nezavírají — двері не зачиняються."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Двері не зачиняються.",
+          "right": "Dobrý den, dveře se nezavírají.",
+          "wrong": [
+            "Dobrý den, se nezavírají dveře je.",
+            "Je dobrý den dveře se nezavírají."
+          ],
+          "why": "Dveře se nezavírají — двері не зачиняються."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, мушу викликати таксі». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, musím zavolat taxík.",
+          "why": "Zavolat taxík — викликати таксі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "двері не зачиняються",
+              "Dveře se nezavírají"
+            ],
+            [
+              "йти тротуаром",
+              "Jít po chodníku"
+            ],
+            [
+              "викликати таксі",
+              "Zavolat taxík"
+            ],
+            [
+              "спільний велосипед",
+              "Sdílené kolo"
+            ],
+            [
+              "переходити дорогу",
+              "Přecházet silnici"
+            ]
+          ],
+          "why": "Це про дорогу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Jít po chodníku. Zavolat taxík. Káva je tady.",
+          "statement": "Це про дорогу.",
+          "answer": true,
+          "why": "Jít po chodníku — йти тротуаром."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вулиці.",
+          "dialogue": [
+            [
+              "Друг",
+              "Autobus nejede."
+            ],
+            [
+              "Ty",
+              "Promiňte, musím zavolat taxík."
+            ]
+          ],
+          "right": "Ти кажеш, що мусиш викликати таксі.",
+          "wrong": [
+            "Ти кажеш, що підеш спати в автобусі.",
+            "Ти кажеш, що таксі не існує."
+          ],
+          "why": "Zavolat taxík — викликати таксі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «велосипед» без діакритики.",
+          "sentence": "Děkuju, chci sdílené ___.",
+          "answers": [
+            "kolo"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Sdílené kolo — спільний велосипед."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Переходити дорогу.",
+          "sentence": "Ahoj, musíme [přecházet silnici|jít po chodníku].",
+          "why": "Přecházet silnici — переходити дорогу."
+        }
+      ]
+    },
+    {
+      "title": "З життя: оголошення в транспорті",
+      "goal": "Прочитати повідомлення про зміни рейсів.",
+      "repeat": [
+        "Tramvaj nejede",
+        "Náhradní doprava",
+        "Dopravní zácpa",
+        "Revizor kontroluje",
+        "Koupit jízdenku v aplikaci",
+        "Poslední spoj",
+        "Noční autobus",
+        "Zavolat taxík"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення.",
+          "title": "Oznámení dopravce",
+          "fields": [
+            [
+              "Kdy",
+              "od pondělí, 8:00"
+            ],
+            [
+              "Co",
+              "tramvaj nejede, náhradní doprava"
+            ],
+            [
+              "Kde",
+              "poslední spoj, noční autobus"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "оголошення про зміни рейсів",
+          "wrong": [
+            "меню шкільної їдальні",
+            "рахунок за електрику"
+          ],
+          "why": "Tramvaj nejede, náhradní doprava: оголошення про зміни."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Kamarád (zpráva)",
+          "body": "Ahoj! Dnes tramvaj nejede a je tam dopravní zácpa. Je tu náhradní doprava nebo noční autobus. Poslední spoj je v jedenáct.",
+          "question": "Що пише друг?",
+          "right": "що трамвай не їде, їдь заміною або нічним автобусом",
+          "wrong": [
+            "що трамвай їде швидше, ніж завжди",
+            "що вдома лишатися не можна ніколи"
+          ],
+          "why": "Tramvaj nejede: трамвай не їде."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Revizor kontroluje»?",
+          "right": "контролер перевіряє",
+          "wrong": [
+            "окрема картина на стіні",
+            "стара кулінарна книга"
+          ],
+          "why": "Revizor kontroluje — контролер перевіряє."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "трамвай не їде",
+              "Tramvaj nejede"
+            ],
+            [
+              "заміна транспорту",
+              "Náhradní doprava"
+            ],
+            [
+              "затор",
+              "Dopravní zácpa"
+            ],
+            [
+              "останній рейс",
+              "Poslední spoj"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Нічний автобус.",
+          "right": "Dobrý den, noční autobus.",
+          "wrong": [
+            "Dobrý den, autobus noční je.",
+            "Je dobrý den noční autobus."
+          ],
+          "why": "Noční autobus — нічний автобус."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Díky! Koupit jízdenku v aplikaci budu hned. Když nepojede nic, musím zavolat taxík.",
+          "question": "Що відповідаєш ти?",
+          "right": "що купиш квиток і, якщо треба, візьмеш таксі",
+          "wrong": [
+            "що нічого не купиш і не поїдеш",
+            "що купиш сто квитків і сто таксі"
+          ],
+          "why": "Zavolat taxík: викликати таксі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Revizor kontroluje. Koupit jízdenku v aplikaci. Káva je tady.",
+          "statement": "Це про шкільний іспит.",
+          "answer": false,
+          "why": "Revizor kontroluje — контролер перевіряє."
+        }
+      ]
+    },
+    {
+      "title": "Гра: місто в русі",
+      "goal": "Закріпити слова про транспорт у грі.",
+      "repeat": [
+        "Metro stojí",
+        "Špatná zastávka",
+        "Stát v davu",
+        "Elektrokoloběžka",
+        "Hledat spoj",
+        "Dveře se nezavírají",
+        "Sdílené kolo",
+        "Přecházet silnici"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "метро стоїть",
+              "Metro stojí"
+            ],
+            [
+              "стояти в натовпі",
+              "Stát v davu"
+            ],
+            [
+              "електросамокат",
+              "Elektrokoloběžka"
+            ],
+            [
+              "шукати рейс",
+              "Hledat spoj"
+            ],
+            [
+              "спільний велосипед",
+              "Sdílené kolo"
+            ]
+          ],
+          "why": "Це слова про транспорт."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Kde jsi?",
+            "Ty: Metro stojí. Hledat spoj, ale špatná zastávka.",
+            "Kamarád: A co teď?",
+            "Ty: Sdílené kolo a přecházet silnici opatrně."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «двері не зачиняються»?",
+          "right": "Dveře se nezavírají",
+          "wrong": [
+            "Metro stojí",
+            "Sdílené kolo"
+          ],
+          "why": "Dveře se nezavírají — двері не зачиняються."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, elektrokoloběžka. Stát v davu.",
+          "statement": "Це про транспорт.",
+          "answer": true,
+          "why": "Stát v davu — стояти в натовпі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не та зупинка.",
+          "right": "Dobrý den, špatná zastávka.",
+          "wrong": [
+            "Dobrý den, zastávka špatná je.",
+            "Je dobrý den špatná zastávka."
+          ],
+          "why": "Špatná zastávka — не та зупинка."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Metro} stojí.",
+            "{Sdílené} kolo.",
+            "{Hledat} spoj."
+          ],
+          "extra": [
+            "tramvaj"
+          ],
+          "why": "Це фрази про транспорт."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це електросамокат». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je elektrokoloběžka.",
+          "why": "Elektrokoloběžka — електросамокат."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «дорогу» без діакритики.",
+          "sentence": "Ahoj, musíme přecházet ___.",
+          "answers": [
+            "silnici"
+          ],
+          "hint": "Сім літер, починається на s.",
+          "why": "Přecházet silnici — переходити дорогу."
+        }
+      ]
+    }
+  ]
+}

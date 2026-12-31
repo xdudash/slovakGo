@@ -1,0 +1,1336 @@
+{
+  "id": "cs-b1-u042",
+  "lessons": [
+    {
+      "title": "Запис до лікаря",
+      "goal": "Записатися до лікаря й знайти ординацію.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Objednat se k lékaři",
+          "uk": "записатися до лікаря",
+          "say": "обєднат се к лекаржі",
+          "exCs": "Ahoj, můj plán je objednat se k lékaři.",
+          "exUk": "Привіт, мій план — записатися до лікаря."
+        },
+        {
+          "cs": "Čekárna u lékaře",
+          "uk": "приймальня в лікаря",
+          "say": "чекарна у лекарже",
+          "exCs": "Dobrý den, to je čekárna u lékaře.",
+          "exUk": "Добрий день, це приймальня в лікаря."
+        },
+        {
+          "cs": "Ordinace praktického lékaře",
+          "uk": "кабінет сімейного лікаря",
+          "say": "ординаце практіцкего лекарже",
+          "exCs": "Promiňte, to je ordinace praktického lékaře.",
+          "exUk": "Вибачте, це кабінет сімейного лікаря."
+        },
+        {
+          "cs": "Termín na příští týden",
+          "uk": "запис на наступний тиждень",
+          "say": "термін на пржішті тіден",
+          "exCs": "Děkuju, to je termín na příští týden.",
+          "exUk": "Дякую, це запис на наступний тиждень."
+        },
+        {
+          "cs": "Sestra v ordinaci",
+          "uk": "медсестра в кабінеті",
+          "say": "сестра в ординаці",
+          "exCs": "Ahoj, to je sestra v ordinaci.",
+          "exUk": "Привіт, це медсестра в кабінеті."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що плануєш записатися до лікаря. Що кажеш?",
+          "right": "Můj plán je objednat se k lékaři.",
+          "wrong": [
+            "To je čekárna u lékaře.",
+            "To je sestra v ordinaci."
+          ],
+          "why": "Objednat se k lékaři — записатися до лікаря."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "записатися до лікаря",
+              "Objednat se k lékaři"
+            ],
+            [
+              "приймальня в лікаря",
+              "Čekárna u lékaře"
+            ],
+            [
+              "кабінет сімейного лікаря",
+              "Ordinace praktického lékaře"
+            ],
+            [
+              "запис на наступний тиждень",
+              "Termín na příští týden"
+            ],
+            [
+              "медсестра в кабінеті",
+              "Sestra v ordinaci"
+            ]
+          ],
+          "why": "Це про візит до лікаря."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Čekárna u lékaře. Sestra v ordinaci. Káva je tady.",
+          "statement": "Це про візит до лікаря.",
+          "answer": true,
+          "why": "Čekárna u lékaře — приймальня в лікаря."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У клініці.",
+          "dialogue": [
+            [
+              "Медсестра",
+              "Dobrý den, co si přejete?"
+            ],
+            [
+              "Ty",
+              "Promiňte, to je ordinace praktického lékaře."
+            ]
+          ],
+          "right": "Ти кажеш, що це кабінет сімейного лікаря.",
+          "wrong": [
+            "Ти кажеш, що кабінет вміє танцювати.",
+            "Ти кажеш, що клініки не існує."
+          ],
+          "why": "Ordinace praktického lékaře — кабінет сімейного лікаря."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «тиждень» без діакритики.",
+          "sentence": "Děkuju, to je termín na příští ___.",
+          "answers": [
+            "tyden"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Termín na příští týden — запис на наступний тиждень."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Медсестра в кабінеті.",
+          "sentence": "Ahoj, to je [sestra v ordinaci|čekárna u lékaře].",
+          "why": "Sestra v ordinaci — медсестра в кабінеті."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Приймальня в лікаря.",
+          "right": "Dobrý den, čekárna u lékaře.",
+          "wrong": [
+            "Dobrý den, u lékaře čekárna je.",
+            "Je dobrý den čekárna u lékaře."
+          ],
+          "why": "Čekárna u lékaře — приймальня в лікаря."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це медсестра в кабінеті». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je sestra v ordinaci.",
+          "why": "Sestra v ordinaci — медсестра в кабінеті."
+        }
+      ]
+    },
+    {
+      "title": "Папери в ординації",
+      "goal": "Назвати папери, які потрібні в ординації.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Zdravotní průkaz",
+          "uk": "медична картка",
+          "say": "здравотні пруказ",
+          "exCs": "Ahoj, to je zdravotní průkaz.",
+          "exUk": "Привіт, це медична картка."
+        },
+        {
+          "cs": "Očkovací průkaz",
+          "uk": "картка щеплень",
+          "say": "очковаці пруказ",
+          "exCs": "Dobrý den, to je očkovací průkaz.",
+          "exUk": "Добрий день, це картка щеплень."
+        },
+        {
+          "cs": "Vyplnit dotazník",
+          "uk": "заповнити анкету",
+          "say": "виплніт дотазнік",
+          "exCs": "Promiňte, musím vyplnit dotazník.",
+          "exUk": "Вибачте, мушу заповнити анкету."
+        },
+        {
+          "cs": "Recept od lékaře",
+          "uk": "рецепт від лікаря",
+          "say": "рецепт од лекарже",
+          "exCs": "Děkuju, to je recept od lékaře.",
+          "exUk": "Дякую, це рецепт від лікаря."
+        },
+        {
+          "cs": "Omluvenka ze školy",
+          "uk": "пояснювальна зі школи",
+          "say": "омлувенка зе школі",
+          "exCs": "Ahoj, to je omluvenka ze školy.",
+          "exUk": "Привіт, це пояснювальна зі школи."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що мусиш заповнити анкету. Що кажеш?",
+          "right": "Musím vyplnit dotazník.",
+          "wrong": [
+            "To je očkovací průkaz.",
+            "To je recept od lékaře."
+          ],
+          "why": "Vyplnit dotazník — заповнити анкету."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Očkovací průkaz. Zdravotní průkaz. Káva je tady.",
+          "statement": "Це про папери.",
+          "answer": true,
+          "why": "Zdravotní průkaz — медична картка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля реєстрації.",
+          "dialogue": [
+            [
+              "Медсестра",
+              "Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Promiňte, musím vyplnit dotazník."
+            ]
+          ],
+          "right": "Ти кажеш, що мусиш заповнити анкету.",
+          "wrong": [
+            "Ти кажеш, що анкета втекла.",
+            "Ти кажеш, що реєстрації нема."
+          ],
+          "why": "Vyplnit dotazník — заповнити анкету."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «лікаря» без діакритики.",
+          "sentence": "Děkuju, to je recept od ___.",
+          "answers": [
+            "lekare"
+          ],
+          "hint": "Шість літер, починається на l.",
+          "why": "Recept od lékaře — рецепт від лікаря."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Пояснювальна зі школи.",
+          "sentence": "Ahoj, to je [omluvenka ze školy|zdravotní průkaz].",
+          "why": "Omluvenka ze školy — пояснювальна зі школи."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Картка щеплень.",
+          "right": "Dobrý den, očkovací průkaz.",
+          "wrong": [
+            "Dobrý den, průkaz očkovací je.",
+            "Je dobrý den očkovací průkaz."
+          ],
+          "why": "Očkovací průkaz — картка щеплень."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це медична картка». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je zdravotní průkaz.",
+          "why": "Zdravotní průkaz — медична картка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "медична картка",
+              "Zdravotní průkaz"
+            ],
+            [
+              "картка щеплень",
+              "Očkovací průkaz"
+            ],
+            [
+              "заповнити анкету",
+              "Vyplnit dotazník"
+            ],
+            [
+              "рецепт від лікаря",
+              "Recept od lékaře"
+            ],
+            [
+              "пояснювальна зі школи",
+              "Omluvenka ze školy"
+            ]
+          ],
+          "why": "Це про папери."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: візит до лікаря",
+      "goal": "Повторити слова про візит до лікаря.",
+      "repeat": [
+        "Objednat se k lékaři",
+        "Čekárna u lékaře",
+        "Ordinace praktického lékaře",
+        "Termín na příští týden",
+        "Zdravotní průkaz",
+        "Očkovací průkaz",
+        "Recept od lékaře",
+        "Vyplnit dotazník"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "записатися до лікаря",
+              "Objednat se k lékaři"
+            ],
+            [
+              "приймальня в лікаря",
+              "Čekárna u lékaře"
+            ],
+            [
+              "медична картка",
+              "Zdravotní průkaz"
+            ],
+            [
+              "картка щеплень",
+              "Očkovací průkaz"
+            ],
+            [
+              "рецепт від лікаря",
+              "Recept od lékaře"
+            ]
+          ],
+          "why": "Це слова про візит до лікаря."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, ordinace praktického lékaře?",
+            "Sestra: Ano. Termín na příští týden.",
+            "Ty: Děkuju. Musím vyplnit dotazník.",
+            "Sestra: Dobře."
+          ],
+          "why": "Спершу ти, потім медсестра."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «запис на наступний тиждень»?",
+          "right": "Termín na příští týden",
+          "wrong": [
+            "Zdravotní průkaz",
+            "Recept od lékaře"
+          ],
+          "why": "Termín na příští týden — запис на наступний тиждень."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, čekárna u lékaře. Očkovací průkaz.",
+          "statement": "Це про візит до лікаря.",
+          "answer": true,
+          "why": "Očkovací průkaz — картка щеплень."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Promiňte, [zdravotní průkaz|vyplnit dotazník].",
+          "why": "Zdravotní průkaz — медична картка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «лікарі» без діакритики.",
+          "sentence": "Dobrý den, to je čekárna u ___.",
+          "answers": [
+            "lekare"
+          ],
+          "hint": "Шість літер, починається на l.",
+          "why": "Čekárna u lékaře — приймальня в лікаря."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Записатися до лікаря.",
+          "right": "Ahoj, můj plán je objednat se k lékaři.",
+          "wrong": [
+            "Ahoj, můj plán je k lékaři objednat se.",
+            "Je ahoj můj plán je objednat se k lékaři."
+          ],
+          "why": "Objednat se k lékaři — записатися до лікаря."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це рецепт від лікаря». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je recept od lékaře.",
+          "why": "Recept od lékaře — рецепт від лікаря."
+        }
+      ]
+    },
+    {
+      "title": "Огляд",
+      "goal": "Назвати, що роблять на огляді.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Změřit teplotu",
+          "uk": "виміряти температуру",
+          "say": "змєржіт теплоту",
+          "exCs": "Ahoj, musím změřit teplotu.",
+          "exUk": "Привіт, мушу виміряти температуру."
+        },
+        {
+          "cs": "Rentgen ruky",
+          "uk": "рентген руки",
+          "say": "рентген руки",
+          "exCs": "Dobrý den, to je rentgen ruky.",
+          "exUk": "Добрий день, це рентген руки."
+        },
+        {
+          "cs": "Vstupní vyšetření",
+          "uk": "первинний огляд",
+          "say": "вступні вишетржені",
+          "exCs": "Promiňte, to je vstupní vyšetření.",
+          "exUk": "Вибачте, це первинний огляд."
+        },
+        {
+          "cs": "Krevní tlak",
+          "uk": "артеріальний тиск",
+          "say": "кревні тлак",
+          "exCs": "Děkuju, to je krevní tlak.",
+          "exUk": "Дякую, це артеріальний тиск."
+        },
+        {
+          "cs": "Výsledky vyšetření",
+          "uk": "результати огляду",
+          "say": "віследкі вишетржені",
+          "exCs": "Ahoj, to jsou výsledky vyšetření.",
+          "exUk": "Привіт, це результати огляду."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що мусиш виміряти температуру. Що кажеш?",
+          "right": "Musím změřit teplotu.",
+          "wrong": [
+            "To je rentgen ruky.",
+            "To je krevní tlak."
+          ],
+          "why": "Změřit teplotu — виміряти температуру."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У кабінеті.",
+          "dialogue": [
+            [
+              "Лікар",
+              "Dobrý den, co děláme?"
+            ],
+            [
+              "Ty",
+              "Promiňte, to je vstupní vyšetření."
+            ]
+          ],
+          "right": "Ти кажеш, що це первинний огляд.",
+          "wrong": [
+            "Ти кажеш, що огляд пішов на пляж.",
+            "Ти кажеш, що кабінету нема."
+          ],
+          "why": "Vstupní vyšetření — первинний огляд."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «тиск» без діакритики.",
+          "sentence": "Děkuju, to je krevní ___.",
+          "answers": [
+            "tlak"
+          ],
+          "hint": "Чотири літери, починається на t.",
+          "why": "Krevní tlak — артеріальний тиск."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Результати огляду.",
+          "sentence": "Ahoj, to jsou [výsledky vyšetření|rentgen ruky].",
+          "why": "Výsledky vyšetření — результати огляду."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Виміряти температуру.",
+          "right": "Ahoj, musím změřit teplotu.",
+          "wrong": [
+            "Ahoj, musím teplotu změřit se.",
+            "Je ahoj musím změřit teplotu."
+          ],
+          "why": "Změřit teplotu — виміряти температуру."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мушу виміряти температуру». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, musím změřit teplotu.",
+          "why": "Změřit teplotu — виміряти температуру."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "виміряти температуру",
+              "Změřit teplotu"
+            ],
+            [
+              "рентген руки",
+              "Rentgen ruky"
+            ],
+            [
+              "первинний огляд",
+              "Vstupní vyšetření"
+            ],
+            [
+              "артеріальний тиск",
+              "Krevní tlak"
+            ],
+            [
+              "результати огляду",
+              "Výsledky vyšetření"
+            ]
+          ],
+          "why": "Це про огляд."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Krevní tlak. Rentgen ruky. Káva je tady.",
+          "statement": "Це про огляд.",
+          "answer": true,
+          "why": "Rentgen ruky — рентген руки."
+        }
+      ]
+    },
+    {
+      "title": "В аптеці",
+      "goal": "Попросити потрібне в аптеці.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Lékárna na rohu",
+          "uk": "аптека на розі",
+          "say": "лекарна на роху",
+          "exCs": "Ahoj, to je lékárna na rohu.",
+          "exUk": "Привіт, це аптека на розі."
+        },
+        {
+          "cs": "Léky na předpis",
+          "uk": "ліки за рецептом",
+          "say": "леки на пржедпіс",
+          "exCs": "Dobrý den, to jsou léky na předpis.",
+          "exUk": "Добрий день, це ліки за рецептом."
+        },
+        {
+          "cs": "Náplast na ránu",
+          "uk": "пластир на рану",
+          "say": "напласт на рану",
+          "exCs": "Promiňte, to je náplast na ránu.",
+          "exUk": "Вибачте, це пластир на рану."
+        },
+        {
+          "cs": "Léky bez receptu",
+          "uk": "ліки без рецепта",
+          "say": "леки без рецепту",
+          "exCs": "Děkuju, to jsou léky bez receptu.",
+          "exUk": "Дякую, це ліки без рецепта."
+        },
+        {
+          "cs": "Sirup pro děti",
+          "uk": "сироп для дітей",
+          "say": "сіруп про дєті",
+          "exCs": "Ahoj, to je sirup pro děti.",
+          "exUk": "Привіт, це сироп для дітей."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти показуєш аптеку на розі. Що кажеш?",
+          "right": "To je lékárna na rohu.",
+          "wrong": [
+            "To je náplast na ránu.",
+            "To je sirup pro děti."
+          ],
+          "why": "Lékárna na rohu — аптека на розі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «рецепта» без діакритики.",
+          "sentence": "Děkuju, to jsou léky bez ___.",
+          "answers": [
+            "receptu"
+          ],
+          "hint": "Сім літер, починається на r.",
+          "why": "Léky bez receptu — ліки без рецепта."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Сироп для дітей.",
+          "sentence": "Ahoj, to je [sirup pro děti|lékárna na rohu].",
+          "why": "Sirup pro děti — сироп для дітей."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ліки за рецептом.",
+          "right": "Dobrý den, léky na předpis.",
+          "wrong": [
+            "Dobrý den, na předpis léky jsou.",
+            "Je dobrý den léky na předpis."
+          ],
+          "why": "Léky na předpis — ліки за рецептом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це аптека на розі». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je lékárna na rohu.",
+          "why": "Lékárna na rohu — аптека на розі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "аптека на розі",
+              "Lékárna na rohu"
+            ],
+            [
+              "ліки за рецептом",
+              "Léky na předpis"
+            ],
+            [
+              "пластир на рану",
+              "Náplast na ránu"
+            ],
+            [
+              "ліки без рецепта",
+              "Léky bez receptu"
+            ],
+            [
+              "сироп для дітей",
+              "Sirup pro děti"
+            ]
+          ],
+          "why": "Це про аптеку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lékárna na rohu. Náplast na ránu. Káva je tady.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Náplast na ránu — пластир на рану."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аптеці.",
+          "dialogue": [
+            [
+              "Аптекар",
+              "Dobrý den, co to bude?"
+            ],
+            [
+              "Ty",
+              "Promiňte, to jsou léky bez receptu."
+            ]
+          ],
+          "right": "Ти кажеш, що це ліки без рецепта.",
+          "wrong": [
+            "Ти кажеш, що ліки вміють співати.",
+            "Ти кажеш, що аптеки нема."
+          ],
+          "why": "Léky bez receptu — ліки без рецепта."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в клініці",
+      "goal": "Поговорити з медсестрою в клініці.",
+      "repeat": [
+        "Objednat se k lékaři",
+        "Sestra v ordinaci",
+        "Zdravotní průkaz",
+        "Změřit teplotu",
+        "Krevní tlak",
+        "Lékárna na rohu",
+        "Léky na předpis",
+        "Náplast na ránu"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Ahoj, můj plán je objednat se k lékaři.",
+            "Sestra: Zdravotní průkaz, prosím.",
+            "Ty: Děkuju. Musím změřit teplotu a krevní tlak?",
+            "Sestra: Ano. Pak lékárna na rohu."
+          ],
+          "why": "Спершу ти, потім медсестра."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля вікна.",
+          "dialogue": [
+            [
+              "Аптекар",
+              "Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Promiňte, léky na předpis. Náplast na ránu."
+            ]
+          ],
+          "right": "Ти просиш ліки за рецептом і пластир.",
+          "wrong": [
+            "Ти просиш велосипед і гітару.",
+            "Ти просиш піцу і м’яч."
+          ],
+          "why": "Léky na předpis — ліки за рецептом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це медична картка». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je zdravotní průkaz.",
+          "why": "Zdravotní průkaz — медична картка."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Аптека на розі",
+              "Lékárna na rohu."
+            ],
+            [
+              "Ліки за рецептом",
+              "Léky na předpis."
+            ],
+            [
+              "Пластир на рану",
+              "Náplast na ránu."
+            ],
+            [
+              "Артеріальний тиск",
+              "Krevní tlak."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Виміряти температуру.",
+          "right": "Promiňte, musím změřit teplotu.",
+          "wrong": [
+            "Promiňte, teplotu musím změřit se.",
+            "Je promiňte musím změřit teplotu."
+          ],
+          "why": "Změřit teplotu — виміряти температуру."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sestra v ordinaci. Zdravotní průkaz. Káva je tady.",
+          "statement": "Це про клініку.",
+          "answer": true,
+          "why": "Sestra v ordinaci — медсестра в кабінеті."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «артеріальний тиск»?",
+          "right": "Krevní tlak",
+          "wrong": [
+            "Náplast na ránu",
+            "Lékárna na rohu"
+          ],
+          "why": "Krevní tlak — артеріальний тиск."
+        }
+      ]
+    },
+    {
+      "title": "Швидка допомога й черга",
+      "goal": "Назвати слова про швидку допомогу й чергу.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Zavolat sanitku",
+          "uk": "викликати швидку",
+          "say": "заволат санітку",
+          "exCs": "Ahoj, musím zavolat sanitku.",
+          "exUk": "Привіт, мушу викликати швидку."
+        },
+        {
+          "cs": "Zubní ambulance",
+          "uk": "стоматологічний кабінет",
+          "say": "зубні амбуланце",
+          "exCs": "Dobrý den, to je zubní ambulance.",
+          "exUk": "Добрий день, це стоматологічний кабінет."
+        },
+        {
+          "cs": "Čekat na řadu",
+          "uk": "чекати на чергу",
+          "say": "чекат на ржаду",
+          "exCs": "Promiňte, musím čekat na řadu.",
+          "exUk": "Вибачте, мушу чекати своєї черги."
+        },
+        {
+          "cs": "Pohotovost v noci",
+          "uk": "черговий пункт уночі",
+          "say": "поготовост в ноці",
+          "exCs": "Děkuju, to je pohotovost v noci.",
+          "exUk": "Дякую, це черговий пункт уночі."
+        },
+        {
+          "cs": "Jít na kontrolu",
+          "uk": "піти на контроль",
+          "say": "йіт на контролу",
+          "exCs": "Ahoj, musím jít na kontrolu.",
+          "exUk": "Привіт, мушу піти на контроль."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що мусиш чекати своєї черги. Що кажеш?",
+          "right": "Musím čekat na řadu.",
+          "wrong": [
+            "To je zubní ambulance.",
+            "To je pohotovost v noci."
+          ],
+          "why": "Čekat na řadu — чекати на чергу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Піти на контроль.",
+          "sentence": "Ahoj, musím [jít na kontrolu|zavolat sanitku].",
+          "why": "Jít na kontrolu — піти на контроль."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Стоматологічний кабінет.",
+          "right": "Dobrý den, zubní ambulance.",
+          "wrong": [
+            "Dobrý den, ambulance zubní je.",
+            "Je dobrý den zubní ambulance."
+          ],
+          "why": "Zubní ambulance — стоматологічний кабінет."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, мушу піти на контроль». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, musím jít na kontrolu.",
+          "why": "Jít na kontrolu — піти на контроль."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "викликати швидку",
+              "Zavolat sanitku"
+            ],
+            [
+              "стоматологічний кабінет",
+              "Zubní ambulance"
+            ],
+            [
+              "чекати на чергу",
+              "Čekat na řadu"
+            ],
+            [
+              "черговий пункт уночі",
+              "Pohotovost v noci"
+            ],
+            [
+              "піти на контроль",
+              "Jít na kontrolu"
+            ]
+          ],
+          "why": "Це про клініку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zubní ambulance. Pohotovost v noci. Káva je tady.",
+          "statement": "Це про клініку.",
+          "answer": true,
+          "why": "Zubní ambulance — стоматологічний кабінет."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У коридорі клініки.",
+          "dialogue": [
+            [
+              "Медсестра",
+              "Prosím, počkejte."
+            ],
+            [
+              "Ty",
+              "Promiňte, musím čekat na řadu."
+            ]
+          ],
+          "right": "Ти кажеш, що мусиш чекати своєї черги.",
+          "wrong": [
+            "Ти кажеш, що черга поїхала на курорт.",
+            "Ти кажеш, що коридору нема."
+          ],
+          "why": "Čekat na řadu — чекати на чергу."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вночі» без діакритики.",
+          "sentence": "Děkuju, to je pohotovost v ___.",
+          "answers": [
+            "noci"
+          ],
+          "hint": "Чотири літери, починається на n.",
+          "why": "Pohotovost v noci — черговий пункт уночі."
+        }
+      ]
+    },
+    {
+      "title": "Лікарняний і таблетки",
+      "goal": "Назвати слова про лікарняний і аптеку.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Nemocenská na týden",
+          "uk": "лікарняний на тиждень",
+          "say": "немоценска на тіден",
+          "exCs": "Ahoj, to je nemocenská na týden.",
+          "exUk": "Привіт, це лікарняний на тиждень."
+        },
+        {
+          "cs": "Lékárník poradí",
+          "uk": "аптекар підкаже",
+          "say": "лекарнік пораді",
+          "exCs": "Promiňte, lékárník poradí.",
+          "exUk": "Вибачте, аптекар підкаже."
+        },
+        {
+          "cs": "Nechat si změřit tlak",
+          "uk": "дати виміряти тиск",
+          "say": "нехат сі змєржіт тлак",
+          "exCs": "Ahoj, můj plán je nechat si změřit tlak.",
+          "exUk": "Привіт, мій план — дати виміряти тиск."
+        },
+        {
+          "cs": "Balení tablet",
+          "uk": "упаковка таблеток",
+          "say": "балені таблет",
+          "exCs": "Dobrý den, to je balení tablet.",
+          "exUk": "Добрий день, це упаковка таблеток."
+        },
+        {
+          "cs": "Injekce v paži",
+          "uk": "укол у руку",
+          "say": "інекце в пажі",
+          "exCs": "Děkuju, to je injekce v paži.",
+          "exUk": "Дякую, це укол у руку."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що аптекар підкаже. Що кажеш?",
+          "right": "Lékárník poradí.",
+          "wrong": [
+            "To je balení tablet.",
+            "To je injekce v paži."
+          ],
+          "why": "Lékárník poradí — аптекар підкаже."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Дати виміряти тиск.",
+          "right": "Ahoj, můj plán je nechat si změřit tlak.",
+          "wrong": [
+            "Ahoj, můj plán je tlak nechat si změřit.",
+            "Je ahoj můj plán je nechat si změřit tlak."
+          ],
+          "why": "Nechat si změřit tlak — дати виміряти тиск."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, аптекар підкаже». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, lékárník poradí.",
+          "why": "Lékárník poradí — аптекар підкаже."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "лікарняний на тиждень",
+              "Nemocenská na týden"
+            ],
+            [
+              "аптекар підкаже",
+              "Lékárník poradí"
+            ],
+            [
+              "дати виміряти тиск",
+              "Nechat si změřit tlak"
+            ],
+            [
+              "упаковка таблеток",
+              "Balení tablet"
+            ],
+            [
+              "укол у руку",
+              "Injekce v paži"
+            ]
+          ],
+          "why": "Це про аптеку й лікарню."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Balení tablet. Lékárník poradí. Káva je tady.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Balení tablet — упаковка таблеток."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На прийомі.",
+          "dialogue": [
+            [
+              "Лікар",
+              "Co potřebujete?"
+            ],
+            [
+              "Ty",
+              "Ahoj, to je nemocenská na týden."
+            ]
+          ],
+          "right": "Ти кажеш, що це лікарняний на тиждень.",
+          "wrong": [
+            "Ти кажеш, що лікарняний пішов у кіно.",
+            "Ти кажеш, що лікаря нема."
+          ],
+          "why": "Nemocenská na týden — лікарняний на тиждень."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «таблеток» без діакритики.",
+          "sentence": "Dobrý den, to je balení ___.",
+          "answers": [
+            "tablet"
+          ],
+          "hint": "Шість літер, починається на t.",
+          "why": "Balení tablet — упаковка таблеток."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Укол у руку.",
+          "sentence": "Děkuju, to je [injekce v paži|balení tablet].",
+          "why": "Injekce v paži — укол у руку."
+        }
+      ]
+    },
+    {
+      "title": "З життя: оголошення в клініці",
+      "goal": "Прочитати оголошення в клініці.",
+      "repeat": [
+        "Pohotovost v noci",
+        "Zavolat sanitku",
+        "Zubní ambulance",
+        "Čekat na řadu",
+        "Nemocenská na týden",
+        "Omluvenka ze školy",
+        "Výsledky vyšetření",
+        "Rentgen ruky"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення.",
+          "title": "Zubní ambulance",
+          "fields": [
+            [
+              "Kdy",
+              "pohotovost v noci"
+            ],
+            [
+              "Pozor",
+              "čekat na řadu"
+            ],
+            [
+              "Papíry",
+              "omluvenka ze školy, nemocenská na týden"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "оголошення в клініці",
+          "wrong": [
+            "меню кафе",
+            "розклад потягів"
+          ],
+          "why": "Zubní ambulance, čekat na řadu: оголошення в клініці."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Ordinace (zpráva)",
+          "body": "Dobrý den! Rentgen ruky je hotový. Výsledky vyšetření najdete v ordinaci. Zubní ambulance má jiný vchod. Čekat na řadu prosím v čekárně.",
+          "question": "Що пише ординація?",
+          "right": "що рентген готовий",
+          "wrong": [
+            "що рентген загубився",
+            "що клініка зачинена назавжди"
+          ],
+          "why": "Rentgen ruky: рентген руки."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Omluvenka ze školy»?",
+          "right": "пояснювальна зі школи",
+          "wrong": [
+            "сад біля озера",
+            "стара книга в шафі"
+          ],
+          "why": "Omluvenka ze školy — пояснювальна зі школи."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "рентген руки",
+              "Rentgen ruky"
+            ],
+            [
+              "результати огляду",
+              "Výsledky vyšetření"
+            ],
+            [
+              "викликати швидку",
+              "Zavolat sanitku"
+            ],
+            [
+              "лікарняний на тиждень",
+              "Nemocenská na týden"
+            ]
+          ],
+          "why": "Це слова про клініку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Чекати на чергу.",
+          "right": "Promiňte, musím čekat na řadu.",
+          "wrong": [
+            "Promiňte, na řadu čekat musím se.",
+            "Je promiňte musím čekat na řadu."
+          ],
+          "why": "Čekat na řadu — чекати на чергу."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Děkuju! Omluvenka ze školy je hotová. Nemocenská na týden je v pořádku. Zavolat sanitku nemusím.",
+          "question": "Що відповідаєш ти?",
+          "right": "що все гаразд і швидка не потрібна",
+          "wrong": [
+            "що тобі потрібна ракета",
+            "що школа переїхала"
+          ],
+          "why": "Omluvenka ze školy: пояснювальна зі школи."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zavolat sanitku. Pohotovost v noci. Káva je tady.",
+          "statement": "Це про шкільний іспит.",
+          "answer": false,
+          "why": "Pohotovost v noci — черговий пункт уночі."
+        }
+      ]
+    },
+    {
+      "title": "Гра: лікарня й аптека",
+      "goal": "Закріпити слова про лікаря й аптеку в грі.",
+      "repeat": [
+        "Čekárna u lékaře",
+        "Sirup pro děti",
+        "Léky bez receptu",
+        "Lékárník poradí",
+        "Injekce v paži",
+        "Balení tablet",
+        "Sestra v ordinaci",
+        "Lékárna na rohu"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "приймальня в лікаря",
+              "Čekárna u lékaře"
+            ],
+            [
+              "сироп для дітей",
+              "Sirup pro děti"
+            ],
+            [
+              "упаковка таблеток",
+              "Balení tablet"
+            ],
+            [
+              "укол у руку",
+              "Injekce v paži"
+            ],
+            [
+              "аптека на розі",
+              "Lékárna na rohu"
+            ]
+          ],
+          "why": "Це слова про лікаря й аптеку."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, lékárník poradí?",
+            "Lékárník: Ano. Léky bez receptu.",
+            "Ty: A sestra v ordinaci?",
+            "Lékárník: To je jinde."
+          ],
+          "why": "Спершу ти, потім аптекар."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «ліки без рецепта»?",
+          "right": "Léky bez receptu",
+          "wrong": [
+            "Sirup pro děti",
+            "Čekárna u lékaře"
+          ],
+          "why": "Léky bez receptu — ліки без рецепта."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, balení tablet. Sirup pro děti.",
+          "statement": "Це про аптеку.",
+          "answer": true,
+          "why": "Sirup pro děti — сироп для дітей."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Аптекар підкаже.",
+          "right": "Dobrý den, lékárník poradí.",
+          "wrong": [
+            "Dobrý den, poradí lékárník je.",
+            "Je dobrý den lékárník poradí."
+          ],
+          "why": "Lékárník poradí — аптекар підкаже."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Balení} tablet.",
+            "{Sirup} pro děti.",
+            "{Lékárna} na rohu."
+          ],
+          "extra": [
+            "injekce"
+          ],
+          "why": "Це фрази про аптеку."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це укол у руку». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je injekce v paži.",
+          "why": "Injekce v paži — укол у руку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «розі» без діакритики.",
+          "sentence": "Ahoj, to je lékárna na ___.",
+          "answers": [
+            "rohu"
+          ],
+          "hint": "Чотири літери, починається на r.",
+          "why": "Lékárna na rohu — аптека на розі."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1343 @@
+{
+ "id": "de-b1-u068",
+ "lessons": [
+  {
+   "title": "Даємо пораду",
+   "goal": "Порадити другові щось спробувати.",
+   "repeat": [
+    "Kaffee",
+    "warten",
+    "Ich weiß nicht",
+    "Versuch"
+   ],
+   "words": [
+    {
+     "cs": "Ich empfehle dir",
+     "uk": "раджу тобі",
+     "say": "іх емпфеле дір",
+     "exCs": "Hallo, ich empfehle dir das Buch.",
+     "exUk": "Привіт, раджу тобі цю книжку."
+    },
+    {
+     "cs": "Ich rate dir zu warten",
+     "uk": "раджу тобі зачекати",
+     "say": "іх рате дір цу вартен",
+     "exCs": "Hallo, ich rate dir zu warten.",
+     "exUk": "Привіт, раджу тобі зачекати."
+    },
+    {
+     "cs": "Probier es aus",
+     "uk": "спробуй це",
+     "say": "пробір ес аус",
+     "exCs": "Hallo, probier es aus.",
+     "exUk": "Привіт, спробуй це."
+    },
+    {
+     "cs": "Versuch es anders",
+     "uk": "спробуй інакше",
+     "say": "ферзух ес андерс",
+     "exCs": "Hallo, versuch es anders.",
+     "exUk": "Привіт, спробуй інакше."
+    },
+    {
+     "cs": "Probier ein neues Rezept",
+     "uk": "спробуй новий рецепт",
+     "say": "пробір айн нойес рецепт",
+     "exCs": "Hallo, probier ein neues Rezept.",
+     "exUk": "Привіт, спробуй новий рецепт."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти радиш другові зачекати. Що кажеш?",
+     "right": "Ich rate dir zu warten.",
+     "wrong": [
+      "Versuch es anders.",
+      "Probier es aus."
+     ],
+     "why": "Ich rate dir zu warten — раджу тобі зачекати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "раджу тобі",
+       "Ich empfehle dir"
+      ],
+      [
+       "раджу тобі зачекати",
+       "Ich rate dir zu warten"
+      ],
+      [
+       "спробуй це",
+       "Probier es aus"
+      ],
+      [
+       "спробуй інакше",
+       "Versuch es anders"
+      ],
+      [
+       "спробуй новий рецепт",
+       "Probier ein neues Rezept"
+      ]
+     ],
+     "why": "Це про поради."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Probier es aus. Ich empfehle dir. Der Kaffee ist hier.",
+     "statement": "Це про поради.",
+     "answer": true,
+     "why": "Probier es aus — спробуй це."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich weiß nicht, was ich tun soll."
+      ],
+      [
+       "Du",
+       "Hallo, probier ein neues Rezept."
+      ]
+     ],
+     "right": "Ти радиш спробувати новий рецепт.",
+     "wrong": [
+      "Ти кажеш, що рецепт — це гарна зелена гора.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Probier ein neues Rezept — спробуй новий рецепт."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «інакше» без діакритики.",
+     "sentence": "Hallo, versuch es ___.",
+     "answers": [
+      "anders"
+     ],
+     "hint": "Починається на a, шість літер.",
+     "why": "Versuch es anders — спробуй інакше."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Раджу тобі.",
+     "sentence": "Hallo, [ich empfehle dir|probier es aus] das Buch.",
+     "why": "Ich empfehle dir — раджу тобі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Спробуй це.",
+     "right": "Hallo, probier es aus.",
+     "wrong": [
+      "Hallo, das probier aus ist.",
+      "Ist Hallo probier es aus."
+     ],
+     "why": "Probier es aus — спробуй це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, раджу тобі зачекати». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich rate dir zu warten.",
+     "why": "Ich rate dir zu warten — раджу тобі зачекати."
+    }
+   ]
+  },
+  {
+   "title": "Гарна чи погана ідея",
+   "goal": "Висловити ставлення до плану.",
+   "repeat": [
+    "Kaffee",
+    "Idee",
+    "Gute Idee",
+    "warten"
+   ],
+   "words": [
+    {
+     "cs": "Das ist eine gute Idee",
+     "uk": "це гарна ідея",
+     "say": "дас іст айне ґуте ідее",
+     "exCs": "Hallo, das ist eine gute Idee.",
+     "exUk": "Привіт, це гарна ідея."
+    },
+    {
+     "cs": "Das ist keine gute Idee",
+     "uk": "це погана ідея",
+     "say": "дас іст кайне ґуте ідее",
+     "exCs": "Entschuldigung, das ist keine gute Idee.",
+     "exUk": "Вибачте, це погана ідея."
+    },
+    {
+     "cs": "An deiner Stelle würde ich",
+     "uk": "на твоєму місці я б",
+     "say": "ан дайнер штеле вюрде іх",
+     "exCs": "Hallo, an deiner Stelle würde ich warten.",
+     "exUk": "Привіт, на твоєму місці я б зачекав."
+    },
+    {
+     "cs": "Das liegt an dir",
+     "uk": "це залежить від тебе",
+     "say": "дас ліґт ан дір",
+     "exCs": "Hallo, das liegt an dir.",
+     "exUk": "Привіт, це залежить від тебе."
+    },
+    {
+     "cs": "Gute Wahl",
+     "uk": "гарний вибір",
+     "say": "ґуте валь",
+     "exCs": "Das ist eine gute Wahl.",
+     "exUk": "Це гарний вибір."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це гарна ідея. Що кажеш?",
+     "right": "Das ist eine gute Idee.",
+     "wrong": [
+      "Das ist keine gute Idee.",
+      "Das liegt an dir."
+     ],
+     "why": "Das ist eine gute Idee — це гарна ідея."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das ist keine gute Idee. Das ist eine gute Idee. Der Kaffee ist hier.",
+     "statement": "Це про ідею.",
+     "answer": true,
+     "why": "Das ist keine gute Idee — це погана ідея."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, was denkst du?"
+      ],
+      [
+       "Du",
+       "Hallo, an deiner Stelle würde ich warten."
+      ]
+     ],
+     "right": "Ти кажеш, що на його місці зачекав би.",
+     "wrong": [
+      "Ти кажеш, що місце — це велика жовта риба.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "An deiner Stelle würde ich — на твоєму місці я б."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тобі» без діакритики.",
+     "sentence": "Hallo, das liegt an ___.",
+     "answers": [
+      "dir"
+     ],
+     "hint": "Починається на d, три літери.",
+     "why": "Das liegt an dir — це залежить від тебе."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Гарний вибір.",
+     "sentence": "Das ist [eine gute Wahl|eine gute Idee].",
+     "why": "Gute Wahl — гарний вибір."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Гарний вибір.",
+     "right": "Das ist eine gute Wahl.",
+     "wrong": [
+      "Das Wahl gute ist ist.",
+      "Ist das ist eine gute Wahl."
+     ],
+     "why": "Gute Wahl — гарний вибір."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це гарна ідея». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das ist eine gute Idee.",
+     "why": "Das ist eine gute Idee — це гарна ідея."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це гарна ідея",
+       "Das ist eine gute Idee"
+      ],
+      [
+       "це погана ідея",
+       "Das ist keine gute Idee"
+      ],
+      [
+       "на твоєму місці я б",
+       "An deiner Stelle würde ich"
+      ],
+      [
+       "це залежить від тебе",
+       "Das liegt an dir"
+      ],
+      [
+       "гарний вибір",
+       "Gute Wahl"
+      ]
+     ],
+     "why": "Це про ставлення до плану."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: поради",
+   "goal": "Повторити слова про поради.",
+   "repeat": [
+    "Ich empfehle dir",
+    "Ich rate dir zu warten",
+    "Probier es aus",
+    "Versuch es anders",
+    "Das ist eine gute Idee",
+    "Das ist keine gute Idee",
+    "An deiner Stelle würde ich",
+    "Das liegt an dir"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "раджу тобі",
+       "Ich empfehle dir"
+      ],
+      [
+       "спробуй це",
+       "Probier es aus"
+      ],
+      [
+       "це гарна ідея",
+       "Das ist eine gute Idee"
+      ],
+      [
+       "на твоєму місці я б",
+       "An deiner Stelle würde ich"
+      ],
+      [
+       "це залежить від тебе",
+       "Das liegt an dir"
+      ]
+     ],
+     "why": "Це слова про поради."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, ich empfehle dir den Film.",
+      "Freund: Das ist keine gute Idee.",
+      "Du: Versuch es anders. Probier es aus.",
+      "Freund: An deiner Stelle würde ich warten. Das liegt an dir."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «спробуй інакше»?",
+     "right": "Versuch es anders",
+     "wrong": [
+      "Probier es aus",
+      "Das liegt an dir"
+     ],
+     "why": "Versuch es anders — спробуй інакше."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich rate dir zu warten. Das ist eine gute Idee.",
+     "statement": "Це про поради.",
+     "answer": true,
+     "why": "Ich rate dir zu warten — раджу тобі зачекати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це погана ідея.",
+     "sentence": "Entschuldigung, [das ist keine gute Idee|das liegt an dir].",
+     "why": "Das ist keine gute Idee — це погана ідея."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «зачекати» без діакритики.",
+     "sentence": "Hallo, ich rate dir zu ___.",
+     "answers": [
+      "warten"
+     ],
+     "hint": "Починається на w, шість літер.",
+     "why": "Ich rate dir zu warten — раджу тобі зачекати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "На твоєму місці я б.",
+     "right": "Hallo, an deiner Stelle würde ich warten.",
+     "wrong": [
+      "Hallo, Stelle an deiner würde ich warten ist.",
+      "Ist Hallo an deiner Stelle würde ich warten."
+     ],
+     "why": "An deiner Stelle würde ich — на твоєму місці я б."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це залежить від тебе». Почни зі слова «Hallo».",
+     "sentence": "Hallo, das liegt an dir.",
+     "why": "Das liegt an dir — це залежить від тебе."
+    }
+   ]
+  },
+  {
+   "title": "Підбадьорюємо",
+   "goal": "Підтримати друга добрим словом.",
+   "repeat": [
+    "Kaffee",
+    "morgen",
+    "Hallo",
+    "Daumen"
+   ],
+   "words": [
+    {
+     "cs": "Gib nicht auf",
+     "uk": "не здавайся",
+     "say": "ґіб ніхт ауф",
+     "exCs": "Hallo, gib nicht auf.",
+     "exUk": "Привіт, не здавайся."
+    },
+    {
+     "cs": "Gib dir Zeit",
+     "uk": "дай цьому час",
+     "say": "ґіб дір цайт",
+     "exCs": "Hallo, gib dir Zeit.",
+     "exUk": "Привіт, дай цьому час."
+    },
+    {
+     "cs": "Lass den Kopf nicht hängen",
+     "uk": "не вішай носа",
+     "say": "лас ден копф ніхт хенґен",
+     "exCs": "Hallo, lass den Kopf nicht hängen.",
+     "exUk": "Привіт, не вішай носа."
+    },
+    {
+     "cs": "Ich drücke dir die Daumen",
+     "uk": "тримаю за тебе кулаки",
+     "say": "іх дрюке дір ді даумен",
+     "exCs": "Hallo, ich drücke dir die Daumen.",
+     "exUk": "Привіт, тримаю за тебе кулаки."
+    },
+    {
+     "cs": "Glaub an dich",
+     "uk": "вір у себе",
+     "say": "ґлауб ан діх",
+     "exCs": "Hallo, glaub an dich.",
+     "exUk": "Привіт, вір у себе."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш другові не здаватися. Що кажеш?",
+     "right": "Gib nicht auf.",
+     "wrong": [
+      "Lass den Kopf nicht hängen.",
+      "Glaub an dich."
+     ],
+     "why": "Gib nicht auf — не здавайся."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich habe morgen eine Prüfung."
+      ],
+      [
+       "Du",
+       "Hallo, lass den Kopf nicht hängen."
+      ]
+     ],
+     "right": "Ти кажеш не вішати носа.",
+     "wrong": [
+      "Ти кажеш, що носа — це дуже смачний торт.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Lass den Kopf nicht hängen — не вішай носа."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «кулаки» без діакритики.",
+     "sentence": "Hallo, ich drücke dir die ___.",
+     "answers": [
+      "Daumen"
+     ],
+     "hint": "Починається на D, шість літер.",
+     "why": "Ich drücke dir die Daumen — тримаю за тебе кулаки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вір у себе.",
+     "sentence": "Hallo, [glaub an dich|gib nicht auf].",
+     "why": "Glaub an dich — вір у себе."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Вір у себе.",
+     "right": "Hallo, glaub an dich.",
+     "wrong": [
+      "Hallo, an dich glaub ist.",
+      "Ist Hallo glaub an dich."
+     ],
+     "why": "Glaub an dich — вір у себе."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не здавайся». Почни зі слова «Hallo».",
+     "sentence": "Hallo, gib nicht auf.",
+     "why": "Gib nicht auf — не здавайся."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "не здавайся",
+       "Gib nicht auf"
+      ],
+      [
+       "дай цьому час",
+       "Gib dir Zeit"
+      ],
+      [
+       "не вішай носа",
+       "Lass den Kopf nicht hängen"
+      ],
+      [
+       "тримаю за тебе кулаки",
+       "Ich drücke dir die Daumen"
+      ],
+      [
+       "вір у себе",
+       "Glaub an dich"
+      ]
+     ],
+     "why": "Це про підтримку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gib dir Zeit. Gib nicht auf. Der Kaffee ist hier.",
+     "statement": "Це про підтримку.",
+     "answer": true,
+     "why": "Gib dir Zeit — дай цьому час."
+    }
+   ]
+  },
+  {
+   "title": "Обережно й без поспіху",
+   "goal": "Порадити не поспішати.",
+   "repeat": [
+    "Kaffee",
+    "Vorsicht",
+    "Sofort",
+    "Geduldig"
+   ],
+   "words": [
+    {
+     "cs": "Sei geduldig",
+     "uk": "будь терплячий",
+     "say": "зай ґедульдіх",
+     "exCs": "Hallo, sei geduldig.",
+     "exUk": "Привіт, будь терплячий."
+    },
+    {
+     "cs": "Sei vorsichtig",
+     "uk": "будь обережний",
+     "say": "зай форзіхтіх",
+     "exCs": "Hallo, sei vorsichtig.",
+     "exUk": "Привіт, будь обережний."
+    },
+    {
+     "cs": "Schlaf drüber",
+     "uk": "виспися й подумай",
+     "say": "шляф друбер",
+     "exCs": "Hallo, schlaf drüber.",
+     "exUk": "Привіт, виспися й подумай."
+    },
+    {
+     "cs": "Pass auf",
+     "uk": "будь уважний",
+     "say": "пас ауф",
+     "exCs": "Hallo, pass auf.",
+     "exUk": "Привіт, будь уважний."
+    },
+    {
+     "cs": "Übereile nichts",
+     "uk": "не поспішай",
+     "say": "юберайле ніхтс",
+     "exCs": "Hallo, übereile nichts.",
+     "exUk": "Привіт, не поспішай."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти радиш бути терплячим. Що кажеш?",
+     "right": "Sei geduldig.",
+     "wrong": [
+      "Sei vorsichtig.",
+      "Übereile nichts."
+     ],
+     "why": "Sei geduldig — будь терплячий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «увага» без діакритики.",
+     "sentence": "Hallo, pass ___.",
+     "answers": [
+      "Vorsicht"
+     ],
+     "hint": "Починається на V, вісім літер.",
+     "why": "Pass auf — будь уважний."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Не поспішай.",
+     "sentence": "Hallo, [übereile nichts|sei vorsichtig].",
+     "why": "Übereile nichts — не поспішай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Не поспішай.",
+     "right": "Hallo, übereile nichts.",
+     "wrong": [
+      "Hallo, nichts übereile ist.",
+      "Ist Hallo übereile nichts."
+     ],
+     "why": "Übereile nichts — не поспішай."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, будь обережний». Почни зі слова «Hallo».",
+     "sentence": "Hallo, sei vorsichtig.",
+     "why": "Sei vorsichtig — будь обережний."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "будь терплячий",
+       "Sei geduldig"
+      ],
+      [
+       "будь обережний",
+       "Sei vorsichtig"
+      ],
+      [
+       "виспися й подумай",
+       "Schlaf drüber"
+      ],
+      [
+       "будь уважний",
+       "Pass auf"
+      ],
+      [
+       "не поспішай",
+       "Übereile nichts"
+      ]
+     ],
+     "why": "Це про обережність."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Sei vorsichtig. Sei geduldig. Der Kaffee ist hier.",
+     "statement": "Це про обережність.",
+     "answer": true,
+     "why": "Sei vorsichtig — будь обережний."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich will das sofort kaufen."
+      ],
+      [
+       "Du",
+       "Hallo, schlaf drüber."
+      ]
+     ],
+     "right": "Ти радиш виспатися й подумати.",
+     "wrong": [
+      "Ти кажеш, що сон — це велика біла хмара.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Schlaf drüber — виспися й подумай."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про пораду",
+   "goal": "Порадити щось другові.",
+   "repeat": [
+    "Ich rate dir zu warten",
+    "Probier ein neues Rezept",
+    "An deiner Stelle würde ich",
+    "Das liegt an dir",
+    "Gib nicht auf",
+    "Ich drücke dir die Daumen",
+    "Sei vorsichtig",
+    "Pass auf"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Ich will ein neues Rezept probieren.",
+      "Du: Ich rate dir zu warten. Probier ein neues Rezept.",
+      "Freund: Das liegt an dir.",
+      "Du: An deiner Stelle würde ich warten. Sei vorsichtig.",
+      "Freund: Pass auf. Ich drücke dir die Daumen."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich weiß nicht, was ich tun soll."
+      ],
+      [
+       "Du",
+       "Gib nicht auf."
+      ]
+     ],
+     "right": "Ти кажеш, що не треба здаватися.",
+     "wrong": [
+      "Ти кажеш, що друг — це велика біла хмара.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Gib nicht auf — не здавайся."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тримаю за тебе кулаки». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich drücke dir die Daumen.",
+     "why": "Ich drücke dir die Daumen — тримаю за тебе кулаки."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Раджу тобі зачекати",
+       "Ich rate dir zu warten."
+      ],
+      [
+       "Спробуй новий рецепт",
+       "Probier ein neues Rezept."
+      ],
+      [
+       "Будь обережний",
+       "Sei vorsichtig."
+      ],
+      [
+       "Будь уважний",
+       "Pass auf."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Не здавайся.",
+     "right": "Hallo, gib nicht auf.",
+     "wrong": [
+      "Hallo, nicht gib auf ist.",
+      "Ist Hallo gib nicht auf."
+     ],
+     "why": "Gib nicht auf — не здавайся."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pass auf. Sei vorsichtig. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Pass auf — будь уважний."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «тримаю за тебе кулаки»?",
+     "right": "Ich drücke dir die Daumen",
+     "wrong": [
+      "Sei vorsichtig",
+      "Das liegt an dir"
+     ],
+     "why": "Ich drücke dir die Daumen — тримаю за тебе кулаки."
+    }
+   ]
+  },
+  {
+   "title": "Запитати й вирішити",
+   "goal": "Порадитися й подумати.",
+   "repeat": [
+    "Kaffee",
+    "Ich weiß nicht",
+    "Hallo",
+    "weiß"
+   ],
+   "words": [
+    {
+     "cs": "Frag jemanden",
+     "uk": "запитай когось",
+     "say": "фраґ єманден",
+     "exCs": "Hallo, frag jemanden.",
+     "exUk": "Привіт, запитай когось."
+    },
+    {
+     "cs": "Was würdest du mir raten",
+     "uk": "що б ти мені порадив",
+     "say": "вас вюрдест ду мір ратен",
+     "exCs": "Hallo, was würdest du mir raten?",
+     "exUk": "Привіт, що б ти мені порадив?"
+    },
+    {
+     "cs": "Überleg es dir",
+     "uk": "обміркуй це",
+     "say": "юберлек ес дір",
+     "exCs": "Hallo, überleg es dir.",
+     "exUk": "Привіт, обміркуй це."
+    },
+    {
+     "cs": "Frag einen Freund",
+     "uk": "запитай друга",
+     "say": "фраґ айнен фройнд",
+     "exCs": "Hallo, frag einen Freund.",
+     "exUk": "Привіт, запитай друга."
+    },
+    {
+     "cs": "Ich gebe dir einen Rat",
+     "uk": "пораджу тобі",
+     "say": "іх ґебе дір айнен рат",
+     "exCs": "Hallo, ich gebe dir einen Rat.",
+     "exUk": "Привіт, пораджу тобі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти радиш запитати когось. Що кажеш?",
+     "right": "Frag jemanden.",
+     "wrong": [
+      "Frag einen Freund.",
+      "Überleg es dir."
+     ],
+     "why": "Frag jemanden — запитай когось."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Пораджу тобі.",
+     "sentence": "Hallo, [ich gebe dir einen Rat|überleg es dir].",
+     "why": "Ich gebe dir einen Rat — пораджу тобі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пораджу тобі.",
+     "right": "Hallo, ich gebe dir einen Rat.",
+     "wrong": [
+      "Hallo, dir gebe ich einen Rat ist.",
+      "Ist Hallo ich gebe dir einen Rat."
+     ],
+     "why": "Ich gebe dir einen Rat — пораджу тобі."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, запитай друга». Почни зі слова «Hallo».",
+     "sentence": "Hallo, frag einen Freund.",
+     "why": "Frag einen Freund — запитай друга."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "запитай когось",
+       "Frag jemanden"
+      ],
+      [
+       "що б ти мені порадив",
+       "Was würdest du mir raten"
+      ],
+      [
+       "обміркуй це",
+       "Überleg es dir"
+      ],
+      [
+       "запитай друга",
+       "Frag einen Freund"
+      ],
+      [
+       "пораджу тобі",
+       "Ich gebe dir einen Rat"
+      ]
+     ],
+     "why": "Це про пораду й роздуми."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Was würdest du mir raten? Frag jemanden. Der Kaffee ist hier.",
+     "statement": "Це про пораду й роздуми.",
+     "answer": true,
+     "why": "Was würdest du mir raten — що б ти мені порадив."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, ich weiß nicht, was ich tun soll."
+      ],
+      [
+       "Du",
+       "Hallo, überleg es dir."
+      ]
+     ],
+     "right": "Ти кажеш обміркувати це.",
+     "wrong": [
+      "Ти кажеш, що думка — це гарна зелена гора.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Überleg es dir — обміркуй це."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «друга» без діакритики.",
+     "sentence": "Hallo, frag einen ___.",
+     "answers": [
+      "Freund"
+     ],
+     "hint": "Починається на F, шість літер.",
+     "why": "Frag einen Freund — запитай друга."
+    }
+   ]
+  },
+  {
+   "title": "Відгуки й подяка",
+   "goal": "Порівняти й подякувати за пораду.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "buch",
+    "Hier"
+   ],
+   "words": [
+    {
+     "cs": "Lies die Bewertungen",
+     "uk": "прочитай відгуки",
+     "say": "ліс ді бевертунген",
+     "exCs": "Hallo, lies die Bewertungen.",
+     "exUk": "Привіт, прочитай відгуки."
+    },
+    {
+     "cs": "Vergleiche die Preise",
+     "uk": "порівняй ціни",
+     "say": "фергляйхе ді прайзе",
+     "exCs": "Hallo, vergleiche die Preise.",
+     "exUk": "Привіт, порівняй ціни."
+    },
+    {
+     "cs": "Empfohlenes Buch",
+     "uk": "рекомендована книжка",
+     "say": "емпфолєнес бух",
+     "exCs": "Das ist ein empfohlenes Buch.",
+     "exUk": "Це рекомендована книжка."
+    },
+    {
+     "cs": "Danke für den Rat",
+     "uk": "дякую за пораду",
+     "say": "данке фюр ден рат",
+     "exCs": "Guten Tag, danke für den Rat.",
+     "exUk": "Добрий день, дякую за пораду."
+    },
+    {
+     "cs": "Toller Rat",
+     "uk": "чудова порада",
+     "say": "толлер рат",
+     "exCs": "Das ist ein toller Rat.",
+     "exUk": "Це чудова порада."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти радиш прочитати відгуки. Що кажеш?",
+     "right": "Lies die Bewertungen.",
+     "wrong": [
+      "Vergleiche die Preise.",
+      "Danke für den Rat."
+     ],
+     "why": "Lies die Bewertungen — прочитай відгуки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чудова порада.",
+     "right": "Das ist ein toller Rat.",
+     "wrong": [
+      "Das Rat toller ist ist.",
+      "Ist das ist ein toller Rat."
+     ],
+     "why": "Toller Rat — чудова порада."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, порівняй ціни». Почни зі слова «Hallo».",
+     "sentence": "Hallo, vergleiche die Preise.",
+     "why": "Vergleiche die Preise — порівняй ціни."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "прочитай відгуки",
+       "Lies die Bewertungen"
+      ],
+      [
+       "порівняй ціни",
+       "Vergleiche die Preise"
+      ],
+      [
+       "рекомендована книжка",
+       "Empfohlenes Buch"
+      ],
+      [
+       "дякую за пораду",
+       "Danke für den Rat"
+      ],
+      [
+       "чудова порада",
+       "Toller Rat"
+      ]
+     ],
+     "why": "Це про відгуки й подяку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Vergleiche die Preise. Lies die Bewertungen. Der Kaffee ist hier.",
+     "statement": "Це про відгуки.",
+     "answer": true,
+     "why": "Vergleiche die Preise — порівняй ціни."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "З другом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Hallo, hier ist das Buch."
+      ],
+      [
+       "Du",
+       "Das ist ein empfohlenes Buch."
+      ]
+     ],
+     "right": "Ти кажеш, що це рекомендована книжка.",
+     "wrong": [
+      "Ти кажеш, що книжка — це дуже смачний торт.",
+      "Ти кажеш, що друга нема."
+     ],
+     "why": "Empfohlenes Buch — рекомендована книжка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «пораду» без діакритики.",
+     "sentence": "Guten Tag, danke für die ___.",
+     "answers": [
+      "drankomme"
+     ],
+     "hint": "Починається на d, дев’ять літер.",
+     "why": "Danke für den Rat — дякую за пораду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Чудова порада.",
+     "sentence": "Das ist [ein toller Rat|ein empfohlenes Buch].",
+     "why": "Toller Rat — чудова порада."
+    }
+   ]
+  },
+  {
+   "title": "З життя: порада щодо покупки",
+   "goal": "Прочитати розмову про пораду.",
+   "repeat": [
+    "Ich empfehle dir",
+    "Das ist keine gute Idee",
+    "Gib dir Zeit",
+    "Sei geduldig",
+    "Frag einen Freund",
+    "Überleg es dir",
+    "Lies die Bewertungen",
+    "Danke für den Rat"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Порада щодо телефону",
+     "fields": [
+      [
+       "Freund",
+       "Ich empfehle dir das Telefon. Lies die Bewertungen."
+      ],
+      [
+       "Ich",
+       "Sofort kaufen? Das ist keine gute Idee. Gib dir Zeit."
+      ],
+      [
+       "Freund",
+       "Sei geduldig. Frag einen Freund. Überleg es dir."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "розмова про пораду",
+     "wrong": [
+      "рецепт борщу для великої родини",
+      "розклад поїздів на ранок у столиці"
+     ],
+     "why": "Ich empfehle dir das Telefon: це розмова про пораду."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Ich empfehle dir das Telefon. Sei geduldig.",
+     "question": "Що пише друг?",
+     "right": "що радить телефон",
+     "wrong": [
+      "що купив новий диван і два крісла вчора",
+      "що їде в гори з усією родиною"
+     ],
+     "why": "Ich empfehle dir: раджу тобі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Lies die Bewertungen»?",
+     "right": "прочитай відгуки",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Lies die Bewertungen — прочитай відгуки."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "це погана ідея",
+       "Das ist keine gute Idee"
+      ],
+      [
+       "дай цьому час",
+       "Gib dir Zeit"
+      ],
+      [
+       "будь терплячий",
+       "Sei geduldig"
+      ],
+      [
+       "обміркуй це",
+       "Überleg es dir"
+      ]
+     ],
+     "why": "Це слова про пораду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Дякую за пораду.",
+     "right": "Guten Tag, danke für den Rat.",
+     "wrong": [
+      "Guten Tag, für den Rat danke ist.",
+      "Ist Guten Tag danke für den Rat."
+     ],
+     "why": "Danke für den Rat — дякую за пораду."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ich (Nachricht)",
+     "body": "Danke für den Rat! Überleg es dir.",
+     "question": "Що пишеш ти?",
+     "right": "що дякуєш за пораду",
+     "wrong": [
+      "що вже купив нову машину в місті",
+      "що зараз їдеш на концерт з друзями"
+     ],
+     "why": "Danke für den Rat: дякую за пораду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Lies die Bewertungen. Frag einen Freund. Der Kaffee ist hier.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Lies die Bewertungen — прочитай відгуки."
+    }
+   ]
+  },
+  {
+   "title": "Гра: поради",
+   "goal": "Закріпити слова у грі.",
+   "repeat": [
+    "Versuch es anders",
+    "Gute Wahl",
+    "Glaub an dich",
+    "Schlaf drüber",
+    "Übereile nichts",
+    "Was würdest du mir raten",
+    "Vergleiche die Preise",
+    "Toller Rat"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "спробуй інакше",
+       "Versuch es anders"
+      ],
+      [
+       "гарний вибір",
+       "Gute Wahl"
+      ],
+      [
+       "вір у себе",
+       "Glaub an dich"
+      ],
+      [
+       "виспися й подумай",
+       "Schlaf drüber"
+      ],
+      [
+       "не поспішай",
+       "Übereile nichts"
+      ]
+     ],
+     "why": "Це слова про поради."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Hallo, was würdest du mir raten?",
+      "Freund: Vergleiche die Preise.",
+      "Du: Toller Rat.",
+      "Freund: Versuch es anders."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «чудова порада»?",
+     "right": "Toller Rat",
+     "wrong": [
+      "Gute Wahl",
+      "Glaub an dich"
+     ],
+     "why": "Toller Rat — чудова порада."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, schlaf drüber. Übereile nichts.",
+     "statement": "Це про поради.",
+     "answer": true,
+     "why": "Schlaf drüber — виспися й подумай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Що б ти мені порадив?",
+     "right": "Hallo, was würdest du mir raten?",
+     "wrong": [
+      "Hallo, würdest was du mir raten ist.",
+      "Ist Hallo was würdest du mir raten."
+     ],
+     "why": "Was würdest du mir raten — що б ти мені порадив."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Versuch} es anders.",
+      "{Glaub} sich.",
+      "{Gutes} Wahl."
+     ],
+     "extra": [
+      "Ja"
+     ],
+     "why": "Це фрази про поради."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, чудова порада». Почни зі слова «Danke».",
+     "sentence": "Danke, toller Rat.",
+     "why": "Toller Rat — чудова порада."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «порада» без діакритики.",
+     "sentence": "Guten Tag, toller ___.",
+     "answers": [
+      "dran"
+     ],
+     "hint": "Починається на d, чотири літери.",
+     "why": "Toller Rat — чудова порада."
+    }
+   ]
+  }
+ ]
+}

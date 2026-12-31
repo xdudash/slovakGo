@@ -2,7 +2,8 @@ import { learningDay, learningWeek } from "../../shared/learningCalendar";
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { createClient, type Row, type InValue } from "@libsql/client";
 import { SignJWT, jwtVerify } from "jose";
-import { appOf, type AppId } from "../../shared/apps";
+import { DEFAULT_APP, appOf, type AppId } from "../../shared/apps";
+import { getCatalog, isLean } from "./catalog";
 
 export const XP_PER_PRACTICE = 5;
 export const LOGIN_MAX_ATTEMPTS = 10;
@@ -116,12 +117,20 @@ export async function verifyToken(token: string): Promise<string | null> {
   try { const { payload } = await jwtVerify(token, jwtKey()); return (payload.uid as string) ?? null; }
   catch { return null; }
 }
-export function setCookie(res: VercelResponse, token: string): void {
-  const exp = new Date(Date.now() + 30 * 86400 * 1000).toUTCString();
-  appendCookie(res, `${JWT_COOKIE}=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${30 * 86400}; Expires=${exp}${isProd ? "; Secure" : ""}`);
+/**
+ * SlovakGO keeps the cookie name it always had. The other apps get their own, so their
+ * browser test versions (/test/cs/) do not sign anyone out of SlovakGO or the admin panel.
+ */
+function sessionCookie(req: VercelRequest): string {
+  const app = appOf(req.headers["x-app"]);
+  return app === DEFAULT_APP ? JWT_COOKIE : `${JWT_COOKIE}_${app}`;
 }
-export function clearCookie(res: VercelResponse): void {
-  appendCookie(res, `${JWT_COOKIE}=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0`);
+export function setCookie(req: VercelRequest, res: VercelResponse, token: string): void {
+  const exp = new Date(Date.now() + 30 * 86400 * 1000).toUTCString();
+  appendCookie(res, `${sessionCookie(req)}=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${30 * 86400}; Expires=${exp}${isProd ? "; Secure" : ""}`);
+}
+export function clearCookie(req: VercelRequest, res: VercelResponse): void {
+  appendCookie(res, `${sessionCookie(req)}=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0`);
 }
 function appendCookie(res: VercelResponse, cookie: string): void {
   const current = res.getHeader("Set-Cookie");
@@ -139,7 +148,7 @@ export function fail(res: VercelResponse, msg: string, status = 400): void {
 
 // ─── Auth helpers ─────────────────────────────────────────────────────────────
 export async function getUid(req: VercelRequest): Promise<string | null> {
-  const token = parseCookies(req.headers.cookie ?? "")[JWT_COOKIE];
+  const token = parseCookies(req.headers.cookie ?? "")[sessionCookie(req)];
   return token ? verifyToken(token) : null;
 }
 export async function requireUid(req: VercelRequest, res: VercelResponse): Promise<string | null> {
@@ -149,7 +158,7 @@ export async function requireUid(req: VercelRequest, res: VercelResponse): Promi
   // A session only works in the app its account belongs to.
   const app = req.headers["x-app"];
   if (!user || Boolean(user.is_blocked) || (app && app !== appOf(user.app))) {
-    clearCookie(res);
+    clearCookie(req, res);
     fail(res, "Сесію завершено", 401);
     return null;
   }
@@ -274,6 +283,10 @@ export async function getUserWords(uid: string): Promise<unknown[]> {
  * pull tens of megabytes from the database per request.
  */
 export async function getLessonIndex(role: string, app: AppId): Promise<{ id: string; level: string; order: number; isPublished: boolean }[]> {
+  if (isLean(app)) {
+    const privileged = role === "teacher" || role === "admin";
+    return (await getCatalog(app)).filter(l => privileged || l.isPublished).map(({ id, level, order, isPublished }) => ({ id, level, order: Number(order ?? 0), isPublished }));
+  }
   const sql = (role === "teacher" || role === "admin")
     ? "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE app = ? ORDER BY rowid"
     : "SELECT id, json_extract(data_json, '$.level') AS level, json_extract(data_json, '$.order') AS ord, published FROM lessons WHERE app = ? AND published = 1 ORDER BY rowid";

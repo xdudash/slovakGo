@@ -1,0 +1,1334 @@
+{
+  "id": "cs-b1-u027",
+  "lessons": [
+    {
+      "title": "Квитки на потяг",
+      "goal": "Купити квиток на потяг.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Jízdenka na vlak",
+          "uk": "квиток на потяг",
+          "say": "їзденка на влак",
+          "exCs": "Dobrý den, to je jízdenka na vlak.",
+          "exUk": "Добрий день, це квиток на потяг."
+        },
+        {
+          "cs": "Zpáteční jízdenka",
+          "uk": "квиток туди й назад",
+          "say": "зпатечні їзденка",
+          "exCs": "Ahoj, to je zpáteční jízdenka.",
+          "exUk": "Привіт, це квиток туди й назад."
+        },
+        {
+          "cs": "Pokladna nádraží",
+          "uk": "каса вокзалу",
+          "say": "покладна надражі",
+          "exCs": "Promiňte, kde je pokladna nádraží?",
+          "exUk": "Вибачте, де каса вокзалу?"
+        },
+        {
+          "cs": "Informace na nádraží",
+          "uk": "довідка на вокзалі",
+          "say": "інформаце на надражі",
+          "exCs": "Děkuju, informace na nádraží pomůžou.",
+          "exUk": "Дякую, довідка на вокзалі допоможе."
+        },
+        {
+          "cs": "Hlavní nádraží",
+          "uk": "головний вокзал",
+          "say": "главні надражі",
+          "exCs": "Ahoj, jedu na hlavní nádraží.",
+          "exUk": "Привіт, їду на головний вокзал."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це квиток на потяг. Що кажеш?",
+          "right": "To je jízdenka na vlak.",
+          "wrong": [
+            "To je zpáteční jízdenka.",
+            "Jedu na hlavní nádraží."
+          ],
+          "why": "Jízdenka na vlak — квиток на потяг."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "квиток на потяг",
+              "Jízdenka na vlak"
+            ],
+            [
+              "квиток туди й назад",
+              "Zpáteční jízdenka"
+            ],
+            [
+              "каса вокзалу",
+              "Pokladna nádraží"
+            ],
+            [
+              "довідка на вокзалі",
+              "Informace na nádraží"
+            ],
+            [
+              "головний вокзал",
+              "Hlavní nádraží"
+            ]
+          ],
+          "why": "Це про вокзал."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zpáteční jízdenka. Pokladna nádraží. Káva je tady.",
+          "statement": "Це про вокзал.",
+          "answer": true,
+          "why": "Zpáteční jízdenka — квиток туди й назад."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На вокзалі.",
+          "dialogue": [
+            [
+              "Прохожий",
+              "Můžu pomoct?"
+            ],
+            [
+              "Ty",
+              "Promiňte, kde je pokladna nádraží?"
+            ]
+          ],
+          "right": "Ти питаєш, де каса вокзалу.",
+          "wrong": [
+            "Ти питаєш, де зупиняється море.",
+            "Ти кажеш, що вже купив усе."
+          ],
+          "why": "Pokladna nádraží — каса вокзалу."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «вокзалі» без діакритики.",
+          "sentence": "Děkuju, informace na ___.",
+          "answers": [
+            "nadrazi"
+          ],
+          "hint": "Сім літер, починається на n.",
+          "why": "Informace na nádraží — довідка на вокзалі."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Головний вокзал.",
+          "sentence": "Ahoj, jedu na [hlavní nádraží|jízdenka na vlak].",
+          "why": "Hlavní nádraží — головний вокзал."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Квиток на потяг.",
+          "right": "Dobrý den, jízdenka na vlak.",
+          "wrong": [
+            "Dobrý den, na vlak jízdenka je.",
+            "Je dobrý den jízdenka na vlak."
+          ],
+          "why": "Jízdenka na vlak — квиток на потяг."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, їду на головний вокзал». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, jedu na hlavní nádraží.",
+          "why": "Hlavní nádraží — головний вокзал."
+        }
+      ]
+    },
+    {
+      "title": "Відправлення й прибуття",
+      "goal": "Спитати про потяг і платформу.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Odjezd vlaku",
+          "uk": "відправлення потяга",
+          "say": "одієзд влаку",
+          "exCs": "Dobrý den, kdy je odjezd vlaku?",
+          "exUk": "Добрий день, коли відправлення потяга?"
+        },
+        {
+          "cs": "Příjezd vlaku",
+          "uk": "прибуття потяга",
+          "say": "прийезд влаку",
+          "exCs": "Promiňte, kdy je příjezd vlaku?",
+          "exUk": "Вибачте, коли прибуття потяга?"
+        },
+        {
+          "cs": "Přestoupit ve stanici",
+          "uk": "пересісти на станції",
+          "say": "пржестоупіт ве станці",
+          "exCs": "Ahoj, musím přestoupit ve stanici.",
+          "exUk": "Привіт, мушу пересісти на станції."
+        },
+        {
+          "cs": "Zpoždění vlaku",
+          "uk": "запізнення потяга",
+          "say": "зпожджені влаку",
+          "exCs": "Děkuju, vidím zpoždění vlaku.",
+          "exUk": "Дякую, бачу запізнення потяга."
+        },
+        {
+          "cs": "Nástupiště číslo",
+          "uk": "платформа номер",
+          "say": "настоупіштє чісло",
+          "exCs": "Ahoj, nástupiště číslo tři je tady.",
+          "exUk": "Привіт, платформа номер три тут."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, коли відправлення потяга. Що кажеш?",
+          "right": "Kdy je odjezd vlaku?",
+          "wrong": [
+            "Kdy je příjezd vlaku?",
+            "Musím přestoupit ve stanici."
+          ],
+          "why": "Odjezd vlaku — відправлення потяга."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Příjezd vlaku. Zpoždění vlaku. Káva je tady.",
+          "statement": "Це про потяг.",
+          "answer": true,
+          "why": "Příjezd vlaku — прибуття потяга."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На платформі.",
+          "dialogue": [
+            [
+              "Друг",
+              "Co budeme dělat?"
+            ],
+            [
+              "Ty",
+              "Ahoj, musím přestoupit ve stanici."
+            ]
+          ],
+          "right": "Ти кажеш, що мусиш пересісти на станції.",
+          "wrong": [
+            "Ти кажеш, що потяг уже літає.",
+            "Ти кажеш, що ти залишаєшся тут жити."
+          ],
+          "why": "Přestoupit ve stanici — пересісти на станції."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «потяга» без діакритики.",
+          "sentence": "Děkuju, vidím zpoždění ___.",
+          "answers": [
+            "vlaku"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Zpoždění vlaku — запізнення потяга."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Платформа номер.",
+          "sentence": "Ahoj, [nástupiště číslo|příjezd vlaku] tři je tady.",
+          "why": "Nástupiště číslo — платформа номер."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Відправлення потяга.",
+          "right": "Dobrý den, odjezd vlaku.",
+          "wrong": [
+            "Dobrý den, vlaku odjezd je.",
+            "Je dobrý den odjezd vlaku."
+          ],
+          "why": "Odjezd vlaku — відправлення потяга."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, коли прибуття потяга?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kdy je příjezd vlaku?",
+          "why": "Příjezd vlaku — прибуття потяга."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відправлення потяга",
+              "Odjezd vlaku"
+            ],
+            [
+              "прибуття потяга",
+              "Příjezd vlaku"
+            ],
+            [
+              "пересісти на станції",
+              "Přestoupit ve stanici"
+            ],
+            [
+              "запізнення потяга",
+              "Zpoždění vlaku"
+            ],
+            [
+              "платформа номер",
+              "Nástupiště číslo"
+            ]
+          ],
+          "why": "Це про потяг."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: вокзал",
+      "goal": "Повторити слова про вокзал.",
+      "repeat": [
+        "Jízdenka na vlak",
+        "Zpáteční jízdenka",
+        "Pokladna nádraží",
+        "Hlavní nádraží",
+        "Odjezd vlaku",
+        "Příjezd vlaku",
+        "Zpoždění vlaku",
+        "Nástupiště číslo"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "квиток на потяг",
+              "Jízdenka na vlak"
+            ],
+            [
+              "каса вокзалу",
+              "Pokladna nádraží"
+            ],
+            [
+              "відправлення потяга",
+              "Odjezd vlaku"
+            ],
+            [
+              "прибуття потяга",
+              "Příjezd vlaku"
+            ],
+            [
+              "платформа номер",
+              "Nástupiště číslo"
+            ]
+          ],
+          "why": "Це слова про вокзал."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, zpáteční jízdenka na vlak.",
+            "Pokladna: Odjezd vlaku je v osm.",
+            "Ty: A zpoždění vlaku?",
+            "Pokladna: Žádné. Nástupiště číslo dvě."
+          ],
+          "why": "Спершу ти, потім каса."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «головний вокзал»?",
+          "right": "Hlavní nádraží",
+          "wrong": [
+            "Odjezd vlaku",
+            "Zpoždění vlaku"
+          ],
+          "why": "Hlavní nádraží — головний вокзал."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, pokladna nádraží. Příjezd vlaku.",
+          "statement": "Це про вокзал.",
+          "answer": true,
+          "why": "Pokladna nádraží — каса вокзалу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери фразу.",
+          "sentence": "Dobrý den, kdy je [odjezd vlaku|zpáteční jízdenka]?",
+          "why": "Odjezd vlaku — відправлення потяга."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «номер» без діакритики.",
+          "sentence": "Ahoj, nástupiště ___.",
+          "answers": [
+            "cislo"
+          ],
+          "hint": "П’ять літер, починається на c.",
+          "why": "Nástupiště číslo — платформа номер."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Квиток туди й назад.",
+          "right": "Promiňte, zpáteční jízdenka.",
+          "wrong": [
+            "Promiňte, jízdenka zpáteční je.",
+            "Je promiňte zpáteční jízdenka."
+          ],
+          "why": "Zpáteční jízdenka — квиток туди й назад."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, це квиток на потяг». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, to je jízdenka na vlak.",
+          "why": "Jízdenka na vlak — квиток на потяг."
+        }
+      ]
+    },
+    {
+      "title": "У вагоні",
+      "goal": "Влаштуватися у вагоні.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Jídelní vůz",
+          "uk": "вагон-ресторан",
+          "say": "їделні вуз",
+          "exCs": "Dobrý den, kde je jídelní vůz?",
+          "exUk": "Добрий день, де вагон-ресторан?"
+        },
+        {
+          "cs": "Lehátkový vůz",
+          "uk": "купейний вагон",
+          "say": "легатковий вуз",
+          "exCs": "Promiňte, to je lehátkový vůz.",
+          "exUk": "Вибачте, це купейний вагон."
+        },
+        {
+          "cs": "Jít na nástupiště",
+          "uk": "іти на платформу",
+          "say": "їт на настоупіштє",
+          "exCs": "Ahoj, musím jít na nástupiště.",
+          "exUk": "Привіт, мушу йти на платформу."
+        },
+        {
+          "cs": "Noční vlak",
+          "uk": "нічний потяг",
+          "say": "ночні влак",
+          "exCs": "Děkuju, jedu noční vlak.",
+          "exUk": "Дякую, їду нічним потягом."
+        },
+        {
+          "cs": "Doklady k cestě",
+          "uk": "документи для поїздки",
+          "say": "доклади к цестє",
+          "exCs": "Ahoj, mám doklady k cestě.",
+          "exUk": "Привіт, у мене документи для поїздки."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, де вагон-ресторан. Що кажеш?",
+          "right": "Kde je jídelní vůz?",
+          "wrong": [
+            "To je lehátkový vůz.",
+            "Mám doklady k cestě."
+          ],
+          "why": "Jídelní vůz — вагон-ресторан."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Перед відправленням.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kam jdeš?"
+            ],
+            [
+              "Ty",
+              "Ahoj, musím jít na nástupiště."
+            ]
+          ],
+          "right": "Ти кажеш, що мусиш іти на платформу.",
+          "wrong": [
+            "Ти кажеш, що платформа пішла додому.",
+            "Ти кажеш, що не їдеш ніде."
+          ],
+          "why": "Jít na nástupiště — іти на платформу."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «потяг» без діакритики.",
+          "sentence": "Děkuju, jedu noční ___.",
+          "answers": [
+            "vlak"
+          ],
+          "hint": "Чотири літери, починається на v.",
+          "why": "Noční vlak — нічний потяг."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Документи для поїздки.",
+          "sentence": "Ahoj, mám [doklady k cestě|jídelní vůz].",
+          "why": "Doklady k cestě — документи для поїздки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Купейний вагон.",
+          "right": "Dobrý den, lehátkový vůz.",
+          "wrong": [
+            "Dobrý den, vůz lehátkový je.",
+            "Je dobrý den lehátkový vůz."
+          ],
+          "why": "Lehátkový vůz — купейний вагон."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, де вагон-ресторан?». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, kde je jídelní vůz?",
+          "why": "Jídelní vůz — вагон-ресторан."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вагон-ресторан",
+              "Jídelní vůz"
+            ],
+            [
+              "купейний вагон",
+              "Lehátkový vůz"
+            ],
+            [
+              "іти на платформу",
+              "Jít na nástupiště"
+            ],
+            [
+              "нічний потяг",
+              "Noční vlak"
+            ],
+            [
+              "документи для поїздки",
+              "Doklady k cestě"
+            ]
+          ],
+          "why": "Це про потяг."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Lehátkový vůz. Jídelní vůz. Káva je tady.",
+          "statement": "Це про потяг.",
+          "answer": true,
+          "why": "Lehátkový vůz — купейний вагон."
+        }
+      ]
+    },
+    {
+      "title": "Аеропорт: реєстрація",
+      "goal": "Пройти реєстрацію в аеропорту.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Letištní odbavení",
+          "uk": "реєстрація в аеропорту",
+          "say": "летіштні одбавені",
+          "exCs": "Dobrý den, kde je letištní odbavení?",
+          "exUk": "Добрий день, де реєстрація в аеропорту?"
+        },
+        {
+          "cs": "Odbavit zavazadlo",
+          "uk": "здати багаж",
+          "say": "одбавіт заваздло",
+          "exCs": "Promiňte, chci odbavit zavazadlo.",
+          "exUk": "Вибачте, хочу здати багаж."
+        },
+        {
+          "cs": "Pasová kontrola",
+          "uk": "паспортний контроль",
+          "say": "пасова контрола",
+          "exCs": "Ahoj, pasová kontrola je tam.",
+          "exUk": "Привіт, паспортний контроль там."
+        },
+        {
+          "cs": "Brána číslo",
+          "uk": "вихід номер",
+          "say": "брана чісло",
+          "exCs": "Děkuju, tohle je brána číslo.",
+          "exUk": "Дякую, це вихід номер."
+        },
+        {
+          "cs": "Nástup do letadla",
+          "uk": "посадка в літак",
+          "say": "наступ до летадла",
+          "exCs": "Ahoj, nástup do letadla začíná.",
+          "exUk": "Привіт, посадка в літак починається."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти питаєш, де реєстрація в аеропорту. Що кажеш?",
+          "right": "Kde je letištní odbavení?",
+          "wrong": [
+            "Chci odbavit zavazadlo.",
+            "Nástup do letadla začíná."
+          ],
+          "why": "Letištní odbavení — реєстрація в аеропорту."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «номер» без діакритики.",
+          "sentence": "Děkuju, tohle je brána ___.",
+          "answers": [
+            "cislo"
+          ],
+          "hint": "П’ять літер, починається на c.",
+          "why": "Brána číslo — вихід номер."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Посадка в літак.",
+          "sentence": "Ahoj, [nástup do letadla|odbavit zavazadlo] začíná.",
+          "why": "Nástup do letadla — посадка в літак."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Здати багаж.",
+          "right": "Dobrý den, odbavit zavazadlo.",
+          "wrong": [
+            "Dobrý den, zavazadlo odbavit je.",
+            "Je dobrý den odbavit zavazadlo."
+          ],
+          "why": "Odbavit zavazadlo — здати багаж."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, де реєстрація в аеропорту?». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, kde je letištní odbavení?",
+          "why": "Letištní odbavení — реєстрація в аеропорту."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "реєстрація в аеропорту",
+              "Letištní odbavení"
+            ],
+            [
+              "здати багаж",
+              "Odbavit zavazadlo"
+            ],
+            [
+              "паспортний контроль",
+              "Pasová kontrola"
+            ],
+            [
+              "вихід номер",
+              "Brána číslo"
+            ],
+            [
+              "посадка в літак",
+              "Nástup do letadla"
+            ]
+          ],
+          "why": "Це про аеропорт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Odbavit zavazadlo. Pasová kontrola. Káva je tady.",
+          "statement": "Це про аеропорт.",
+          "answer": true,
+          "why": "Odbavit zavazadlo — здати багаж."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В аеропорту.",
+          "dialogue": [
+            [
+              "Працівник",
+              "Dobrý den."
+            ],
+            [
+              "Ty",
+              "Ahoj, pasová kontrola je tam."
+            ]
+          ],
+          "right": "Ти кажеш, що паспортний контроль там.",
+          "wrong": [
+            "Ти кажеш, що аеропорт на Місяці.",
+            "Ти кажеш, що контролю не було ніколи."
+          ],
+          "why": "Pasová kontrola — паспортний контроль."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в аеропорту",
+      "goal": "Поговорити з працівником аеропорту.",
+      "repeat": [
+        "Letištní odbavení",
+        "Odbavit zavazadlo",
+        "Pasová kontrola",
+        "Brána číslo",
+        "Příjezd vlaku",
+        "Noční vlak",
+        "Doklady k cestě"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, kde je letištní odbavení?",
+            "Pracovník: Tam. Máte doklady k cestě?",
+            "Ty: Ano. Chci odbavit zavazadlo.",
+            "Pracovník: Potom pasová kontrola a brána číslo pět."
+          ],
+          "why": "Спершу ти, потім працівник."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На стійці.",
+          "dialogue": [
+            [
+              "Працівник",
+              "Co budete dělat dál?"
+            ],
+            [
+              "Ty",
+              "Dobrý den, pasová kontrola a brána číslo pět."
+            ]
+          ],
+          "right": "Ти кажеш, що підеш на контроль і до виходу.",
+          "wrong": [
+            "Ти кажеш, що підеш купувати потяг.",
+            "Ти кажеш, що все закрито."
+          ],
+          "why": "Pasová kontrola — паспортний контроль."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, прибуття потяга о восьмій». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, příjezd vlaku je v osm.",
+          "why": "Příjezd vlaku — прибуття потяга."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Реєстрація",
+              "Letištní odbavení."
+            ],
+            [
+              "Здати багаж",
+              "Odbavit zavazadlo."
+            ],
+            [
+              "Паспортний контроль",
+              "Pasová kontrola."
+            ],
+            [
+              "Вихід номер",
+              "Brána číslo."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Документи для поїздки.",
+          "right": "Promiňte, doklady k cestě.",
+          "wrong": [
+            "Promiňte, k cestě doklady jsou.",
+            "Je promiňte doklady k cestě."
+          ],
+          "why": "Doklady k cestě — документи для поїздки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den, odbavit zavazadlo. Brána číslo.",
+          "statement": "Це про аеропорт.",
+          "answer": true,
+          "why": "Odbavit zavazadlo — здати багаж."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «нічний потяг»?",
+          "right": "Noční vlak",
+          "wrong": [
+            "Brána číslo",
+            "Příjezd vlaku"
+          ],
+          "why": "Noční vlak — нічний потяг."
+        }
+      ]
+    },
+    {
+      "title": "Рейси",
+      "goal": "Говорити про рейси й затримки.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Zpožděný let",
+          "uk": "запізнілий рейс",
+          "say": "зпожджені лет",
+          "exCs": "Ahoj, je tu zpožděný let.",
+          "exUk": "Привіт, тут запізнілий рейс."
+        },
+        {
+          "cs": "Zrušený let",
+          "uk": "скасований рейс",
+          "say": "зрушені лет",
+          "exCs": "Dobrý den, mám zrušený let.",
+          "exUk": "Добрий день, у мене скасований рейс."
+        },
+        {
+          "cs": "Odlet letadla",
+          "uk": "виліт літака",
+          "say": "одлет летадла",
+          "exCs": "Promiňte, kdy je odlet letadla?",
+          "exUk": "Вибачте, коли виліт літака?"
+        },
+        {
+          "cs": "Přímý let",
+          "uk": "прямий рейс",
+          "say": "пржімі лет",
+          "exCs": "Děkuju, chci přímý let.",
+          "exUk": "Дякую, хочу прямий рейс."
+        },
+        {
+          "cs": "Přílet letadla",
+          "uk": "приліт літака",
+          "say": "пржілет летадла",
+          "exCs": "Ahoj, přílet letadla je v osm.",
+          "exUk": "Привіт, приліт літака о восьмій."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що тут запізнілий рейс. Що кажеш?",
+          "right": "Je tu zpožděný let.",
+          "wrong": [
+            "Mám zrušený let.",
+            "Chci přímý let."
+          ],
+          "why": "Zpožděný let — запізнілий рейс."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Приліт літака.",
+          "sentence": "Ahoj, [přílet letadla|zpožděný let] je v osm.",
+          "why": "Přílet letadla — приліт літака."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Скасований рейс.",
+          "right": "Dobrý den, zrušený let.",
+          "wrong": [
+            "Dobrý den, let zrušený je.",
+            "Je dobrý den zrušený let."
+          ],
+          "why": "Zrušený let — скасований рейс."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, тут запізнілий рейс». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, je tu zpožděný let.",
+          "why": "Zpožděný let — запізнілий рейс."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "запізнілий рейс",
+              "Zpožděný let"
+            ],
+            [
+              "скасований рейс",
+              "Zrušený let"
+            ],
+            [
+              "виліт літака",
+              "Odlet letadla"
+            ],
+            [
+              "прямий рейс",
+              "Přímý let"
+            ],
+            [
+              "приліт літака",
+              "Přílet letadla"
+            ]
+          ],
+          "why": "Це про рейс."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Zrušený let. Přímý let. Káva je tady.",
+          "statement": "Це про рейс.",
+          "answer": true,
+          "why": "Zrušený let — скасований рейс."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На табло.",
+          "dialogue": [
+            [
+              "Працівник",
+              "Co se stalo?"
+            ],
+            [
+              "Ty",
+              "Promiňte, kdy je odlet letadla?"
+            ]
+          ],
+          "right": "Ти питаєш, коли виліт літака.",
+          "wrong": [
+            "Ти питаєш, де ціле небо.",
+            "Ти кажеш, що ти вже в літаку."
+          ],
+          "why": "Odlet letadla — виліт літака."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «рейс» без діакритики.",
+          "sentence": "Děkuju, chci přímý ___.",
+          "answers": [
+            "let"
+          ],
+          "hint": "Три літери, починається на l.",
+          "why": "Přímý let — прямий рейс."
+        }
+      ]
+    },
+    {
+      "title": "Після приземлення",
+      "goal": "Забрати багаж і доїхати.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Přestup na letišti",
+          "uk": "пересадка в аеропорту",
+          "say": "пржеступ на летіштї",
+          "exCs": "Ahoj, mám přestup na letišti.",
+          "exUk": "Привіт, у мене пересадка в аеропорту."
+        },
+        {
+          "cs": "Kufr na pásu",
+          "uk": "валіза на стрічці",
+          "say": "куфр на пасу",
+          "exCs": "Dobrý den, vidím kufr na pásu.",
+          "exUk": "Добрий день, бачу валізу на стрічці."
+        },
+        {
+          "cs": "Vyzvednout zavazadlo",
+          "uk": "забрати багаж",
+          "say": "визведноут заваздло",
+          "exCs": "Promiňte, chci vyzvednout zavazadlo.",
+          "exUk": "Вибачте, хочу забрати багаж."
+        },
+        {
+          "cs": "Letištní taxi",
+          "uk": "таксі з аеропорту",
+          "say": "летіштні такси",
+          "exCs": "Děkuju, volám letištní taxi.",
+          "exUk": "Дякую, викликаю таксі з аеропорту."
+        },
+        {
+          "cs": "Letištní autobus",
+          "uk": "автобус з аеропорту",
+          "say": "летіштні аутобус",
+          "exCs": "Ahoj, letištní autobus jede každou půlhodinu.",
+          "exUk": "Привіт, автобус з аеропорту їде щопівгодини."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що в тебе пересадка в аеропорту. Що кажеш?",
+          "right": "Mám přestup na letišti.",
+          "wrong": [
+            "Vidím kufr na pásu.",
+            "Volám letištní taxi."
+          ],
+          "why": "Přestup na letišti — пересадка в аеропорту."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Валіза на стрічці.",
+          "right": "Dobrý den, kufr na pásu.",
+          "wrong": [
+            "Dobrý den, na pásu kufr je.",
+            "Je dobrý den kufr na pásu."
+          ],
+          "why": "Kufr na pásu — валіза на стрічці."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у мене пересадка в аеропорту». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, mám přestup na letišti.",
+          "why": "Přestup na letišti — пересадка в аеропорту."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пересадка в аеропорту",
+              "Přestup na letišti"
+            ],
+            [
+              "валіза на стрічці",
+              "Kufr na pásu"
+            ],
+            [
+              "забрати багаж",
+              "Vyzvednout zavazadlo"
+            ],
+            [
+              "таксі з аеропорту",
+              "Letištní taxi"
+            ],
+            [
+              "автобус з аеропорту",
+              "Letištní autobus"
+            ]
+          ],
+          "why": "Це про приліт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kufr na pásu. Letištní taxi. Káva je tady.",
+          "statement": "Це про аеропорт.",
+          "answer": true,
+          "why": "Kufr na pásu — валіза на стрічці."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля стрічки.",
+          "dialogue": [
+            [
+              "Працівник",
+              "Co hledáte?"
+            ],
+            [
+              "Ty",
+              "Promiňte, chci vyzvednout zavazadlo."
+            ]
+          ],
+          "right": "Ти кажеш, що хочеш забрати багаж.",
+          "wrong": [
+            "Ти кажеш, що стрічка пішла гуляти.",
+            "Ти кажеш, що багаж уже з’їв."
+          ],
+          "why": "Vyzvednout zavazadlo — забрати багаж."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «таксі» без діакритики.",
+          "sentence": "Děkuju, volám letištní ___.",
+          "answers": [
+            "taxi"
+          ],
+          "hint": "Чотири літери, починається на t.",
+          "why": "Letištní taxi — таксі з аеропорту."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Автобус з аеропорту.",
+          "sentence": "Ahoj, [letištní autobus|přestup na letišti] jede každou půlhodinu.",
+          "why": "Letištní autobus — автобус з аеропорту."
+        }
+      ]
+    },
+    {
+      "title": "З життя: повідомлення про рейс",
+      "goal": "Прочитати повідомлення авіакомпанії.",
+      "repeat": [
+        "Zpožděný let",
+        "Brána číslo",
+        "Odlet letadla",
+        "Nástup do letadla",
+        "Vyzvednout zavazadlo",
+        "Letištní autobus",
+        "Doklady k cestě"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай повідомлення.",
+          "title": "Informace o letu",
+          "fields": [
+            [
+              "Let",
+              "zpožděný let, odlet letadla v devět"
+            ],
+            [
+              "Kde",
+              "brána číslo pět, nástup do letadla"
+            ],
+            [
+              "Po příletu",
+              "vyzvednout zavazadlo, letištní autobus"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "інформація про рейс і вихід на посадку",
+          "wrong": [
+            "меню шкільної їдальні",
+            "рахунок за світло"
+          ],
+          "why": "Zpožděný let, brána číslo: інформація про рейс."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Aerolinky (zpráva)",
+          "body": "Dobrý den! Váš let je zpožděný o hodinu. Odlet letadla bude v devět. Brána číslo pět, nástup do letadla v půl deváté. Doklady k cestě si připravte.",
+          "question": "Що пише авіакомпанія?",
+          "right": "що рейс запізнюється на годину",
+          "wrong": [
+            "що рейс скасовано назавжди й навіки",
+            "що літак уже приземлився вчора"
+          ],
+          "why": "Zpožděný let: запізнілий рейс."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Nástup do letadla»?",
+          "right": "посадка в літак",
+          "wrong": [
+            "окрема картина на стіні",
+            "стара кулінарна книга"
+          ],
+          "why": "Nástup do letadla — посадка в літак."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "запізнілий рейс",
+              "Zpožděný let"
+            ],
+            [
+              "вихід номер",
+              "Brána číslo"
+            ],
+            [
+              "забрати багаж",
+              "Vyzvednout zavazadlo"
+            ],
+            [
+              "автобус з аеропорту",
+              "Letištní autobus"
+            ]
+          ],
+          "why": "Це слова про рейс."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Приліт літака.",
+          "right": "Dobrý den, přílet letadla.",
+          "wrong": [
+            "Dobrý den, letadla přílet je.",
+            "Je dobrý den přílet letadla."
+          ],
+          "why": "Přílet letadla — приліт літака."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Děkuju! Počkám u brány číslo pět. Po příletu chci vyzvednout zavazadlo a pak letištní autobus do centra.",
+          "question": "Що відповідаєш ти?",
+          "right": "що чекатимеш біля виходу й поїдеш автобусом",
+          "wrong": [
+            "що полетиш без літака й без квитка",
+            "що купиш аеропорт і закриєш його"
+          ],
+          "why": "Letištní autobus: автобус з аеропорту."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Odlet letadla. Brána číslo. Káva je tady.",
+          "statement": "Це про шкільний іспит.",
+          "answer": false,
+          "why": "Odlet letadla — виліт літака."
+        }
+      ]
+    },
+    {
+      "title": "Гра: у дорозі",
+      "goal": "Закріпити слова про потяги й літаки.",
+      "repeat": [
+        "Informace na nádraží",
+        "Hlavní nádraží",
+        "Přestoupit ve stanici",
+        "Jídelní vůz",
+        "Přímý let",
+        "Zrušený let",
+        "Kufr na pásu",
+        "Letištní taxi"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "довідка на вокзалі",
+              "Informace na nádraží"
+            ],
+            [
+              "пересісти на станції",
+              "Přestoupit ve stanici"
+            ],
+            [
+              "вагон-ресторан",
+              "Jídelní vůz"
+            ],
+            [
+              "прямий рейс",
+              "Přímý let"
+            ],
+            [
+              "таксі з аеропорту",
+              "Letištní taxi"
+            ]
+          ],
+          "why": "Це слова про подорож."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den, informace na nádraží?",
+            "Pracovník: Tam. Máte přímý let?",
+            "Ty: Ne, musím přestoupit ve stanici.",
+            "Pracovník: Pak jídelní vůz a letištní taxi."
+          ],
+          "why": "Спершу ти, потім працівник."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «скасований рейс»?",
+          "right": "Zrušený let",
+          "wrong": [
+            "Přímý let",
+            "Kufr na pásu"
+          ],
+          "why": "Zrušený let — скасований рейс."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, hlavní nádraží. Kufr na pásu.",
+          "statement": "Це про подорож.",
+          "answer": true,
+          "why": "Kufr na pásu — валіза на стрічці."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Таксі з аеропорту.",
+          "right": "Dobrý den, letištní taxi.",
+          "wrong": [
+            "Dobrý den, taxi letištní je.",
+            "Je dobrý den letištní taxi."
+          ],
+          "why": "Letištní taxi — таксі з аеропорту."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Přímý} let.",
+            "{Zrušený} let.",
+            "{Jídelní} vůz."
+          ],
+          "extra": [
+            "kufr"
+          ],
+          "why": "Це фрази про подорож."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, валіза на стрічці». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, kufr na pásu je tady.",
+          "why": "Kufr na pásu — валіза на стрічці."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «таксі» без діакритики.",
+          "sentence": "Promiňte, kde je letištní ___.",
+          "answers": [
+            "taxi"
+          ],
+          "hint": "Чотири літери, починається на t.",
+          "why": "Letištní taxi — таксі з аеропорту."
+        }
+      ]
+    }
+  ]
+}

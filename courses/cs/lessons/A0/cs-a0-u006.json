@@ -1,0 +1,1295 @@
+{
+  "id": "cs-a0-u006",
+  "lessons": [
+    {
+      "title": "Кава й чай",
+      "goal": "Замовити каву чи чай у кафе й не розгубитися.",
+      "repeat": [
+        "Dobrý den",
+        "Dám si"
+      ],
+      "words": [
+        {
+          "cs": "káva",
+          "uk": "кава",
+          "say": "кава",
+          "exCs": "Káva je horká.",
+          "exUk": "Кава гаряча."
+        },
+        {
+          "cs": "čaj",
+          "uk": "чай",
+          "say": "чай",
+          "exCs": "Čaj je levný.",
+          "exUk": "Чай дешевий."
+        },
+        {
+          "cs": "Dám si kávu",
+          "uk": "візьму каву",
+          "say": "дам си каву",
+          "exCs": "Dobrý den, dám si kávu.",
+          "exUk": "Добрий день, візьму каву."
+        },
+        {
+          "cs": "Jednu kávu, prosím",
+          "uk": "одну каву будь ласка",
+          "say": "єдну каву, просім",
+          "exCs": "Jednu kávu, prosím, a vodu.",
+          "exUk": "Одну каву, будь ласка, і воду."
+        },
+        {
+          "cs": "Dám si čaj",
+          "uk": "візьму чай",
+          "say": "дам си чай",
+          "exCs": "Dám si čaj, děkuju.",
+          "exUk": "Візьму чай, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти в кафе й хочеш каву. Що скажеш?",
+          "right": "Dám si kávu.",
+          "wrong": [
+            "Dám si čaj.",
+            "Dám si chleba."
+          ],
+          "why": "Káva — кава, dám si kávu — візьму каву."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кава",
+              "káva"
+            ],
+            [
+              "чай",
+              "čaj"
+            ],
+            [
+              "візьму каву",
+              "Dám si kávu"
+            ],
+            [
+              "візьму чай",
+              "Dám si čaj"
+            ]
+          ],
+          "why": "Káva — кава, čaj — чай, а dám si — візьму."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Офіціант питає, що ти хочеш. Що відповіси?",
+          "dialogue": [
+            [
+              "Číšník",
+              "Dobrý den. Co si dáte?"
+            ]
+          ],
+          "right": "Jednu kávu, prosím.",
+          "wrong": [
+            "Kávu je čaj.",
+            "Nemáme kávu."
+          ],
+          "why": "Jednu kávu, prosím — одну каву, будь ласка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Dám si čaj. Kolik to stojí?",
+          "statement": "Людина хоче чай.",
+          "answer": true,
+          "why": "Dám si čaj — візьму чай."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «чай».",
+          "sentence": "Dám si ___, děkuju.",
+          "answers": [
+            "caj"
+          ],
+          "hint": "Три літери, починається на c.",
+          "why": "Čaj — чай. Без діакритики пишемо caj."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш каву.",
+          "sentence": "Dám si [kávu|čaj].",
+          "why": "Kávu — кава, а čaj — чай."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти зайшов у кафе й хочеш каву.",
+          "right": "Dobrý den. Jednu kávu, prosím.",
+          "wrong": [
+            "Dobrý den. Jednu kávu, nemáme.",
+            "Jednu kávu, dobrý den, voda."
+          ],
+          "why": "Привітання, а потім jednu kávu, prosím."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, візьму каву». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, dám si kávu.",
+          "why": "Привітання й dám si kávu — візьму каву."
+        }
+      ]
+    },
+    {
+      "title": "Булочки й коржики",
+      "goal": "Купити булочку, хлібець чи пиріг у пекарні.",
+      "repeat": [
+        "Dobrý den",
+        "Kolik to stojí"
+      ],
+      "words": [
+        {
+          "cs": "rohlík",
+          "uk": "булочка",
+          "say": "роглік",
+          "exCs": "Rohlík stojí pět korun.",
+          "exUk": "Булочка коштує п’ять крон."
+        },
+        {
+          "cs": "houska",
+          "uk": "булка",
+          "say": "хоуска",
+          "exCs": "Houska je čerstvá.",
+          "exUk": "Булка свіжа."
+        },
+        {
+          "cs": "koláč",
+          "uk": "пиріг",
+          "say": "колач",
+          "exCs": "Dám si koláč.",
+          "exUk": "Візьму пиріг."
+        },
+        {
+          "cs": "Jeden rohlík, prosím",
+          "uk": "одну булочку будь ласка",
+          "say": "єден роглік, просім",
+          "exCs": "Jeden rohlík, prosím.",
+          "exUk": "Одну булочку, будь ласка."
+        },
+        {
+          "cs": "Dva koláče",
+          "uk": "два пироги",
+          "say": "два колаче",
+          "exCs": "Dva koláče, prosím.",
+          "exUk": "Два пироги, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "булочка",
+              "rohlík"
+            ],
+            [
+              "булка",
+              "houska"
+            ],
+            [
+              "пиріг",
+              "koláč"
+            ],
+            [
+              "два пироги",
+              "Dva koláče"
+            ]
+          ],
+          "why": "Це дві булочки та пиріг у пекарні."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш одну булочку. Що скажеш?",
+          "right": "Jeden rohlík, prosím.",
+          "wrong": [
+            "Dva koláče, prosím.",
+            "Jedna káva, prosím."
+          ],
+          "why": "Jeden rohlík — одна булочка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Dva koláče, prosím. To je dvacet korun.",
+          "statement": "Людина купує два пироги.",
+          "answer": true,
+          "why": "Dva koláče — два пироги."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Продавець питає, що ти хочеш.",
+          "dialogue": [
+            [
+              "Prodavačka",
+              "Dobrý den. Co si dáte?"
+            ]
+          ],
+          "right": "Dva koláče, prosím.",
+          "wrong": [
+            "Houska nemáme.",
+            "Kolik to stojí rohlík."
+          ],
+          "why": "Dva koláče, prosím — два пироги, будь ласка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «пиріг» без діакритики.",
+          "sentence": "Dám si ___, prosím.",
+          "answers": [
+            "kolac"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Koláč — пиріг. Без діакритики пишемо kolac."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш ціну булочки.",
+          "right": "Kolik stojí rohlík?",
+          "wrong": [
+            "Kolik stojí rohlík je?",
+            "Rohlík kolik děkuju?"
+          ],
+          "why": "Kolik stojí rohlík — скільки коштує булочка."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш булку.",
+          "sentence": "Dám si [housku|kávu].",
+          "why": "Housku — булку, а kávu — каву."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Одну булочку, будь ласка». Почни зі слова «Jeden».",
+          "sentence": "Jeden rohlík, prosím.",
+          "why": "Jeden rohlík — одна булочка."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: кафе й пекарня",
+      "goal": "Повторити каву, чай, булочки й розмову з продавцем.",
+      "repeat": [
+        "Dobrý den",
+        "káva",
+        "čaj",
+        "Dám si kávu",
+        "rohlík",
+        "koláč",
+        "Jeden rohlík, prosím",
+        "Děkuju",
+        "Kolik to stojí",
+        "Chleba, prosím"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "кава",
+              "káva"
+            ],
+            [
+              "чай",
+              "čaj"
+            ],
+            [
+              "булочка",
+              "rohlík"
+            ],
+            [
+              "пиріг",
+              "koláč"
+            ],
+            [
+              "хліб",
+              "chleba"
+            ]
+          ],
+          "why": "Це слова, які ти вже знаєш із кафе й пекарні."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Jeden rohlík, prosím.",
+            "Prodavačka: Prosím. Něco k pití?",
+            "Ty: Dám si kávu.",
+            "Prodavačka: To je dvacet korun.",
+            "Ty: Děkuju. Na shledanou."
+          ],
+          "why": "Спершу привітання, потім замовлення, ціна й прощання."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «візьму каву»?",
+          "right": "Dám si kávu",
+          "wrong": [
+            "Dám si čaj",
+            "Jeden rohlík"
+          ],
+          "why": "Dám si kávu — візьму каву."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Kolik to stojí? — Káva dvacet, čaj patnáct.",
+          "statement": "Чай дешевший за каву.",
+          "answer": true,
+          "why": "Patnáct менше за двадцять."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Dobrý den, [chleba|káva], prosím.",
+          "why": "Chleba, prosím — хліб, будь ласка. Káva — це напій, а не хліб."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «кава» без діакритики.",
+          "sentence": "Dám si ___ a rohlík.",
+          "answers": [
+            "kavu"
+          ],
+          "hint": "Чотири літери, починається на k.",
+          "why": "Dám si kávu — візьму каву. Без діакритики kavu."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти замовив і хочеш подякувати.",
+          "right": "Děkuju. Na shledanou.",
+          "wrong": [
+            "Děkuju. Nemáme.",
+            "Máte. Na shledanou."
+          ],
+          "why": "Після замовлення дякуємо й прощаємося."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, одну булочку й каву». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, rohlík a kávu.",
+          "why": "Dobrý den, rohlík a kávu — добрий день, булочку й каву."
+        }
+      ]
+    },
+    {
+      "title": "Тут чи з собою?",
+      "goal": "Відповісти, чи їси на місці, чи беремо з собою.",
+      "repeat": [
+        "Dám si kávu",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "s sebou",
+          "uk": "з собою",
+          "say": "с себоу",
+          "exCs": "Kávu s sebou, prosím.",
+          "exUk": "Каву з собою, будь ласка."
+        },
+        {
+          "cs": "Na místě",
+          "uk": "на місці",
+          "say": "на місте",
+          "exCs": "Dám si kávu na místě.",
+          "exUk": "Візьму каву на місці."
+        },
+        {
+          "cs": "Tady, nebo s sebou",
+          "uk": "тут чи з собою",
+          "say": "тади, небо с себоу",
+          "exCs": "Tady, nebo s sebou?",
+          "exUk": "Тут чи з собою?"
+        },
+        {
+          "cs": "Chcete cukr",
+          "uk": "хочете цукор",
+          "say": "хцете цукр",
+          "exCs": "Chcete cukr?",
+          "exUk": "Хочете цукор?"
+        },
+        {
+          "cs": "Bez cukru",
+          "uk": "без цукру",
+          "say": "без цукру",
+          "exCs": "Kávu bez cukru, prosím.",
+          "exUk": "Каву без цукру, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Продавець питає «Tady, nebo s sebou?». Ти йдеш на роботу. Що скажеш?",
+          "right": "S sebou, prosím.",
+          "wrong": [
+            "Na místě, prosím.",
+            "Bez cukru, prosím."
+          ],
+          "why": "S sebou — з собою."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай по змісту.",
+          "pairs": [
+            [
+              "з собою",
+              "s sebou"
+            ],
+            [
+              "на місці",
+              "na místě"
+            ],
+            [
+              "тут чи з собою",
+              "Tady, nebo s sebou"
+            ],
+            [
+              "без цукру",
+              "Bez cukru"
+            ]
+          ],
+          "why": "Це фрази для замовлення в кафе."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти замовив каву. Продавець питає про цукор.",
+          "dialogue": [
+            [
+              "Prodavač",
+              "Chcete cukr?"
+            ]
+          ],
+          "right": "Ne, bez cukru.",
+          "wrong": [
+            "Ano, s sebou.",
+            "Tady, prosím."
+          ],
+          "why": "Bez cukru — без цукру."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш випити каву в кафе, не з собою.",
+          "right": "Na místě, prosím.",
+          "wrong": [
+            "S sebou na místě, prosím.",
+            "Tady cukr, prosím."
+          ],
+          "why": "Na místě — на місці, тобто в кафе."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «цукру» без діакритики в фразі «bez cukru».",
+          "sentence": "Kávu bez ___, prosím.",
+          "answers": [
+            "cukru"
+          ],
+          "hint": "П’ять літер, починається на c.",
+          "why": "Bez cukru — без цукру."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dám si kávu. Tady, nebo s sebou? S sebou.",
+          "statement": "Людина бере каву з собою.",
+          "answer": true,
+          "why": "S sebou — з собою."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Продавець питає про цукор.",
+          "sentence": "[Chcete cukr|Chcete tašku]? Ne, děkuju.",
+          "why": "Chcete cukr — хочете цукор."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Каву з собою, будь ласка». Почни зі слова «Kávu».",
+          "sentence": "Kávu s sebou, prosím.",
+          "why": "Kávu s sebou — каву з собою."
+        }
+      ]
+    },
+    {
+      "title": "З молоком чи без?",
+      "goal": "Додати молоко, лід або лимон у каву чи чай.",
+      "repeat": [
+        "Dám si kávu",
+        "Bez cukru",
+        "káva"
+      ],
+      "words": [
+        {
+          "cs": "s mlékem",
+          "uk": "з молоком",
+          "say": "с млекем",
+          "exCs": "Kávu s mlékem, prosím.",
+          "exUk": "Каву з молоком, будь ласка."
+        },
+        {
+          "cs": "bez mléka",
+          "uk": "без молока",
+          "say": "без млека",
+          "exCs": "Čaj bez mléka, prosím.",
+          "exUk": "Чай без молока, будь ласка."
+        },
+        {
+          "cs": "led",
+          "uk": "лід",
+          "say": "лед",
+          "exCs": "Led, prosím.",
+          "exUk": "Лід, будь ласка."
+        },
+        {
+          "cs": "citron",
+          "uk": "лимон",
+          "say": "цитрон",
+          "exCs": "Čaj s citronem, prosím.",
+          "exUk": "Чай з лимоном, будь ласка."
+        },
+        {
+          "cs": "Kávu s mlékem, prosím",
+          "uk": "каву з молоком будь ласка",
+          "say": "каву с млекем, просім",
+          "exCs": "Kávu s mlékem, prosím.",
+          "exUk": "Каву з молоком, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш каву з молоком. Що скажеш?",
+          "right": "Kávu s mlékem, prosím.",
+          "wrong": [
+            "Kávu bez mléka, prosím.",
+            "Čaj s citronem, prosím."
+          ],
+          "why": "S mlékem — з молоком."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "з молоком",
+              "s mlékem"
+            ],
+            [
+              "без молока",
+              "bez mléka"
+            ],
+            [
+              "лід",
+              "led"
+            ],
+            [
+              "лимон",
+              "citron"
+            ]
+          ],
+          "why": "Це добавки до напоїв: молоко, лід, лимон."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Čaj s citronem, prosím. Bez cukru.",
+          "statement": "Чай із лимоном і без цукру.",
+          "answer": true,
+          "why": "S citronem — з лимоном, bez cukru — без цукру."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти замовив чай. Що спитає офіціант?",
+          "dialogue": [
+            [
+              "Číšník",
+              "Dám si čaj. Chcete citron?"
+            ]
+          ],
+          "right": "Ano, s citronem.",
+          "wrong": [
+            "Ne, s sebou.",
+            "Ano, bez mléka."
+          ],
+          "why": "S citronem — з лимоном."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «лід» без діакритики.",
+          "sentence": "Vodu s ___, prosím.",
+          "answers": [
+            "ledem"
+          ],
+          "hint": "Чотири літери, починається на l. Пиши словом «ledem».",
+          "why": "Led — лід, s ledem — з льодом."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти не п’єш молоко, але хочеш каву.",
+          "right": "Kávu bez mléka, prosím.",
+          "wrong": [
+            "Kávu s mléka bez, prosím.",
+            "Bez kávu mléka, prosím."
+          ],
+          "why": "Bez mléka — без молока."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш холодну воду.",
+          "sentence": "Vodu [s ledem|s sebou], prosím.",
+          "why": "S ledem — з льодом."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Чай із лимоном, будь ласка». Почни зі слова «Čaj».",
+          "sentence": "Čaj s citronem, prosím.",
+          "why": "Čaj s citronem — чай із лимоном."
+        }
+      ]
+    },
+    {
+      "title": "Розмова в кав’ярні",
+      "goal": "Пройти розмову в кав’ярні від привітання до прощання.",
+      "repeat": [
+        "Dobrý den",
+        "Dám si kávu",
+        "Tady, nebo s sebou",
+        "S sebou",
+        "Bez cukru",
+        "Děkuju",
+        "Není zač",
+        "Na shledanou",
+        "káva"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Dám si kávu.",
+            "Číšník: Tady, nebo s sebou?",
+            "Ty: S sebou, prosím. Bez cukru.",
+            "Číšník: Prosím. To je dvacet korun.",
+            "Ty: Děkuju. Na shledanou."
+          ],
+          "why": "Розмова іде за порядком: замовлення, питання, відповідь, оплата."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Офіціант називає ціну. Що відповіси?",
+          "dialogue": [
+            [
+              "Číšník",
+              "To je dvacet korun."
+            ]
+          ],
+          "right": "Tady je dvacet korun.",
+          "wrong": [
+            "Není zač, dvacet korun.",
+            "Nemáme dvacet korun."
+          ],
+          "why": "Tady je — ось. Tady je dvacet korun — ось двадцять крон."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Tady, nebo s sebou»?",
+          "right": "тут чи з собою",
+          "wrong": [
+            "рахунок, будь ласка",
+            "смачного"
+          ],
+          "why": "Tady, nebo s sebou — тут чи з собою."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Číšník: Dobrý den. Ty: Dám si kávu. Číšník: Tady, nebo s sebou? Ty: Tady.",
+          "statement": "Людина п’є каву в кафе.",
+          "answer": true,
+          "why": "Tady — тут, у кафе."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Офіціант приніс каву.",
+          "right": "Děkuju.",
+          "wrong": [
+            "Nemáme.",
+            "Dám si."
+          ],
+          "why": "Дякуємо за каву."
+        },
+        {
+          "type": "matching",
+          "instruction": "Хто що каже?",
+          "pairs": [
+            [
+              "Ти замовляєш",
+              "Dám si kávu."
+            ],
+            [
+              "Офіціант питає",
+              "Tady, nebo s sebou?"
+            ],
+            [
+              "Ти вибираєш",
+              "S sebou, prosím."
+            ],
+            [
+              "Ти дякуєш",
+              "Děkuju."
+            ]
+          ],
+          "why": "Кожна репліка має свого автора."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Каву без цукру з собою, будь ласка». Почни зі слова «Kávu».",
+          "sentence": "Kávu bez cukru s sebou, prosím.",
+          "why": "Kávu bez cukru s sebou — каву без цукру з собою."
+        }
+      ]
+    },
+    {
+      "title": "Сніданок і десерт",
+      "goal": "Замовити сніданок, сендвіч, шинку чи морозиво.",
+      "repeat": [
+        "Dám si",
+        "káva"
+      ],
+      "words": [
+        {
+          "cs": "snídaně",
+          "uk": "сніданок",
+          "say": "сньїданье",
+          "exCs": "Snídaně je dobrá.",
+          "exUk": "Сніданок смачний."
+        },
+        {
+          "cs": "sendvič",
+          "uk": "сендвіч",
+          "say": "сендвіч",
+          "exCs": "Dám si sendvič.",
+          "exUk": "Візьму сендвіч."
+        },
+        {
+          "cs": "šunka",
+          "uk": "шинка",
+          "say": "шунка",
+          "exCs": "Sendvič se šunkou.",
+          "exUk": "Сендвіч із шинкою."
+        },
+        {
+          "cs": "zmrzlina",
+          "uk": "морозиво",
+          "say": "змрзліна",
+          "exCs": "Zmrzlina je studená.",
+          "exUk": "Морозиво холодне."
+        },
+        {
+          "cs": "Dám si zmrzlinu",
+          "uk": "візьму морозиво",
+          "say": "дам си змрзлину",
+          "exCs": "Dám si zmrzlinu, děkuju.",
+          "exUk": "Візьму морозиво, дякую."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "сніданок",
+              "snídaně"
+            ],
+            [
+              "сендвіч",
+              "sendvič"
+            ],
+            [
+              "шинка",
+              "šunka"
+            ],
+            [
+              "морозиво",
+              "zmrzlina"
+            ],
+            [
+              "візьму морозиво",
+              "Dám si zmrzlinu"
+            ]
+          ],
+          "why": "Це їжа на сніданок і десерт."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Ти хочеш сендвіч. Що скажеш?",
+          "right": "Dám si sendvič.",
+          "wrong": [
+            "Dám si zmrzlinu.",
+            "Dám si čaj."
+          ],
+          "why": "Sendvič — сендвіч."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «шинка» без діакритики.",
+          "sentence": "Sendvič se ___.",
+          "answers": [
+            "sunkou"
+          ],
+          "hint": "Шість літер, починається на s. Пиши «sunkou».",
+          "why": "Šunka — шинка, se šunkou — з шинкою."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш про десерт.",
+          "dialogue": [
+            [
+              "Ty",
+              "Máte zmrzlinu?"
+            ],
+            [
+              "Číšník",
+              "Ano. Máme zmrzlinu."
+            ]
+          ],
+          "right": "Мають морозиво.",
+          "wrong": [
+            "Морозива немає.",
+            "Торт безкоштовний."
+          ],
+          "why": "Máte zmrzlinu — є морозиво. Ano — так."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Snídaně: sendvič a káva. Zmrzlinu nemáme.",
+          "statement": "Морозива немає.",
+          "answer": true,
+          "why": "Zmrzlinu nemáme — морозива немає."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Тобі треба холодне.",
+          "sentence": "Dám si [zmrzlinu|kávu].",
+          "why": "Zmrzlina — морозиво, холодне."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш ціну сендвіча.",
+          "right": "Kolik stojí sendvič?",
+          "wrong": [
+            "Kolik sendvič stojí kdy?",
+            "Sendvič kolik děkuju?"
+          ],
+          "why": "Kolik stojí sendvič — скільки коштує сендвіч."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Візьму сендвіч із шинкою». Почни зі слова «Dám».",
+          "sentence": "Dám si sendvič se šunkou.",
+          "why": "Dám si sendvič se šunkou — візьму сендвіч із шинкою."
+        }
+      ]
+    },
+    {
+      "title": "Рахунок і «смачного»",
+      "goal": "Попросити рахунок і сказати «смачного».",
+      "repeat": [
+        "Děkuju",
+        "Dám si kávu"
+      ],
+      "words": [
+        {
+          "cs": "Zaplatím",
+          "uk": "я заплачу",
+          "say": "заплатім",
+          "exCs": "Zaplatím kartou.",
+          "exUk": "Я заплачу карткою."
+        },
+        {
+          "cs": "Účet, prosím",
+          "uk": "рахунок будь ласка",
+          "say": "учет, просім",
+          "exCs": "Účet, prosím.",
+          "exUk": "Рахунок, будь ласка."
+        },
+        {
+          "cs": "Dobrou chuť",
+          "uk": "смачного",
+          "say": "добру хуть",
+          "exCs": "Dobrou chuť!",
+          "exUk": "Смачного!"
+        },
+        {
+          "cs": "Na zdraví",
+          "uk": "будьмо",
+          "say": "на здраві",
+          "exCs": "Na zdraví!",
+          "exUk": "Будьмо!"
+        },
+        {
+          "cs": "Děkuju, taky",
+          "uk": "дякую взаємно",
+          "say": "дєкую, таки",
+          "exCs": "Dobrou chuť. Děkuju, taky.",
+          "exUk": "Смачного. Дякую, взаємно."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай по змісту.",
+          "pairs": [
+            [
+              "я заплачу",
+              "Zaplatím"
+            ],
+            [
+              "рахунок будь ласка",
+              "Účet, prosím"
+            ],
+            [
+              "смачного",
+              "Dobrou chuť"
+            ],
+            [
+              "будьмо",
+              "Na zdraví"
+            ]
+          ],
+          "why": "Це фрази для кафе й столу."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Ти поїв і хочеш заплатити. Що скажеш?",
+          "right": "Účet, prosím.",
+          "wrong": [
+            "Dobrou chuť.",
+            "Na zdraví."
+          ],
+          "why": "Účet, prosím — рахунок, будь ласка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Офіціант приніс їжу й каже «Dobrou chuť». Що відповіси?",
+          "dialogue": [
+            [
+              "Číšník",
+              "Dobrou chuť."
+            ]
+          ],
+          "right": "Děkuju, taky.",
+          "wrong": [
+            "Účet, prosím.",
+            "Na zdraví."
+          ],
+          "why": "Děkuju, taky — дякую, взаємно."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти хочеш заплатити.",
+          "sentence": "[Zaplatím|Dobrou chuť] kartou.",
+          "why": "Zaplatím — я заплачу."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «рахунок» без діакритики.",
+          "sentence": "___, prosím. Zaplatím kartou.",
+          "answers": [
+            "ucet"
+          ],
+          "hint": "Чотири літери, починається на u.",
+          "why": "Účet — рахунок. Без діакритики пишемо ucet."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dám si kávu. Účet, prosím. Zaplatím kartou. Děkuju.",
+          "statement": "Людина платитиме карткою.",
+          "answer": true,
+          "why": "Zaplatím kartou — я заплачу карткою."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти піднімаєш склянку з друзями.",
+          "right": "Na zdraví!",
+          "wrong": [
+            "Dobrou chuť!",
+            "Účet, prosím!"
+          ],
+          "why": "Na zdraví — будьмо."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Рахунок, будь ласка, я заплачу карткою». Почни зі слова «Účet».",
+          "sentence": "Účet, prosím, zaplatím kartou.",
+          "why": "Účet, prosím — рахунок, будь ласка, zaplatím kartou — я заплачу карткою."
+        }
+      ]
+    },
+    {
+      "title": "З життя: меню, SMS, чат",
+      "goal": "Прочитати меню, повідомлення з кав’ярні й чат із другом.",
+      "repeat": [
+        "káva",
+        "čaj",
+        "koláč",
+        "rohlík",
+        "Dám si",
+        "zdarma",
+        "Dva koláče",
+        "Kolik to stojí"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай меню кав’ярні.",
+          "title": "Jídelní lístek",
+          "fields": [
+            [
+              "Káva",
+              "20 Kč"
+            ],
+            [
+              "Čaj",
+              "15 Kč"
+            ],
+            [
+              "Koláč",
+              "10 Kč"
+            ],
+            [
+              "Voda",
+              "zdarma"
+            ]
+          ],
+          "question": "Що в меню безкоштовне?",
+          "right": "voda",
+          "wrong": [
+            "čaj",
+            "koláč"
+          ],
+          "why": "Zdarma — безкоштовно, і біля Voda стоїть саме zdarma."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS із кав’ярні.",
+          "sender": "Kavárna (SMS)",
+          "body": "Dobrý den. Dnes máme koláče. Káva a čaj jako vždy. Dva koláče levně.",
+          "question": "Що є в кав’ярні сьогодні?",
+          "right": "пироги, кава й чай",
+          "wrong": [
+            "лише кава",
+            "немає нічого"
+          ],
+          "why": "Máme koláče — у нас є пироги, káva a čaj — кава й чай."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Друг питає, що ти будеш пити.",
+          "right": "Dám si kávu.",
+          "wrong": [
+            "Máte kávu čaj.",
+            "Dobrou chuť kávu."
+          ],
+          "why": "Dám si kávu — візьму каву."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із другом.",
+          "sender": "Kamarád (chat)",
+          "body": "Ahoj! Jsem v kavárně. Dám si čaj a rohlík. Chceš něco?",
+          "question": "Що друг візьме?",
+          "right": "чай і булочку",
+          "wrong": [
+            "каву й пиріг",
+            "воду й сендвіч"
+          ],
+          "why": "Dám si čaj a rohlík — візьму чай і булочку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Káva: 20 Kč. Čaj: 15 Kč.",
+          "statement": "Чай дешевший за каву.",
+          "answer": true,
+          "why": "П’ятнадцять менше за двадцять."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай ціну зі словами.",
+          "pairs": [
+            [
+              "15 Kč",
+              "patnáct korun"
+            ],
+            [
+              "20 Kč",
+              "dvacet korun"
+            ],
+            [
+              "10 Kč",
+              "deset korun"
+            ],
+            [
+              "0 Kč",
+              "zdarma"
+            ]
+          ],
+          "why": "Це ціни з меню."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "На дверях кав’ярні написано «Káva s sebou». Що це означає?",
+          "right": "кава з собою",
+          "wrong": [
+            "кава безкоштовна",
+            "кави немає"
+          ],
+          "why": "S sebou — з собою."
+        }
+      ]
+    },
+    {
+      "title": "Гра: що замовити?",
+      "goal": "Закріпити все з кав’ярні в грі.",
+      "repeat": [
+        "Dobrý den",
+        "Dám si kávu",
+        "S sebou",
+        "Bez cukru",
+        "Na místě",
+        "Děkuju",
+        "Dobrou chuť",
+        "Účet, prosím",
+        "Kartou, prosím",
+        "Dva koláče"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда переплутав замовлення. З’єднай.",
+          "pairs": [
+            [
+              "каву з молоком",
+              "Kávu s mlékem"
+            ],
+            [
+              "чай із лимоном",
+              "Čaj s citronem"
+            ],
+            [
+              "воду з льодом",
+              "Vodu s ledem"
+            ],
+            [
+              "сендвіч із шинкою",
+              "Sendvič se šunkou"
+            ]
+          ],
+          "why": "Це замовлення з кав’ярні."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Dva koláče a kávu.",
+            "Prodavač: Tady, nebo s sebou?",
+            "Ty: Na místě, prosím. Bez cukru.",
+            "Prodavač: Dobrou chuť.",
+            "Ty: Děkuju. Účet, prosím. Kartou, prosím."
+          ],
+          "why": "Спершу замовлення, потім питання, відповідь і оплата."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти хочеш каву без цукру з собою.",
+          "right": "Kávu bez cukru s sebou, prosím.",
+          "wrong": [
+            "Kávu bez cukru tady s sebou.",
+            "S sebou kávu je bez cukru."
+          ],
+          "why": "Спершу напій, потім bez cukru, потім s sebou."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Tady, nebo s sebou? — Na místě. Zaplatím kartou.",
+          "statement": "Людина платитиме карткою в кав’ярні.",
+          "answer": true,
+          "why": "Na místě — на місці, kartou — карткою."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «смачного»?",
+          "right": "Dobrou chuť",
+          "wrong": [
+            "Na zdraví",
+            "Účet, prosím"
+          ],
+          "why": "Dobrou chuť — смачного."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Dám} si kávu.",
+            "Kávu {bez} cukru.",
+            "Účet, {prosím}."
+          ],
+          "extra": [
+            "rohlík"
+          ],
+          "why": "Dám si — візьму, bez — без, prosím — будь ласка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, візьму чай із лимоном». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, dám si čaj s citronem.",
+          "why": "Привітання й dám si čaj s citronem."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши чеською слово «дякую» без діакритики.",
+          "sentence": "Dobrou chuť. ___, taky.",
+          "answers": [
+            "dekuju"
+          ],
+          "hint": "Шість літер, починається на d.",
+          "why": "Děkuju, taky — дякую, взаємно."
+        }
+      ]
+    }
+  ]
+}

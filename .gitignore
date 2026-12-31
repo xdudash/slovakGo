@@ -9,8 +9,13 @@ lerna-debug.log*
 
 node_modules
 dist
+# Built courses are deployed as they are: the server reads them from git.
+!courses/*/dist/
 dist-ssr
 dist-native/
+dist-native-*/
+# Made from ios/ by scripts/ios-project.mjs
+ios-??/
 ios-build/
 ios/Signing.local.xcconfig
 *.local
@@ -87,3 +92,7 @@ backups/
 
 # Astro local editor state
 landing/.astro/
+
+# Courses: Python caches and per-unit exports
+__pycache__/
+courses/*/ready/

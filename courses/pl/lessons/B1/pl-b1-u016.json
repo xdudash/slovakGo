@@ -1,0 +1,1337 @@
+{
+ "id": "pl-b1-u016",
+ "lessons": [
+  {
+   "title": "У магазині: розмір і вибір",
+   "goal": "Вибрати й приміряти річ у магазині.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Wybrać coś dla siebie",
+     "uk": "вибрати собі",
+     "say": "вибрачь цось для шебє",
+     "exCs": "Wybrać coś dla siebie można tutaj.",
+     "exUk": "Вибрати собі можна тут."
+    },
+    {
+     "cs": "Wypróbować",
+     "uk": "приміряти",
+     "say": "вупробовачь",
+     "exCs": "Dzień dobry, chcę to wypróbować.",
+     "exUk": "Добрий день, хочу це приміряти."
+    },
+    {
+     "cs": "Leży na mnie",
+     "uk": "сидить на мені добре",
+     "say": "лежи на мнє",
+     "exCs": "Dziękuję, leży na mnie dobrze.",
+     "exUk": "Дякую, мені добре сидить."
+    },
+    {
+     "cs": "Nie leży na mnie",
+     "uk": "не сидить на мені",
+     "say": "нє лежи на мнє",
+     "exCs": "Przepraszam, to na mnie nie leży.",
+     "exUk": "Вибачте, це на мені погано сидить."
+    },
+    {
+     "cs": "To jest za duże",
+     "uk": "це завелике",
+     "say": "то єст за дуже",
+     "exCs": "Przepraszam, jest to duże.",
+     "exUk": "Вибачте, це завелике."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш приміряти. Що кажеш?",
+     "right": "Chcę to wypróbować.",
+     "wrong": [
+      "To jest za duże.",
+      "Leży na mnie dobrze."
+     ],
+     "why": "Wypróbować — приміряти."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вибрати собі",
+       "Wybrać coś dla siebie"
+      ],
+      [
+       "приміряти",
+       "Wypróbować"
+      ],
+      [
+       "сидить на мені добре",
+       "Leży na mnie"
+      ],
+      [
+       "не сидить на мені",
+       "Nie leży na mnie"
+      ],
+      [
+       "це завелике",
+       "To jest za duże"
+      ]
+     ],
+     "why": "Це про одяг у магазині."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Leży na mnie. Nie leży na mnie. Kawa jest tutaj.",
+     "statement": "Це про одяг.",
+     "answer": true,
+     "why": "Nie leży na mnie — не сидить на мені."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Продавець",
+       "Jak leży?"
+      ],
+      [
+       "Ти",
+       "Przepraszam, jest to duże."
+      ]
+     ],
+     "right": "Ти кажеш, що це завелике.",
+     "wrong": [
+      "Ти кажеш, що це ідеально.",
+      "Ти кажеш, що це дуже мале."
+     ],
+     "why": "To jest za duże — це завелике."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «велике» без діакритики.",
+     "sentence": "Przepraszam, jest ___.",
+     "answers": [
+      "duze"
+     ],
+     "hint": "Починається на d, чотири літери.",
+     "why": "To jest za duże — це завелике."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вибрати собі.",
+     "sentence": "Cześć, [wybrać coś dla siebie|wypróbować] można tutaj.",
+     "why": "Wybrać coś dla siebie — вибрати собі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Сидить на мені добре.",
+     "right": "Dziękuję, leży na mnie.",
+     "wrong": [
+      "Dziękuję, na mnie leży jest.",
+      "Jest dziękuję leży na mnie."
+     ],
+     "why": "Leży na mnie — сидить на мені добре."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хочу це приміряти». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, chcę to wypróbować.",
+     "why": "Wypróbować — приміряти."
+    }
+   ]
+  },
+  {
+   "title": "Акції й повернення",
+   "goal": "Говорити про акції та повернення товару.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "To jest za duże",
+    "Przepraszam"
+   ],
+   "words": [
+    {
+     "cs": "Jest to małe",
+     "uk": "це замале",
+     "say": "йест то мауе",
+     "exCs": "Cześć, to jest za małe.",
+     "exUk": "Привіт, це замале."
+    },
+    {
+     "cs": "Dwa za jeden",
+     "uk": "два за ціною одного",
+     "say": "два за єден",
+     "exCs": "Dziś mamy promocję dwa za jeden.",
+     "exUk": "Сьогодні в нас два за ціною одного."
+    },
+    {
+     "cs": "Bon podarunkowy",
+     "uk": "подарунковий сертифікат",
+     "say": "бон подарункови",
+     "exCs": "Dzień dobry, chcę bon podarunkowy.",
+     "exUk": "Добрий день, хочу подарунковий сертифікат."
+    },
+    {
+     "cs": "Zwrócić towar",
+     "uk": "повернути товар",
+     "say": "звруцічь товар",
+     "exCs": "Przepraszam, chcę zwrócić towar.",
+     "exUk": "Вибачте, хочу повернути товар."
+    },
+    {
+     "cs": "Wymienić towar",
+     "uk": "обміняти товар",
+     "say": "вимєнічь товар",
+     "exCs": "Dziękuję, mogę wymienić towar?",
+     "exUk": "Дякую, можна обміняти товар?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш повернути товар. Що кажеш?",
+     "right": "Chcę zwrócić towar.",
+     "wrong": [
+      "Chcę bon podarunkowy.",
+      "Dziś mamy promocję dwa za jeden."
+     ],
+     "why": "Zwrócić towar — повернути товар."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Promocja dwa za jeden. Bon podarunkowy. Kawa jest tutaj.",
+     "statement": "Це про акцію.",
+     "answer": true,
+     "why": "Bon podarunkowy — подарунковий сертифікат."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Ти",
+       "Mogę wymienić towar?"
+      ],
+      [
+       "Продавець",
+       "Tak, z paragonem."
+      ]
+     ],
+     "right": "Ти питаєш, чи можна обміняти товар.",
+     "wrong": [
+      "Ти питаєш про погоду.",
+      "Ти питаєш про потяг."
+     ],
+     "why": "Wymienić towar — обміняти товар."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «товар» без діакритики.",
+     "sentence": "Przepraszam, chcę zwrócić ___.",
+     "answers": [
+      "towar"
+     ],
+     "hint": "Починається на t, п’ять літер.",
+     "why": "Zwrócić towar — повернути товар."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Це замале.",
+     "sentence": "Cześć, [to jest za małe|to jest za duże].",
+     "why": "Jest to małe — це замале."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Два за ціною одного.",
+     "right": "Dzień dobry, promocja dwa za jeden.",
+     "wrong": [
+      "Dzień dobry, promocja za jeden dwa jest.",
+      "Jest dzień dobry promocja dwa za jeden."
+     ],
+     "why": "Dwa za jeden — два за ціною одного."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, хочу подарунковий сертифікат». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, chcę bon podarunkowy.",
+     "why": "Bon podarunkowy — подарунковий сертифікат."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це замале",
+       "Jest to małe"
+      ],
+      [
+       "два за ціною одного",
+       "Dwa za jeden"
+      ],
+      [
+       "подарунковий сертифікат",
+       "Bon podarunkowy"
+      ],
+      [
+       "повернути товар",
+       "Zwrócić towar"
+      ],
+      [
+       "обміняти товар",
+       "Wymienić towar"
+      ]
+     ],
+     "why": "Це про акції й повернення."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: магазин",
+   "goal": "Повторити слова про магазин і повернення.",
+   "repeat": [
+    "Wybrać coś dla siebie",
+    "Wypróbować",
+    "Leży na mnie",
+    "Nie leży na mnie",
+    "To jest za duże",
+    "Jest to małe",
+    "Bon podarunkowy",
+    "Zwrócić towar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "приміряти",
+       "Wypróbować"
+      ],
+      [
+       "сидить на мені добре",
+       "Leży na mnie"
+      ],
+      [
+       "це замале",
+       "Jest to małe"
+      ],
+      [
+       "подарунковий сертифікат",
+       "Bon podarunkowy"
+      ],
+      [
+       "повернути товар",
+       "Zwrócić towar"
+      ]
+     ],
+     "why": "Це слова про магазин."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Sprzedawca: Chce pan coś wybrać?",
+      "Ty: Tak. Wybrać coś dla siebie i wypróbować.",
+      "Sprzedawca: Jak leży?",
+      "Ty: Nie leży na mnie. To jest za duże. A tamto jest za małe."
+     ],
+     "why": "Спершу продавець, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «це завелике»?",
+     "right": "To jest za duże",
+     "wrong": [
+      "Jest to małe",
+      "Leży na mnie"
+     ],
+     "why": "To jest za duże — це завелике."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, bon podarunkowy. Zwrócić towar.",
+     "statement": "Це про магазин.",
+     "answer": true,
+     "why": "Zwrócić towar — повернути товар."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Przepraszam, chcę [wybrać coś dla siebie|zwrócić towar].",
+     "why": "Wybrać coś dla siebie — вибрати собі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «сертифікат» без діакритики.",
+     "sentence": "Chcę ___ podarunkowy.",
+     "answers": [
+      "bon"
+     ],
+     "hint": "Починається на b, три літери.",
+     "why": "Bon podarunkowy — подарунковий сертифікат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Не сидить на мені.",
+     "right": "Przepraszam, nie leży na mnie.",
+     "wrong": [
+      "Przepraszam, na mnie nie leży jest.",
+      "Jest przepraszam nie leży na mnie."
+     ],
+     "why": "Nie leży na mnie — не сидить на мені."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені добре сидить». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, leży na mnie dobrze.",
+     "why": "Leży na mnie — сидить на мені добре."
+    }
+   ]
+  },
+  {
+   "title": "Онлайн-замовлення",
+   "goal": "Купити щось в інтернеті.",
+   "repeat": [
+    "kawa",
+    "Dziękuję",
+    "przeczytać",
+    "online"
+   ],
+   "words": [
+    {
+     "cs": "Zamówić przez internet",
+     "uk": "замовити онлайн",
+     "say": "замувічь пшез інтернет",
+     "exCs": "Dzień dobry, chcę zamówić przez internet.",
+     "exUk": "Добрий день, хочу замовити онлайн."
+    },
+    {
+     "cs": "Dodać do koszyka",
+     "uk": "додати в кошик",
+     "say": "додачь до кошика",
+     "exCs": "Muszę dodać do koszyka buty.",
+     "exUk": "Мушу додати в кошик взуття."
+    },
+    {
+     "cs": "Zapłacić online",
+     "uk": "заплатити онлайн",
+     "say": "запвачічь онляйн",
+     "exCs": "Przepraszam, mogę zapłacić online?",
+     "exUk": "Вибачте, можна заплатити онлайн?"
+    },
+    {
+     "cs": "Kod rabatowy",
+     "uk": "промокод",
+     "say": "код рабатови",
+     "exCs": "Cześć, mam kod rabatowy.",
+     "exUk": "Привіт, у мене є промокод."
+    },
+    {
+     "cs": "Przeczytać opinie",
+     "uk": "прочитати відгуки",
+     "say": "пшечитачь опінє",
+     "exCs": "Dziękuję, chcę przeczytać opinie.",
+     "exUk": "Дякую, хочу прочитати відгуки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш замовити онлайн. Що кажеш?",
+     "right": "Chcę zamówić przez internet.",
+     "wrong": [
+      "Mam kod rabatowy.",
+      "Chcę przeczytać opinie."
+     ],
+     "why": "Zamówić przez internet — замовити онлайн."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В інтернет-магазині.",
+     "dialogue": [
+      [
+       "Друг",
+       "Masz zniżkę?"
+      ],
+      [
+       "Ty",
+       "Tak, mam kod rabatowy."
+      ]
+     ],
+     "right": "Ти кажеш, що в тебе є промокод.",
+     "wrong": [
+      "Ти кажеш, що знижки нема.",
+      "Ти кажеш, що не купуєш."
+     ],
+     "why": "Kod rabatowy — промокод."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «кошик» без діакритики.",
+     "sentence": "Muszę dodać do ___ buty.",
+     "answers": [
+      "koszyka"
+     ],
+     "hint": "Починається на k, сім літер.",
+     "why": "Dodać do koszyka — додати в кошик."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Прочитати відгуки.",
+     "sentence": "Dziękuję, chcę [przeczytać opinie|zapłacić online].",
+     "why": "Przeczytać opinie — прочитати відгуки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замовити онлайн.",
+     "right": "Cześć, zamówić przez internet.",
+     "wrong": [
+      "Cześć, przez internet zamówić jest.",
+      "Jest cześć zamówić przez internet."
+     ],
+     "why": "Zamówić przez internet — замовити онлайн."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, у мене є промокод». Почни зі слова «Cześć».",
+     "sentence": "Cześć, mam kod rabatowy.",
+     "why": "Kod rabatowy — промокод."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замовити онлайн",
+       "Zamówić przez internet"
+      ],
+      [
+       "додати в кошик",
+       "Dodać do koszyka"
+      ],
+      [
+       "заплатити онлайн",
+       "Zapłacić online"
+      ],
+      [
+       "промокод",
+       "Kod rabatowy"
+      ],
+      [
+       "прочитати відгуки",
+       "Przeczytać opinie"
+      ]
+     ],
+     "why": "Це про онлайн-покупки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dodać do koszyka. Zapłacić online. Kawa jest tutaj.",
+     "statement": "Це про інтернет-магазин.",
+     "answer": true,
+     "why": "Zapłacić online — заплатити онлайн."
+    }
+   ]
+  },
+  {
+   "title": "Доставка й посилка",
+   "goal": "Говорити про доставку й посилку.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Dostawa do domu",
+     "uk": "доставка додому",
+     "say": "достава до дому",
+     "exCs": "Dzień dobry, chcę dostawę do domu.",
+     "exUk": "Добрий день, хочу доставку додому."
+    },
+    {
+     "cs": "Odebrać w sklepie",
+     "uk": "забрати в магазині",
+     "say": "одебрачь в склепє",
+     "exCs": "Przepraszam, mogę odebrać w sklepie?",
+     "exUk": "Вибачте, можна забрати в магазині?"
+    },
+    {
+     "cs": "Śledzić paczkę",
+     "uk": "відстежувати посилку",
+     "say": "шьлєджічь пачке",
+     "exCs": "Cześć, chcę śledzić paczkę.",
+     "exUk": "Привіт, хочу відстежувати посилку."
+    },
+    {
+     "cs": "Paczka dotarła",
+     "uk": "посилка прийшла",
+     "say": "пачка дотарла",
+     "exCs": "Hurra, paczka dotarła!",
+     "exUk": "Ура, посилка прийшла!"
+    },
+    {
+     "cs": "Darmowa wysyłka",
+     "uk": "безкоштовна доставка",
+     "say": "дармова висивка",
+     "exCs": "Dziś jest darmowa wysyłka.",
+     "exUk": "Сьогодні безкоштовна доставка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що посилка прийшла. Що кажеш?",
+     "right": "Hurra, paczka dotarła!",
+     "wrong": [
+      "Chcę śledzić paczkę.",
+      "Dziś jest darmowa wysyłka."
+     ],
+     "why": "Paczka dotarła — посилка прийшла."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «посилка» без діакритики.",
+     "sentence": "Hurra, ___ dotarła!",
+     "answers": [
+      "paczka"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Paczka dotarła — посилка прийшла."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Забрати в магазині.",
+     "sentence": "Przepraszam, mogę [odebrać w sklepie|śledzić paczkę]?",
+     "why": "Odebrać w sklepie — забрати в магазині."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Безкоштовна доставка.",
+     "right": "Cześć, darmowa wysyłka.",
+     "wrong": [
+      "Cześć, darmowa wysyłka jest jest.",
+      "Jest cześć darmowa wysyłka."
+     ],
+     "why": "Darmowa wysyłka — безкоштовна доставка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу відстежувати посилку». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę śledzić paczkę.",
+     "why": "Śledzić paczkę — відстежувати посилку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "доставка додому",
+       "Dostawa do domu"
+      ],
+      [
+       "забрати в магазині",
+       "Odebrać w sklepie"
+      ],
+      [
+       "відстежувати посилку",
+       "Śledzić paczkę"
+      ],
+      [
+       "посилка прийшла",
+       "Paczka dotarła"
+      ],
+      [
+       "безкоштовна доставка",
+       "Darmowa wysyłka"
+      ]
+     ],
+     "why": "Це про доставку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dostawa do domu. Śledzić paczkę. Kawa jest tutaj.",
+     "statement": "Це про доставку.",
+     "answer": true,
+     "why": "Śledzić paczkę — відстежувати посилку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля дверей.",
+     "dialogue": [
+      [
+       "Кур’єр",
+       "Dzień dobry, paczka."
+      ],
+      [
+       "Ти",
+       "Dziękuję, dostawa do domu jest świetna."
+      ]
+     ],
+     "right": "Ти дякуєш за доставку додому.",
+     "wrong": [
+      "Ти кажеш, що замовляв піцу.",
+      "Ти кажеш, що чекаєш такси."
+     ],
+     "why": "Dostawa do domu — доставка додому."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про покупку",
+   "goal": "Розповісти другові про покупку.",
+   "repeat": [
+    "Wybrać coś dla siebie",
+    "Leży na mnie",
+    "To jest za duże",
+    "Zwrócić towar",
+    "Zamówić przez internet",
+    "Kod rabatowy",
+    "Dostawa do domu",
+    "Paczka dotarła"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Co kupiłeś?",
+      "Ty: Chciałem zamówić przez internet. Mam kod rabatowy.",
+      "Kolega: A dostawa do domu?",
+      "Ty: Tak. Paczka dotarła wczoraj. To jest za duże, chcę zwrócić towar."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Про посилку.",
+     "dialogue": [
+      [
+       "Друг",
+       "A jak na tobie leży?"
+      ],
+      [
+       "Ty",
+       "Leży na mnie. Ale jest za duże."
+      ]
+     ],
+     "right": "Ти кажеш, що сидить добре, але велике.",
+     "wrong": [
+      "Ти кажеш, що не купував нічого.",
+      "Ти кажеш, що все ідеально."
+     ],
+     "why": "To jest za duże — це завелике."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу повернути товар». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, chcę zwrócić towar.",
+     "why": "Zwrócić towar — повернути товар."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Посилка прийшла",
+       "Paczka dotarła."
+      ],
+      [
+       "Це завелике",
+       "To jest za duże."
+      ],
+      [
+       "Мені добре сидить",
+       "Leży na mnie."
+      ],
+      [
+       "Доставка додому",
+       "Dostawa do domu."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Вибрати собі.",
+     "right": "Dzień dobry, wybrać coś dla siebie.",
+     "wrong": [
+      "Dzień dobry, coś dla siebie wybrać jest.",
+      "Jest dzień dobry wybrać coś dla siebie."
+     ],
+     "why": "Wybrać coś dla siebie — вибрати собі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, kod rabatowy. Zamówić przez internet.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Kod rabatowy — промокод."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «забрати в магазині»?",
+     "right": "Odebrać w sklepie",
+     "wrong": [
+      "Zwrócić towar",
+      "Paczka dotarła"
+     ],
+     "why": "Odebrać w sklepie — забрати в магазині."
+    }
+   ]
+  },
+  {
+   "title": "Ціна й порівняння",
+   "goal": "Порівнювати ціни.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Porównać ceny",
+     "uk": "порівняти ціни",
+     "say": "порувнач цени",
+     "exCs": "Cześć, chcę porównać ceny.",
+     "exUk": "Привіт, хочу порівняти ціни."
+    },
+    {
+     "cs": "Taniej gdzie indziej",
+     "uk": "дешевше деінде",
+     "say": "таньєй ґдзє індзєй",
+     "exCs": "Dzień dobry, taniej jest gdzie indziej.",
+     "exUk": "Добрий день, це дешевше деінде."
+    },
+    {
+     "cs": "Rozsądna cena",
+     "uk": "прийнятна ціна",
+     "say": "розсондна цена",
+     "exCs": "Dziękuję, to jest rozsądna cena.",
+     "exUk": "Дякую, це прийнятна ціна."
+    },
+    {
+     "cs": "Dobry zakup",
+     "uk": "вигідна покупка",
+     "say": "добри закуп",
+     "exCs": "Cześć, to jest dobry zakup.",
+     "exUk": "Привіт, це вигідна покупка."
+    },
+    {
+     "cs": "Cena z dostawą",
+     "uk": "ціна з доставкою",
+     "say": "цена з доставон",
+     "exCs": "Przepraszam, jaka jest cena z dostawą?",
+     "exUk": "Вибачте, яка ціна з доставкою?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш порівняти ціни. Що кажеш?",
+     "right": "Chcę porównać ceny.",
+     "wrong": [
+      "To jest dobry zakup.",
+      "Taniej jest gdzie indziej."
+     ],
+     "why": "Porównać ceny — порівняти ціни."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Дешевше деінде.",
+     "sentence": "Dzień dobry, to jest [taniej gdzie indziej|dobry zakup].",
+     "why": "Taniej gdzie indziej — дешевше деінде."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Прийнятна ціна.",
+     "right": "Dziękuję, rozsądna cena.",
+     "wrong": [
+      "Dziękuję, cena rozsądna jest.",
+      "Jest dziękuję rozsądna cena."
+     ],
+     "why": "Rozsądna cena — прийнятна ціна."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, яка ціна з доставкою?». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, jaka jest cena z dostawą?",
+     "why": "Cena z dostawą — ціна з доставкою."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "порівняти ціни",
+       "Porównać ceny"
+      ],
+      [
+       "дешевше деінде",
+       "Taniej gdzie indziej"
+      ],
+      [
+       "прийнятна ціна",
+       "Rozsądna cena"
+      ],
+      [
+       "вигідна покупка",
+       "Dobry zakup"
+      ],
+      [
+       "ціна з доставкою",
+       "Cena z dostawą"
+      ]
+     ],
+     "why": "Це про ціну."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rozsądna cena. Dobry zakup. Kawa jest tutaj.",
+     "statement": "Це про ціну.",
+     "answer": true,
+     "why": "Dobry zakup — вигідна покупка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля прилавка.",
+     "dialogue": [
+      [
+       "Ти",
+       "Jaka jest cena z dostawą?"
+      ],
+      [
+       "Продавець",
+       "Sto złotych."
+      ]
+     ],
+     "right": "Ти питаєш ціну з доставкою.",
+     "wrong": [
+      "Ти питаєш про розмір.",
+      "Ти питаєш про колір."
+     ],
+     "why": "Cena z dostawą — ціна з доставкою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «ціни» без діакритики.",
+     "sentence": "Cześć, chcę porównać ___.",
+     "answers": [
+      "ceny"
+     ],
+     "hint": "Починається на c, чотири літери.",
+     "why": "Porównać ceny — порівняти ціни."
+    }
+   ]
+  },
+  {
+   "title": "Чи потрібно мені це",
+   "goal": "Вирішити, чи купувати.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Przemyśleć to",
+     "uk": "обміркувати",
+     "say": "пшемишьлєчь то",
+     "exCs": "Przemyśleć to chcę do jutra.",
+     "exUk": "Хочу обміркувати до завтра."
+    },
+    {
+     "cs": "Zakup pod wpływem impulsu",
+     "uk": "імпульсивна покупка",
+     "say": "закуп под вивае імпульсу",
+     "exCs": "Cześć, to był zakup pod wpływem impulsu.",
+     "exUk": "Привіт, це була імпульсивна покупка."
+    },
+    {
+     "cs": "Nie potrzebuję tego",
+     "uk": "мені це не потрібно",
+     "say": "нє потшебую теґо",
+     "exCs": "Dziękuję, nie potrzebuję tego.",
+     "exUk": "Дякую, мені це не потрібно."
+    },
+    {
+     "cs": "Własna torba",
+     "uk": "власна сумка",
+     "say": "власна торба",
+     "exCs": "Dzień dobry, własna torba jest lepsza.",
+     "exUk": "Добрий день, власна сумка краща."
+    },
+    {
+     "cs": "Płacić gotówką",
+     "uk": "платити готівкою",
+     "say": "пвачічь ґотувкон",
+     "exCs": "Przepraszam, chcę płacić gotówką.",
+     "exUk": "Вибачте, хочу платити готівкою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі це не потрібно. Що кажеш?",
+     "right": "Dziękuję, nie potrzebuję tego.",
+     "wrong": [
+      "Chcę płacić gotówką.",
+      "To był zakup pod wpływem impulsu."
+     ],
+     "why": "Nie potrzebuję tego — мені це не потрібно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мені це не потрібно.",
+     "right": "Dziękuję, nie potrzebuję tego.",
+     "wrong": [
+      "Dziękuję, tego nie potrzebuję jest.",
+      "Jest dziękuję nie potrzebuję tego."
+     ],
+     "why": "Nie potrzebuję tego — мені це не потрібно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це була імпульсивна покупка». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to był zakup pod wpływem impulsu.",
+     "why": "Zakup pod wpływem impulsu — імпульсивна покупка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "обміркувати",
+       "Przemyśleć to"
+      ],
+      [
+       "імпульсивна покупка",
+       "Zakup pod wpływem impulsu"
+      ],
+      [
+       "мені це не потрібно",
+       "Nie potrzebuję tego"
+      ],
+      [
+       "власна сумка",
+       "Własna torba"
+      ],
+      [
+       "платити готівкою",
+       "Płacić gotówką"
+      ]
+     ],
+     "why": "Це про рішення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zakup pod wpływem impulsu. Własna torba. Kawa jest tutaj.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Zakup pod wpływem impulsu — імпульсивна покупка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Касир",
+       "Potrzebuje pan torby?"
+      ],
+      [
+       "Ty",
+       "Nie, dziękuję. Własna torba wystarczy."
+      ]
+     ],
+     "right": "Ти кажеш, що маєш свою сумку.",
+     "wrong": [
+      "Ти кажеш, що хочеш п’ять пакетів.",
+      "Ти кажеш, що нічого не купуєш."
+     ],
+     "why": "Własna torba — власна сумка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «готівка» без діакритики.",
+     "sentence": "Przepraszam, chcę płacić ___.",
+     "answers": [
+      "gotowka"
+     ],
+     "hint": "Починається на g, сім літер.",
+     "why": "Płacić gotówką — платити готівкою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обміркувати.",
+     "sentence": "Dzień dobry, chcę [przemyśleć to|płacić gotówką].",
+     "why": "Przemyśleć to — обміркувати."
+    }
+   ]
+  },
+  {
+   "title": "З життя: повідомлення з магазину",
+   "goal": "Прочитати повідомлення про замовлення.",
+   "repeat": [
+    "Zamówić przez internet",
+    "Dostawa do domu",
+    "Śledzić paczkę",
+    "Paczka dotarła",
+    "Darmowa wysyłka",
+    "Porównać ceny",
+    "Rozsądna cena",
+    "Zwrócić towar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай повідомлення.",
+     "title": "Pana zamówienie",
+     "fields": [
+      [
+       "Status",
+       "paczka dotarła"
+      ],
+      [
+       "W prawo",
+       "darmowa wysyłka"
+      ],
+      [
+       "Zwrot",
+       "zwrócić towar do 14 dni"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "повідомлення від інтернет-магазину",
+     "wrong": [
+      "рецепт супу",
+      "шкільний розклад"
+     ],
+     "why": "Paczka dotarła, darmowa wysyłka: повідомлення від інтернет-магазину."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Sklep (wiadomość)",
+     "body": "Dzień dobry! Pana paczka jest w drodze. Może pan śledzić paczkę online. Dostawa do domu jest dziś, darmowa wysyłka.",
+     "question": "Що пише магазин?",
+     "right": "що посилку можна відстежувати й везуть додому",
+     "wrong": [
+      "що замовлення скасовано назавжди",
+      "що посилку треба забрати завтра в іншому місті"
+     ],
+     "why": "Śledzić paczkę, dostawa do domu: посилку відстежувати й везуть додому."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Rozsądna cena»?",
+     "right": "прийнятна ціна",
+     "wrong": [
+      "дуже висока ціна",
+      "ціни нема"
+     ],
+     "why": "Rozsądna cena — прийнятна ціна."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "замовити онлайн",
+       "Zamówić przez internet"
+      ],
+      [
+       "посилка прийшла",
+       "Paczka dotarła"
+      ],
+      [
+       "безкоштовна доставка",
+       "Darmowa wysyłka"
+      ],
+      [
+       "повернути товар",
+       "Zwrócić towar"
+      ]
+     ],
+     "why": "Це слова про покупки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Порівняти ціни.",
+     "right": "Przepraszam, porównać ceny.",
+     "wrong": [
+      "Przepraszam, ceny porównać jest.",
+      "Jest przepraszam porównać ceny."
+     ],
+     "why": "Porównać ceny — порівняти ціни."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (wiadomość)",
+     "body": "Dzień dobry! Dziękuję, paczka dotarła. To jest rozsądna cena, ale chcę porównać ceny i zwrócić towar, jeśli jest za duże.",
+     "question": "Що відповідаєш ти?",
+     "right": "що посилка прийшла, і ти можеш повернути товар",
+     "wrong": [
+      "що посилка загубилася назавжди",
+      "що ти хочеш купити ще десять штук"
+     ],
+     "why": "Paczka dotarła, zwrócić towar: посилка прийшла, можна повернути."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dostawa do domu. Śledzić paczkę. Kawa jest tutaj.",
+     "statement": "Це про шкільний урок.",
+     "answer": false,
+     "why": "Dostawa do domu — доставка додому."
+    }
+   ]
+  },
+  {
+   "title": "Гра: покупки",
+   "goal": "Закріпити слова про покупки в грі.",
+   "repeat": [
+    "Nie leży na mnie",
+    "Bon podarunkowy",
+    "Dodać do koszyka",
+    "Darmowa wysyłka",
+    "Dobry zakup",
+    "Własna torba",
+    "Nie potrzebuję tego"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "подарунковий сертифікат",
+       "Bon podarunkowy"
+      ],
+      [
+       "додати в кошик",
+       "Dodać do koszyka"
+      ],
+      [
+       "безкоштовна доставка",
+       "Darmowa wysyłka"
+      ],
+      [
+       "вигідна покупка",
+       "Dobry zakup"
+      ],
+      [
+       "мені це не потрібно",
+       "Nie potrzebuję tego"
+      ]
+     ],
+     "why": "Це слова про покупки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Co kupiłeś?",
+      "Ty: Chciałem wybrać coś dla siebie, ale to na mnie nie leży.",
+      "Kolega: A torba?",
+      "Ty: Własna torba jest lepsza."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «власна сумка»?",
+     "right": "Własna torba",
+     "wrong": [
+      "Nie leży na mnie",
+      "Dobry zakup"
+     ],
+     "why": "Własna torba — власна сумка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, bon podarunkowy. Darmowa wysyłka.",
+     "statement": "Це про покупки.",
+     "answer": true,
+     "why": "Darmowa wysyłka — безкоштовна доставка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Додати в кошик.",
+     "right": "Dzień dobry, dodać do koszyka.",
+     "wrong": [
+      "Dzień dobry, do koszyka dodać jest.",
+      "Jest dzień dobry dodać do koszyka."
+     ],
+     "why": "Dodać do koszyka — додати в кошик."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Dodać} do koszyka.",
+      "{Złożyć} online.",
+      "{Wybrać} coś dla siebie."
+     ],
+     "extra": [
+      "wymienić"
+     ],
+     "why": "Це фрази про покупки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, мені це не потрібно». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, nie potrzebuję tego.",
+     "why": "Nie potrzebuję tego — мені це не потрібно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «покупка» без діакритики.",
+     "sentence": "Dziękuję, to jest dobry ___.",
+     "answers": [
+      "zakup"
+     ],
+     "hint": "Починається на z, п’ять літер.",
+     "why": "Dobry zakup — вигідна покупка."
+    }
+   ]
+  }
+ ]
+}

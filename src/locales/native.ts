@@ -1,3 +1,6 @@
+import { brandCopy, brandLine } from '../brand';
+import type { Locale } from '../types';
+
 const uk = {
   permissionReady: 'Сповіщення дозволені на цьому iPhone.',
   permissionOff: 'Дозволь сповіщення, щоб не пропускати заняття.',
@@ -27,7 +30,7 @@ const uk = {
 };
 
 type NativeCopy = typeof uk;
-export const nativeCopy: Record<'uk' | 'ru' | 'sk' | 'en', NativeCopy> = {
+const shared: Record<Locale, NativeCopy> = {
   uk,
   ru: {
     permissionReady: 'Уведомления разрешены на этом iPhone.',
@@ -110,4 +113,36 @@ export const nativeCopy: Record<'uk' | 'ru' | 'sk' | 'en', NativeCopy> = {
     hapticsHint: 'Gentle haptic feedback for answers.',
     back: 'Back',
   },
+  vi: {
+    permissionReady: 'iPhone này đã cho phép thông báo.',
+    permissionOff: 'Hãy cho phép thông báo để không bỏ lỡ buổi học.',
+    permissionDenied: 'Thông báo đang tắt trong Cài đặt iPhone.',
+    reminderHint: 'Vào giờ bạn chọn, theo giờ trên iPhone. Nếu hôm nay bạn đã học, chúng tôi sẽ nhắc vào ngày mai.',
+    openSettings: 'Mở Cài đặt iPhone',
+    testNotification: 'Thử thông báo',
+    testScheduled: 'Thông báo sẽ đến sau 5 giây. Bạn có thể thoát ra màn hình chính.',
+    testTitle: 'SlovakGO: mọi thứ đã sẵn sàng!',
+    testBody: 'Lời nhắc học của bạn sẽ trông như thế này.',
+    reminderTitle: 'Đến giờ học rồi',
+    reminderBody: 'Học tiếp nhé? Vài phút luyện tập là thêm một bước tiến.',
+    streakTitle: (n: number) => `🔥 Chuỗi ${n} ngày sẽ mất lúc nửa đêm`,
+    streakBody: 'Chỉ một bài ngắn là giữ được chuỗi. Rương hôm nay cũng đang chờ bạn.',
+    chestBody: 'Rương hôm nay đang chờ: một bài học, vài từ mới và vương miện là của bạn.',
+    notificationError: 'Không cài đặt được thông báo. Hãy thử lại.',
+    pushLabel: 'Tin nhắn từ SlovakGO',
+    pushReady: 'Tin tức và thông tin hữu ích sẽ đến đây.',
+    pushPending: 'Sẽ có trong phiên bản sau. Lời nhắc học đã hoạt động riêng.',
+    appearance: 'Giao diện',
+    appearanceHint: 'Giao diện sáng và tối thay đổi theo cài đặt iPhone.',
+    languageHint: 'Lần đầu mở, ứng dụng dùng ngôn ngữ của iPhone. Lựa chọn của bạn ở đây sẽ được lưu.',
+    preferencesSaved: 'Đã lưu cài đặt',
+    soundHint: 'Âm thanh ngắn khi kiểm tra câu trả lời.',
+    hapticsHint: 'Rung nhẹ khi trả lời.',
+    back: 'Quay lại',
+  },
 };
+
+export const nativeCopy = Object.fromEntries((Object.keys(shared) as Locale[]).map((lang) => [lang, {
+  ...brandCopy(shared[lang], lang),
+  reminderTitle: brandLine(lang, 'native.reminderTitle', shared[lang].reminderTitle),
+}])) as Record<Locale, NativeCopy>;

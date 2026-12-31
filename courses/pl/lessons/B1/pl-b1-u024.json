@@ -1,0 +1,1336 @@
+{
+ "id": "pl-b1-u024",
+ "lessons": [
+  {
+   "title": "Транспорт стоїть",
+   "goal": "Сказати, що транспорт не їде.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Tramwaj nie jedzie",
+     "uk": "трамвай не їде",
+     "say": "трамвай нє єдзє",
+     "exCs": "Cześć, tramwaj nie jedzie.",
+     "exUk": "Привіт, трамвай не їде."
+    },
+    {
+     "cs": "Metro stoi",
+     "uk": "метро стоїть",
+     "say": "метро стой",
+     "exCs": "Dzień dobry, metro stoi.",
+     "exUk": "Добрий день, метро стоїть."
+    },
+    {
+     "cs": "Komunikacja zastępcza",
+     "uk": "заміна транспорту",
+     "say": "комунікацья застенпча",
+     "exCs": "Przepraszam, jest tu komunikacja zastępcza?",
+     "exUk": "Вибачте, тут є заміна транспорту?"
+    },
+    {
+     "cs": "Zamknięta ulica",
+     "uk": "перекрита вулиця",
+     "say": "замкнєнта уліца",
+     "exCs": "Dziękuję, to jest zamknięta ulica.",
+     "exUk": "Дякую, це перекрита вулиця."
+    },
+    {
+     "cs": "Korek uliczny",
+     "uk": "затор",
+     "say": "корек уліцни",
+     "exCs": "Cześć, jest tu korek uliczny.",
+     "exUk": "Привіт, тут затор."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що трамвай не їде. Що кажеш?",
+     "right": "Tramwaj nie jedzie.",
+     "wrong": [
+      "Metro stoi.",
+      "Jest tu korek uliczny."
+     ],
+     "why": "Tramwaj nie jedzie — трамвай не їде."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "трамвай не їде",
+       "Tramwaj nie jedzie"
+      ],
+      [
+       "метро стоїть",
+       "Metro stoi"
+      ],
+      [
+       "заміна транспорту",
+       "Komunikacja zastępcza"
+      ],
+      [
+       "перекрита вулиця",
+       "Zamknięta ulica"
+      ],
+      [
+       "затор",
+       "Korek uliczny"
+      ]
+     ],
+     "why": "Це про транспорт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Metro stoi. Tramwaj nie jedzie. Kawa jest tutaj.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Metro stoi — метро стоїть."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На зупинці.",
+     "dialogue": [
+      [
+       "Турист",
+       "Co się dzieje?"
+      ],
+      [
+       "Ти",
+       "Przepraszam, jest tu komunikacja zastępcza?"
+      ]
+     ],
+     "right": "Ти питаєш про заміну транспорту.",
+     "wrong": [
+      "Ти питаєш, де купити хліб.",
+      "Ти кажеш, що транспорту нема на планеті."
+     ],
+     "why": "Komunikacja zastępcza — заміна транспорту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вулиця» без діакритики.",
+     "sentence": "Dziękuję, to jest zamknięta ___.",
+     "answers": [
+      "ulica"
+     ],
+     "hint": "Починається на u, п’ять літер.",
+     "why": "Zamknięta ulica — перекрита вулиця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Затор.",
+     "sentence": "Cześć, jest tu [korek uliczny|zamknięta ulica].",
+     "why": "Korek uliczny — затор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Трамвай не їде.",
+     "right": "Dzień dobry, tramwaj nie jedzie.",
+     "wrong": [
+      "Dzień dobry, nie jedzie tramwaj jest.",
+      "Jest dzień dobry tramwaj nie jedzie."
+     ],
+     "why": "Tramwaj nie jedzie — трамвай не їде."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, метро стоїть». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, metro stoi.",
+     "why": "Metro stoi — метро стоїть."
+    }
+   ]
+  },
+  {
+   "title": "Запізнююся",
+   "goal": "Сказати, що не встигаю на рейс.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Stać w korku",
+     "uk": "стояти в заторі",
+     "say": "стачь в корку",
+     "exCs": "Cześć, nie chcę stać w korku.",
+     "exUk": "Привіт, не хочу стояти в заторі."
+    },
+    {
+     "cs": "Spóźnić się na kurs",
+     "uk": "пропустити рейс",
+     "say": "спужьнічь шє на курс",
+     "exCs": "Dzień dobry, nie chcę spóźnić się na kurs.",
+     "exUk": "Добрий день, не хочу пропустити рейс."
+    },
+    {
+     "cs": "Uciekło mi metro",
+     "uk": "я не встиг на метро",
+     "say": "учекво мі метро",
+     "exCs": "Przepraszam, uciekło mi metro.",
+     "exUk": "Вибачте, я не встиг на метро."
+    },
+    {
+     "cs": "Zły przystanek",
+     "uk": "не та зупинка",
+     "say": "здви пшистанек",
+     "exCs": "Dziękuję, to jest zły przystanek.",
+     "exUk": "Дякую, це не та зупинка."
+    },
+    {
+     "cs": "Przesiąść się",
+     "uk": "пересісти",
+     "say": "пшешоншьчь шє",
+     "exCs": "Cześć, muszę się przesiąść.",
+     "exUk": "Привіт, мушу пересісти."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що не хочеш стояти в заторі. Що кажеш?",
+     "right": "Nie chcę stać w korku.",
+     "wrong": [
+      "Uciekło mi metro.",
+      "To jest zły przystanek."
+     ],
+     "why": "Stać w korku — стояти в заторі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Spóźnić się na kurs. Stać w korku. Kawa jest tutaj.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Spóźnić się na kurs — пропустити рейс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля метро.",
+     "dialogue": [
+      [
+       "Друг",
+       "Gdzie jesteś?"
+      ],
+      [
+       "Ty",
+       "Przepraszam, uciekło mi metro."
+      ]
+     ],
+     "right": "Ти кажеш, що не встиг на метро.",
+     "wrong": [
+      "Ти кажеш, що вже вдома й спиш.",
+      "Ти кажеш, що метро ніколи не було."
+     ],
+     "why": "Uciekło mi metro — я не встиг на метро."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «зупинка» без діакритики.",
+     "sentence": "Dziękuję, to jest zły ___.",
+     "answers": [
+      "przystanek"
+     ],
+     "hint": "Починається на p, 10 літер.",
+     "why": "Zły przystanek — не та зупинка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Пересісти.",
+     "sentence": "Cześć, muszę [się przesiąść|spóźnić się na kurs].",
+     "why": "Przesiąść się — пересісти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пропустити рейс.",
+     "right": "Dzień dobry, spóźnić się na kurs.",
+     "wrong": [
+      "Dzień dobry, kurs spóźnić się jest.",
+      "Jest dzień dobry spóźnić się na kurs."
+     ],
+     "why": "Spóźnić się na kurs — пропустити рейс."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, не хочу стояти в заторі». Почни зі слова «Cześć».",
+     "sentence": "Cześć, nie chcę stać w korku.",
+     "why": "Stać w korku — стояти в заторі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "стояти в заторі",
+       "Stać w korku"
+      ],
+      [
+       "пропустити рейс",
+       "Spóźnić się na kurs"
+      ],
+      [
+       "я не встиг на метро",
+       "Uciekło mi metro"
+      ],
+      [
+       "не та зупинка",
+       "Zły przystanek"
+      ],
+      [
+       "пересісти",
+       "Przesiąść się"
+      ]
+     ],
+     "why": "Це про запізнення."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: транспорт",
+   "goal": "Повторити слова про транспорт.",
+   "repeat": [
+    "Tramwaj nie jedzie",
+    "Metro stoi",
+    "Komunikacja zastępcza",
+    "Zamknięta ulica",
+    "Korek uliczny",
+    "Stać w korku",
+    "Spóźnić się na kurs",
+    "Zły przystanek"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "трамвай не їде",
+       "Tramwaj nie jedzie"
+      ],
+      [
+       "метро стоїть",
+       "Metro stoi"
+      ],
+      [
+       "затор",
+       "Korek uliczny"
+      ],
+      [
+       "пропустити рейс",
+       "Spóźnić się na kurs"
+      ],
+      [
+       "не та зупинка",
+       "Zły przystanek"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Co się dzieje?",
+      "Ty: Komunikacja zastępcza jedzie inaczej.",
+      "Kolega: Dlaczego?",
+      "Ty: Zamknięta ulica i nie chcę stać w korku."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «перекрита вулиця»?",
+     "right": "Zamknięta ulica",
+     "wrong": [
+      "Metro stoi",
+      "Korek uliczny"
+     ],
+     "why": "Zamknięta ulica — перекрита вулиця."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, tramwaj nie jedzie. Zły przystanek.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Zły przystanek — не та зупинка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Dzień dobry, [korek uliczny|komunikacja zastępcza] jest tutaj.",
+     "why": "Korek uliczny — затор."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «рейс» без діакритики.",
+     "sentence": "Dzień dobry, nie chcę spóźnić się na ___.",
+     "answers": [
+      "kurs"
+     ],
+     "hint": "Починається на k, чотири літери.",
+     "why": "Spóźnić się na kurs — пропустити рейс."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Метро стоїть.",
+     "right": "Przepraszam, metro stoi.",
+     "wrong": [
+      "Przepraszam, stoi metro jest.",
+      "Jest przepraszam metro stoi."
+     ],
+     "why": "Metro stoi — метро стоїть."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це перекрита вулиця». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, to jest zamknięta ulica.",
+     "why": "Zamknięta ulica — перекрита вулиця."
+    }
+   ]
+  },
+  {
+   "title": "Переповнений автобус",
+   "goal": "Сказати, що в автобусі тісно.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Czekać na przystanku",
+     "uk": "чекати на зупинці",
+     "say": "чекачь на пшистанку",
+     "exCs": "Cześć, będę czekać na przystanku.",
+     "exUk": "Привіт, я буду чекати на зупинці."
+    },
+    {
+     "cs": "Przepełniony autobus",
+     "uk": "переповнений автобус",
+     "say": "пшепевнони аутобус",
+     "exCs": "Dzień dobry, to jest przepełniony autobus.",
+     "exUk": "Добрий день, це переповнений автобус."
+    },
+    {
+     "cs": "Stać w tłumie",
+     "uk": "стояти в натовпі",
+     "say": "стачь в тлумє",
+     "exCs": "Przepraszam, nie chcę stać w tłumie.",
+     "exUk": "Вибачте, не хочу стояти в натовпі."
+    },
+    {
+     "cs": "Zostawić bilet w domu",
+     "uk": "забути квиток",
+     "say": "зостовічь білет в дому",
+     "exCs": "Dziękuję, nie chcę zostawić biletu w domu.",
+     "exUk": "Дякую, не хочу забути квиток."
+    },
+    {
+     "cs": "Hulajnoga elektryczna",
+     "uk": "електросамокат",
+     "say": "хулайноґа електрична",
+     "exCs": "Cześć, to jest hulajnoga elektryczna.",
+     "exUk": "Привіт, це електросамокат."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що чекатимеш на зупинці. Що кажеш?",
+     "right": "Będę czekać na przystanku.",
+     "wrong": [
+      "To jest przepełniony autobus.",
+      "Nie chcę stać w tłumie."
+     ],
+     "why": "Czekać na przystanku — чекати на зупинці."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Пасажир",
+       "Jest tu miejsce?"
+      ],
+      [
+       "Ти",
+       "Przepraszam, nie chcę stać w tłumie."
+      ]
+     ],
+     "right": "Ти кажеш, що не хочеш стояти в натовпі.",
+     "wrong": [
+      "Ти кажеш, що любиш натовп понад усе.",
+      "Ти кажеш, що вже вийшов."
+     ],
+     "why": "Stać w tłumie — стояти в натовпі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «квиток» без діакритики.",
+     "sentence": "Dziękuję, nie chcę zostawić ___ w domu.",
+     "answers": [
+      "bilet"
+     ],
+     "hint": "Починається на b, п’ять літер.",
+     "why": "Zostawić bilet w domu — забути квиток."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Електросамокат.",
+     "sentence": "Cześć, to jest [hulajnoga elektryczna|przepełniony autobus].",
+     "why": "Hulajnoga elektryczna — електросамокат."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чекати на зупинці.",
+     "right": "Dzień dobry, czekać na przystanku.",
+     "wrong": [
+      "Dzień dobry, na przystanku czekać jest.",
+      "Jest dzień dobry czekać na przystanku."
+     ],
+     "why": "Czekać na przystanku — чекати на зупинці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, це переповнений автобус». Почни зі слова «Dzień».",
+     "sentence": "Dzień dobry, to jest przepełniony autobus.",
+     "why": "Przepełniony autobus — переповнений автобус."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чекати на зупинці",
+       "Czekać na przystanku"
+      ],
+      [
+       "переповнений автобус",
+       "Przepełniony autobus"
+      ],
+      [
+       "стояти в натовпі",
+       "Stać w tłumie"
+      ],
+      [
+       "забути квиток",
+       "Zostawić bilet w domu"
+      ],
+      [
+       "електросамокат",
+       "Hulajnoga elektryczna"
+      ]
+     ],
+     "why": "Це про автобус."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepełniony autobus. Stać w tłumie. Kawa jest tutaj.",
+     "statement": "Це про автобус.",
+     "answer": true,
+     "why": "Przepełniony autobus — переповнений автобус."
+    }
+   ]
+  },
+  {
+   "title": "Квиток і контролер",
+   "goal": "Купити квиток і не потрапити на штраф.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Kara za jazdę bez biletu",
+     "uk": "штраф за проїзд",
+     "say": "кара за язде без білету",
+     "exCs": "Cześć, to jest kara za jazdę bez biletu.",
+     "exUk": "Привіт, це штраф за проїзд."
+    },
+    {
+     "cs": "Kontroler biletów sprawdza",
+     "uk": "контролер перевіряє",
+     "say": "контролер білетув справдза",
+     "exCs": "Dzień dobry, kontroler biletów sprawdza.",
+     "exUk": "Добрий день, контролер перевіряє."
+    },
+    {
+     "cs": "Kupić bilet w aplikacji",
+     "uk": "купити квиток у застосунку",
+     "say": "купічь білет в аплікацьі",
+     "exCs": "Przepraszam, chcę kupić bilet w aplikacji.",
+     "exUk": "Вибачте, хочу купити квиток у застосунку."
+    },
+    {
+     "cs": "Doładować kartę",
+     "uk": "поповнити картку",
+     "say": "доладовачь карте",
+     "exCs": "Dziękuję, muszę doładować kartę.",
+     "exUk": "Дякую, мушу поповнити картку."
+    },
+    {
+     "cs": "Zgubić kartę",
+     "uk": "загубити картку",
+     "say": "згубічь карте",
+     "exCs": "Cześć, nie chcę zgubić kartę.",
+     "exUk": "Привіт, не хочу загубити картку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що контролер перевіряє. Що кажеш?",
+     "right": "Kontroler biletów sprawdza.",
+     "wrong": [
+      "To jest kara za jazdę bez biletu.",
+      "Muszę doładować kartę."
+     ],
+     "why": "Kontroler biletów sprawdza — контролер перевіряє."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «картку» без діакритики.",
+     "sentence": "Dziękuję, muszę doładować ___.",
+     "answers": [
+      "karte"
+     ],
+     "hint": "Починається на k, п’ять літер.",
+     "why": "Doładować kartę — поповнити картку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Загубити картку.",
+     "sentence": "Cześć, nie chcę [zgubić kartę|doładować kartę].",
+     "why": "Zgubić kartę — загубити картку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Штраф за проїзд.",
+     "right": "Dzień dobry, kara za jazdę bez biletu.",
+     "wrong": [
+      "Dzień dobry, za jazdę bez biletu kara jest.",
+      "Jest dzień dobry kara za jazdę bez biletu."
+     ],
+     "why": "Kara za jazdę bez biletu — штраф за проїзд."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу купити квиток у застосунку». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, chcę kupić bilet w aplikacji.",
+     "why": "Kupić bilet w aplikacji — купити квиток."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "штраф за проїзд",
+       "Kara za jazdę bez biletu"
+      ],
+      [
+       "контролер перевіряє",
+       "Kontroler biletów sprawdza"
+      ],
+      [
+       "купити квиток у застосунку",
+       "Kupić bilet w aplikacji"
+      ],
+      [
+       "поповнити картку",
+       "Doładować kartę"
+      ],
+      [
+       "загубити картку",
+       "Zgubić kartę"
+      ]
+     ],
+     "why": "Це про квиток."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kara za jazdę bez biletu. Kontroler biletów sprawdza. Kawa jest tutaj.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Kara za jazdę bez biletu — штраф за проїзд."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Ти",
+       "Przepraszam, chcę kupić bilet w aplikacji."
+      ],
+      [
+       "Водій",
+       "Dobrze, jeszcze pan zdąży."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш купити квиток у застосунку.",
+     "wrong": [
+      "Ти кажеш, що квитків не існує.",
+      "Ти питаєш, де аптека."
+     ],
+     "why": "Kupić bilet w aplikacji — купити квиток у застосунку."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на зупинці",
+   "goal": "Поговорити на зупинці про рейси.",
+   "repeat": [
+    "Tramwaj nie jedzie",
+    "Komunikacja zastępcza",
+    "Przesiąść się",
+    "Czekać na przystanku",
+    "Przepełniony autobus",
+    "Zostawić bilet w domu",
+    "Kontroler biletów sprawdza",
+    "Doładować kartę"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Turysta: Dzień dobry!",
+      "Ty: Dzień dobry. Tramwaj nie jedzie, ale komunikacja zastępcza jedzie.",
+      "Turysta: A gdzie się przesiąść?",
+      "Ty: Przesiąść się przy kościele. Czekać na przystanku."
+     ],
+     "why": "Спершу турист, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "В автобусі.",
+     "dialogue": [
+      [
+       "Пасажир",
+       "Czy ma pan bilet?"
+      ],
+      [
+       "Ty",
+       "Przepraszam, kontroler biletów sprawdza?"
+      ]
+     ],
+     "right": "Ти питаєш, чи контролер перевіряє.",
+     "wrong": [
+      "Ти питаєш, котра година в Варшаві.",
+      "Ти кажеш, що автобуса нема."
+     ],
+     "why": "Kontroler biletów sprawdza — контролер перевіряє."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мушу пересісти». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, muszę się przesiąść.",
+     "why": "Przesiąść się — пересісти."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Трамвай не їде",
+       "Tramwaj nie jedzie."
+      ],
+      [
+       "Заміна транспорту",
+       "Komunikacja zastępcza."
+      ],
+      [
+       "Пересісти",
+       "Przesiąść się."
+      ],
+      [
+       "Чекати на зупинці",
+       "Czekać na przystanku."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Поповнити картку.",
+     "right": "Dzień dobry, doładować kartę.",
+     "wrong": [
+      "Dzień dobry, kartę doładować jest.",
+      "Jest dzień dobry doładować kartę."
+     ],
+     "why": "Doładować kartę — поповнити картку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, zostawić bilet w domu. Czekać na przystanku.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Zostawić bilet w domu — забути квиток."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «переповнений автобус»?",
+     "right": "Przepełniony autobus",
+     "wrong": [
+      "Doładować kartę",
+      "Przesiąść się"
+     ],
+     "why": "Przepełniony autobus — переповнений автобус."
+    }
+   ]
+  },
+  {
+   "title": "Нічний рейс",
+   "goal": "Знайти останній рейс уночі.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Szukać kursu",
+     "uk": "шукати рейс",
+     "say": "шукачь курсу",
+     "exCs": "Cześć, muszę szukać kursu.",
+     "exUk": "Привіт, мушу шукати рейс."
+    },
+    {
+     "cs": "Brakuje mi kursu",
+     "uk": "мені бракує рейсу",
+     "say": "бракує мі курсу",
+     "exCs": "Dzień dobry, brakuje mi kursu.",
+     "exUk": "Добрий день, мені бракує рейсу."
+    },
+    {
+     "cs": "Ostatni kurs",
+     "uk": "останній рейс",
+     "say": "остатні курс",
+     "exCs": "Przepraszam, ostatni kurs jest o jedenastej.",
+     "exUk": "Вибачте, останній рейс об одинадцятій."
+    },
+    {
+     "cs": "Kierowca zamknął drzwi",
+     "uk": "водій зачинив двері",
+     "say": "кєровца замкнонл джвьі",
+     "exCs": "Dziękuję, kierowca zamknął drzwi.",
+     "exUk": "Дякую, водій зачинив двері."
+    },
+    {
+     "cs": "Autobus nocny",
+     "uk": "нічний автобус",
+     "say": "аутобус ноцни",
+     "exCs": "Cześć, autobus nocny jedzie w nocy.",
+     "exUk": "Привіт, нічний автобус їде вночі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мусиш шукати рейс. Що кажеш?",
+     "right": "Muszę szukać kursu.",
+     "wrong": [
+      "Brakuje mi kursu.",
+      "Ostatni kurs jest o jedenastej."
+     ],
+     "why": "Szukać kursu — шукати рейс."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нічний автобус.",
+     "sentence": "Cześć, [autobus nocny|ostatni kurs] jedzie w nocy.",
+     "why": "Autobus nocny — нічний автобус."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Мені бракує рейсу.",
+     "right": "Dzień dobry, brakuje mi kursu.",
+     "wrong": [
+      "Dzień dobry, kursu brakuje mi jest.",
+      "Jest dzień dobry brakuje mi kursu."
+     ],
+     "why": "Brakuje mi kursu — мені бракує рейсу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, мушу шукати рейс». Почни зі слова «Cześć».",
+     "sentence": "Cześć, muszę szukać kursu.",
+     "why": "Szukać kursu — шукати рейс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "шукати рейс",
+       "Szukać kursu"
+      ],
+      [
+       "мені бракує рейсу",
+       "Brakuje mi kursu"
+      ],
+      [
+       "останній рейс",
+       "Ostatni kurs"
+      ],
+      [
+       "водій зачинив двері",
+       "Kierowca zamknął drzwi"
+      ],
+      [
+       "нічний автобус",
+       "Autobus nocny"
+      ]
+     ],
+     "why": "Це про нічний рейс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ostatni kurs. Autobus nocny. Kawa jest tutaj.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Ostatni kurs — останній рейс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Увечері.",
+     "dialogue": [
+      [
+       "Друг",
+       "Kiedy jedzie ostatni?"
+      ],
+      [
+       "Ty",
+       "Przepraszam, ostatni kurs jest o jedenastej."
+      ]
+     ],
+     "right": "Ти кажеш, що останній рейс об одинадцятій.",
+     "wrong": [
+      "Ти кажеш, що рейсів нема у світі.",
+      "Ти кажеш, що він ранком."
+     ],
+     "why": "Ostatni kurs — останній рейс."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «двері» без діакритики.",
+     "sentence": "Dziękuję, kierowca zamknął ___.",
+     "answers": [
+      "drzwi"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Kierowca zamknął drzwi — водій зачинив двері."
+    }
+   ]
+  },
+  {
+   "title": "Іншим шляхом",
+   "goal": "Добратися без громадського транспорту.",
+   "repeat": [
+    "kawa",
+    "Dzień dobry",
+    "Dziękuję"
+   ],
+   "words": [
+    {
+     "cs": "Drzwi się nie zamykają",
+     "uk": "двері не зачиняються",
+     "say": "джвьі шє нє замикао",
+     "exCs": "Cześć, drzwi się nie zamykają.",
+     "exUk": "Привіт, двері не зачиняються."
+    },
+    {
+     "cs": "Iść chodnikiem",
+     "uk": "йти тротуаром",
+     "say": "ішьчь ходнікєм",
+     "exCs": "Dzień dobry, musi pan iść chodnikiem.",
+     "exUk": "Добрий день, ви мусите йти тротуаром."
+    },
+    {
+     "cs": "Wezwać taksówkę",
+     "uk": "викликати таксі",
+     "say": "везвачь таксувке",
+     "exCs": "Przepraszam, muszę wezwać taksówkę.",
+     "exUk": "Вибачте, мушу викликати таксі."
+    },
+    {
+     "cs": "Rower miejski",
+     "uk": "спільний велосипед",
+     "say": "ровер мєйскі",
+     "exCs": "Dziękuję, chcę rower miejski.",
+     "exUk": "Дякую, хочу спільний велосипед."
+    },
+    {
+     "cs": "Przechodzić przez jezdnię",
+     "uk": "переходити дорогу",
+     "say": "пшеходзічь пшез єздню",
+     "exCs": "Cześć, musimy przechodzić przez jezdnię.",
+     "exUk": "Привіт, нам треба переходити дорогу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що двері не зачиняються. Що кажеш?",
+     "right": "Drzwi się nie zamykają.",
+     "wrong": [
+      "Muszę wezwać taksówkę.",
+      "Chcę rower miejski."
+     ],
+     "why": "Drzwi się nie zamykają — двері не зачиняються."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Двері не зачиняються.",
+     "right": "Dzień dobry, drzwi się nie zamykają.",
+     "wrong": [
+      "Dzień dobry, się nie zamykają drzwi jest.",
+      "Jest dzień dobry drzwi się nie zamykają."
+     ],
+     "why": "Drzwi się nie zamykają — двері не зачиняються."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мушу викликати таксі». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, muszę wezwać taksówkę.",
+     "why": "Wezwać taksówkę — викликати таксі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "двері не зачиняються",
+       "Drzwi się nie zamykają"
+      ],
+      [
+       "йти тротуаром",
+       "Iść chodnikiem"
+      ],
+      [
+       "викликати таксі",
+       "Wezwać taksówkę"
+      ],
+      [
+       "спільний велосипед",
+       "Rower miejski"
+      ],
+      [
+       "переходити дорогу",
+       "Przechodzić przez jezdnię"
+      ]
+     ],
+     "why": "Це про дорогу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Iść chodnikiem. Wezwać taksówkę. Kawa jest tutaj.",
+     "statement": "Це про дорогу.",
+     "answer": true,
+     "why": "Iść chodnikiem — йти тротуаром."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На вулиці.",
+     "dialogue": [
+      [
+       "Друг",
+       "Autobus nie jedzie."
+      ],
+      [
+       "Ty",
+       "Przepraszam, muszę wezwać taksówkę."
+      ]
+     ],
+     "right": "Ти кажеш, що мусиш викликати таксі.",
+     "wrong": [
+      "Ти кажеш, що підеш спати в автобусі.",
+      "Ти кажеш, що таксі не існує."
+     ],
+     "why": "Wezwać taksówkę — викликати таксі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «велосипед» без діакритики.",
+     "sentence": "Dziękuję, chcę ___ miejski.",
+     "answers": [
+      "rower"
+     ],
+     "hint": "Починається на r, п’ять літер.",
+     "why": "Rower miejski — спільний велосипед."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Переходити дорогу.",
+     "sentence": "Cześć, musimy [przechodzić przez jezdnię|iść chodnikiem].",
+     "why": "Przechodzić przez jezdnię — переходити дорогу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: оголошення в транспорті",
+   "goal": "Прочитати повідомлення про зміни рейсів.",
+   "repeat": [
+    "Tramwaj nie jedzie",
+    "Komunikacja zastępcza",
+    "Korek uliczny",
+    "Kontroler biletów sprawdza",
+    "Kupić bilet w aplikacji",
+    "Ostatni kurs",
+    "Autobus nocny",
+    "Wezwać taksówkę"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Komunikat przewoźnika",
+     "fields": [
+      [
+       "Kiedy",
+       "od poniedziałku, 8:00"
+      ],
+      [
+       "Co",
+       "tramwaj nie jedzie, komunikacja zastępcza"
+      ],
+      [
+       "Gdzie",
+       "ostatni kurs, autobus nocny"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "оголошення про зміни рейсів",
+     "wrong": [
+      "меню шкільної їдальні",
+      "рахунок за електрику"
+     ],
+     "why": "Tramwaj nie jedzie, komunikacja zastępcza: оголошення про зміни."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Kolega (wiadomość)",
+     "body": "Cześć! Dziś tramwaj nie jedzie i jest tam korek uliczny. Jest tu komunikacja zastępcza albo autobus nocny. Ostatni kurs jest o jedenastej.",
+     "question": "Що пише друг?",
+     "right": "що трамвай не їде, їдь заміною або нічним автобусом",
+     "wrong": [
+      "що трамвай їде швидше, ніж завжди",
+      "що вдома лишатися не можна ніколи"
+     ],
+     "why": "Tramwaj nie jedzie: трамвай не їде."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Kontroler biletów sprawdza»?",
+     "right": "контролер перевіряє",
+     "wrong": [
+      "окрема картина на стіні",
+      "стара кулінарна книга"
+     ],
+     "why": "Kontroler biletów sprawdza — контролер перевіряє."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "трамвай не їде",
+       "Tramwaj nie jedzie"
+      ],
+      [
+       "заміна транспорту",
+       "Komunikacja zastępcza"
+      ],
+      [
+       "затор",
+       "Korek uliczny"
+      ],
+      [
+       "останній рейс",
+       "Ostatni kurs"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Нічний автобус.",
+     "right": "Dzień dobry, autobus nocny.",
+     "wrong": [
+      "Dzień dobry, autobus nocny jest.",
+      "Jest dzień dobry autobus nocny."
+     ],
+     "why": "Autobus nocny — нічний автобус."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ty (wiadomość)",
+     "body": "Dzięki! Kupić bilet w aplikacji będę od razu. Jeśli nic nie pojedzie, muszę wezwać taksówkę.",
+     "question": "Що відповідаєш ти?",
+     "right": "що купиш квиток і, якщо треба, візьмеш таксі",
+     "wrong": [
+      "що нічого не купиш і не поїдеш",
+      "що купиш сто квитків і сто таксі"
+     ],
+     "why": "Wezwać taksówkę: викликати таксі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kontroler biletów sprawdza. Kupić bilet w aplikacji. Kawa jest tutaj.",
+     "statement": "Це про шкільний іспит.",
+     "answer": false,
+     "why": "Kontroler biletów sprawdza — контролер перевіряє."
+    }
+   ]
+  },
+  {
+   "title": "Гра: місто в русі",
+   "goal": "Закріпити слова про транспорт у грі.",
+   "repeat": [
+    "Metro stoi",
+    "Zły przystanek",
+    "Stać w tłumie",
+    "Hulajnoga elektryczna",
+    "Szukać kursu",
+    "Drzwi się nie zamykają",
+    "Rower miejski",
+    "Przechodzić przez jezdnię"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "метро стоїть",
+       "Metro stoi"
+      ],
+      [
+       "стояти в натовпі",
+       "Stać w tłumie"
+      ],
+      [
+       "електросамокат",
+       "Hulajnoga elektryczna"
+      ],
+      [
+       "шукати рейс",
+       "Szukać kursu"
+      ],
+      [
+       "спільний велосипед",
+       "Rower miejski"
+      ]
+     ],
+     "why": "Це слова про транспорт."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Gdzie jesteś?",
+      "Ty: Metro stoi. Szukać kursu, ale zły przystanek.",
+      "Kolega: A co teraz?",
+      "Ty: Rower miejski i przechodzić przez jezdnię ostrożnie."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «двері не зачиняються»?",
+     "right": "Drzwi się nie zamykają",
+     "wrong": [
+      "Metro stoi",
+      "Rower miejski"
+     ],
+     "why": "Drzwi się nie zamykają — двері не зачиняються."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, hulajnoga elektryczna. Stać w tłumie.",
+     "statement": "Це про транспорт.",
+     "answer": true,
+     "why": "Stać w tłumie — стояти в натовпі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Не та зупинка.",
+     "right": "Dzień dobry, zły przystanek.",
+     "wrong": [
+      "Dzień dobry, przystanek zły jest.",
+      "Jest dzień dobry zły przystanek."
+     ],
+     "why": "Zły przystanek — не та зупинка."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Metro} stoi.",
+      "{Miejski} rower.",
+      "{Szukać} kurs."
+     ],
+     "extra": [
+      "tramwaj"
+     ],
+     "why": "Це фрази про транспорт."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це електросамокат». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, to jest hulajnoga elektryczna.",
+     "why": "Hulajnoga elektryczna — електросамокат."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «дорогу» без діакритики.",
+     "sentence": "Cześć, musimy przechodzić przez ___.",
+     "answers": [
+      "jezdnie"
+     ],
+     "hint": "Починається на j, сім літер.",
+     "why": "Przechodzić przez jezdnię — переходити дорогу."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1339 @@
+{
+ "id": "de-a2-u050",
+ "lessons": [
+  {
+   "title": "Люблю книжки",
+   "goal": "Розповісти, які книжки любиш.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Mutti",
+    "Märchen"
+   ],
+   "words": [
+    {
+     "cs": "Ich liebe Bücher",
+     "uk": "люблю книжки",
+     "say": "іх лібе бюхер",
+     "exCs": "Hallo, ich liebe Bücher.",
+     "exUk": "Привіт, люблю книжки."
+    },
+    {
+     "cs": "Märchenbuch",
+     "uk": "книжка з казками",
+     "say": "мерхенбух",
+     "exCs": "Guten Tag, Märchenbuch.",
+     "exUk": "Добрий день, книжка з казками."
+    },
+    {
+     "cs": "Bilderbuch",
+     "uk": "книга з малюнками",
+     "say": "більдербух",
+     "exCs": "Entschuldigung, Bilderbuch.",
+     "exUk": "Вибачте, книга з малюнками."
+    },
+    {
+     "cs": "Dickes Buch",
+     "uk": "товста книга",
+     "say": "дікес бух",
+     "exCs": "Hallo, dickes Buch.",
+     "exUk": "Привіт, товста книга."
+    },
+    {
+     "cs": "Dünnes Buch",
+     "uk": "тонка книга",
+     "say": "дюнес бух",
+     "exCs": "Danke, dünnes Buch.",
+     "exUk": "Дякую, тонка книга."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Дитина обирає книжку на полиці. Що каже?",
+     "right": "Märchenbuch.",
+     "wrong": [
+      "Dickes Buch.",
+      "Dünnes Buch."
+     ],
+     "why": "Märchenbuch — книжка з казками."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "люблю книжки",
+       "Ich liebe Bücher"
+      ],
+      [
+       "книжка з казками",
+       "Märchenbuch"
+      ],
+      [
+       "книга з малюнками",
+       "Bilderbuch"
+      ],
+      [
+       "товста книга",
+       "Dickes Buch"
+      ],
+      [
+       "тонка книга",
+       "Dünnes Buch"
+      ]
+     ],
+     "why": "Це фрази про книжки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich liebe Bücher. Dickes Buch. Der Kaffee ist hier.",
+     "statement": "Це про книжки.",
+     "answer": true,
+     "why": "Dickes Buch — товста книга."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кімнаті.",
+     "dialogue": [
+      [
+       "Mutti",
+       "Was liest du?"
+      ],
+      [
+       "Du",
+       "Ich liebe Bücher. Bilderbuch."
+      ]
+     ],
+     "right": "Ти любиш книжки й читаєш книгу з малюнками.",
+     "wrong": [
+      "Ти не любиш читати.",
+      "Ти граєш у футбол."
+     ],
+     "why": "Bilderbuch — книга з малюнками."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «книжки». Умлаути пиши як ae, oe, ue, ss.",
+     "sentence": "Hallo, ich liebe ___.",
+     "answers": [
+      "Buecher"
+     ],
+     "hint": "Починається на B, сім літер.",
+     "why": "Bücher — книжки. Без діакритики Bücher."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тонка книга.",
+     "sentence": "Guten Tag, [dünnes Buch|dickes Buch].",
+     "why": "Dünnes Buch — тонка книга."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Книжка з казками.",
+     "right": "Hallo, Märchenbuch.",
+     "wrong": [
+      "Hallo, Buch Märchen ist.",
+      "Ist hallo Märchenbuch."
+     ],
+     "why": "Märchenbuch — книжка з казками."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, люблю книжки». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich liebe Bücher über Tiere.",
+     "why": "Ich liebe Bücher — люблю книжки."
+    }
+   ]
+  },
+  {
+   "title": "Бібліотека: позичити й повернути",
+   "goal": "Позичити книжку в бібліотеці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich leihe ein Buch aus",
+     "uk": "позичу книжку",
+     "say": "іх лайе айн бух аус",
+     "exCs": "Guten Tag, ich leihe ein Buch aus.",
+     "exUk": "Добрий день, позичу книжку."
+    },
+    {
+     "cs": "Ich bringe das Buch zurück",
+     "uk": "поверну книжку",
+     "say": "іх бріне дас бух цурюк",
+     "exCs": "Hallo, ich bringe das Buch zurück.",
+     "exUk": "Привіт, поверну книжку."
+    },
+    {
+     "cs": "Leseausweis",
+     "uk": "читацький квиток",
+     "say": "лезеаусвайс",
+     "exCs": "Entschuldigung, Leseausweis.",
+     "exUk": "Вибачте, читацький квиток."
+    },
+    {
+     "cs": "Zu spät zurückgeben",
+     "uk": "повернути пізно",
+     "say": "цу шпет цурюкгебен",
+     "exCs": "Danke, zu spät zurückgeben.",
+     "exUk": "Дякую, повернути пізно."
+    },
+    {
+     "cs": "Tierbuch",
+     "uk": "книга про тварин",
+     "say": "тірбух",
+     "exCs": "Hallo, Tierbuch.",
+     "exUk": "Привіт, книга про тварин."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти підійшов до стійки бібліотекаря. Що кажеш?",
+     "right": "Ich leihe ein Buch aus.",
+     "wrong": [
+      "Ich bringe das Buch zurück.",
+      "Zu spät zurückgeben."
+     ],
+     "why": "Ich leihe ein Buch aus — позичу книжку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich leihe ein Buch aus. Leseausweis. Der Kaffee ist hier.",
+     "statement": "Це про бібліотеку.",
+     "answer": true,
+     "why": "Leseausweis — читацький квиток."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У бібліотеці.",
+     "dialogue": [
+      [
+       "Bibliothekarin",
+       "Guten Tag."
+      ],
+      [
+       "Du",
+       "Ich leihe ein Buch aus. Den Leseausweis habe ich."
+      ]
+     ],
+     "right": "Ти хочеш позичити книжку й маєш квиток.",
+     "wrong": [
+      "Ти хочеш купити книжку.",
+      "Ти шукаєш кафе."
+     ],
+     "why": "Ich leihe ein Buch aus — позичу книжку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «квиток».",
+     "sentence": "Entschuldigung, Lese___.",
+     "answers": [
+      "ausweis"
+     ],
+     "hint": "Починається на a, сім літер.",
+     "why": "Fahrausweis — посвідчення. Без діакритики ausweis."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Книга про тварин.",
+     "sentence": "Hallo, [Tierbuch|ich bringe das Buch zurück].",
+     "why": "Tierbuch — книга про тварин."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Поверну книжку.",
+     "right": "Hallo, ich bringe das Buch zurück.",
+     "wrong": [
+      "Hallo, Buch bringe ich zurück ist.",
+      "Ist hallo ich bringe das Buch zurück."
+     ],
+     "why": "Ich bringe das Buch zurück — поверну книжку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, повернути пізно». Почни зі слова «Danke».",
+     "sentence": "Danke, zu spät zurückgeben ist nicht gut.",
+     "why": "Zu spät zurückgeben — повернути пізно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "позичу книжку",
+       "Ich leihe ein Buch aus"
+      ],
+      [
+       "поверну книжку",
+       "Ich bringe das Buch zurück"
+      ],
+      [
+       "читацький квиток",
+       "Leseausweis"
+      ],
+      [
+       "повернути пізно",
+       "Zu spät zurückgeben"
+      ],
+      [
+       "книга про тварин",
+       "Tierbuch"
+      ]
+     ],
+     "why": "Це фрази про бібліотеку."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: книжки й бібліотека",
+   "goal": "Повторити фрази про книжки.",
+   "repeat": [
+    "Ich liebe Bücher",
+    "Märchenbuch",
+    "Bilderbuch",
+    "Dickes Buch",
+    "Ich leihe ein Buch aus",
+    "Ich bringe das Buch zurück",
+    "Leseausweis",
+    "Zu spät zurückgeben"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "люблю книжки",
+       "Ich liebe Bücher"
+      ],
+      [
+       "книжка з казками",
+       "Märchenbuch"
+      ],
+      [
+       "позичу книжку",
+       "Ich leihe ein Buch aus"
+      ],
+      [
+       "поверну книжку",
+       "Ich bringe das Buch zurück"
+      ],
+      [
+       "читацький квиток",
+       "Leseausweis"
+      ]
+     ],
+     "why": "Це фрази про книжки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Bibliothekarin: Guten Tag. Leseausweis?",
+      "Du: Ja. Bilderbuch für das Kind.",
+      "Bibliothekarin: Zu spät zurückgeben ist nicht gut.",
+      "Du: Danke. Ich bringe es pünktlich zurück."
+     ],
+     "why": "Спершу квиток, потім книга."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «товста книга»?",
+     "right": "Dickes Buch",
+     "wrong": [
+      "Ich liebe heute Bücher",
+      "Ich bringe das Buch sofort zurück"
+     ],
+     "why": "Dickes Buch — товста книга."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Märchenbuch. Ich leihe ein Buch aus.",
+     "statement": "Це про книжки.",
+     "answer": true,
+     "why": "Ich leihe ein Buch aus — позичу книжку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Guten Tag, [Leseausweis|dickes Buch].",
+     "why": "Leseausweis — читацький квиток."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «книга».",
+     "sentence": "Entschuldigung, dickes ___.",
+     "answers": [
+      "Buch"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Buch — книга."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Люблю книжки.",
+     "right": "Danke, ich liebe Bücher.",
+     "wrong": [
+      "Danke, Bücher liebe ich ist.",
+      "Ist danke ich liebe Bücher."
+     ],
+     "why": "Ich liebe Bücher — люблю книжки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, поверну книжку». Почни зі слова «Hallo».",
+     "sentence": "Hallo, ich bringe das Buch am Freitag zurück.",
+     "why": "Ich bringe das Buch zurück — поверну книжку."
+    }
+   ]
+  },
+  {
+   "title": "Читаю вголос і тихо",
+   "goal": "Розповісти, як і коли читаєш.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich lese laut vor",
+     "uk": "читаю вголос",
+     "say": "іх лезе лаут фор",
+     "exCs": "Hallo, ich lese laut vor.",
+     "exUk": "Привіт, читаю вголос."
+    },
+    {
+     "cs": "Ich lese leise",
+     "uk": "читаю тихо",
+     "say": "іх лезе лайзе",
+     "exCs": "Entschuldigung, ich lese leise.",
+     "exUk": "Вибачте, читаю тихо."
+    },
+    {
+     "cs": "Ich lese vor dem Einschlafen",
+     "uk": "читаю перед сном",
+     "say": "іх лезе фор дем айншлафен",
+     "exCs": "Guten Tag, ich lese vor dem Einschlafen.",
+     "exUk": "Добрий день, читаю перед сном."
+    },
+    {
+     "cs": "Ich lese im Bus",
+     "uk": "читаю в автобусі",
+     "say": "іх лезе ім бус",
+     "exCs": "Danke, ich lese im Bus.",
+     "exUk": "Дякую, читаю в автобусі."
+    },
+    {
+     "cs": "Leselampe",
+     "uk": "лампа для читання",
+     "say": "лезелампе",
+     "exCs": "Hallo, Leselampe.",
+     "exUk": "Привіт, лампа для читання."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Дитина просить почитати казку. Що кажеш?",
+     "right": "Ich lese laut vor.",
+     "wrong": [
+      "Ich lese leise.",
+      "Ich lese vor dem Einschlafen."
+     ],
+     "why": "Ich lese laut vor — читаю вголос."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Увечері.",
+     "dialogue": [
+      [
+       "Kind",
+       "Was machst du?"
+      ],
+      [
+       "Du",
+       "Ich lese vor dem Einschlafen. Die Leselampe ist hier."
+      ]
+     ],
+     "right": "Ти читаєш перед сном під лампою.",
+     "wrong": [
+      "Ти граєш в ігри.",
+      "Ти їдеш у відпустку."
+     ],
+     "why": "Ich lese vor dem Einschlafen — читаю перед сном."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «вголос».",
+     "sentence": "Hallo, ich lese ___.",
+     "answers": [
+      "laut vor"
+     ],
+     "hint": "Починається на l, вісім літер.",
+     "why": "Laut vor — вголос."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Читаю в автобусі.",
+     "sentence": "Guten Tag, [ich lese im Bus|ich lese leise].",
+     "why": "Ich lese im Bus — читаю в автобусі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Читаю тихо.",
+     "right": "Entschuldigung, ich lese leise.",
+     "wrong": [
+      "Entschuldigung, leise lese ich ist.",
+      "Ist Entschuldigung ich lese leise."
+     ],
+     "why": "Ich lese leise — читаю тихо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, лампа для читання». Почни зі слова «Danke».",
+     "sentence": "Danke, die Leselampe ist neu.",
+     "why": "Leselampe — лампа для читання."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "читаю вголос",
+       "Ich lese laut vor"
+      ],
+      [
+       "читаю тихо",
+       "Ich lese leise"
+      ],
+      [
+       "читаю перед сном",
+       "Ich lese vor dem Einschlafen"
+      ],
+      [
+       "читаю в автобусі",
+       "Ich lese im Bus"
+      ],
+      [
+       "лампа для читання",
+       "Leselampe"
+      ]
+     ],
+     "why": "Це фрази про читання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich lese laut vor. Ich lese leise. Der Kaffee ist hier.",
+     "statement": "Це про читання.",
+     "answer": true,
+     "why": "Ich lese leise — читаю тихо."
+    }
+   ]
+  },
+  {
+   "title": "Розділ, закладка, сторінка",
+   "goal": "Знайти місце в книжці.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "zehn"
+   ],
+   "words": [
+    {
+     "cs": "Kapitel",
+     "uk": "розділ",
+     "say": "капітел",
+     "exCs": "Hallo, Kapitel.",
+     "exUk": "Привіт, розділ."
+    },
+    {
+     "cs": "Nächstes Kapitel",
+     "uk": "наступний розділ",
+     "say": "нехстес капітель",
+     "exCs": "Guten Tag, nächstes Kapitel.",
+     "exUk": "Добрий день, наступний розділ."
+    },
+    {
+     "cs": "Lesezeichen",
+     "uk": "закладка",
+     "say": "лезецайхен",
+     "exCs": "Entschuldigung, Lesezeichen.",
+     "exUk": "Вибачте, закладка."
+    },
+    {
+     "cs": "Buchseite",
+     "uk": "сторінка",
+     "say": "бухзайте",
+     "exCs": "Danke, Buchseite.",
+     "exUk": "Дякую, сторінка."
+    },
+    {
+     "cs": "Auf Seite zehn",
+     "uk": "на десятій сторінці",
+     "say": "ауф зайте цен",
+     "exCs": "Hallo, auf Seite zehn.",
+     "exUk": "Привіт, на десятій сторінці."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш, де закінчив читати. Що кажеш?",
+     "right": "Lesezeichen.",
+     "wrong": [
+      "Buchseite.",
+      "Kapitel."
+     ],
+     "why": "Lesezeichen — закладка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «розділ».",
+     "sentence": "Hallo, nächste ___.",
+     "answers": [
+      "Kapitel"
+     ],
+     "hint": "Починається на K, сім літер.",
+     "why": "Kapitel — розділ."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Сторінка.",
+     "sentence": "Guten Tag, [Buchseite|Lesezeichen].",
+     "why": "Buchseite — сторінка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Наступний розділ.",
+     "right": "Hallo, nächstes Kapitel.",
+     "wrong": [
+      "Hallo, Kapitel nächstes ist.",
+      "Ist hallo nächstes Kapitel."
+     ],
+     "why": "Nächstes Kapitel — наступний розділ."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, закладка». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das Lesezeichen ist auf Seite zehn.",
+     "why": "Lesezeichen — закладка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "розділ",
+       "Kapitel"
+      ],
+      [
+       "наступний розділ",
+       "Nächstes Kapitel"
+      ],
+      [
+       "закладка",
+       "Lesezeichen"
+      ],
+      [
+       "сторінка",
+       "Buchseite"
+      ],
+      [
+       "на десятій сторінці",
+       "Auf Seite zehn"
+      ]
+     ],
+     "why": "Це фрази про книжку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kapitel. Nächstes Kapitel. Der Kaffee ist hier.",
+     "statement": "Це про книжку.",
+     "answer": true,
+     "why": "Nächstes Kapitel — наступний розділ."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У кріслі.",
+     "dialogue": [
+      [
+       "Kind",
+       "Wo sind wir?"
+      ],
+      [
+       "Du",
+       "Auf Seite zehn. Das Lesezeichen ist hier."
+      ]
+     ],
+     "right": "Ви на десятій сторінці, закладка поруч.",
+     "wrong": [
+      "Ви на першій сторінці.",
+      "Книжка закінчилась."
+     ],
+     "why": "Auf Seite zehn — на десятій сторінці."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про читання",
+   "goal": "Закріпити розмову про читання.",
+   "repeat": [
+    "Ich lese laut vor",
+    "Ich lese leise",
+    "Ich lese vor dem Einschlafen",
+    "Nächstes Kapitel",
+    "Lesezeichen",
+    "Auf Seite zehn",
+    "Danke",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kind: Hallo. Ich lese leise.",
+      "Du: Gut. Ich lese laut vor. Auf Seite zehn.",
+      "Kind: Nächstes Kapitel?",
+      "Du: Morgen. Das Lesezeichen ist hier. Ich lese vor dem Einschlafen."
+     ],
+     "why": "Спершу тиха, потім вголос."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Перед сном.",
+     "dialogue": [
+      [
+       "Kind",
+       "Liest du mir das vor?"
+      ],
+      [
+       "Du",
+       "Entschuldigung, ja. Ich lese laut vor. Danke."
+      ]
+     ],
+     "right": "Ти читаєш дитині вголос.",
+     "wrong": [
+      "Ти відмовляєшся.",
+      "Ти вимикаєш світло."
+     ],
+     "why": "Ich lese laut vor — читаю вголос."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, читаю тихо». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich lese leise am Fenster.",
+     "why": "Ich lese leise — читаю тихо."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Читаю вголос",
+       "Ich lese laut vor."
+      ],
+      [
+       "Читаю тихо",
+       "Ich lese leise."
+      ],
+      [
+       "Читаю перед сном",
+       "Ich lese vor dem Einschlafen."
+      ],
+      [
+       "Закладка",
+       "Lesezeichen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "На десятій сторінці.",
+     "right": "Danke, auf Seite zehn.",
+     "wrong": [
+      "Danke, zehn auf Seite ist.",
+      "Ist danke auf Seite zehn."
+     ],
+     "why": "Auf Seite zehn — на десятій сторінці."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich lese vor dem Einschlafen. Danke.",
+     "statement": "Це про читання.",
+     "answer": true,
+     "why": "Ich lese vor dem Einschlafen — читаю перед сном."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «наступний розділ»?",
+     "right": "Nächstes Kapitel",
+     "wrong": [
+      "Ich lese heute leise",
+      "Lesezeichen sofort"
+     ],
+     "why": "Nächstes Kapitel — наступний розділ."
+    }
+   ]
+  },
+  {
+   "title": "Газети, журнали, комікси",
+   "goal": "Розповісти, що читаєш.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich lese Zeitung",
+     "uk": "читаю газету",
+     "say": "іх лезе цайтунґ",
+     "exCs": "Hallo, ich lese Zeitung.",
+     "exUk": "Привіт, читаю газету."
+    },
+    {
+     "cs": "Zeitschrift",
+     "uk": "журнал",
+     "say": "цайтшріфт",
+     "exCs": "Guten Tag, Zeitschrift.",
+     "exUk": "Добрий день, журнал."
+    },
+    {
+     "cs": "Comicheft",
+     "uk": "комікс",
+     "say": "комікхефт",
+     "exCs": "Entschuldigung, Comicheft.",
+     "exUk": "Вибачте, комікс."
+    },
+    {
+     "cs": "Krimi",
+     "uk": "детектив",
+     "say": "крімі",
+     "exCs": "Hallo, Krimi.",
+     "exUk": "Привіт, детектив."
+    },
+    {
+     "cs": "Spannende Geschichte",
+     "uk": "цікава історія",
+     "say": "шпанненде ґешіхте",
+     "exCs": "Danke, spannende Geschichte.",
+     "exUk": "Дякую, цікава історія."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тато сидить зі сторінками в руках. Що він каже?",
+     "right": "Ich lese Zeitung.",
+     "wrong": [
+      "Zeitschrift.",
+      "Comicheft."
+     ],
+     "why": "Ich lese Zeitung — читаю газету."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Детектив.",
+     "sentence": "Guten Tag, [Krimi|Zeitschrift].",
+     "why": "Krimi — детектив."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Читаю газету.",
+     "right": "Hallo, ich lese Zeitung.",
+     "wrong": [
+      "Hallo, Zeitung lese ich ist.",
+      "Ist hallo ich lese Zeitung."
+     ],
+     "why": "Ich lese Zeitung — читаю газету."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, цікава історія». Почни зі слова «Danke».",
+     "sentence": "Danke, spannende Geschichte über den Wald.",
+     "why": "Spannende Geschichte — цікава історія."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "читаю газету",
+       "Ich lese Zeitung"
+      ],
+      [
+       "журнал",
+       "Zeitschrift"
+      ],
+      [
+       "комікс",
+       "Comicheft"
+      ],
+      [
+       "детектив",
+       "Krimi"
+      ],
+      [
+       "цікава історія",
+       "Spannende Geschichte"
+      ]
+     ],
+     "why": "Це фрази про читання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich lese Zeitung. Zeitschrift. Der Kaffee ist hier.",
+     "statement": "Це про читання.",
+     "answer": true,
+     "why": "Zeitschrift — журнал."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На кухні.",
+     "dialogue": [
+      [
+       "Papa",
+       "Was liest du?"
+      ],
+      [
+       "Du",
+       "Comicheft. Spannende Geschichte."
+      ]
+     ],
+     "right": "Ти читаєш комікс із цікавою історією.",
+     "wrong": [
+      "Ти читаєш газету.",
+      "Ти не читаєш."
+     ],
+     "why": "Spannende Geschichte — цікава історія."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «газету».",
+     "sentence": "Hallo, ich lese ___.",
+     "answers": [
+      "Zeitung"
+     ],
+     "hint": "Починається на Z, сім літер.",
+     "why": "Zeitung — газета."
+    }
+   ]
+  },
+  {
+   "title": "Книгарня й враження",
+   "goal": "Купити книгу й сказати, як вона.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Marktplatz"
+   ],
+   "words": [
+    {
+     "cs": "Buchhandlung",
+     "uk": "книгарня",
+     "say": "бухгандлунґ",
+     "exCs": "Hallo, Buchhandlung.",
+     "exUk": "Привіт, книгарня."
+    },
+    {
+     "cs": "Was kostet das Buch",
+     "uk": "скільки коштує книга",
+     "say": "вас костет дас бух",
+     "exCs": "Guten Tag, was kostet das Buch?",
+     "exUk": "Добрий день, скільки коштує книга?"
+    },
+    {
+     "cs": "Das Buch ist interessant",
+     "uk": "книга цікава",
+     "say": "даз бух ішт інтереззант",
+     "exCs": "Entschuldigung, das Buch ist spannend.",
+     "exUk": "Вибачте, книга цікава."
+    },
+    {
+     "cs": "Fades Buch",
+     "uk": "нудна книга",
+     "say": "фадес бух",
+     "exCs": "Hallo, fades Buch.",
+     "exUk": "Привіт, нудна книга."
+    },
+    {
+     "cs": "Ich empfehle dir ein Buch",
+     "uk": "порекомендую тобі книгу",
+     "say": "іх емпфеле дір айн бух",
+     "exCs": "Danke, ich empfehle dir ein Buch.",
+     "exUk": "Дякую, порекомендую тобі книгу."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти стоїш біля прилавка. Що питаєш?",
+     "right": "Was kostet das Buch?",
+     "wrong": [
+      "Buchhandlung.",
+      "Fades Buch."
+     ],
+     "why": "Was kostet das Buch — скільки коштує книга."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Скільки коштує книга?",
+     "right": "Entschuldigung, was kostet das Buch?",
+     "wrong": [
+      "Entschuldigung, kostet wie viel Buch ist?",
+      "Ist Entschuldigung was kostet das Buch?"
+     ],
+     "why": "Was kostet das Buch — скільки коштує книга."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, книгарня». Почни зі слова «Hallo».",
+     "sentence": "Hallo, die Buchhandlung ist am Marktplatz.",
+     "why": "Buchhandlung — книгарня."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "книгарня",
+       "Buchhandlung"
+      ],
+      [
+       "скільки коштує книга",
+       "Was kostet das Buch"
+      ],
+      [
+       "книга цікава",
+       "Das Buch ist interessant"
+      ],
+      [
+       "нудна книга",
+       "Fades Buch"
+      ],
+      [
+       "порекомендую тобі книгу",
+       "Ich empfehle dir ein Buch"
+      ]
+     ],
+     "why": "Це фрази про книгу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Buchhandlung. Das Buch ist spannend. Der Kaffee ist hier.",
+     "statement": "Це про книгу.",
+     "answer": true,
+     "why": "Das Buch ist interessant — книга цікава."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У книгарні.",
+     "dialogue": [
+      [
+       "Freund",
+       "Wie ist es?"
+      ],
+      [
+       "Du",
+       "Das Buch ist spannend. Ich empfehle dir ein Buch."
+      ]
+     ],
+     "right": "Книга цікава, і ти її радиш.",
+     "wrong": [
+      "Книга нудна.",
+      "Книги немає."
+     ],
+     "why": "Ich empfehle dir ein Buch — порекомендую тобі книгу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «цікава».",
+     "sentence": "Hallo, das Buch ist ___.",
+     "answers": [
+      "spannend"
+     ],
+     "hint": "Починається на s, вісім літер.",
+     "why": "spannend — цікава. Без діакритики spannend."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Нудна книга.",
+     "sentence": "Guten Tag, [fades Buch|Buchhandlung].",
+     "why": "Fades Buch — нудна книга."
+    }
+   ]
+  },
+  {
+   "title": "З життя: SMS про книжки",
+   "goal": "Прочитати повідомлення про книжки.",
+   "repeat": [
+    "Ich liebe Bücher",
+    "Ich leihe ein Buch aus",
+    "Leseausweis",
+    "Ich lese vor dem Einschlafen",
+    "Das Buch ist interessant",
+    "Danke",
+    "Hallo",
+    "Kommst du"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення в бібліотеці.",
+     "title": "Bibliothek",
+     "fields": [
+      [
+       "Bibliothek",
+       "Leseausweis"
+      ],
+      [
+       "Vorsicht",
+       "zu spät zurückgeben"
+      ],
+      [
+       "Heute",
+       "ich leihe ein Buch aus"
+      ]
+     ],
+     "question": "Що треба мати, щоб позичити книжку?",
+     "right": "читацький квиток",
+     "wrong": [
+      "закладку та лампу для читання вночі",
+      "журнал із коміксами для підпису"
+     ],
+     "why": "Leseausweis: читацький квиток."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Hallo! Ich liebe Bücher. Ich leihe ein Buch in der Bibliothek aus. Den Leseausweis habe ich. Kommst du?",
+     "question": "Що в SMS?",
+     "right": "друг кличе до бібліотеки",
+     "wrong": [
+      "друг питає, де купити зошит і ручки",
+      "друг просить пояснити, як зробити газету"
+     ],
+     "why": "Ich leihe ein Buch aus — позичу книжку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Comicheft»?",
+     "right": "комікс",
+     "wrong": [
+      "закладка",
+      "розділ"
+     ],
+     "why": "Comicheft — комікс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "читаю вголос",
+       "Ich lese laut vor"
+      ],
+      [
+       "закладка",
+       "Lesezeichen"
+      ],
+      [
+       "журнал",
+       "Zeitschrift"
+      ],
+      [
+       "книгарня",
+       "Buchhandlung"
+      ]
+     ],
+     "why": "Це фрази про книжки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Книга цікава.",
+     "right": "Guten Tag, das Buch ist spannend.",
+     "wrong": [
+      "Guten Tag, spannend ist Buch ist.",
+      "Ist guten Tag das Buch ist spannend."
+     ],
+     "why": "Das Buch ist interessant — книга цікава."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (SMS)",
+     "body": "Hallo! Danke. Ich lese vor dem Einschlafen. Das nächste Kapitel ist gut. Das Buch ist spannend und neu.",
+     "question": "Що в SMS?",
+     "right": "ти розповідаєш, що читаєш цікаву книгу",
+     "wrong": [
+      "ти скасовуєш зустріч, бо загубив читацький квиток",
+      "ти кажеш, що книга нудна й не хочеш читати"
+     ],
+     "why": "Das Buch ist interessant — книга цікава."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich lese vor dem Einschlafen. Ich liebe Bücher.",
+     "statement": "Це про читання.",
+     "answer": true,
+     "why": "Ich lese vor dem Einschlafen — читаю перед сном."
+    }
+   ]
+  },
+  {
+   "title": "Гра: вечір із книжкою",
+   "goal": "Закріпити фрази про книжки в грі.",
+   "repeat": [
+    "Ich liebe Bücher",
+    "Märchenbuch",
+    "Ich lese laut vor",
+    "Lesezeichen",
+    "Ich lese Zeitung",
+    "Das Buch ist interessant",
+    "Danke",
+    "Hallo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт у бібліотеці. З’єднай.",
+     "pairs": [
+      [
+       "люблю книжки",
+       "Ich liebe Bücher"
+      ],
+      [
+       "книжка з казками",
+       "Märchenbuch"
+      ],
+      [
+       "читаю вголос",
+       "Ich lese laut vor"
+      ],
+      [
+       "закладка",
+       "Lesezeichen"
+      ],
+      [
+       "книга цікава",
+       "Das Buch ist interessant"
+      ]
+     ],
+     "why": "Це фрази про книжки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Ich liebe Bücher.",
+      "Du: Hallo. Märchenbuch. Ich lese laut vor.",
+      "Katze: Ich lese Zeitung. Lesezeichen?",
+      "Du: Danke. Das Buch ist spannend."
+     ],
+     "why": "Спершу казка, потім газета."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «читаю газету»?",
+     "right": "Ich lese Zeitung",
+     "wrong": [
+      "Ich lese heute laut vor",
+      "Lesezeichen sofort"
+     ],
+     "why": "Ich lese Zeitung — читаю газету."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, ich liebe Bücher. Ich lese laut vor.",
+     "statement": "Це про читання.",
+     "answer": true,
+     "why": "Ich liebe Bücher — люблю книжки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Закладка.",
+     "right": "Hallo, Lesezeichen.",
+     "wrong": [
+      "Hallo, ist Lesezeichen.",
+      "Ist hallo Lesezeichen."
+     ],
+     "why": "Lesezeichen — закладка."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Lese} laut vor.",
+      "{Mir} liebe Bücher.",
+      "{Buch} ist spannend."
+     ],
+     "extra": [
+      "leise"
+     ],
+     "why": "Це фрази про книжки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, книга цікава». Почни зі слова «Danke».",
+     "sentence": "Danke, das Buch ist spannend und neu.",
+     "why": "Das Buch ist interessant — книга цікава."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «журнал».",
+     "sentence": "Hallo, ___.",
+     "answers": [
+      "Zeitschrift"
+     ],
+     "hint": "Починається на Z, 11 літер.",
+     "why": "Zeitschrift — журнал. Без діакритики Zeitschrift."
+    }
+   ]
+  }
+ ]
+}

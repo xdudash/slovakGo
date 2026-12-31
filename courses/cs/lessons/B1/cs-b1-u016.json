@@ -1,0 +1,1337 @@
+{
+  "id": "cs-b1-u016",
+  "lessons": [
+    {
+      "title": "У магазині: розмір і вибір",
+      "goal": "Вибрати й приміряти річ у магазині.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Vybrat si",
+          "uk": "вибрати собі",
+          "say": "вибрат сі",
+          "exCs": "Vybrat si můžete tady.",
+          "exUk": "Вибрати собі можна тут."
+        },
+        {
+          "cs": "Vyzkoušet",
+          "uk": "приміряти",
+          "say": "визкоушет",
+          "exCs": "Dobrý den, chci to vyzkoušet.",
+          "exUk": "Добрий день, хочу це приміряти."
+        },
+        {
+          "cs": "Sedí mi",
+          "uk": "сидить на мені добре",
+          "say": "седі мі",
+          "exCs": "Děkuju, sedí mi dobře.",
+          "exUk": "Дякую, мені добре сидить."
+        },
+        {
+          "cs": "Nesedí mi",
+          "uk": "не сидить на мені",
+          "say": "несєді мі",
+          "exCs": "Promiňte, nesedí mi to.",
+          "exUk": "Вибачте, це на мені погано сидить."
+        },
+        {
+          "cs": "Je to velké",
+          "uk": "це завелике",
+          "say": "є то велке",
+          "exCs": "Promiňte, je to velké.",
+          "exUk": "Вибачте, це завелике."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що хочеш приміряти. Що кажеш?",
+          "right": "Chci to vyzkoušet.",
+          "wrong": [
+            "Je to velké.",
+            "Sedí mi dobře."
+          ],
+          "why": "Vyzkoušet — приміряти."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вибрати собі",
+              "Vybrat si"
+            ],
+            [
+              "приміряти",
+              "Vyzkoušet"
+            ],
+            [
+              "сидить на мені добре",
+              "Sedí mi"
+            ],
+            [
+              "не сидить на мені",
+              "Nesedí mi"
+            ],
+            [
+              "це завелике",
+              "Je to velké"
+            ]
+          ],
+          "why": "Це про одяг у магазині."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Sedí mi. Nesedí mi. Káva je tady.",
+          "statement": "Це про одяг.",
+          "answer": true,
+          "why": "Nesedí mi — не сидить на мені."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "У магазині.",
+          "dialogue": [
+            [
+              "Продавець",
+              "Jak to sedí?"
+            ],
+            [
+              "Ти",
+              "Promiňte, je to velké."
+            ]
+          ],
+          "right": "Ти кажеш, що це завелике.",
+          "wrong": [
+            "Ти кажеш, що це ідеально.",
+            "Ти кажеш, що це дуже мале."
+          ],
+          "why": "Je to velké — це завелике."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «велике» без діакритики.",
+          "sentence": "Promiňte, je to ___.",
+          "answers": [
+            "velke"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Je to velké — це завелике."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Вибрати собі.",
+          "sentence": "Ahoj, [vybrat si|vyzkoušet] můžete tady.",
+          "why": "Vybrat si — вибрати собі."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Сидить на мені добре.",
+          "right": "Děkuju, sedí mi.",
+          "wrong": [
+            "Děkuju, mi sedí je.",
+            "Je děkuju sedí mi."
+          ],
+          "why": "Sedí mi — сидить на мені добре."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, хочу це приміряти». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, chci to vyzkoušet.",
+          "why": "Vyzkoušet — приміряти."
+        }
+      ]
+    },
+    {
+      "title": "Акції й повернення",
+      "goal": "Говорити про акції та повернення товару.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Je to velké",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Je to malé",
+          "uk": "це замале",
+          "say": "є то мале",
+          "exCs": "Ahoj, je to malé.",
+          "exUk": "Привіт, це замале."
+        },
+        {
+          "cs": "Dvě za jednu",
+          "uk": "два за ціною одного",
+          "say": "двє за єдну",
+          "exCs": "Dnes máme dvě za jednu.",
+          "exUk": "Сьогодні в нас два за ціною одного."
+        },
+        {
+          "cs": "Dárkový poukaz",
+          "uk": "подарунковий сертифікат",
+          "say": "дарковий поуказ",
+          "exCs": "Dobrý den, chci dárkový poukaz.",
+          "exUk": "Добрий день, хочу подарунковий сертифікат."
+        },
+        {
+          "cs": "Vrátit zboží",
+          "uk": "повернути товар",
+          "say": "вратіт збожі",
+          "exCs": "Promiňte, chci vrátit zboží.",
+          "exUk": "Вибачте, хочу повернути товар."
+        },
+        {
+          "cs": "Vyměnit zboží",
+          "uk": "обміняти товар",
+          "say": "вімєнит збожі",
+          "exCs": "Děkuju, můžu vyměnit zboží?",
+          "exUk": "Дякую, можна обміняти товар?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що хочеш повернути товар. Що кажеш?",
+          "right": "Chci vrátit zboží.",
+          "wrong": [
+            "Chci dárkový poukaz.",
+            "Dnes máme dvě za jednu."
+          ],
+          "why": "Vrátit zboží — повернути товар."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dvě za jednu. Dárkový poukaz. Káva je tady.",
+          "statement": "Це про акцію.",
+          "answer": true,
+          "why": "Dárkový poukaz — подарунковий сертифікат."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Ти",
+              "Můžu vyměnit zboží?"
+            ],
+            [
+              "Продавець",
+              "Ano, s účtenkou."
+            ]
+          ],
+          "right": "Ти питаєш, чи можна обміняти товар.",
+          "wrong": [
+            "Ти питаєш про погоду.",
+            "Ти питаєш про потяг."
+          ],
+          "why": "Vyměnit zboží — обміняти товар."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «товар» без діакритики.",
+          "sentence": "Promiňte, chci vrátit ___.",
+          "answers": [
+            "zbozi"
+          ],
+          "hint": "П’ять літер, починається на z.",
+          "why": "Vrátit zboží — повернути товар."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Це замале.",
+          "sentence": "Ahoj, [je to malé|je to velké].",
+          "why": "Je to malé — це замале."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Два за ціною одного.",
+          "right": "Dobrý den, dvě za jednu.",
+          "wrong": [
+            "Dobrý den, za jednu dvě je.",
+            "Je dobrý den dvě za jednu."
+          ],
+          "why": "Dvě za jednu — два за ціною одного."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Добрий день, хочу подарунковий сертифікат». Почни зі слова «Dobrý».",
+          "sentence": "Dobrý den, chci dárkový poukaz.",
+          "why": "Dárkový poukaz — подарунковий сертифікат."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "це замале",
+              "Je to malé"
+            ],
+            [
+              "два за ціною одного",
+              "Dvě za jednu"
+            ],
+            [
+              "подарунковий сертифікат",
+              "Dárkový poukaz"
+            ],
+            [
+              "повернути товар",
+              "Vrátit zboží"
+            ],
+            [
+              "обміняти товар",
+              "Vyměnit zboží"
+            ]
+          ],
+          "why": "Це про акції й повернення."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: магазин",
+      "goal": "Повторити слова про магазин і повернення.",
+      "repeat": [
+        "Vybrat si",
+        "Vyzkoušet",
+        "Sedí mi",
+        "Nesedí mi",
+        "Je to velké",
+        "Je to malé",
+        "Dárkový poukaz",
+        "Vrátit zboží"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "приміряти",
+              "Vyzkoušet"
+            ],
+            [
+              "сидить на мені добре",
+              "Sedí mi"
+            ],
+            [
+              "це замале",
+              "Je to malé"
+            ],
+            [
+              "подарунковий сертифікат",
+              "Dárkový poukaz"
+            ],
+            [
+              "повернути товар",
+              "Vrátit zboží"
+            ]
+          ],
+          "why": "Це слова про магазин."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Prodavač: Chcete si vybrat?",
+            "Ty: Ano. Vybrat si a vyzkoušet.",
+            "Prodavač: Jak to sedí?",
+            "Ty: Nesedí mi. Je to velké. A je to malé tamto."
+          ],
+          "why": "Спершу продавець, потім ти."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «це завелике»?",
+          "right": "Je to velké",
+          "wrong": [
+            "Je to malé",
+            "Sedí mi"
+          ],
+          "why": "Je to velké — це завелике."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, dárkový poukaz. Vrátit zboží.",
+          "statement": "Це про магазин.",
+          "answer": true,
+          "why": "Vrátit zboží — повернути товар."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Promiňte, [vybrat si|vrátit zboží] chci.",
+          "why": "Vybrat si — вибрати собі."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «сертифікат» без діакритики.",
+          "sentence": "Chci dárkový ___.",
+          "answers": [
+            "poukaz"
+          ],
+          "hint": "Шість літер, починається на p.",
+          "why": "Dárkový poukaz — подарунковий сертифікат."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Не сидить на мені.",
+          "right": "Promiňte, nesedí mi.",
+          "wrong": [
+            "Promiňte, mi nesedí je.",
+            "Je promiňte nesedí mi."
+          ],
+          "why": "Nesedí mi — не сидить на мені."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, мені добре сидить». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, sedí mi dobře.",
+          "why": "Sedí mi — сидить на мені добре."
+        }
+      ]
+    },
+    {
+      "title": "Онлайн-замовлення",
+      "goal": "Купити щось в інтернеті.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "objednat",
+        "přečíst"
+      ],
+      "words": [
+        {
+          "cs": "Objednat online",
+          "uk": "замовити онлайн",
+          "say": "обєднат онлайн",
+          "exCs": "Dobrý den, chci objednat online.",
+          "exUk": "Добрий день, хочу замовити онлайн."
+        },
+        {
+          "cs": "Přidat do košíku",
+          "uk": "додати в кошик",
+          "say": "пржідат до кошіку",
+          "exCs": "Musím přidat do košíku boty.",
+          "exUk": "Мушу додати в кошик взуття."
+        },
+        {
+          "cs": "Zaplatit online",
+          "uk": "заплатити онлайн",
+          "say": "заплатіт онлайн",
+          "exCs": "Promiňte, můžu zaplatit online?",
+          "exUk": "Вибачте, можна заплатити онлайн?"
+        },
+        {
+          "cs": "Slevový kód",
+          "uk": "промокод",
+          "say": "слевови код",
+          "exCs": "Ahoj, mám slevový kód.",
+          "exUk": "Привіт, у мене є промокод."
+        },
+        {
+          "cs": "Přečíst recenze",
+          "uk": "прочитати відгуки",
+          "say": "пржечіст рецензе",
+          "exCs": "Děkuju, chci přečíst recenze.",
+          "exUk": "Дякую, хочу прочитати відгуки."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що хочеш замовити онлайн. Що кажеш?",
+          "right": "Chci objednat online.",
+          "wrong": [
+            "Mám slevový kód.",
+            "Chci přečíst recenze."
+          ],
+          "why": "Objednat online — замовити онлайн."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "В інтернет-магазині.",
+          "dialogue": [
+            [
+              "Друг",
+              "Máš slevu?"
+            ],
+            [
+              "Ty",
+              "Ano, mám slevový kód."
+            ]
+          ],
+          "right": "Ти кажеш, що в тебе є промокод.",
+          "wrong": [
+            "Ти кажеш, що знижки нема.",
+            "Ти кажеш, що не купуєш."
+          ],
+          "why": "Slevový kód — промокод."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «кошик» без діакритики.",
+          "sentence": "Musím přidat do ___ boty.",
+          "answers": [
+            "kosiku"
+          ],
+          "hint": "Шість літер, починається на k.",
+          "why": "Přidat do košíku — додати в кошик."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Прочитати відгуки.",
+          "sentence": "Děkuju, chci [přečíst recenze|zaplatit online].",
+          "why": "Přečíst recenze — прочитати відгуки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Замовити онлайн.",
+          "right": "Ahoj, objednat online.",
+          "wrong": [
+            "Ahoj, online objednat je.",
+            "Je ahoj objednat online."
+          ],
+          "why": "Objednat online — замовити онлайн."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, у мене є промокод». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, mám slevový kód.",
+          "why": "Slevový kód — промокод."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "замовити онлайн",
+              "Objednat online"
+            ],
+            [
+              "додати в кошик",
+              "Přidat do košíku"
+            ],
+            [
+              "заплатити онлайн",
+              "Zaplatit online"
+            ],
+            [
+              "промокод",
+              "Slevový kód"
+            ],
+            [
+              "прочитати відгуки",
+              "Přečíst recenze"
+            ]
+          ],
+          "why": "Це про онлайн-покупки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Přidat do košíku. Zaplatit online. Káva je tady.",
+          "statement": "Це про інтернет-магазин.",
+          "answer": true,
+          "why": "Zaplatit online — заплатити онлайн."
+        }
+      ]
+    },
+    {
+      "title": "Доставка й посилка",
+      "goal": "Говорити про доставку й посилку.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Doručení domů",
+          "uk": "доставка додому",
+          "say": "доручені домів",
+          "exCs": "Dobrý den, chci doručení domů.",
+          "exUk": "Добрий день, хочу доставку додому."
+        },
+        {
+          "cs": "Vyzvednout v obchodě",
+          "uk": "забрати в магазині",
+          "say": "візведноут в обходє",
+          "exCs": "Promiňte, můžu vyzvednout v obchodě?",
+          "exUk": "Вибачте, можна забрати в магазині?"
+        },
+        {
+          "cs": "Sledovat balík",
+          "uk": "відстежувати посилку",
+          "say": "сльедоват балік",
+          "exCs": "Ahoj, chci sledovat balík.",
+          "exUk": "Привіт, хочу відстежувати посилку."
+        },
+        {
+          "cs": "Balík dorazil",
+          "uk": "посилка прийшла",
+          "say": "балік доразіл",
+          "exCs": "Hurá, balík dorazil!",
+          "exUk": "Ура, посилка прийшла!"
+        },
+        {
+          "cs": "Poštovné zdarma",
+          "uk": "безкоштовна доставка",
+          "say": "пощтовне здарма",
+          "exCs": "Dnes je poštovné zdarma.",
+          "exUk": "Сьогодні безкоштовна доставка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що посилка прийшла. Що кажеш?",
+          "right": "Hurá, balík dorazil!",
+          "wrong": [
+            "Chci sledovat balík.",
+            "Dnes je poštovné zdarma."
+          ],
+          "why": "Balík dorazil — посилка прийшла."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «посилка» без діакритики.",
+          "sentence": "Hurá, ___ dorazil!",
+          "answers": [
+            "balik"
+          ],
+          "hint": "П’ять літер, починається на b.",
+          "why": "Balík dorazil — посилка прийшла."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Забрати в магазині.",
+          "sentence": "Promiňte, můžu [vyzvednout v obchodě|sledovat balík]?",
+          "why": "Vyzvednout v obchodě — забрати в магазині."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Безкоштовна доставка.",
+          "right": "Ahoj, poštovné zdarma.",
+          "wrong": [
+            "Ahoj, zdarma poštovné je.",
+            "Je ahoj poštovné zdarma."
+          ],
+          "why": "Poštovné zdarma — безкоштовна доставка."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хочу відстежувати посилку». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chci sledovat balík.",
+          "why": "Sledovat balík — відстежувати посилку."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "доставка додому",
+              "Doručení domů"
+            ],
+            [
+              "забрати в магазині",
+              "Vyzvednout v obchodě"
+            ],
+            [
+              "відстежувати посилку",
+              "Sledovat balík"
+            ],
+            [
+              "посилка прийшла",
+              "Balík dorazil"
+            ],
+            [
+              "безкоштовна доставка",
+              "Poštovné zdarma"
+            ]
+          ],
+          "why": "Це про доставку."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Doručení domů. Sledovat balík. Káva je tady.",
+          "statement": "Це про доставку.",
+          "answer": true,
+          "why": "Sledovat balík — відстежувати посилку."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля дверей.",
+          "dialogue": [
+            [
+              "Кур’єр",
+              "Dobrý den, balík."
+            ],
+            [
+              "Ти",
+              "Děkuju, doručení domů je skvělé."
+            ]
+          ],
+          "right": "Ти дякуєш за доставку додому.",
+          "wrong": [
+            "Ти кажеш, що замовляв піцу.",
+            "Ти кажеш, що чекаєш такси."
+          ],
+          "why": "Doručení domů — доставка додому."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про покупку",
+      "goal": "Розповісти другові про покупку.",
+      "repeat": [
+        "Vybrat si",
+        "Sedí mi",
+        "Je to velké",
+        "Vrátit zboží",
+        "Objednat online",
+        "Slevový kód",
+        "Doručení domů",
+        "Balík dorazil"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Co jsi koupil?",
+            "Ty: Objednat online jsem chtěl. Mám slevový kód.",
+            "Kamarád: A doručení domů?",
+            "Ty: Ano. Balík dorazil včera. Je to velké, chci vrátit zboží."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Про посилку.",
+          "dialogue": [
+            [
+              "Друг",
+              "A jak ti to sedí?"
+            ],
+            [
+              "Ty",
+              "Sedí mi. Ale je to velké."
+            ]
+          ],
+          "right": "Ти кажеш, що сидить добре, але велике.",
+          "wrong": [
+            "Ти кажеш, що не купував нічого.",
+            "Ти кажеш, що все ідеально."
+          ],
+          "why": "Je to velké — це завелике."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, хочу повернути товар». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, chci vrátit zboží.",
+          "why": "Vrátit zboží — повернути товар."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Посилка прийшла",
+              "Balík dorazil."
+            ],
+            [
+              "Це завелике",
+              "Je to velké."
+            ],
+            [
+              "Мені добре сидить",
+              "Sedí mi."
+            ],
+            [
+              "Доставка додому",
+              "Doručení domů."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Вибрати собі.",
+          "right": "Dobrý den, vybrat si.",
+          "wrong": [
+            "Dobrý den, si vybrat je.",
+            "Je dobrý den vybrat si."
+          ],
+          "why": "Vybrat si — вибрати собі."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, slevový kód. Objednat online.",
+          "statement": "Це про покупки.",
+          "answer": true,
+          "why": "Slevový kód — промокод."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «забрати в магазині»?",
+          "right": "Vyzvednout v obchodě",
+          "wrong": [
+            "Vrátit zboží",
+            "Balík dorazil"
+          ],
+          "why": "Vyzvednout v obchodě — забрати в магазині."
+        }
+      ]
+    },
+    {
+      "title": "Ціна й порівняння",
+      "goal": "Порівнювати ціни.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Srovnat ceny",
+          "uk": "порівняти ціни",
+          "say": "сровнат цені",
+          "exCs": "Ahoj, chci srovnat ceny.",
+          "exUk": "Привіт, хочу порівняти ціни."
+        },
+        {
+          "cs": "Levnější jinde",
+          "uk": "дешевше деінде",
+          "say": "левнєйші індє",
+          "exCs": "Dobrý den, je to levnější jinde.",
+          "exUk": "Добрий день, це дешевше деінде."
+        },
+        {
+          "cs": "Přijatelná cena",
+          "uk": "прийнятна ціна",
+          "say": "пржіятелна цена",
+          "exCs": "Děkuju, to je přijatelná cena.",
+          "exUk": "Дякую, це прийнятна ціна."
+        },
+        {
+          "cs": "Dobrá koupě",
+          "uk": "вигідна покупка",
+          "say": "добра коупє",
+          "exCs": "Ahoj, to je dobrá koupě.",
+          "exUk": "Привіт, це вигідна покупка."
+        },
+        {
+          "cs": "Cena s dopravou",
+          "uk": "ціна з доставкою",
+          "say": "цена с доправоу",
+          "exCs": "Promiňte, jaká je cena s dopravou?",
+          "exUk": "Вибачте, яка ціна з доставкою?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що хочеш порівняти ціни. Що кажеш?",
+          "right": "Chci srovnat ceny.",
+          "wrong": [
+            "To je dobrá koupě.",
+            "Je to levnější jinde."
+          ],
+          "why": "Srovnat ceny — порівняти ціни."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Дешевше деінде.",
+          "sentence": "Dobrý den, je to [levnější jinde|dobrá koupě].",
+          "why": "Levnější jinde — дешевше деінде."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Прийнятна ціна.",
+          "right": "Děkuju, přijatelná cena.",
+          "wrong": [
+            "Děkuju, cena přijatelná je.",
+            "Je děkuju přijatelná cena."
+          ],
+          "why": "Přijatelná cena — прийнятна ціна."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, яка ціна з доставкою?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, jaká je cena s dopravou?",
+          "why": "Cena s dopravou — ціна з доставкою."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "порівняти ціни",
+              "Srovnat ceny"
+            ],
+            [
+              "дешевше деінде",
+              "Levnější jinde"
+            ],
+            [
+              "прийнятна ціна",
+              "Přijatelná cena"
+            ],
+            [
+              "вигідна покупка",
+              "Dobrá koupě"
+            ],
+            [
+              "ціна з доставкою",
+              "Cena s dopravou"
+            ]
+          ],
+          "why": "Це про ціну."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Přijatelná cena. Dobrá koupě. Káva je tady.",
+          "statement": "Це про ціну.",
+          "answer": true,
+          "why": "Dobrá koupě — вигідна покупка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Біля прилавка.",
+          "dialogue": [
+            [
+              "Ти",
+              "Jaká je cena s dopravou?"
+            ],
+            [
+              "Продавець",
+              "Sto korun."
+            ]
+          ],
+          "right": "Ти питаєш ціну з доставкою.",
+          "wrong": [
+            "Ти питаєш про розмір.",
+            "Ти питаєш про колір."
+          ],
+          "why": "Cena s dopravou — ціна з доставкою."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «ціни» без діакритики.",
+          "sentence": "Ahoj, chci srovnat ___.",
+          "answers": [
+            "ceny"
+          ],
+          "hint": "Чотири літери, починається на c.",
+          "why": "Srovnat ceny — порівняти ціни."
+        }
+      ]
+    },
+    {
+      "title": "Чи потрібно мені це",
+      "goal": "Вирішити, чи купувати.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Rozmyslet se",
+          "uk": "обміркувати",
+          "say": "розмислет се",
+          "exCs": "Rozmyslet se chci do zítřka.",
+          "exUk": "Хочу обміркувати до завтра."
+        },
+        {
+          "cs": "Impulzivní nákup",
+          "uk": "імпульсивна покупка",
+          "say": "імпулзівні накуп",
+          "exCs": "Ahoj, to byl impulzivní nákup.",
+          "exUk": "Привіт, це була імпульсивна покупка."
+        },
+        {
+          "cs": "Nepotřebuju to",
+          "uk": "мені це не потрібно",
+          "say": "непотржебую то",
+          "exCs": "Děkuju, nepotřebuju to.",
+          "exUk": "Дякую, мені це не потрібно."
+        },
+        {
+          "cs": "Vlastní taška",
+          "uk": "власна сумка",
+          "say": "властніташка",
+          "exCs": "Dobrý den, vlastní taška je lepší.",
+          "exUk": "Добрий день, власна сумка краща."
+        },
+        {
+          "cs": "Platit v hotovosti",
+          "uk": "платити готівкою",
+          "say": "платіт в готовості",
+          "exCs": "Promiňte, chci platit v hotovosti.",
+          "exUk": "Вибачте, хочу платити готівкою."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що тобі це не потрібно. Що кажеш?",
+          "right": "Děkuju, nepotřebuju to.",
+          "wrong": [
+            "Chci platit v hotovosti.",
+            "To byl impulzivní nákup."
+          ],
+          "why": "Nepotřebuju to — мені це не потрібно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мені це не потрібно.",
+          "right": "Děkuju, nepotřebuju to.",
+          "wrong": [
+            "Děkuju, to nepotřebuju je.",
+            "Je děkuju nepotřebuju to."
+          ],
+          "why": "Nepotřebuju to — мені це не потрібно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це була імпульсивна покупка». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to byl impulzivní nákup.",
+          "why": "Impulzivní nákup — імпульсивна покупка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "обміркувати",
+              "Rozmyslet se"
+            ],
+            [
+              "імпульсивна покупка",
+              "Impulzivní nákup"
+            ],
+            [
+              "мені це не потрібно",
+              "Nepotřebuju to"
+            ],
+            [
+              "власна сумка",
+              "Vlastní taška"
+            ],
+            [
+              "платити готівкою",
+              "Platit v hotovosti"
+            ]
+          ],
+          "why": "Це про рішення."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Impulzivní nákup. Vlastní taška. Káva je tady.",
+          "statement": "Це про покупки.",
+          "answer": true,
+          "why": "Impulzivní nákup — імпульсивна покупка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На касі.",
+          "dialogue": [
+            [
+              "Касир",
+              "Potřebujete tašku?"
+            ],
+            [
+              "Ty",
+              "Ne, děkuju. Vlastní taška stačí."
+            ]
+          ],
+          "right": "Ти кажеш, що маєш свою сумку.",
+          "wrong": [
+            "Ти кажеш, що хочеш п’ять пакетів.",
+            "Ти кажеш, що нічого не купуєш."
+          ],
+          "why": "Vlastní taška — власна сумка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «готівка» без діакритики.",
+          "sentence": "Promiňte, chci platit v ___.",
+          "answers": [
+            "hotovosti"
+          ],
+          "hint": "Дев’ять літер, починається на h.",
+          "why": "Platit v hotovosti — платити готівкою."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обміркувати.",
+          "sentence": "Dobrý den, [rozmyslet se|platit v hotovosti] chci.",
+          "why": "Rozmyslet se — обміркувати."
+        }
+      ]
+    },
+    {
+      "title": "З життя: повідомлення з магазину",
+      "goal": "Прочитати повідомлення про замовлення.",
+      "repeat": [
+        "Objednat online",
+        "Doručení domů",
+        "Sledovat balík",
+        "Balík dorazil",
+        "Poštovné zdarma",
+        "Srovnat ceny",
+        "Přijatelná cena",
+        "Vrátit zboží"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай повідомлення.",
+          "title": "Vaše objednávka",
+          "fields": [
+            [
+              "Stav",
+              "balík dorazil"
+            ],
+            [
+              "Doprava",
+              "poštovné zdarma"
+            ],
+            [
+              "Vrácení",
+              "vrátit zboží do 14 dní"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "повідомлення від інтернет-магазину",
+          "wrong": [
+            "рецепт супу",
+            "шкільний розклад"
+          ],
+          "why": "Balík dorazil, poštovné zdarma: повідомлення від інтернет-магазину."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Obchod (zpráva)",
+          "body": "Dobrý den! Váš balík je na cestě. Můžete sledovat balík online. Doručení domů je dnes, poštovné zdarma.",
+          "question": "Що пише магазин?",
+          "right": "що посилку можна відстежувати й везуть додому",
+          "wrong": [
+            "що замовлення скасовано назавжди",
+            "що посилку треба забрати завтра в іншому місті"
+          ],
+          "why": "Sledovat balík, doručení domů: посилку відстежувати й везуть додому."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Přijatelná cena»?",
+          "right": "прийнятна ціна",
+          "wrong": [
+            "дуже висока ціна",
+            "ціни нема"
+          ],
+          "why": "Přijatelná cena — прийнятна ціна."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "замовити онлайн",
+              "Objednat online"
+            ],
+            [
+              "посилка прийшла",
+              "Balík dorazil"
+            ],
+            [
+              "безкоштовна доставка",
+              "Poštovné zdarma"
+            ],
+            [
+              "повернути товар",
+              "Vrátit zboží"
+            ]
+          ],
+          "why": "Це слова про покупки."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Порівняти ціни.",
+          "right": "Promiňte, srovnat ceny.",
+          "wrong": [
+            "Promiňte, ceny srovnat je.",
+            "Je promiňte srovnat ceny."
+          ],
+          "why": "Srovnat ceny — порівняти ціни."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Dobrý den! Děkuju, balík dorazil. Je to přijatelná cena, ale chci srovnat ceny a vrátit zboží, jestli je to velké.",
+          "question": "Що відповідаєш ти?",
+          "right": "що посилка прийшла, і ти можеш повернути товар",
+          "wrong": [
+            "що посилка загубилася назавжди",
+            "що ти хочеш купити ще десять штук"
+          ],
+          "why": "Balík dorazil, vrátit zboží: посилка прийшла, можна повернути."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Doručení domů. Sledovat balík. Káva je tady.",
+          "statement": "Це про шкільний урок.",
+          "answer": false,
+          "why": "Doručení domů — доставка додому."
+        }
+      ]
+    },
+    {
+      "title": "Гра: покупки",
+      "goal": "Закріпити слова про покупки в грі.",
+      "repeat": [
+        "Nesedí mi",
+        "Dárkový poukaz",
+        "Přidat do košíku",
+        "Poštovné zdarma",
+        "Dobrá koupě",
+        "Vlastní taška",
+        "Nepotřebuju to"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "подарунковий сертифікат",
+              "Dárkový poukaz"
+            ],
+            [
+              "додати в кошик",
+              "Přidat do košíku"
+            ],
+            [
+              "безкоштовна доставка",
+              "Poštovné zdarma"
+            ],
+            [
+              "вигідна покупка",
+              "Dobrá koupě"
+            ],
+            [
+              "мені це не потрібно",
+              "Nepotřebuju to"
+            ]
+          ],
+          "why": "Це слова про покупки."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Co jsi koupil?",
+            "Ty: Chtěl jsem si vybrat, ale nesedí mi to.",
+            "Kamarád: A taška?",
+            "Ty: Vlastní taška je lepší."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «власна сумка»?",
+          "right": "Vlastní taška",
+          "wrong": [
+            "Nesedí mi",
+            "Dobrá koupě"
+          ],
+          "why": "Vlastní taška — власна сумка."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, dárkový poukaz. Poštovné zdarma.",
+          "statement": "Це про покупки.",
+          "answer": true,
+          "why": "Poštovné zdarma — безкоштовна доставка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Додати в кошик.",
+          "right": "Dobrý den, přidat do košíku.",
+          "wrong": [
+            "Dobrý den, do košíku přidat je.",
+            "Je dobrý den přidat do košíku."
+          ],
+          "why": "Přidat do košíku — додати в кошик."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Přidat} do košíku.",
+            "{Objednat} online.",
+            "{Vybrat} si."
+          ],
+          "extra": [
+            "vyměnit"
+          ],
+          "why": "Це фрази про покупки."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, мені це не потрібно». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, nepotřebuju to.",
+          "why": "Nepotřebuju to — мені це не потрібно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «покупка» без діакритики.",
+          "sentence": "Děkuju, to je dobrá ___.",
+          "answers": [
+            "koupe"
+          ],
+          "hint": "П’ять літер, починається на k.",
+          "why": "Dobrá koupě — вигідна покупка."
+        }
+      ]
+    }
+  ]
+}

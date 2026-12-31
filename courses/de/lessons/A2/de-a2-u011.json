@@ -1,0 +1,1337 @@
+{
+ "id": "de-a2-u011",
+ "lessons": [
+  {
+   "title": "Кошик, візок, де що шукати",
+   "goal": "Знайти кошик, візок і потрібні продукти.",
+   "repeat": [
+    "Kaffee",
+    "Ich brauche",
+    "Entschuldigung",
+    "Verkäufer"
+   ],
+   "words": [
+    {
+     "cs": "Ich brauche einen Einkaufskorb",
+     "uk": "мені потрібен кошик",
+     "say": "іх браухе айнен айнкауфскорб",
+     "exCs": "Entschuldigung, ich brauche einen Einkaufskorb.",
+     "exUk": "Вибачте, мені потрібен кошик."
+    },
+    {
+     "cs": "Ich brauche einen Einkaufswagen",
+     "uk": "мені потрібен візок",
+     "say": "іх браухе айнен айнкауфсваґен",
+     "exCs": "Entschuldigung, ich brauche einen Einkaufswagen.",
+     "exUk": "Вибачте, мені потрібен візок."
+    },
+    {
+     "cs": "Wo sind die Einkaufswagen",
+     "uk": "де візки",
+     "say": "во зінт ді айнкауфсваґен",
+     "exCs": "Entschuldigung, wo sind die Einkaufswagen?",
+     "exUk": "Вибачте, де візки?"
+    },
+    {
+     "cs": "Ich suche Milch",
+     "uk": "шукаю молоко",
+     "say": "іх зухе мільх",
+     "exCs": "Entschuldigung, ich suche Milch.",
+     "exUk": "Вибачте, шукаю молоко."
+    },
+    {
+     "cs": "Wo finde ich Brot",
+     "uk": "де знайти хліб",
+     "say": "во фінде іх брот",
+     "exCs": "Entschuldigung, wo finde ich Brot?",
+     "exUk": "Вибачте, де знайти хліб?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Заходиш у супермаркет. Тобі треба кошик. Що кажеш?",
+     "right": "Ich brauche einen Einkaufskorb.",
+     "wrong": [
+      "Ich suche Milch.",
+      "Wo finde ich Brot?"
+     ],
+     "why": "Ich brauche einen Einkaufskorb — мені потрібен кошик."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мені потрібен кошик",
+       "Ich brauche einen Einkaufskorb"
+      ],
+      [
+       "мені потрібен візок",
+       "Ich brauche einen Einkaufswagen"
+      ],
+      [
+       "де візки",
+       "Wo sind die Einkaufswagen"
+      ],
+      [
+       "шукаю молоко",
+       "Ich suche Milch"
+      ],
+      [
+       "де знайти хліб",
+       "Wo finde ich Brot"
+      ]
+     ],
+     "why": "Це фрази для входу в магазин."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wo sind die Einkaufswagen? Ich brauche einen Einkaufswagen. Der Kaffee ist hier.",
+     "statement": "Це про візок.",
+     "answer": true,
+     "why": "Ich brauche einen Einkaufswagen — мені потрібен візок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У супермаркеті.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo finde ich Brot?"
+      ],
+      [
+       "Verkäufer",
+       "Dort hinten."
+      ]
+     ],
+     "right": "Ти шукаєш хліб.",
+     "wrong": [
+      "Ти шукаєш візок.",
+      "Ти шукаєш касу."
+     ],
+     "why": "Wo finde ich Brot — де знайти хліб."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «кошик».",
+     "sentence": "Entschuldigung, ich brauche ___.",
+     "answers": [
+      "Einkaufskorb"
+     ],
+     "hint": "Починається на E, 12 літер.",
+     "why": "Einkaufskorb — кошик. Без діакритики Einkaufskorb."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти шукаєш молоко.",
+     "sentence": "Entschuldigung, [ich suche Milch|ich brauche einen Einkaufskorb].",
+     "why": "Ich suche Milch — шукаю молоко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де візки.",
+     "right": "Entschuldigung, wo sind die Einkaufswagen?",
+     "wrong": [
+      "Entschuldigung, Einkaufswagen sind wo ist?",
+      "Ist Entschuldigung wo sind die Einkaufswagen."
+     ],
+     "why": "Wo sind die Einkaufswagen — де візки."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, мені потрібен кошик». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich brauche heute einen Einkaufskorb.",
+     "why": "Ich brauche einen Einkaufskorb — мені потрібен кошик."
+    }
+   ]
+  },
+  {
+   "title": "Акція, знижка, купон",
+   "goal": "Зрозуміти акції й знижки.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Das ist im Angebot bis Freitag",
+     "uk": "акція до п’ятниці",
+     "say": "дас іст ім анґебот біс фрайтаґ",
+     "exCs": "Guten Tag, das ist im Angebot bis Freitag.",
+     "exUk": "Добрий день, акція до п’ятниці."
+    },
+    {
+     "cs": "Das ist reduziert",
+     "uk": "це зі знижкою",
+     "say": "дас іст редуцірт",
+     "exCs": "Entschuldigung, das ist reduziert?",
+     "exUk": "Вибачте, це зі знижкою?"
+    },
+    {
+     "cs": "Zwei zum Preis von einem",
+     "uk": "дві за ціною однієї",
+     "say": "цвай цум прайз фон айнем",
+     "exCs": "Danke, zwei zum Preis von einem.",
+     "exUk": "Дякую, дві за ціною однієї."
+    },
+    {
+     "cs": "Haben Sie einen Rabatt",
+     "uk": "у вас є знижка",
+     "say": "хабен зі айнен рабатт",
+     "exCs": "Entschuldigung, haben Sie einen Rabatt?",
+     "exUk": "Вибачте, у вас є знижка?"
+    },
+    {
+     "cs": "Ich habe einen Rabattgutschein",
+     "uk": "маю купон на знижку",
+     "say": "іх габе айнен рабатґутшайн",
+     "exCs": "Guten Tag, ich habe einen Rabattgutschein.",
+     "exUk": "Добрий день, маю купон на знижку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш, чи є знижка. Що кажеш?",
+     "right": "Haben Sie einen Rabatt?",
+     "wrong": [
+      "Das ist reduziert.",
+      "Zwei zum Preis von einem."
+     ],
+     "why": "Haben Sie einen Rabatt — у вас є знижка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das ist reduziert. Zwei zum Preis von einem. Der Kaffee ist hier.",
+     "statement": "Це про знижки.",
+     "answer": true,
+     "why": "Zwei zum Preis von einem — дві за ціною однієї."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Du",
+       "Guten Tag, ich habe einen Rabattgutschein."
+      ],
+      [
+       "Verkäufer",
+       "Danke. Das ist im Angebot bis Freitag."
+      ]
+     ],
+     "right": "Ти маєш купон, а акція до п’ятниці.",
+     "wrong": [
+      "Ти не маєш купона.",
+      "Акція вже скінчилась."
+     ],
+     "why": "Ich habe einen Rabattgutschein — маю купон на знижку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «знижка».",
+     "sentence": "Entschuldigung, haben Sie ___?",
+     "answers": [
+      "Rabatt"
+     ],
+     "hint": "Починається на R, шість літер.",
+     "why": "Rabatt — знижку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі кажуть про акцію до п’ятниці.",
+     "sentence": "Guten Tag, [das ist im Angebot bis Freitag|das ist reduziert].",
+     "why": "Das ist im Angebot bis Freitag — акція до п’ятниці."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, чи зі знижкою.",
+     "right": "Entschuldigung, das ist reduziert?",
+     "wrong": [
+      "Entschuldigung, reduziert ist ist das?",
+      "Ist Entschuldigung das ist reduziert."
+     ],
+     "why": "Das ist reduziert — це зі знижкою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, маю купон на знижку». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, ich habe heute einen Rabattgutschein.",
+     "why": "Ich habe einen Rabattgutschein — маю купон на знижку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "акція до п’ятниці",
+       "Das ist im Angebot bis Freitag"
+      ],
+      [
+       "це зі знижкою",
+       "Das ist reduziert"
+      ],
+      [
+       "дві за ціною однієї",
+       "Zwei zum Preis von einem"
+      ],
+      [
+       "у вас є знижка",
+       "Haben Sie einen Rabatt"
+      ],
+      [
+       "маю купон на знижку",
+       "Ich habe einen Rabattgutschein"
+      ]
+     ],
+     "why": "Це фрази про знижки."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: вхід і акції",
+   "goal": "Повторити фрази з входу й акцій.",
+   "repeat": [
+    "Ich brauche einen Einkaufskorb",
+    "Ich brauche einen Einkaufswagen",
+    "Wo sind die Einkaufswagen",
+    "Ich suche Milch",
+    "Wo finde ich Brot",
+    "Das ist reduziert",
+    "Haben Sie einen Rabatt",
+    "Zwei zum Preis von einem"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мені потрібен кошик",
+       "Ich brauche einen Einkaufskorb"
+      ],
+      [
+       "де візки",
+       "Wo sind die Einkaufswagen"
+      ],
+      [
+       "де знайти хліб",
+       "Wo finde ich Brot"
+      ],
+      [
+       "це зі знижкою",
+       "Das ist reduziert"
+      ],
+      [
+       "у вас є знижка",
+       "Haben Sie einen Rabatt"
+      ]
+     ],
+     "why": "Це фрази з магазину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Du: Entschuldigung, ich brauche einen Einkaufswagen.",
+      "Verkäufer: Wo sind die Einkaufswagen? Dort.",
+      "Du: Danke. Ich suche Milch.",
+      "Verkäufer: Das ist reduziert."
+     ],
+     "why": "Спершу візок, потім молоко."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дві за ціною однієї»?",
+     "right": "Zwei zum Preis von einem",
+     "wrong": [
+      "Ich suche heute Milch",
+      "Ich brauche sofort einen Einkaufskorb"
+     ],
+     "why": "Zwei zum Preis von einem — дві за ціною однієї."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich brauche einen Einkaufswagen. Ich suche Milch.",
+     "statement": "Мені потрібен візок.",
+     "answer": true,
+     "why": "Ich brauche einen Einkaufswagen — мені потрібен візок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Entschuldigung, [haben Sie einen Rabatt|wo finde ich Brot].",
+     "why": "Haben Sie einen Rabatt — у вас є знижка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «хліб».",
+     "sentence": "Entschuldigung, wo finde ich ___?",
+     "answers": [
+      "Brot"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Brot — хліб."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти шукаєш молоко.",
+     "right": "Entschuldigung, ich suche Milch.",
+     "wrong": [
+      "Entschuldigung, Milch suche ich ist.",
+      "Ist Entschuldigung ich suche Milch."
+     ],
+     "why": "Ich suche Milch — шукаю молоко."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де візки». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo sind bitte die Einkaufswagen?",
+     "why": "Wo sind die Einkaufswagen — де візки."
+    }
+   ]
+  },
+  {
+   "title": "Вага, ціна за кіло, пакування",
+   "goal": "Зрозуміти вагу, ціну й пакування.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "Verkäufer"
+   ],
+   "words": [
+    {
+     "cs": "Wie viel ist das insgesamt",
+     "uk": "скільки це разом",
+     "say": "ві філь іст дас інсґезамт",
+     "exCs": "Entschuldigung, wie viel ist das insgesamt?",
+     "exUk": "Вибачте, скільки це разом?"
+    },
+    {
+     "cs": "Preis pro Kilo",
+     "uk": "ціна за кілограм",
+     "say": "прайс про кіло",
+     "exCs": "Danke, Preis pro Kilo.",
+     "exUk": "Дякую, ціна за кілограм."
+    },
+    {
+     "cs": "Das wird nach Gewicht verkauft",
+     "uk": "це на вагу",
+     "say": "дас вірд нах ґевіхт феркауфт",
+     "exCs": "Guten Tag, das wird nach Gewicht verkauft.",
+     "exUk": "Добрий день, це на вагу."
+    },
+    {
+     "cs": "Ich will eine kleinere Packung",
+     "uk": "хочу менше пакування",
+     "say": "іх віль айне клайнере пакунґ",
+     "exCs": "Entschuldigung, ich will eine kleinere Packung.",
+     "exUk": "Вибачте, хочу менше пакування."
+    },
+    {
+     "cs": "Ich will eine größere Packung",
+     "uk": "хочу більше пакування",
+     "say": "іх віль айне ґрессере пакунґ",
+     "exCs": "Entschuldigung, ich will eine größere Packung.",
+     "exUk": "Вибачте, хочу більше пакування."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Питаєш підсумок. Що кажеш?",
+     "right": "Wie viel ist das insgesamt?",
+     "wrong": [
+      "Preis pro Kilo.",
+      "Das wird nach Gewicht verkauft."
+     ],
+     "why": "Wie viel ist das insgesamt — скільки це разом."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У відділі.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, ich will eine größere Packung."
+      ],
+      [
+       "Verkäufer",
+       "Dort ist eine größere."
+      ]
+     ],
+     "right": "Ти хочеш більше пакування.",
+     "wrong": [
+      "Ти хочеш менше пакування.",
+      "Ти хочеш платити карткою."
+     ],
+     "why": "Ich will eine größere Packung — хочу більше пакування."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пакування».",
+     "sentence": "Entschuldigung, ich will eine kleinere ___.",
+     "answers": [
+      "Packung"
+     ],
+     "hint": "Починається на P, сім літер.",
+     "why": "Packung — пакування. Без діакритики Packung."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти хочеш менше пакування.",
+     "sentence": "Entschuldigung, [ich will eine kleinere Packung|ich will eine größere Packung].",
+     "why": "Ich will eine kleinere Packung — хочу менше пакування."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, скільки разом.",
+     "right": "Entschuldigung, wie viel ist das insgesamt?",
+     "wrong": [
+      "Entschuldigung, insgesamt wie viel ist das ist?",
+      "Ist Entschuldigung wie viel ist das insgesamt."
+     ],
+     "why": "Wie viel ist das insgesamt — скільки це разом."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, ціна за кілограм». Почни зі слова «Danke».",
+     "sentence": "Danke, Preis pro Kilo heute.",
+     "why": "Preis pro Kilo — ціна за кілограм."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "скільки це разом",
+       "Wie viel ist das insgesamt"
+      ],
+      [
+       "ціна за кілограм",
+       "Preis pro Kilo"
+      ],
+      [
+       "це на вагу",
+       "Das wird nach Gewicht verkauft"
+      ],
+      [
+       "хочу менше пакування",
+       "Ich will eine kleinere Packung"
+      ],
+      [
+       "хочу більше пакування",
+       "Ich will eine größere Packung"
+      ]
+     ],
+     "why": "Це фрази про вагу й ціну."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Preis pro Kilo. Das wird nach Gewicht verkauft. Der Kaffee ist hier.",
+     "statement": "Це про вагу.",
+     "answer": true,
+     "why": "Das wird nach Gewicht verkauft — це на вагу."
+    }
+   ]
+  },
+  {
+   "title": "Каса, черга, оплата",
+   "goal": "Дійти до каси й заплатити.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Ich gehe zur Kasse",
+     "uk": "іду до каси",
+     "say": "іх ґеє цур кассе",
+     "exCs": "Entschuldigung, ich gehe zur Kasse.",
+     "exUk": "Вибачте, іду до каси."
+    },
+    {
+     "cs": "Hier ist eine Schlange",
+     "uk": "тут черга",
+     "say": "гір іст айне шлянґе",
+     "exCs": "Entschuldigung, hier ist eine Schlange.",
+     "exUk": "Вибачте, тут черга."
+    },
+    {
+     "cs": "Ich bezahle mit Bargeld",
+     "uk": "плачу готівкою",
+     "say": "іх бецале міт баргельд",
+     "exCs": "Guten Tag, ich bezahle mit Bargeld.",
+     "exUk": "Добрий день, плачу готівкою."
+    },
+    {
+     "cs": "Geht Kartenzahlung bei Ihnen",
+     "uk": "можна платити карткою",
+     "say": "ґет картенцалунґ бай інен",
+     "exCs": "Entschuldigung, geht Kartenzahlung bei Ihnen?",
+     "exUk": "Вибачте, можна платити карткою?"
+    },
+    {
+     "cs": "Geben Sie mir den Kassenbon",
+     "uk": "дайте мені чек",
+     "say": "ґебен зі мір ден кассенбон",
+     "exCs": "Danke, geben Sie mir den Kassenbon?",
+     "exUk": "Дякую, дайте мені чек?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хочеш платити карткою. Що кажеш?",
+     "right": "Geht Kartenzahlung bei Ihnen?",
+     "wrong": [
+      "Ich bezahle mit Bargeld.",
+      "Ich gehe zur Kasse."
+     ],
+     "why": "Geht Kartenzahlung bei Ihnen — можна платити карткою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «чек».",
+     "sentence": "Danke, geben Sie mir den ___?",
+     "answers": [
+      "Kassenbon"
+     ],
+     "hint": "Починається на K, дев’ять літер.",
+     "why": "Kassenzettel — чек. Без діакритики Kassenbon."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти платиш готівкою.",
+     "sentence": "Guten Tag, [ich bezahle mit Bargeld|ich gehe zur Kasse].",
+     "why": "Ich bezahle mit Bargeld — плачу готівкою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про картку.",
+     "right": "Entschuldigung, geht Kartenzahlung bei Ihnen?",
+     "wrong": [
+      "Entschuldigung, Kartenzahlung geht bei Ihnen ist?",
+      "Ist Entschuldigung geht Kartenzahlung bei Ihnen."
+     ],
+     "why": "Geht Kartenzahlung bei Ihnen — можна платити карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, іду до каси». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich gehe heute zur Kasse.",
+     "why": "Ich gehe zur Kasse — іду до каси."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "іду до каси",
+       "Ich gehe zur Kasse"
+      ],
+      [
+       "тут черга",
+       "Hier ist eine Schlange"
+      ],
+      [
+       "плачу готівкою",
+       "Ich bezahle mit Bargeld"
+      ],
+      [
+       "можна платити карткою",
+       "Geht Kartenzahlung bei Ihnen"
+      ],
+      [
+       "дайте мені чек",
+       "Geben Sie mir den Kassenbon"
+      ]
+     ],
+     "why": "Це фрази біля каси."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Ich gehe zur Kasse. Hier ist eine Schlange. Der Kaffee ist hier.",
+     "statement": "Це про касу.",
+     "answer": true,
+     "why": "Hier ist eine Schlange — тут черга."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Zahlen Sie mit Karte?"
+      ],
+      [
+       "Du",
+       "Ich bezahle mit Bargeld. Geben Sie mir den Kassenbon?"
+      ]
+     ],
+     "right": "Ти платиш готівкою й просиш чек.",
+     "wrong": [
+      "Ти платиш карткою.",
+      "Ти не просиш чек."
+     ],
+     "why": "Geben Sie mir den Kassenbon — дайте мені чек."
+    }
+   ]
+  },
+  {
+   "title": "Розмова біля каси",
+   "goal": "Закріпити розмову в магазині.",
+   "repeat": [
+    "Ich brauche einen Einkaufskorb",
+    "Wie viel ist das insgesamt",
+    "Ich gehe zur Kasse",
+    "Ich bezahle mit Bargeld",
+    "Geht Kartenzahlung bei Ihnen",
+    "Geben Sie mir den Kassenbon",
+    "Danke"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Verkäufer: Guten Tag. Wie viel ist das insgesamt?",
+      "Du: Ich gehe zur Kasse. Ich bezahle mit Bargeld.",
+      "Verkäufer: Hier ist eine Schlange.",
+      "Du: Danke. Geben Sie mir den Kassenbon?"
+     ],
+     "why": "Спершу каса, потім чек."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Guten Tag. Zahlen Sie mit Karte?"
+      ],
+      [
+       "Du",
+       "Geht Kartenzahlung bei Ihnen? Der Kaffee ist hier."
+      ]
+     ],
+     "right": "Ти питаєш про картку, кава поруч.",
+     "wrong": [
+      "Ти платиш готівкою.",
+      "Ти нічого не купуєш."
+     ],
+     "why": "Geht Kartenzahlung bei Ihnen — можна платити карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, можна платити карткою». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, geht bei Ihnen bitte Kartenzahlung?",
+     "why": "Geht Kartenzahlung bei Ihnen — можна платити карткою."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Хочеш кошик",
+       "Ich brauche einen Einkaufskorb."
+      ],
+      [
+       "Платиш готівкою",
+       "Ich bezahle mit Bargeld."
+      ],
+      [
+       "Питаєш підсумок",
+       "Wie viel ist das insgesamt?"
+      ],
+      [
+       "Просиш чек",
+       "Geben Sie mir den Kassenbon?"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, скільки разом.",
+     "right": "Guten Tag, wie viel ist das insgesamt?",
+     "wrong": [
+      "Guten Tag, insgesamt wie viel ist das ist?",
+      "Ist guten Tag wie viel ist das insgesamt."
+     ],
+     "why": "Wie viel ist das insgesamt — скільки це разом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich gehe zur Kasse. Ich bezahle mit Bargeld.",
+     "statement": "Я іду до каси.",
+     "answer": true,
+     "why": "Ich gehe zur Kasse — іду до каси."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «дайте мені чек»?",
+     "right": "Geben Sie mir den Kassenbon",
+     "wrong": [
+      "Heute ist hier eine Schlange",
+      "Ich bezahle sofort mit Bargeld"
+     ],
+     "why": "Geben Sie mir den Kassenbon — дайте мені чек."
+    }
+   ]
+  },
+  {
+   "title": "Картка клієнта, решта, полиці",
+   "goal": "Спитати про картку, решту й відділи.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "Abteilung"
+   ],
+   "words": [
+    {
+     "cs": "Haben Sie eine Kundenkarte",
+     "uk": "у вас є картка клієнта",
+     "say": "габен зі айне кунденкарте",
+     "exCs": "Guten Tag, haben Sie eine Kundenkarte?",
+     "exUk": "Добрий день, у вас є картка клієнта?"
+    },
+    {
+     "cs": "Geben Sie mir das Wechselgeld zurück",
+     "uk": "поверніть мені решту",
+     "say": "ґебен зі мір дас вексельґельд цурюк",
+     "exCs": "Danke, geben Sie mir das Wechselgeld zurück?",
+     "exUk": "Дякую, поверніть мені решту?"
+    },
+    {
+     "cs": "Der Preis stimmt",
+     "uk": "ціна правильна",
+     "say": "дер прайс штімт",
+     "exCs": "Entschuldigung, der Preis stimmt.",
+     "exUk": "Вибачте, ціна правильна."
+    },
+    {
+     "cs": "Wo ist das Regal",
+     "uk": "де полиця",
+     "say": "во іст дас реґаль",
+     "exCs": "Entschuldigung, wo ist das Regal?",
+     "exUk": "Вибачте, де полиця?"
+    },
+    {
+     "cs": "Wo ist die Abteilung",
+     "uk": "де відділ",
+     "say": "во іст ді абтайлунґ",
+     "exCs": "Entschuldigung, wo ist die Abteilung?",
+     "exUk": "Вибачте, де відділ?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Касир питає про картку. Що він каже?",
+     "right": "Haben Sie eine Kundenkarte?",
+     "wrong": [
+      "Wo ist das Regal?",
+      "Der Preis stimmt."
+     ],
+     "why": "Haben Sie eine Kundenkarte — у вас є картка клієнта."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш про відділ.",
+     "sentence": "Entschuldigung, [wo ist die Abteilung|wo ist das Regal].",
+     "why": "Wo ist die Abteilung — де відділ."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш решту.",
+     "right": "Danke, geben Sie mir das Wechselgeld zurück?",
+     "wrong": [
+      "Danke, Wechselgeld geben Sie mir zurück ist?",
+      "Ist danke geben Sie mir das Wechselgeld zurück."
+     ],
+     "why": "Geben Sie mir das Wechselgeld zurück — поверніть мені решту."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де полиця». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, wo ist bitte das Regal?",
+     "why": "Wo ist das Regal — де полиця."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "у вас є картка клієнта",
+       "Haben Sie eine Kundenkarte"
+      ],
+      [
+       "поверніть мені решту",
+       "Geben Sie mir das Wechselgeld zurück"
+      ],
+      [
+       "ціна правильна",
+       "Der Preis stimmt"
+      ],
+      [
+       "де полиця",
+       "Wo ist das Regal"
+      ],
+      [
+       "де відділ",
+       "Wo ist die Abteilung"
+      ]
+     ],
+     "why": "Це фрази з магазину."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Haben Sie eine Kundenkarte? Der Preis stimmt. Der Kaffee ist hier.",
+     "statement": "Це про картку.",
+     "answer": true,
+     "why": "Der Preis stimmt — ціна правильна."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "На касі.",
+     "dialogue": [
+      [
+       "Verkäufer",
+       "Haben Sie eine Kundenkarte?"
+      ],
+      [
+       "Du",
+       "Nein. Geben Sie mir das Wechselgeld zurück?"
+      ]
+     ],
+     "right": "Ти не маєш картки й просиш решту.",
+     "wrong": [
+      "Ти маєш картку.",
+      "Ти не просиш решту."
+     ],
+     "why": "Geben Sie mir das Wechselgeld zurück — поверніть мені решту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «полиця».",
+     "sentence": "Entschuldigung, wo ist ___?",
+     "answers": [
+      "Warenregal"
+     ],
+     "hint": "Починається на W, 10 літер.",
+     "why": "Warenregal — полиця. Без діакритики Warenregal."
+    }
+   ]
+  },
+  {
+   "title": "Прилавок, знижка, сир, пакет",
+   "goal": "Знайти прилавок, сир і пакет.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Entschuldigung",
+    "Verkäufer"
+   ],
+   "words": [
+    {
+     "cs": "Das ist im Sonderangebot",
+     "uk": "це в знижці",
+     "say": "дас іст ім зондеранґебот",
+     "exCs": "Guten Tag, das ist im Sonderangebot.",
+     "exUk": "Добрий день, це в знижці."
+    },
+    {
+     "cs": "Wo ist die Theke",
+     "uk": "де прилавок",
+     "say": "во іст ді теке",
+     "exCs": "Entschuldigung, wo ist die Theke?",
+     "exUk": "Вибачте, де прилавок?"
+    },
+    {
+     "cs": "Das gibt es im Laden",
+     "uk": "це в магазині",
+     "say": "дас ґібт ес ім ладен",
+     "exCs": "Danke, das gibt es im Laden.",
+     "exUk": "Дякую, це в магазині."
+    },
+    {
+     "cs": "Ich suche Käse",
+     "uk": "шукаю сир",
+     "say": "іх зухе кезе",
+     "exCs": "Entschuldigung, ich suche Käse.",
+     "exUk": "Вибачте, шукаю сир."
+    },
+    {
+     "cs": "Haben Sie eine Tasche",
+     "uk": "у вас є пакет",
+     "say": "габен зі айне таше",
+     "exCs": "Entschuldigung, haben Sie eine Tasche?",
+     "exUk": "Вибачте, у вас є пакет?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Шукаєш сир. Що кажеш?",
+     "right": "Ich suche Käse.",
+     "wrong": [
+      "Wo ist die Theke?",
+      "Haben Sie eine Tasche?"
+     ],
+     "why": "Ich suche Käse — шукаю сир."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти шукаєш сир.",
+     "right": "Entschuldigung, ich suche Käse.",
+     "wrong": [
+      "Entschuldigung, Käse suche ich ist.",
+      "Ist Entschuldigung ich suche Käse."
+     ],
+     "why": "Ich suche Käse — шукаю сир."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Добрий день, це в знижці». Почни зі слова «Guten».",
+     "sentence": "Guten Tag, das ist heute im Sonderangebot.",
+     "why": "Das ist im Sonderangebot — це в знижці."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "це в знижці",
+       "Das ist im Sonderangebot"
+      ],
+      [
+       "де прилавок",
+       "Wo ist die Theke"
+      ],
+      [
+       "це в магазині",
+       "Das gibt es im Laden"
+      ],
+      [
+       "шукаю сир",
+       "Ich suche Käse"
+      ],
+      [
+       "у вас є пакет",
+       "Haben Sie eine Tasche"
+      ]
+     ],
+     "why": "Це фрази з магазину."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Das ist im Sonderangebot. Haben Sie eine Tasche? Der Kaffee ist hier.",
+     "statement": "Це про знижку.",
+     "answer": true,
+     "why": "Das ist im Sonderangebot — це в знижці."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У магазині.",
+     "dialogue": [
+      [
+       "Du",
+       "Entschuldigung, wo ist die Theke?"
+      ],
+      [
+       "Verkäufer",
+       "Dort. Das gibt es im Laden."
+      ]
+     ],
+     "right": "Тобі кажуть, де прилавок.",
+     "wrong": [
+      "Тобі кажуть, що прилавка немає.",
+      "Тобі кажуть, що це вдома."
+     ],
+     "why": "Das gibt es im Laden — це в магазині."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «пакет».",
+     "sentence": "Entschuldigung, haben Sie ___?",
+     "answers": [
+      "eine Tasche"
+     ],
+     "hint": "Починається на e, 11 літер.",
+     "why": "Eine Tasche — пакет. Без діакритики eine Tasche."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш про прилавок.",
+     "sentence": "Entschuldigung, [wo ist die Theke|ich suche Käse].",
+     "why": "Wo ist die Theke — де прилавок."
+    }
+   ]
+  },
+  {
+   "title": "З життя: листівка, SMS, чек",
+   "goal": "Прочитати листівку, SMS і чек.",
+   "repeat": [
+    "Ich brauche einen Einkaufskorb",
+    "Zwei zum Preis von einem",
+    "Preis pro Kilo",
+    "Ich bezahle mit Bargeld",
+    "Geht Kartenzahlung bei Ihnen",
+    "Haben Sie einen Rabatt",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листівку з акціями.",
+     "title": "Angebot der Woche",
+     "fields": [
+      [
+       "Milch",
+       "im Angebot bis Freitag"
+      ],
+      [
+       "Käse",
+       "zwei zum Preis von einem"
+      ],
+      [
+       "Brot",
+       "reduziert"
+      ]
+     ],
+     "question": "Що дві за ціною однієї?",
+     "right": "сир",
+     "wrong": [
+      "молоко в упаковці з чотирьох пакетів",
+      "хліб із насінням і родзинками"
+     ],
+     "why": "Käse — zwei zum Preis von einem — сир дві за ціною однієї."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS.",
+     "sender": "Freund (SMS)",
+     "body": "Guten Tag! Ich bin im Laden. Ich habe einen Rabattgutschein. Ich suche Milch. Hier ist eine Schlange.",
+     "question": "Що в SMS?",
+     "right": "друг у магазині з купоном шукає молоко",
+     "wrong": [
+      "друг удома, шукає купон і довго чекає на автобус",
+      "друг у кафе, платить карткою й замовляє каву з тортом"
+     ],
+     "why": "Ich habe einen Rabattgutschein — маю купон на знижку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У SMS «Haben Sie einen Rabatt?». Що це?",
+     "right": "у вас є знижка?",
+     "wrong": [
+      "у вас є пакет з чека?",
+      "де знаходиться каса магазину?"
+     ],
+     "why": "Haben Sie einen Rabatt — у вас є знижка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "мені потрібен кошик",
+       "Ich brauche einen Einkaufskorb"
+      ],
+      [
+       "ціна за кілограм",
+       "Preis pro Kilo"
+      ],
+      [
+       "плачу готівкою",
+       "Ich bezahle mit Bargeld"
+      ],
+      [
+       "дві за ціною однієї",
+       "Zwei zum Preis von einem"
+      ]
+     ],
+     "why": "Це фрази з магазину."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш про картку.",
+     "right": "Entschuldigung, geht Kartenzahlung bei Ihnen?",
+     "wrong": [
+      "Entschuldigung, Kartenzahlung bei Ihnen geht ist?",
+      "Ist Entschuldigung Kartenzahlung bei Ihnen geht."
+     ],
+     "why": "Geht Kartenzahlung bei Ihnen — можна платити карткою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай цінник.",
+     "sender": "Preisschild (Preis)",
+     "body": "Äpfel werden nach Gewicht verkauft. Der Preis pro Kilo ist reduziert. Das ist im Angebot bis Freitag.",
+     "question": "Що це означає?",
+     "right": "яблука на вагу, акція до п’ятниці",
+     "wrong": [
+      "яблука в упаковці, акція закінчилась минулого місяця",
+      "яблука не продаються, акція почнеться наступного року"
+     ],
+     "why": "Das wird nach Gewicht verkauft — це на вагу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, haben Sie einen Rabatt. Der Kaffee ist hier.",
+     "statement": "У вас є знижка.",
+     "answer": true,
+     "why": "Haben Sie einen Rabatt — у вас є знижка."
+    }
+   ]
+  },
+  {
+   "title": "Гра: супермаркет",
+   "goal": "Закріпити фрази супермаркету в грі.",
+   "repeat": [
+    "Ich brauche einen Einkaufskorb",
+    "Ich suche Milch",
+    "Das ist reduziert",
+    "Wie viel ist das insgesamt",
+    "Ich gehe zur Kasse",
+    "Ich bezahle mit Bargeld",
+    "Entschuldigung"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт у супермаркеті. З’єднай.",
+     "pairs": [
+      [
+       "мені потрібен кошик",
+       "Ich brauche einen Einkaufskorb"
+      ],
+      [
+       "шукаю молоко",
+       "Ich suche Milch"
+      ],
+      [
+       "це зі знижкою",
+       "Das ist reduziert"
+      ],
+      [
+       "скільки це разом",
+       "Wie viel ist das insgesamt"
+      ],
+      [
+       "іду до каси",
+       "Ich gehe zur Kasse"
+      ]
+     ],
+     "why": "Це фрази для магазину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Katze: Miau. Ich brauche einen Einkaufskorb.",
+      "Du: Entschuldigung, ich suche Milch.",
+      "Katze: Das ist reduziert.",
+      "Du: Ich gehe zur Kasse. Ich bezahle mit Bargeld."
+     ],
+     "why": "Спершу кошик, потім каса."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «шукаю молоко»?",
+     "right": "Ich suche Milch",
+     "wrong": [
+      "Das ist heute reduziert",
+      "Ich gehe sofort zur Kasse"
+     ],
+     "why": "Ich suche Milch — шукаю молоко."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Entschuldigung, ich gehe zur Kasse. Ich bezahle mit Bargeld.",
+     "statement": "Я плачу готівкою.",
+     "answer": true,
+     "why": "Ich bezahle mit Bargeld — плачу готівкою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, скільки разом.",
+     "right": "Entschuldigung, wie viel ist das insgesamt?",
+     "wrong": [
+      "Entschuldigung, wie viel insgesamt ist das ist?",
+      "Ist Entschuldigung wie viel ist das insgesamt."
+     ],
+     "why": "Wie viel ist das insgesamt — скільки це разом."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{Ich brauche} Einkaufskorb.",
+      "{Ich suche} Milch.",
+      "{Ich gehe} zur Kasse."
+     ],
+     "extra": [
+      "ich zahle"
+     ],
+     "why": "Це фрази для магазину."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, плачу готівкою». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich bezahle bitte mit Bargeld.",
+     "why": "Ich bezahle mit Bargeld — плачу готівкою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «каса».",
+     "sentence": "Entschuldigung, ich gehe zur ___.",
+     "answers": [
+      "Kasse"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Kasse — касі. Без діакритики Kasse."
+    }
+   ]
+  }
+ ]
+}

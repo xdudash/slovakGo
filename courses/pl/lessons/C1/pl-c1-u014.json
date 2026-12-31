@@ -1,0 +1,1347 @@
+{
+ "id": "pl-c1-u014",
+ "lessons": [
+  {
+   "title": "Столик",
+   "goal": "Забронювати столик.",
+   "repeat": [
+    "kawa",
+    "Mam rezerwację",
+    "Dobry wieczór",
+    "Bez cebuli"
+   ],
+   "words": [
+    {
+     "cs": "Rezerwacja na wieczór",
+     "uk": "резервація на вечір",
+     "say": "резервацья на вечур",
+     "exCs": "Cześć, to jest rezerwacja na wieczór.",
+     "exUk": "Привіт, це резервація на вечір."
+    },
+    {
+     "cs": "Oferta dnia",
+     "uk": "пропозиція дня",
+     "say": "оферта дня",
+     "exCs": "Cześć, to jest oferta dnia.",
+     "exUk": "Привіт, це пропозиція дня."
+    },
+    {
+     "cs": "Polecenie szefa kuchni",
+     "uk": "рекомендація шеф-кухаря",
+     "say": "полеченє шефа кухні",
+     "exCs": "Cześć, to jest polecenie szefa kuchni.",
+     "exUk": "Привіт, це рекомендація шеф-кухаря."
+    },
+    {
+     "cs": "Bez cebuli poproszę",
+     "uk": "без цибулі прошу",
+     "say": "без цебулі попроше",
+     "exCs": "Cześć, bez cebuli poproszę.",
+     "exUk": "Привіт, без цибулі прошу."
+    },
+    {
+     "cs": "Jeszcze chwileczkę",
+     "uk": "ще хвилинку",
+     "say": "єшче хвілечке",
+     "exCs": "Cześć, jeszcze chwileczkę.",
+     "exUk": "Привіт, ще хвилинку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «резервація на вечір»?",
+     "right": "To jest rezerwacja na wieczór.",
+     "wrong": [
+      "To jest oferta dnia.",
+      "To jest polecenie szefa kuchni."
+     ],
+     "why": "Rezerwacja na wieczór — резервація на вечір."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "резервація на вечір",
+       "Rezerwacja na wieczór"
+      ],
+      [
+       "пропозиція дня",
+       "Oferta dnia"
+      ],
+      [
+       "рекомендація шеф-кухаря",
+       "Polecenie szefa kuchni"
+      ],
+      [
+       "без цибулі прошу",
+       "Bez cebuli poproszę"
+      ],
+      [
+       "ще хвилинку",
+       "Jeszcze chwileczkę"
+      ]
+     ],
+     "why": "Це про столик."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Oferta dnia. Polecenie szefa kuchni. Kawa jest tutaj.",
+     "statement": "Це про столик.",
+     "answer": true,
+     "why": "Polecenie szefa kuchni — рекомендація шеф-кухаря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Друг",
+       "Dobry wieczór, mam rezerwację."
+      ],
+      [
+       "Ty",
+       "Cześć, to jest polecenie szefa kuchni."
+      ]
+     ],
+     "right": "Ти кажеш: «це рекомендація шеф-кухаря».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Polecenie szefa kuchni — рекомендація шеф-кухаря."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «пропозиція» без діакритики.",
+     "sentence": "Cześć, bez cebuli ___.",
+     "answers": [
+      "prosze"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Bez cebuli poproszę — без цибулі прошу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ще хвилинку.",
+     "sentence": "Cześć, [jeszcze chwileczkę|oferta dnia].",
+     "why": "Jeszcze chwileczkę — ще хвилинку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ще хвилинку.",
+     "right": "Cześć, jeszcze chwileczkę.",
+     "wrong": [
+      "Cześć, chwileczkę jeszcze jest.",
+      "Jest cześć jeszcze chwileczkę."
+     ],
+     "why": "Jeszcze chwileczkę — ще хвилинку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це пропозиція дня». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest oferta dnia.",
+     "why": "Oferta dnia — пропозиція дня."
+    }
+   ]
+  },
+  {
+   "title": "Проблема із замовленням",
+   "goal": "Сказати про проблему.",
+   "repeat": [
+    "kawa",
+    "Chciałbym",
+    "zamówienie",
+    "Przeprosiny"
+   ],
+   "words": [
+    {
+     "cs": "Zamówienie się opóźniło",
+     "uk": "замовлення затрималося",
+     "say": "замувенє ше опужнїво",
+     "exCs": "Cześć, zamówienie się opóźniło.",
+     "exUk": "Привіт, замовлення затрималося."
+    },
+    {
+     "cs": "Zapomnieli państwo o zupie",
+     "uk": "ви забули про суп",
+     "say": "запомнєлі паньство о зупє",
+     "exCs": "Cześć, zapomnieli państwo o zupie.",
+     "exUk": "Привіт, ви забули про суп."
+    },
+    {
+     "cs": "Chciałbym złożyć reklamację",
+     "uk": "я хотів би поскаржитися",
+     "say": "хчавбим звожичь рекламацьє",
+     "exCs": "Cześć, chciałbym złożyć reklamację.",
+     "exUk": "Привіт, я хотів би поскаржитися."
+    },
+    {
+     "cs": "Przeprosiny za czekanie",
+     "uk": "вибачення за очікування",
+     "say": "пшепрошіни за чеканє",
+     "exCs": "Cześć, to są przeprosiny za czekanie.",
+     "exUk": "Привіт, це вибачення за очікування."
+    },
+    {
+     "cs": "Następnym razem znowu przyjdziemy",
+     "uk": "наступного разу прийдемо знову",
+     "say": "настемпним разем знову пшийджєми",
+     "exCs": "Cześć, następnym razem znowu przyjdziemy.",
+     "exUk": "Привіт, наступного разу прийдемо знову."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «замовлення затрималося»?",
+     "right": "Zamówienie się opóźniło.",
+     "wrong": [
+      "Zapomnieli państwo o zupie.",
+      "Chciałbym złożyć reklamację."
+     ],
+     "why": "Zamówienie się opóźniło — замовлення затрималося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Zapomnieli państwo o zupie. Chciałbym złożyć reklamację. Kawa jest tutaj.",
+     "statement": "Це про проблему.",
+     "answer": true,
+     "why": "Chciałbym złożyć reklamację — я хотів би поскаржитися."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Друг",
+       "Proszę, może pan podejść?"
+      ],
+      [
+       "Ty",
+       "Cześć, chciałbym złożyć reklamację."
+      ]
+     ],
+     "right": "Ти кажеш: «я хотів би поскаржитися».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Chciałbym złożyć reklamację — я хотів би поскаржитися."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «очікування» без діакритики.",
+     "sentence": "Cześć, to są przeprosiny za ___.",
+     "answers": [
+      "oczekiwanie"
+     ],
+     "hint": "Починається на o, 11 літер.",
+     "why": "Przeprosiny za czekanie — вибачення за очікування."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Наступного разу прийдемо знову.",
+     "sentence": "Cześć, [następnym razem znowu przyjdziemy|zapomnieli państwo o zupie].",
+     "why": "Następnym razem znowu przyjdziemy — наступного разу прийдемо знову."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Наступного разу прийдемо знову.",
+     "right": "Cześć, następnym razem znowu przyjdziemy.",
+     "wrong": [
+      "Cześć, przyjdziemy znowu następnym razem jest.",
+      "Jest cześć następnym razem znowu przyjdziemy."
+     ],
+     "why": "Następnym razem znowu przyjdziemy — наступного разу прийдемо знову."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, ви забули про суп». Почни зі слова «Cześć».",
+     "sentence": "Cześć, zapomnieli państwo o zupie.",
+     "why": "Zapomnieli państwo o zupie — ви забули про суп."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замовлення затрималося",
+       "Zamówienie się opóźniło"
+      ],
+      [
+       "ви забули про суп",
+       "Zapomnieli państwo o zupie"
+      ],
+      [
+       "я хотів би поскаржитися",
+       "Chciałbym złożyć reklamację"
+      ],
+      [
+       "вибачення за очікування",
+       "Przeprosiny za czekanie"
+      ],
+      [
+       "наступного разу прийдемо знову",
+       "Następnym razem znowu przyjdziemy"
+      ]
+     ],
+     "why": "Це про проблему."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: столик і замовлення",
+   "goal": "Повторити слова ресторану.",
+   "repeat": [
+    "Rezerwacja na wieczór",
+    "Oferta dnia",
+    "Polecenie szefa kuchni",
+    "Bez cebuli poproszę",
+    "Zamówienie się opóźniło",
+    "Zapomnieli państwo o zupie",
+    "Chciałbym złożyć reklamację",
+    "Następnym razem znowu przyjdziemy"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "резервація на вечір",
+       "Rezerwacja na wieczór"
+      ],
+      [
+       "пропозиція дня",
+       "Oferta dnia"
+      ],
+      [
+       "рекомендація шеф-кухаря",
+       "Polecenie szefa kuchni"
+      ],
+      [
+       "замовлення затрималося",
+       "Zamówienie się opóźniło"
+      ],
+      [
+       "ви забули про суп",
+       "Zapomnieli państwo o zupie"
+      ]
+     ],
+     "why": "Це про вечір."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, rezerwacja na wieczór. Oferta dnia.",
+      "Kolega: Polecenie szefa kuchni. Bez cebuli poproszę.",
+      "Ty: Zamówienie się opóźniło. Zapomnieli państwo o zupie.",
+      "Kolega: Chciałbym złożyć reklamację. Następnym razem znowu przyjdziemy."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «я хотів би поскаржитися»?",
+     "right": "Chciałbym złożyć reklamację",
+     "wrong": [
+      "Oferta dnia",
+      "Następnym razem znowu przyjdziemy"
+     ],
+     "why": "Chciałbym złożyć reklamację — я хотів би поскаржитися."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rezerwacja na wieczór. Oferta dnia. Kawa jest tutaj.",
+     "statement": "Це про вечір.",
+     "answer": true,
+     "why": "Oferta dnia — пропозиція дня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Резервація на вечір.",
+     "sentence": "Cześć, [rezerwacja na wieczór|zamówienie się opóźniło].",
+     "why": "Rezerwacja na wieczór — резервація на вечір."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вечір» без діакритики.",
+     "sentence": "Cześć, to jest rezerwacja na ___.",
+     "answers": [
+      "wieczorem"
+     ],
+     "hint": "Починається на w, дев’ять літер.",
+     "why": "Rezerwacja na wieczór — резервація на вечір."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Резервація на вечір.",
+     "right": "Cześć, to jest rezerwacja na wieczór.",
+     "wrong": [
+      "Cześć, wieczór na rezerwacja jest to jest.",
+      "Jest cześć to jest rezerwacja na wieczór."
+     ],
+     "why": "Rezerwacja na wieczór — резервація на вечір."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, я хотів би поскаржитися». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chciałbym złożyć reklamację.",
+     "why": "Chciałbym złożyć reklamację — я хотів би поскаржитися."
+    }
+   ]
+  },
+  {
+   "title": "Рахунок",
+   "goal": "Розрахуватися за вечерю.",
+   "repeat": [
+    "kawa",
+    "napiwek",
+    "gotówka",
+    "rachunek"
+   ],
+   "words": [
+    {
+     "cs": "Rachunek razem",
+     "uk": "рахунок разом",
+     "say": "рахунек разем",
+     "exCs": "Cześć, to jest rachunek razem.",
+     "exUk": "Привіт, це рахунок разом."
+    },
+    {
+     "cs": "Płacić osobno",
+     "uk": "платити окремо",
+     "say": "пвачічь особно",
+     "exCs": "Cześć, chcę płacić osobno.",
+     "exUk": "Привіт, хочу платити окремо."
+    },
+    {
+     "cs": "Napiwek dla kelnera",
+     "uk": "чайові офіціанту",
+     "say": "напівек дла кельнера",
+     "exCs": "Cześć, to jest napiwek dla kelnera.",
+     "exUk": "Привіт, це чайові офіціанту."
+    },
+    {
+     "cs": "Zaokrąglić w górę",
+     "uk": "округлити вгору",
+     "say": "заокронґлічь в ґуре",
+     "exCs": "Cześć, chcę zaokrąglić w górę.",
+     "exUk": "Привіт, хочу округлити вгору."
+    },
+    {
+     "cs": "Gotówka przy kasie",
+     "uk": "готівка біля каси",
+     "say": "ґотувка пши касє",
+     "exCs": "Cześć, to jest gotówka przy kasie.",
+     "exUk": "Привіт, це готівка біля каси."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «рахунок разом»?",
+     "right": "To jest rachunek razem.",
+     "wrong": [
+      "Chcę płacić osobno.",
+      "To jest napiwek dla kelnera."
+     ],
+     "why": "Rachunek razem — рахунок разом."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Друг",
+       "Zapłacimy, poproszę."
+      ],
+      [
+       "Ty",
+       "Cześć, to jest napiwek dla kelnera."
+      ]
+     ],
+     "right": "Ти кажеш: «це чайові офіціанту».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Napiwek dla kelnera — чайові офіціанту."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «вгору» без діакритики.",
+     "sentence": "Cześć, chcę zaokrąglić w ___.",
+     "answers": [
+      "na gore"
+     ],
+     "hint": "Починається на n, сім літер.",
+     "why": "Zaokrąglić w górę — округлити вгору."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Готівка біля каси.",
+     "sentence": "Cześć, [to jest gotówka przy kasie|chcę płacić osobno].",
+     "why": "Gotówka przy kasie — готівка біля каси."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Готівка біля каси.",
+     "right": "Cześć, to jest gotówka przy kasie.",
+     "wrong": [
+      "Cześć, kasie przy gotówka jest to jest.",
+      "Jest cześć to jest gotówka przy kasie."
+     ],
+     "why": "Gotówka przy kasie — готівка біля каси."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, хочу платити окремо». Почни зі слова «Cześć».",
+     "sentence": "Cześć, chcę płacić osobno.",
+     "why": "Płacić osobno — платити окремо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "рахунок разом",
+       "Rachunek razem"
+      ],
+      [
+       "платити окремо",
+       "Płacić osobno"
+      ],
+      [
+       "чайові офіціанту",
+       "Napiwek dla kelnera"
+      ],
+      [
+       "округлити вгору",
+       "Zaokrąglić w górę"
+      ],
+      [
+       "готівка біля каси",
+       "Gotówka przy kasie"
+      ]
+     ],
+     "why": "Це про рахунок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Płacić osobno. Napiwek dla kelnera. Kawa jest tutaj.",
+     "statement": "Це про рахунок.",
+     "answer": true,
+     "why": "Napiwek dla kelnera — чайові офіціанту."
+    }
+   ]
+  },
+  {
+   "title": "З собою й доставка",
+   "goal": "Замовити їжу додому.",
+   "repeat": [
+    "kawa",
+    "zamówić",
+    "gdzie",
+    "chcę"
+   ],
+   "words": [
+    {
+     "cs": "Poprosić o zapakowanie",
+     "uk": "попросити запакувати",
+     "say": "попросічь о запакованє",
+     "exCs": "Cześć, chcę poprosić o zapakowanie.",
+     "exUk": "Привіт, хочу попросити запакувати."
+    },
+    {
+     "cs": "Dowóz do domu",
+     "uk": "доставка додому",
+     "say": "довуз до дому",
+     "exCs": "Cześć, to jest dowóz do domu.",
+     "exUk": "Привіт, це доставка додому."
+    },
+    {
+     "cs": "Zamówić przez aplikację",
+     "uk": "замовити через додаток",
+     "say": "замувічь пшез апліацьє",
+     "exCs": "Cześć, chcę zamówić przez aplikację.",
+     "exUk": "Привіт, хочу замовити через додаток."
+    },
+    {
+     "cs": "Wskazówka na dobrą knajpę",
+     "uk": "порада про добру корчму",
+     "say": "вскажувка на добронь кнайпе",
+     "exCs": "Cześć, to jest wskazówka na dobrą knajpę.",
+     "exUk": "Привіт, це порада про добру корчму."
+    },
+    {
+     "cs": "Piwo z beczki",
+     "uk": "пиво з крана",
+     "say": "піво з бечкі",
+     "exCs": "Cześć, to jest piwo z beczki.",
+     "exUk": "Привіт, це пиво з крана."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «попросити запакувати»?",
+     "right": "Chcę poprosić o zapakowanie.",
+     "wrong": [
+      "To jest dowóz do domu.",
+      "Chcę zamówić przez aplikację."
+     ],
+     "why": "Poprosić o zapakowanie — попросити запакувати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «корчму» без діакритики.",
+     "sentence": "Cześć, to jest wskazówka na dobrą ___.",
+     "answers": [
+      "knajpe"
+     ],
+     "hint": "Починається на k, шість літер.",
+     "why": "Wskazówka na dobrą knajpę — порада про добру корчму."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Пиво з крана.",
+     "sentence": "Cześć, to jest [piwo z beczki|dowóz do domu].",
+     "why": "Piwo z beczki — пиво з крана."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Пиво з крана.",
+     "right": "Cześć, to jest piwo z beczki.",
+     "wrong": [
+      "Cześć, beczki z piwo jest to jest.",
+      "Jest cześć to jest piwo z beczki."
+     ],
+     "why": "Piwo z beczki — пиво з крана."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це доставка додому». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest dowóz do domu.",
+     "why": "Dowóz do domu — доставка додому."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "попросити запакувати",
+       "Poprosić o zapakowanie"
+      ],
+      [
+       "доставка додому",
+       "Dowóz do domu"
+      ],
+      [
+       "замовити через додаток",
+       "Zamówić przez aplikację"
+      ],
+      [
+       "порада про добру корчму",
+       "Wskazówka na dobrą knajpę"
+      ],
+      [
+       "пиво з крана",
+       "Piwo z beczki"
+      ]
+     ],
+     "why": "Це про доставку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Dowóz do domu. Zamówić przez aplikację. Kawa jest tutaj.",
+     "statement": "Це про доставку.",
+     "answer": true,
+     "why": "Zamówić przez aplikację — замовити через додаток."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Вдома.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, gdzie to zamówimy?"
+      ],
+      [
+       "Ty",
+       "Cześć, chcę zamówić przez aplikację."
+      ]
+     ],
+     "right": "Ти кажеш: «хочу замовити через додаток».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Zamówić przez aplikację — замовити через додаток."
+    }
+   ]
+  },
+  {
+   "title": "Розмова про ресторан",
+   "goal": "Поговорити з другом про ресторан.",
+   "repeat": [
+    "Rezerwacja na wieczór",
+    "Rachunek razem",
+    "Płacić osobno",
+    "Napiwek dla kelnera",
+    "Zaokrąglić w górę",
+    "Poprosić o zapakowanie",
+    "Dowóz do domu",
+    "Zamówić przez aplikację"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kolega: Cześć, co państwo zamawiają?",
+      "Ty: Rachunek razem. Płacić osobno.",
+      "Kolega: Napiwek dla kelnera? Zaokrąglić w górę?",
+      "Ty: Poprosić o zapakowanie. Dowóz do domu.",
+      "Kolega: Zamówić przez aplikację. Piwo z beczki."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Друг",
+       "Cześć, co ci poradził?"
+      ],
+      [
+       "Ty",
+       "Cześć, chcę płacić osobno."
+      ]
+     ],
+     "right": "Ти кажеш: «хочу платити окремо».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Płacić osobno — платити окремо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це чайові офіціанту». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest napiwek dla kelnera.",
+     "why": "Napiwek dla kelnera — чайові офіціанту."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Бронюєш столик",
+       "Rachunek razem"
+      ],
+      [
+       "Замовлення затрималося",
+       "Poprosić o zapakowanie"
+      ],
+      [
+       "Платите окремо",
+       "Dowóz do domu"
+      ],
+      [
+       "Беремо їжу додому",
+       "Zamówić przez aplikację"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Замовити через додаток.",
+     "right": "Cześć, chcę zamówić przez aplikację.",
+     "wrong": [
+      "Cześć, aplikację przez zamówić chcę jest.",
+      "Jest cześć chcę zamówić przez aplikację."
+     ],
+     "why": "Zamówić przez aplikację — замовити через додаток."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Płacić osobno. Zamówić przez aplikację. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Zamówić przez aplikację — замовити через додаток."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «попросити запакувати»?",
+     "right": "Poprosić o zapakowanie",
+     "wrong": [
+      "Rachunek razem",
+      "Rezerwacja na wieczór"
+     ],
+     "why": "Poprosić o zapakowanie — попросити запакувати."
+    }
+   ]
+  },
+  {
+   "title": "Напої",
+   "goal": "Вибрати напій.",
+   "repeat": [
+    "kawa",
+    "Na zdrowie",
+    "toast",
+    "deser"
+   ],
+   "words": [
+    {
+     "cs": "Wino do kolacji",
+     "uk": "вино до вечері",
+     "say": "віно до кальяцьі",
+     "exCs": "Cześć, to jest wino do kolacji.",
+     "exUk": "Привіт, це вино до вечері."
+    },
+    {
+     "cs": "Napój bezalkoholowy",
+     "uk": "безалкогольний напій",
+     "say": "напуй безалькоголови",
+     "exCs": "Cześć, to jest napój bezalkoholowy.",
+     "exUk": "Привіт, це безалкогольний напій."
+    },
+    {
+     "cs": "Toast na zdrowie",
+     "uk": "тост за здоров’я",
+     "say": "тост на здровє",
+     "exCs": "Cześć, to jest toast na zdrowie.",
+     "exUk": "Привіт, це тост за здоров’я."
+    },
+    {
+     "cs": "Kierowca nie pije",
+     "uk": "водій не п’є",
+     "say": "кєровца нє пійе",
+     "exCs": "Cześć, kierowca nie pije.",
+     "exUk": "Привіт, водій не п’є."
+    },
+    {
+     "cs": "Deser na koniec",
+     "uk": "десерт наприкінці",
+     "say": "десер на конєц",
+     "exCs": "Cześć, to jest deser na koniec.",
+     "exUk": "Привіт, це десерт наприкінці."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «вино до вечері»?",
+     "right": "To jest wino do kolacji.",
+     "wrong": [
+      "To jest napój bezalkoholowy.",
+      "To jest toast na zdrowie."
+     ],
+     "why": "Wino do kolacji — вино до вечері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Десерт наприкінці.",
+     "sentence": "Cześć, to jest [deser na koniec|napój bezalkoholowy].",
+     "why": "Deser na koniec — десерт наприкінці."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Десерт наприкінці.",
+     "right": "Cześć, to jest deser na koniec.",
+     "wrong": [
+      "Cześć, koniec na deser jest to jest.",
+      "Jest cześć to jest deser na koniec."
+     ],
+     "why": "Deser na koniec — десерт наприкінці."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це безалкогольний напій». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest napój bezalkoholowy.",
+     "why": "Napój bezalkoholowy — безалкогольний напій."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "вино до вечері",
+       "Wino do kolacji"
+      ],
+      [
+       "безалкогольний напій",
+       "Napój bezalkoholowy"
+      ],
+      [
+       "тост за здоров’я",
+       "Toast na zdrowie"
+      ],
+      [
+       "водій не п’є",
+       "Kierowca nie pije"
+      ],
+      [
+       "десерт наприкінці",
+       "Deser na koniec"
+      ]
+     ],
+     "why": "Це про напій."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Napój bezalkoholowy. Toast na zdrowie. Kawa jest tutaj.",
+     "statement": "Це про напій.",
+     "answer": true,
+     "why": "Toast na zdrowie — тост за здоров’я."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За столом.",
+     "dialogue": [
+      [
+       "Друг",
+       "Na zdrowie!"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest toast na zdrowie."
+      ]
+     ],
+     "right": "Ти кажеш: «це тост за здоров’я».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Toast na zdrowie — тост за здоров’я."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «не п’є» без діакритики.",
+     "sentence": "Cześć, kierowca nie ___.",
+     "answers": [
+      "pije"
+     ],
+     "hint": "Починається на p, чотири літери.",
+     "why": "Kierowca nie pije — водій не п’є."
+    }
+   ]
+  },
+  {
+   "title": "Вечір у ресторані",
+   "goal": "Розповісти про вечір.",
+   "repeat": [
+    "kawa",
+    "Dobry wieczór",
+    "restauracja",
+    "dobry"
+   ],
+   "words": [
+    {
+     "cs": "Kawa po posiłku",
+     "uk": "кава після їжі",
+     "say": "кава по посівку",
+     "exCs": "Cześć, to jest kawa po posiłku.",
+     "exUk": "Привіт, це кава після їжі."
+    },
+    {
+     "cs": "Pełna restauracja",
+     "uk": "повний ресторан",
+     "say": "певна рестаурацья",
+     "exCs": "Cześć, to jest pełna restauracja.",
+     "exUk": "Привіт, це повний ресторан."
+    },
+    {
+     "cs": "Świętowanie w restauracji",
+     "uk": "святкування в ресторані",
+     "say": "швєнтованє в рестаурацьі",
+     "exCs": "Cześć, to jest świętowanie w restauracji.",
+     "exUk": "Привіт, це святкування в ресторані."
+    },
+    {
+     "cs": "Godziny zamykania",
+     "uk": "час закриття",
+     "say": "ґоджіни замиканя",
+     "exCs": "Cześć, to są godziny zamykania.",
+     "exUk": "Привіт, це час закриття."
+    },
+    {
+     "cs": "Biesiadowanie w towarzystwie",
+     "uk": "застілля в компанії",
+     "say": "бєшадованє в товажистві",
+     "exCs": "Cześć, to jest biesiadowanie w towarzystwie.",
+     "exUk": "Привіт, це застілля в компанії."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати: «кава після їжі»?",
+     "right": "To jest kawa po posiłku.",
+     "wrong": [
+      "To jest pełna restauracja.",
+      "To jest świętowanie w restauracji."
+     ],
+     "why": "Kawa po posiłku — кава після їжі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Застілля в компанії.",
+     "right": "Cześć, to jest biesiadowanie w towarzystwie.",
+     "wrong": [
+      "Cześć, towarzystwie w biesiadowanie jest to jest.",
+      "Jest cześć to jest biesiadowanie w towarzystwie."
+     ],
+     "why": "Biesiadowanie w towarzystwie — застілля в компанії."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, це повний ресторан». Почни зі слова «Cześć».",
+     "sentence": "Cześć, to jest pełna restauracja.",
+     "why": "Pełna restauracja — повний ресторан."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "кава після їжі",
+       "Kawa po posiłku"
+      ],
+      [
+       "повний ресторан",
+       "Pełna restauracja"
+      ],
+      [
+       "святкування в ресторані",
+       "Świętowanie w restauracji"
+      ],
+      [
+       "час закриття",
+       "Godziny zamykania"
+      ],
+      [
+       "застілля в компанії",
+       "Biesiadowanie w towarzystwie"
+      ]
+     ],
+     "why": "Це про вечір."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Pełna restauracja. Świętowanie w restauracji. Kawa jest tutaj.",
+     "statement": "Це про вечір.",
+     "answer": true,
+     "why": "Świętowanie w restauracji — святкування в ресторані."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Друг",
+       "Dobry wieczór, o której zamykacie?"
+      ],
+      [
+       "Ty",
+       "Cześć, to jest świętowanie w restauracji."
+      ]
+     ],
+     "right": "Ти кажеш: «це святкування в ресторані».",
+     "wrong": [
+      "Ти кажеш, що це велика жовта риба.",
+      "Ти кажеш, що співрозмовника нема."
+     ],
+     "why": "Świętowanie w restauracji — святкування в ресторані."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «закриття» без діакритики.",
+     "sentence": "Cześć, to są godziny ___.",
+     "answers": [
+      "okres"
+     ],
+     "hint": "Починається на o, п’ять літер.",
+     "why": "Godziny zamykania — час закриття."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Застілля в компанії.",
+     "sentence": "Cześć, to jest [biesiadowanie w towarzystwie|pełna restauracja].",
+     "why": "Biesiadowanie w towarzystwie — застілля в компанії."
+    }
+   ]
+  },
+  {
+   "title": "З життя: лист про ресторан",
+   "goal": "Прочитати листування про ресторан.",
+   "repeat": [
+    "Rezerwacja na wieczór",
+    "Oferta dnia",
+    "Zamówienie się opóźniło",
+    "Rachunek razem",
+    "Poprosić o zapakowanie",
+    "Kierowca nie pije",
+    "Kawa po posiłku",
+    "Godziny zamykania"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай листування.",
+     "title": "Лист про ресторан",
+     "fields": [
+      [
+       "Ja",
+       "Rezerwacja na wieczór. Oferta dnia. Zamówienie się opóźniło."
+      ],
+      [
+       "Kolega",
+       "Rachunek razem? Poprosić o zapakowanie?"
+      ],
+      [
+       "Ja",
+       "Kierowca nie pije. Kawa po posiłku."
+      ],
+      [
+       "Kolega",
+       "Godziny zamykania."
+      ]
+     ],
+     "question": "Що це?",
+     "right": "листування про ресторан",
+     "wrong": [
+      "розклад поїздів до великого міста на ранок",
+      "довгий список покупок на весь тиждень у магазині"
+     ],
+     "why": "Rezerwacja na wieczór: це листування про ресторан."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Kolega (повідомлення)",
+     "body": "Cześć! Rezerwacja na wieczór. Oferta dnia. Zamówienie się opóźniło.",
+     "question": "Що пише друг?",
+     "right": "що пише про столик",
+     "wrong": [
+      "що купив нову машину у сусіда з нашого будинку",
+      "що їде на море з усією родиною вже завтра вранці"
+     ],
+     "why": "Rezerwacja na wieczór — резервація на вечір."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Następnym razem znowu przyjdziemy»?",
+     "right": "наступного разу прийдемо знову",
+     "wrong": [
+      "стара лампа на кухні біля вікна",
+      "гарна картина в залі з садом"
+     ],
+     "why": "Następnym razem znowu przyjdziemy — наступного разу прийдемо знову."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "резервація на вечір",
+       "Rezerwacja na wieczór"
+      ],
+      [
+       "пропозиція дня",
+       "Oferta dnia"
+      ],
+      [
+       "рахунок разом",
+       "Rachunek razem"
+      ],
+      [
+       "попросити запакувати",
+       "Poprosić o zapakowanie"
+      ]
+     ],
+     "why": "Це слова про ресторан."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Кава після їжі.",
+     "right": "Cześć, to jest kawa po posiłku.",
+     "wrong": [
+      "Cześć, posiłku po kawa jest to jest.",
+      "Jest cześć to jest kawa po posiłku."
+     ],
+     "why": "Kawa po posiłku — кава після їжі."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Ja (повідомлення)",
+     "body": "Cześć! Rachunek razem, poprosić o zapakowanie. Kierowca nie pije, kawa po posiłku, godziny zamykania.",
+     "question": "Що пишеш ти?",
+     "right": "що пишеш про рахунок і напої",
+     "wrong": [
+      "що вже загубив усі ключі від дому в місті",
+      "що не прийдеш на жодну зустріч цього тижня"
+     ],
+     "why": "Rachunek razem — рахунок разом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Rezerwacja na wieczór. Oferta dnia. Kawa jest tutaj.",
+     "statement": "Це про футбольний матч.",
+     "answer": false,
+     "why": "Rezerwacja na wieczór — резервація на вечір."
+    }
+   ]
+  },
+  {
+   "title": "Гра: ресторан",
+   "goal": "Закріпити все у грі.",
+   "repeat": [
+    "Pełna restauracja",
+    "Świętowanie w restauracji",
+    "Godziny zamykania",
+    "Biesiadowanie w towarzystwie",
+    "Napój bezalkoholowy",
+    "Kierowca nie pije",
+    "Kawa po posiłku",
+    "Deser na koniec"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "повний ресторан",
+       "Pełna restauracja"
+      ],
+      [
+       "святкування в ресторані",
+       "Świętowanie w restauracji"
+      ],
+      [
+       "час закриття",
+       "Godziny zamykania"
+      ],
+      [
+       "застілля в компанії",
+       "Biesiadowanie w towarzystwie"
+      ],
+      [
+       "безалкогольний напій",
+       "Napój bezalkoholowy"
+      ]
+     ],
+     "why": "Це слова про вечір."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Cześć, pełna restauracja. Świętowanie w restauracji.",
+      "Kolega: Godziny zamykania. Biesiadowanie w towarzystwie.",
+      "Ty: Napój bezalkoholowy.",
+      "Kolega: Kierowca nie pije. Deser na koniec. Kawa po posiłku."
+     ],
+     "why": "Спершу ти, потім друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «святкування в ресторані»?",
+     "right": "Świętowanie w restauracji",
+     "wrong": [
+      "Pełna restauracja",
+      "Napój bezalkoholowy"
+     ],
+     "why": "Świętowanie w restauracji — святкування в ресторані."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Cześć, pełna restauracja. Godziny zamykania.",
+     "statement": "Це про вечір.",
+     "answer": true,
+     "why": "Pełna restauracja — повний ресторан."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Водій не п’є.",
+     "right": "Cześć, kierowca nie pije.",
+     "wrong": [
+      "Cześć, nie pije kierowca jest.",
+      "Jest cześć kierowca nie pije."
+     ],
+     "why": "Kierowca nie pije — водій не п’є."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "To jest {piwo} z beczki.",
+      "To jest {zamykania} okres.",
+      "To jest {pełna} restauracja."
+     ],
+     "extra": [
+      "Tak"
+     ],
+     "why": "Це фрази про ресторан."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, це десерт наприкінці». Почни зі слова «Dziękuję».",
+     "sentence": "Dziękuję, to jest deser na koniec.",
+     "why": "Kawa po posiłku — кава після їжі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «рахунок» без діакритики.",
+     "sentence": "Cześć, to jest rachunek ___.",
+     "answers": [
+      "razem"
+     ],
+     "hint": "Починається на r, п’ять літер.",
+     "why": "Pełna restauracja — повний ресторан."
+    }
+   ]
+  }
+ ]
+}

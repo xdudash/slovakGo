@@ -1,0 +1,1321 @@
+{
+ "id": "pl-a0-u008",
+ "lessons": [
+  {
+   "title": "Ліворуч і праворуч",
+   "goal": "Спитати, де туалет, і зрозуміти «ліворуч» чи «праворуч».",
+   "repeat": [
+    "Przepraszam",
+    "wejście",
+    "wyjście"
+   ],
+   "words": [
+    {
+     "cs": "po lewej",
+     "uk": "ліворуч",
+     "say": "по левей",
+     "exCs": "Wejście jest po lewej.",
+     "exUk": "Вхід ліворуч."
+    },
+    {
+     "cs": "po prawej",
+     "uk": "праворуч",
+     "say": "по правей",
+     "exCs": "Wyjście jest po prawej.",
+     "exUk": "Вихід праворуч."
+    },
+    {
+     "cs": "Gdzie jest toaleta",
+     "uk": "де туалет",
+     "say": "ґдзье йест тоалета",
+     "exCs": "Przepraszam, gdzie jest toaleta?",
+     "exUk": "Вибачте, де туалет?"
+    },
+    {
+     "cs": "To jest po lewej",
+     "uk": "це ліворуч",
+     "say": "то йест по левей",
+     "exCs": "Toaleta? To jest po lewej.",
+     "exUk": "Туалет? Це ліворуч."
+    },
+    {
+     "cs": "To jest po prawej",
+     "uk": "це праворуч",
+     "say": "то йест по правей",
+     "exCs": "Kasa? To jest po prawej.",
+     "exUk": "Каса? Це праворуч."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі показують пальцем на ліву сторону. Що кажуть?",
+     "right": "po lewej",
+     "wrong": [
+      "po prawej",
+      "prosto"
+     ],
+     "why": "Po lewej — ліворуч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ліворуч",
+       "po lewej"
+      ],
+      [
+       "праворуч",
+       "po prawej"
+      ],
+      [
+       "де туалет",
+       "Gdzie jest toaleta"
+      ],
+      [
+       "це ліворуч",
+       "To jest po lewej"
+      ]
+     ],
+     "why": "Це слова для напрямку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про туалет. Продавець відповідає «To jest po lewej». Що це?",
+     "dialogue": [
+      [
+       "Ty",
+       "Przepraszam, gdzie jest toaleta?"
+      ],
+      [
+       "Sprzedawca",
+       "To jest po lewej."
+      ]
+     ],
+     "right": "Туалет ліворуч.",
+     "wrong": [
+      "Туалет праворуч.",
+      "Туалет зачинено."
+     ],
+     "why": "To jest po lewej — це ліворуч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, gdzie jest toaleta? — Po prawej.",
+     "statement": "Туалет ліворуч.",
+     "answer": false,
+     "why": "Po prawej — праворуч, тому туалет праворуч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «праворуч».",
+     "sentence": "Wyjście jest ___.",
+     "answers": [
+      "po prawej"
+     ],
+     "hint": "Починається на p, дев’ять літер.",
+     "why": "Po prawej — праворуч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Вхід з лівого боку.",
+     "sentence": "Wejście jest [po lewej|po prawej].",
+     "why": "Po lewej — ліворуч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти шукаєш туалет у кафе.",
+     "right": "Przepraszam, gdzie jest toaleta?",
+     "wrong": [
+      "Przepraszam, toaleta gdzie po lewej?",
+      "Gdzie toaleta jest przepraszam?"
+     ],
+     "why": "Gdzie jest toaleta — де туалет?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де туалет?». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, gdzie jest toaleta?",
+     "why": "Przepraszam — вибачте, gdzie jest toaleta — де туалет."
+    }
+   ]
+  },
+  {
+   "title": "Прямо, тут і там",
+   "goal": "Показати «прямо», «тут» і «там».",
+   "repeat": [
+    "kasa",
+    "wyjście"
+   ],
+   "words": [
+    {
+     "cs": "prosto",
+     "uk": "прямо",
+     "say": "просто",
+     "exCs": "Proszę iść prosto.",
+     "exUk": "Йдіть прямо."
+    },
+    {
+     "cs": "tutaj",
+     "uk": "тут",
+     "say": "тутай",
+     "exCs": "Kasa jest tutaj.",
+     "exUk": "Каса тут."
+    },
+    {
+     "cs": "tam",
+     "uk": "там",
+     "say": "там",
+     "exCs": "Wyjście jest tam.",
+     "exUk": "Вихід там."
+    },
+    {
+     "cs": "Proszę iść prosto",
+     "uk": "йдіть прямо",
+     "say": "прошє іщчь просто",
+     "exCs": "Proszę iść prosto, a potem w lewo.",
+     "exUk": "Йдіть прямо, а потім ліворуч."
+    },
+    {
+     "cs": "Proszę iść w prawo",
+     "uk": "йдіть праворуч",
+     "say": "прошє іщчь в право",
+     "exCs": "Proszę iść w prawo.",
+     "exUk": "Йдіть праворуч, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "прямо",
+       "prosto"
+      ],
+      [
+       "тут",
+       "tutaj"
+      ],
+      [
+       "там",
+       "tam"
+      ],
+      [
+       "йдіть прямо",
+       "Proszę iść prosto"
+      ]
+     ],
+     "why": "Це слова для дороги."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі кажуть «Proszę iść prosto». Куди йти?",
+     "right": "прямо",
+     "wrong": [
+      "ліворуч",
+      "назад"
+     ],
+     "why": "Prosto — прямо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Kasa jest tutaj. Wyjście jest tam.",
+     "statement": "Каса там.",
+     "answer": false,
+     "why": "Kasa jest tutaj — каса тут."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про вихід.",
+     "dialogue": [
+      [
+       "Ty",
+       "Gdzie jest wyjście?"
+      ],
+      [
+       "Sprzedawca",
+       "Proszę iść prosto."
+      ]
+     ],
+     "right": "Іди прямо.",
+     "wrong": [
+      "Іди ліворуч.",
+      "Стій тут."
+     ],
+     "why": "Proszę iść prosto — йдіть прямо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «там».",
+     "sentence": "Wyjście jest ___.",
+     "answers": [
+      "tam"
+     ],
+     "hint": "Починається на t, три літери.",
+     "why": "Tam — там."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти вже на місці.",
+     "sentence": "Kasa jest [tutaj|tam].",
+     "why": "Na miejscu — тут."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Хтось питає, де вихід. Він далеко прямо.",
+     "right": "Proszę iść prosto.",
+     "wrong": [
+      "Prosto iść tutaj.",
+      "Iść prosto tam w prawo tak."
+     ],
+     "why": "Proszę iść prosto — йдіть прямо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Йдіть прямо, будь ласка». Почни зі слова «Proszę».",
+     "sentence": "Proszę iść prosto.",
+     "why": "Proszę iść prosto — йдіть прямо."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: напрямки",
+   "goal": "Повторити напрямки й питання «де».",
+   "repeat": [
+    "Przepraszam",
+    "po lewej",
+    "po prawej",
+    "prosto",
+    "tutaj",
+    "tam",
+    "Gdzie jest toaleta",
+    "wejście",
+    "wyjście",
+    "Dziękuję"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "ліворуч",
+       "po lewej"
+      ],
+      [
+       "праворуч",
+       "po prawej"
+      ],
+      [
+       "прямо",
+       "prosto"
+      ],
+      [
+       "тут",
+       "tutaj"
+      ],
+      [
+       "там",
+       "tam"
+      ]
+     ],
+     "why": "Це слова напрямків, які ти вже знаєш."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Przepraszam, gdzie jest toaleta?",
+      "Sprzedawca: Proszę iść prosto.",
+      "Ty: A potem w lewo?",
+      "Sprzedawca: Tak. To jest tam.",
+      "Ty: Dziękuję."
+     ],
+     "why": "Спершу питання, потім шлях і подяка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «праворуч»?",
+     "right": "po prawej",
+     "wrong": [
+      "po lewej",
+      "prosto"
+     ],
+     "why": "Po prawej — праворуч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Wejście jest po lewej. Wyjście jest po prawej.",
+     "statement": "Вихід праворуч.",
+     "answer": true,
+     "why": "Wyjście jest po prawej — вихід праворуч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Proszę iść [prosto|tutaj], potem w lewo.",
+     "why": "Prosto — прямо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «ліворуч».",
+     "sentence": "Wejście jest ___.",
+     "answers": [
+      "po lewej"
+     ],
+     "hint": "Починається на p, вісім літер.",
+     "why": "Po lewej — ліворуч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де вхід.",
+     "right": "Przepraszam, gdzie jest wejście?",
+     "wrong": [
+      "Przepraszam, wejście jest gdzie?",
+      "Gdzie przepraszam wejście po lewej?"
+     ],
+     "why": "Gdzie jest wejście — де вхід?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Йдіть прямо, а потім ліворуч». Почни зі слова «Proszę».",
+     "sentence": "Proszę iść prosto, a potem w lewo.",
+     "why": "Proszę iść prosto, a potem w lewo — йдіть прямо, а потім ліворуч."
+    }
+   ]
+  },
+  {
+   "title": "Близько чи далеко?",
+   "goal": "Сказати, чи місце близько, чи далеко.",
+   "repeat": [
+    "prosto",
+    "Proszę iść prosto",
+    "zamknięte"
+   ],
+   "words": [
+    {
+     "cs": "blisko",
+     "uk": "близько",
+     "say": "бліско",
+     "exCs": "Poczta jest blisko.",
+     "exUk": "Пошта близько."
+    },
+    {
+     "cs": "daleko",
+     "uk": "далеко",
+     "say": "далеко",
+     "exCs": "Dworzec jest daleko.",
+     "exUk": "Вокзал далеко."
+    },
+    {
+     "cs": "To jest blisko",
+     "uk": "це близько",
+     "say": "то йест бліско",
+     "exCs": "Piekarnia? To jest blisko.",
+     "exUk": "Пекарня? Це близько."
+    },
+    {
+     "cs": "To jest daleko",
+     "uk": "це далеко",
+     "say": "то йест далеко",
+     "exCs": "Bank? To jest daleko.",
+     "exUk": "Банк? Це далеко."
+    },
+    {
+     "cs": "Gdzie jest",
+     "uk": "де є",
+     "say": "ґдзье йест",
+     "exCs": "Gdzie jest piekarnia?",
+     "exUk": "Де пекарня?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Пекарня за рогом, зовсім поруч. Що кажеш?",
+     "right": "To jest blisko.",
+     "wrong": [
+      "To jest daleko.",
+      "To jest zamknięte."
+     ],
+     "why": "Blisko — близько."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "близько",
+       "blisko"
+      ],
+      [
+       "далеко",
+       "daleko"
+      ],
+      [
+       "це близько",
+       "To jest blisko"
+      ],
+      [
+       "це далеко",
+       "To jest daleko"
+      ]
+     ],
+     "why": "Це слова про відстань."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gdzie jest poczta? — To jest daleko. Proszę iść prosto.",
+     "statement": "Пошта далеко.",
+     "answer": true,
+     "why": "Daleko — далеко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про банк.",
+     "dialogue": [
+      [
+       "Ty",
+       "Gdzie jest bank?"
+      ],
+      [
+       "Sąsiad",
+       "To jest blisko."
+      ]
+     ],
+     "right": "Банк близько.",
+     "wrong": [
+      "Банк далеко.",
+      "Банк зачинений."
+     ],
+     "why": "To jest blisko — це близько."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «далеко».",
+     "sentence": "Dworzec jest ___.",
+     "answers": [
+      "daleko"
+     ],
+     "hint": "Починається на d, шість літер.",
+     "why": "Daleko — далеко."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "До кав’ярні п’ять хвилин пішки.",
+     "sentence": "To jest [blisko|daleko].",
+     "why": "Blisko — близько."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де пекарня.",
+     "right": "Gdzie jest piekarnia?",
+     "wrong": [
+      "Gdzie piekarnia jest jest?",
+      "Piekarnia gdzie jest blisko dobry?"
+     ],
+     "why": "Gdzie jest piekarnia — де пекарня?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Це далеко, йдіть прямо». Почни зі слова «To».",
+     "sentence": "To jest daleko, proszę iść prosto.",
+     "why": "To jest daleko — це далеко, proszę iść prosto — йдіть прямо."
+    }
+   ]
+  },
+  {
+   "title": "Нагорі, внизу, поруч",
+   "goal": "Сказати, що місце нагорі, внизу чи поруч.",
+   "repeat": [
+    "kasa",
+    "toalety",
+    "Gdzie jest",
+    "winda"
+   ],
+   "words": [
+    {
+     "cs": "na górze",
+     "uk": "нагорі",
+     "say": "на гурзє",
+     "exCs": "Toalety są na górze.",
+     "exUk": "Туалет нагорі."
+    },
+    {
+     "cs": "na dole",
+     "uk": "внизу",
+     "say": "на доле",
+     "exCs": "Kasa jest na dole.",
+     "exUk": "Каса внизу."
+    },
+    {
+     "cs": "obok",
+     "uk": "поруч",
+     "say": "обок",
+     "exCs": "Piekarnia jest obok.",
+     "exUk": "Пекарня поруч."
+    },
+    {
+     "cs": "Za rogiem",
+     "uk": "за рогом",
+     "say": "за роґєм",
+     "exCs": "Poczta jest za rogiem.",
+     "exUk": "Пошта за рогом."
+    },
+    {
+     "cs": "To jest na górze",
+     "uk": "це нагорі",
+     "say": "то йест на ґуже",
+     "exCs": "Kawiarnia? To jest na górze.",
+     "exUk": "Кав’ярня? Це нагорі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нагорі",
+       "na górze"
+      ],
+      [
+       "внизу",
+       "na dole"
+      ],
+      [
+       "поруч",
+       "obok"
+      ],
+      [
+       "за рогом",
+       "Za rogiem"
+      ]
+     ],
+     "why": "Це слова про місце."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Toalety są na górze. Winda jest tutaj.",
+     "statement": "Туалет внизу.",
+     "answer": false,
+     "why": "Na górze — нагорі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про пошту.",
+     "dialogue": [
+      [
+       "Ty",
+       "Gdzie jest poczta?"
+      ],
+      [
+       "Sąsiad",
+       "Za rogiem."
+      ]
+     ],
+     "right": "Пошта за рогом.",
+     "wrong": [
+      "Пошта далеко.",
+      "Пошта зачинена."
+     ],
+     "why": "Za rogiem — за рогом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «внизу».",
+     "sentence": "Kasa jest ___.",
+     "answers": [
+      "na dole"
+     ],
+     "hint": "Починається на n, сім літер.",
+     "why": "Na dole — внизу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Кав’ярня на другому поверсі.",
+     "sentence": "Kawiarnia jest [na górze|na dole].",
+     "why": "Na górze — нагорі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти показуєш, що пекарня поруч.",
+     "right": "Piekarnia jest obok.",
+     "wrong": [
+      "Piekarnia obok jest na dole za.",
+      "Obok piekarnia rogiem."
+     ],
+     "why": "Obok — поруч."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Пошта за рогом». Почни зі слова «Poczta».",
+     "sentence": "Poczta jest za rogiem.",
+     "why": "Poczta jest za rogiem — пошта за рогом."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Каса на нижньому поверсі. Що кажеш?",
+     "right": "Kasa jest na dole.",
+     "wrong": [
+      "Kasa jest na górze.",
+      "Kasa jest obok."
+     ],
+     "why": "Na dole — внизу."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на вулиці",
+   "goal": "Спитати дорогу й подякувати.",
+   "repeat": [
+    "Przepraszam",
+    "Gdzie jest",
+    "prosto",
+    "To jest blisko",
+    "Za rogiem",
+    "Dziękuję",
+    "Proszę",
+    "Do widzenia"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Przepraszam, gdzie jest poczta?",
+      "Sąsiad: Proszę iść prosto, a potem w lewo.",
+      "Ty: Czy to blisko?",
+      "Sąsiad: Tak, za rogiem.",
+      "Ty: Dziękuję. Do widzenia."
+     ],
+     "why": "Порядок: питання, шлях, уточнення, подяка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти подякував. Що відповість сусід?",
+     "dialogue": [
+      [
+       "Ty",
+       "Dziękuję!"
+      ]
+     ],
+     "right": "Proszę.",
+     "wrong": [
+      "Gdzie jest?",
+      "To jest daleko."
+     ],
+     "why": "Proszę тут означає «будь ласка», відповідь на подяку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, де банк?». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, gdzie jest bank?",
+     "why": "Przepraszam — вибачте, gdzie jest bank — де банк."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Питаєш, де вхід",
+       "Gdzie jest wejście?"
+      ],
+      [
+       "Тобі кажуть прямо",
+       "Proszę iść prosto."
+      ],
+      [
+       "Це за рогом",
+       "To jest za rogiem."
+      ],
+      [
+       "Дякуєш",
+       "Dziękuję."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти хочеш уточнити, чи близько.",
+     "right": "To jest blisko?",
+     "wrong": [
+      "Blisko jest to idzie?",
+      "Jest daleko to blisko?"
+     ],
+     "why": "To jest blisko — це близько?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poczta jest za rogiem. Proszę iść w lewo.",
+     "statement": "Пошта близько.",
+     "answer": true,
+     "why": "Za rogiem — за рогом, тобто близько."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «де є пошта»?",
+     "right": "Gdzie jest poczta?",
+     "wrong": [
+      "To jest blisko",
+      "Proszę iść prosto"
+     ],
+     "why": "Gdzie jest poczta — де пошта?"
+    }
+   ]
+  },
+  {
+   "title": "Місця: пошта, банк, аптека",
+   "goal": "Назвати місця, які шукаєш у місті.",
+   "repeat": [
+    "Gdzie jest",
+    "To jest blisko",
+    "Przepraszam",
+    "Proszę"
+   ],
+   "words": [
+    {
+     "cs": "sklep",
+     "uk": "магазин",
+     "say": "склеп",
+     "exCs": "Sklep jest obok.",
+     "exUk": "Магазин поруч."
+    },
+    {
+     "cs": "piekarnia",
+     "uk": "пекарня",
+     "say": "пєкарніа",
+     "exCs": "Piekarnia jest tutaj.",
+     "exUk": "Пекарня тут."
+    },
+    {
+     "cs": "apteka",
+     "uk": "аптека",
+     "say": "аптека",
+     "exCs": "Apteka jest daleko.",
+     "exUk": "Аптека далеко."
+    },
+    {
+     "cs": "poczta",
+     "uk": "пошта",
+     "say": "почта",
+     "exCs": "Poczta jest za rogiem.",
+     "exUk": "Пошта за рогом."
+    },
+    {
+     "cs": "Gdzie jest poczta",
+     "uk": "де пошта",
+     "say": "ґдзье йест почта",
+     "exCs": "Przepraszam, gdzie jest poczta?",
+     "exUk": "Вибачте, де пошта?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш місце, де купують ліки. Що це?",
+     "right": "apteka",
+     "wrong": [
+      "piekarnia",
+      "poczta"
+     ],
+     "why": "Apteka — аптека."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Gdzie jest apteka? — To jest blisko. Piekarnia jest obok.",
+     "statement": "Аптека близько.",
+     "answer": true,
+     "why": "To jest blisko — це близько."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш про пошту.",
+     "dialogue": [
+      [
+       "Ty",
+       "Przepraszam, gdzie jest poczta?"
+      ],
+      [
+       "Sąsiad",
+       "To jest tam."
+      ]
+     ],
+     "right": "Пошта там.",
+     "wrong": [
+      "Пошта тут.",
+      "Пошта зачинена."
+     ],
+     "why": "To jest tam — це там."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «аптека» без діакритики.",
+     "sentence": "Gdzie jest ___?",
+     "answers": [
+      "apteka"
+     ],
+     "hint": "Починається на a, шість літер.",
+     "why": "Apteka — аптека. Без діакритики apteka."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Тобі потрібен хліб.",
+     "sentence": "Idę do [piekarni|poczty].",
+     "why": "Piekarnia — де купують хліб."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти питаєш, де магазин.",
+     "right": "Przepraszam, gdzie jest sklep?",
+     "wrong": [
+      "Przepraszam, sklep jest gdzie?",
+      "Gdzie przepraszam sklep?"
+     ],
+     "why": "Gdzie jest sklep — де магазин?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Де аптека?». Почни зі слова «Gdzie».",
+     "sentence": "Gdzie jest apteka, proszę?",
+     "why": "Gdzie jest apteka — де аптека."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "магазин",
+       "sklep"
+      ],
+      [
+       "пекарня",
+       "piekarnia"
+      ],
+      [
+       "аптека",
+       "apteka"
+      ],
+      [
+       "пошта",
+       "poczta"
+      ]
+     ],
+     "why": "Це місця в місті."
+    }
+   ]
+  },
+  {
+   "title": "Я загубився",
+   "goal": "Сказати, що загубився, і попросити показати дорогу.",
+   "repeat": [
+    "Przepraszam",
+    "prosto",
+    "To jest blisko",
+    "Proszę iść prosto"
+   ],
+   "words": [
+    {
+     "cs": "Zgubiłem się",
+     "uk": "я загубився",
+     "say": "згубіуем сє",
+     "exCs": "Przepraszam, zgubiłem się.",
+     "exUk": "Вибачте, я загубився."
+    },
+    {
+     "cs": "Idę dobrze",
+     "uk": "я йду правильно",
+     "say": "іден добже",
+     "exCs": "Idę dobrze?",
+     "exUk": "Я йду правильно?"
+    },
+    {
+     "cs": "Jak się tam dostać",
+     "uk": "як туди дістатися",
+     "say": "як сє там достачь",
+     "exCs": "Jak się tam dostać?",
+     "exUk": "Як туди дістатися?"
+    },
+    {
+     "cs": "Może mi pan pokazać",
+     "uk": "можете мені показати",
+     "say": "може мі пан показачь",
+     "exCs": "Może mi pan pokazać drogę?",
+     "exUk": "Можете мені показати дорогу?"
+    },
+    {
+     "cs": "droga",
+     "uk": "дорога",
+     "say": "дроґа",
+     "exCs": "Droga jest prosto.",
+     "exUk": "Дорога прямо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти загубився й підходиш до людини. Що скажеш?",
+     "right": "Zgubiłem się.",
+     "wrong": [
+      "Idę prosto.",
+      "To jest blisko."
+     ],
+     "why": "Zgubiłem się — я загубився."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Ти питаєш, чи правильно йдеш.",
+     "dialogue": [
+      [
+       "Ty",
+       "Idę dobrze?"
+      ],
+      [
+       "Sąsiad",
+       "Tak, proszę iść prosto."
+      ]
+     ],
+     "right": "Так, іди прямо.",
+     "wrong": [
+      "Ні, зачинено.",
+      "Ні, там пес."
+     ],
+     "why": "Tak — так, prosto — прямо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Przepraszam, zgubiłem się. Jak się tam dostać?",
+     "statement": "Людина загубилася.",
+     "answer": true,
+     "why": "Zgubiłem się — я загубився."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «дорога» без діакритики.",
+     "sentence": "Może mi pan pokazać ___?",
+     "answers": [
+      "droge"
+     ],
+     "hint": "Починається на d, п’ять літер.",
+     "why": "Droga — дорога. У фразі пишемо drogę."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Ти питаєш, як туди дістатися.",
+     "sentence": "Jak się tam [dostać|zgubiłem]?",
+     "why": "Dostać — дістанусь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти просиш показати дорогу.",
+     "right": "Może mi pan pokazać drogę?",
+     "wrong": [
+      "Może mi pan droga pokazać idzie?",
+      "Pokazać mi może pan zgubiłem?"
+     ],
+     "why": "Może mi pan pokazać — можете мені показати."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, я загубився». Почни зі слова «Przepraszam».",
+     "sentence": "Przepraszam, zgubiłem się.",
+     "why": "Przepraszam, zgubiłem się — вибачте, я загубився."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "я загубився",
+       "Zgubiłem się"
+      ],
+      [
+       "я йду правильно",
+       "Idę dobrze"
+      ],
+      [
+       "як туди дістатися",
+       "Jak się tam dostać"
+      ],
+      [
+       "дорога",
+       "droga"
+      ]
+     ],
+     "why": "Це фрази, коли шукаєш дорогу."
+    }
+   ]
+  },
+  {
+   "title": "З життя: план, SMS, чат",
+   "goal": "Прочитати план магазину, SMS і чат про дорогу.",
+   "repeat": [
+    "po lewej",
+    "po prawej",
+    "prosto",
+    "kasa",
+    "toalety",
+    "poczta",
+    "apteka",
+    "Za rogiem"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай план поверху.",
+     "title": "Plan",
+     "fields": [
+      [
+       "Na górze",
+       "toalety"
+      ],
+      [
+       "Na dole",
+       "kasa"
+      ],
+      [
+       "Po lewej",
+       "apteka"
+      ],
+      [
+       "Po prawej",
+       "poczta"
+      ]
+     ],
+     "question": "Де каса?",
+     "right": "внизу",
+     "wrong": [
+      "нагорі",
+      "ліворуч"
+     ],
+     "why": "Na dole — внизу, і поруч слово kasa."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай SMS від друга.",
+     "sender": "Kolega (SMS)",
+     "body": "Cześć! Jestem na poczcie. Apteka jest za rogiem po lewej. Proszę iść prosto.",
+     "question": "Де аптека?",
+     "right": "за рогом ліворуч",
+     "wrong": [
+      "праворуч",
+      "далеко"
+     ],
+     "why": "Za rogiem po lewej — за рогом ліворуч."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На вказівнику «Wyjście → prosto». Куди йти?",
+     "right": "прямо",
+     "wrong": [
+      "ліворуч",
+      "праворуч"
+     ],
+     "why": "Prosto — прямо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "нагорі",
+       "na górze"
+      ],
+      [
+       "внизу",
+       "na dole"
+      ],
+      [
+       "пошта",
+       "poczta"
+      ],
+      [
+       "аптека",
+       "apteka"
+      ]
+     ],
+     "why": "Це слова з плану."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Друг питає, де ти. Ти поруч із поштою.",
+     "right": "Jestem obok poczty.",
+     "wrong": [
+      "Obok poczty jestem jest.",
+      "Poczta jestem obok."
+     ],
+     "why": "Jestem obok poczty — я поруч із поштою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай чат із сусідом.",
+     "sender": "Sąsiad (chat)",
+     "body": "Sklep jest obok piekarni. To jest blisko. Proszę iść w prawo.",
+     "question": "Куди йти?",
+     "right": "праворуч",
+     "wrong": [
+      "ліворуч",
+      "прямо"
+     ],
+     "why": "Proszę iść w prawo — йдіть праворуч."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Toalety są na górze. Kasa jest na dole.",
+     "statement": "Каса нагорі.",
+     "answer": false,
+     "why": "Na dole — внизу."
+    }
+   ]
+  },
+  {
+   "title": "Гра: куди йти?",
+   "goal": "Закріпити напрямки й місця в грі.",
+   "repeat": [
+    "Przepraszam",
+    "Gdzie jest",
+    "po lewej",
+    "po prawej",
+    "prosto",
+    "blisko",
+    "daleko",
+    "Dziękuję",
+    "poczta",
+    "apteka"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "Кіт сусіда переплутав стрілки. З’єднай.",
+     "pairs": [
+      [
+       "ліворуч",
+       "po lewej"
+      ],
+      [
+       "праворуч",
+       "po prawej"
+      ],
+      [
+       "прямо",
+       "prosto"
+      ],
+      [
+       "близько",
+       "blisko"
+      ],
+      [
+       "далеко",
+       "daleko"
+      ]
+     ],
+     "why": "Це слова напрямків і відстані."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Ty: Przepraszam, gdzie jest apteka?",
+      "Sąsiad: Proszę iść prosto, a potem w prawo.",
+      "Ty: Czy to daleko?",
+      "Sąsiad: Nie, to jest blisko.",
+      "Ty: Dziękuję."
+     ],
+     "why": "Спершу питання, потім шлях, уточнення й подяка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «де пошта»?",
+     "right": "Gdzie jest poczta?",
+     "wrong": [
+      "Idę dobrze?",
+      "To jest blisko."
+     ],
+     "why": "Gdzie jest poczta — де пошта?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Poczta jest blisko. Apteka jest daleko.",
+     "statement": "Пошта далеко.",
+     "answer": false,
+     "why": "Blisko — близько."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Ти шукаєш аптеку й питаєш.",
+     "right": "Przepraszam, gdzie jest apteka?",
+     "wrong": [
+      "Apteka przepraszam gdzie jest?",
+      "Przepraszam apteka blisko gdzie?"
+     ],
+     "why": "Gdzie jest apteka — де аптека?"
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "Proszę iść {prosto}.",
+      "To jest {blisko}.",
+      "{Przepraszam}, gdzie jest bank?"
+     ],
+     "extra": [
+      "na dole"
+     ],
+     "why": "Prosto — прямо, blisko — близько, przepraszam — вибачте."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Йдіть праворуч, пошта близько». Почни зі слова «Proszę».",
+     "sentence": "Proszę iść w prawo, poczta jest blisko.",
+     "why": "Proszę iść w prawo — йдіть праворуч, poczta jest blisko — пошта близько."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши польською слово «прямо».",
+     "sentence": "Proszę iść ___.",
+     "answers": [
+      "prosto"
+     ],
+     "hint": "Починається на p, шість літер.",
+     "why": "Prosto — прямо. Без діакритики prosto."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1339 @@
+{
+ "id": "de-b1-u015",
+ "lessons": [
+  {
+   "title": "Резервація столика",
+   "goal": "Забронювати столик у ресторані.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Einen Tisch vorbestellen",
+     "uk": "забронювати столик",
+     "say": "айнен тіш форбештеллен",
+     "exCs": "Guten Tag, ich will einen Tisch vorbestellen.",
+     "exUk": "Добрий день, хочу забронювати столик."
+    },
+    {
+     "cs": "Tischbestellung",
+     "uk": "бронювання столика",
+     "say": "тішбештеллунґ",
+     "exCs": "Hallo, die Tischbestellung ist für sechs Uhr.",
+     "exUk": "Привіт, бронювання столика на шосту."
+    },
+    {
+     "cs": "Tisch für vier Personen",
+     "uk": "столик на чотирьох",
+     "say": "тіш фюр фір перзонен",
+     "exCs": "Bitte einen Tisch für vier Personen.",
+     "exUk": "Будь ласка, столик на чотирьох."
+    },
+    {
+     "cs": "Draußen oder drinnen",
+     "uk": "надворі чи всередині",
+     "say": "драусен одер дріннен",
+     "exCs": "Guten Tag, sitzen wir draußen oder drinnen?",
+     "exUk": "Добрий день, ми сидимо надворі чи всередині?"
+    },
+    {
+     "cs": "Tisch auf der Terrasse",
+     "uk": "столик на терасі",
+     "say": "тіш ауф дер террассе",
+     "exCs": "Danke, wir wollen einen Tisch auf der Terrasse.",
+     "exUk": "Дякую, ми хочемо столик на терасі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш забронювати столик. Що кажеш?",
+     "right": "Ich will einen Tisch vorbestellen.",
+     "wrong": [
+      "Bitte einen Tisch für vier Personen.",
+      "Wir wollen einen Tisch auf der Terrasse."
+     ],
+     "why": "Einen Tisch vorbestellen — забронювати столик."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "забронювати столик",
+       "Einen Tisch vorbestellen"
+      ],
+      [
+       "бронювання столика",
+       "Tischbestellung"
+      ],
+      [
+       "столик на чотирьох",
+       "Tisch für vier Personen"
+      ],
+      [
+       "надворі чи всередині",
+       "Draußen oder drinnen"
+      ],
+      [
+       "столик на терасі",
+       "Tisch auf der Terrasse"
+      ]
+     ],
+     "why": "Це про ресторан."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tischbestellung. Tisch für vier Personen. Der Kaffee ist hier.",
+     "statement": "Це про столик.",
+     "answer": true,
+     "why": "Tischbestellung — бронювання столика."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Draußen oder drinnen?"
+      ],
+      [
+       "Ти",
+       "Draußen, bitte."
+      ]
+     ],
+     "right": "Ти кажеш, що хочеш сидіти надворі.",
+     "wrong": [
+      "Ти кажеш, що не хочеш їсти.",
+      "Ти кажеш, що йдеш додому."
+     ],
+     "why": "Draußen oder drinnen — надворі чи всередині."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «тераса» без діакритики.",
+     "sentence": "Danke, wir wollen einen Tisch auf der ___.",
+     "answers": [
+      "Terrasse"
+     ],
+     "hint": "Починається на T, вісім літер.",
+     "why": "Tisch auf der Terrasse — столик на терасі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Столик на чотирьох.",
+     "sentence": "Bitte [einen Tisch für vier Personen|einen Tisch auf der Terrasse].",
+     "why": "Tisch für vier Personen — столик на чотирьох."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Забронювати столик.",
+     "right": "Guten Tag, einen Tisch vorbestellen.",
+     "wrong": [
+      "Guten Tag, Tisch vorbestellen ist.",
+      "Ist guten Tag einen Tisch vorbestellen."
+     ],
+     "why": "Einen Tisch vorbestellen — забронювати столик."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, ми хочемо столик на терасі». Почни зі слова «Danke».",
+     "sentence": "Danke, wir wollen einen Tisch auf der Terrasse.",
+     "why": "Tisch auf der Terrasse — столик на терасі."
+    }
+   ]
+  },
+  {
+   "title": "Замовлення",
+   "goal": "Зробити замовлення в кафе.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Sich etwas aussuchen",
+     "uk": "замовити собі",
+     "say": "зіх еттвас аусзухен",
+     "exCs": "Hier können Sie sich etwas aussuchen.",
+     "exUk": "Замовити собі можна біля стійки."
+    },
+    {
+     "cs": "Tagessuppe",
+     "uk": "суп дня",
+     "say": "таґессуппе",
+     "exCs": "Heute ist die Tagessuppe Gulaschsuppe.",
+     "exUk": "Сьогодні суп дня — гуляш."
+    },
+    {
+     "cs": "Karte des Tages",
+     "uk": "меню на сьогодні",
+     "say": "карте дес таґес",
+     "exCs": "Bitte die Karte des Tages.",
+     "exUk": "Будь ласка, меню на сьогодні."
+    },
+    {
+     "cs": "Den Kellner rufen",
+     "uk": "покликати офіціанта",
+     "say": "ден келлнер руфен",
+     "exCs": "Ich will den Kellner rufen.",
+     "exUk": "Хочу покликати офіціанта."
+    },
+    {
+     "cs": "Nachtisch bestellen",
+     "uk": "замовити десерт",
+     "say": "нахтіш бештеллен",
+     "exCs": "Danke, ich will Nachtisch bestellen.",
+     "exUk": "Дякую, хочу замовити десерт."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш покликати офіціанта. Що кажеш?",
+     "right": "Ich will den Kellner rufen.",
+     "wrong": [
+      "Bitte die Karte des Tages.",
+      "Ich will Nachtisch bestellen."
+     ],
+     "why": "Den Kellner rufen — покликати офіціанта."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tagessuppe. Karte des Tages. Der Kaffee ist hier.",
+     "statement": "Це про замовлення.",
+     "answer": true,
+     "why": "Tagessuppe — суп дня."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля стійки.",
+     "dialogue": [
+      [
+       "Касир",
+       "Was darf es sein?"
+      ],
+      [
+       "Ти",
+       "Bitte die Karte des Tages."
+      ]
+     ],
+     "right": "Ти просиш меню на сьогодні.",
+     "wrong": [
+      "Ти кажеш, що нічого не хочеш.",
+      "Ти кажеш, що вже пообідав."
+     ],
+     "why": "Karte des Tages — меню на сьогодні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «офіціант» без діакритики.",
+     "sentence": "Hallo, ich will den ___ rufen.",
+     "answers": [
+      "Kellner"
+     ],
+     "hint": "Починається на K, сім літер.",
+     "why": "Den Kellner rufen — покликати офіціанта."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Замовити десерт.",
+     "sentence": "Danke, ich will [Nachtisch bestellen|den Kellner rufen].",
+     "why": "Nachtisch bestellen — замовити десерт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Суп дня.",
+     "right": "Guten Tag, Tagessuppe.",
+     "wrong": [
+      "Guten Tag, Tages Suppe ist.",
+      "Ist guten Tag Tagessuppe."
+     ],
+     "why": "Tagessuppe — суп дня."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Замовити собі можна біля стійки». Почни зі слова «Hier».",
+     "sentence": "Hier können Sie sich etwas aussuchen.",
+     "why": "Sich etwas aussuchen — замовити собі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "замовити собі",
+       "Sich etwas aussuchen"
+      ],
+      [
+       "суп дня",
+       "Tagessuppe"
+      ],
+      [
+       "меню на сьогодні",
+       "Karte des Tages"
+      ],
+      [
+       "покликати офіціанта",
+       "Den Kellner rufen"
+      ],
+      [
+       "замовити десерт",
+       "Nachtisch bestellen"
+      ]
+     ],
+     "why": "Це про замовлення."
+    }
+   ]
+  },
+  {
+   "title": "Закріплюємо: ресторан",
+   "goal": "Повторити слова про столик і замовлення.",
+   "repeat": [
+    "Einen Tisch vorbestellen",
+    "Tischbestellung",
+    "Tisch für vier Personen",
+    "Draußen oder drinnen",
+    "Sich etwas aussuchen",
+    "Tagessuppe",
+    "Den Kellner rufen",
+    "Karte des Tages"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "забронювати столик",
+       "Einen Tisch vorbestellen"
+      ],
+      [
+       "столик на чотирьох",
+       "Tisch für vier Personen"
+      ],
+      [
+       "суп дня",
+       "Tagessuppe"
+      ],
+      [
+       "меню на сьогодні",
+       "Karte des Tages"
+      ],
+      [
+       "покликати офіціанта",
+       "Den Kellner rufen"
+      ]
+     ],
+     "why": "Це слова про ресторан."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kellner: Tischbestellung?",
+      "Du: Ja. Tisch für vier Personen.",
+      "Kellner: Draußen oder drinnen?",
+      "Du: Drinnen. Sich etwas aussuchen kann ich gleich?"
+     ],
+     "why": "Спершу офіціант, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «надворі чи всередині»?",
+     "right": "Draußen oder drinnen",
+     "wrong": [
+      "Tagessuppe",
+      "Sich etwas aussuchen"
+     ],
+     "why": "Draußen oder drinnen — надворі чи всередині."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Tischbestellung. Karte des Tages.",
+     "statement": "Це про ресторан.",
+     "answer": true,
+     "why": "Tischbestellung — бронювання столика."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Guten Tag, ich will [den Kellner rufen|einen Tisch vorbestellen].",
+     "why": "Den Kellner rufen — покликати офіціанта."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «столик» без діакритики.",
+     "sentence": "Bitte einen ___ für vier Personen.",
+     "answers": [
+      "Tisch"
+     ],
+     "hint": "Починається на T, п’ять літер.",
+     "why": "Tisch für vier Personen — столик на чотирьох."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Меню на сьогодні.",
+     "right": "Danke, Karte des Tages.",
+     "wrong": [
+      "Danke, heute auf Karte ist.",
+      "Ist danke Karte des Tages."
+     ],
+     "why": "Karte des Tages — меню на сьогодні."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, хочу забронювати столик». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, ich will einen Tisch vorbestellen.",
+     "why": "Einen Tisch vorbestellen — забронювати столик."
+    }
+   ]
+  },
+  {
+   "title": "Напої й побажання",
+   "goal": "Попросити напій чи дрібницю до столу.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Bitte",
+    "Frisch"
+   ],
+   "words": [
+    {
+     "cs": "Milchkaffee",
+     "uk": "кава з молоком",
+     "say": "мільхкафе",
+     "exCs": "Hallo, einen Milchkaffee, bitte.",
+     "exUk": "Привіт, кава з молоком, будь ласка."
+    },
+    {
+     "cs": "Frisch gepresster Saft",
+     "uk": "свіжовичавлений сік",
+     "say": "фріш ґепрестер заф",
+     "exCs": "Guten Tag, frisch gepressten Saft, bitte.",
+     "exUk": "Добрий день, свіжовичавлений сік, будь ласка."
+    },
+    {
+     "cs": "Wasser bringen",
+     "uk": "принести воду",
+     "say": "вассер брінґен",
+     "exCs": "Können Sie Wasser bringen?",
+     "exUk": "Можете принести воду?"
+    },
+    {
+     "cs": "Servietten bringen",
+     "uk": "принести серветки",
+     "say": "зервіетен брінґен",
+     "exCs": "Entschuldigung, können Sie Servietten bringen?",
+     "exUk": "Вибачте, можете принести серветки?"
+    },
+    {
+     "cs": "Größere Portion",
+     "uk": "більша порція",
+     "say": "ґрьоссере порціон",
+     "exCs": "Danke, eine größere Portion ist besser.",
+     "exUk": "Дякую, більша порція краще."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш каву з молоком. Що кажеш?",
+     "right": "Einen Milchkaffee, bitte.",
+     "wrong": [
+      "Können Sie Wasser bringen?",
+      "Eine größere Portion ist besser."
+     ],
+     "why": "Milchkaffee — кава з молоком."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "За столом.",
+     "dialogue": [
+      [
+       "Ти",
+       "Können Sie Servietten bringen?"
+      ],
+      [
+       "Офіціант",
+       "Ich bringe sie gleich."
+      ]
+     ],
+     "right": "Ти просиш принести серветки.",
+     "wrong": [
+      "Ти просиш рахунок.",
+      "Ти просиш вимкнути світло."
+     ],
+     "why": "Servietten bringen — принести серветки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «воду» без діакритики.",
+     "sentence": "Können Sie ___ bringen?",
+     "answers": [
+      "Wasser"
+     ],
+     "hint": "Починається на W, шість літер.",
+     "why": "Wasser bringen — принести воду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Свіжовичавлений сік.",
+     "sentence": "Guten Tag, [frisch gepressten Saft|einen Milchkaffee], bitte.",
+     "why": "Frisch gepresster Saft — свіжовичавлений сік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Більша порція.",
+     "right": "Hallo, größere Portion.",
+     "wrong": [
+      "Hallo, Portion größere ist.",
+      "Ist Hallo größere Portion."
+     ],
+     "why": "Größere Portion — більша порція."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, кава з молоком, будь ласка». Почни зі слова «Hallo».",
+     "sentence": "Hallo, einen Milchkaffee, bitte.",
+     "why": "Milchkaffee — кава з молоком."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "кава з молоком",
+       "Milchkaffee"
+      ],
+      [
+       "свіжовичавлений сік",
+       "Frisch gepresster Saft"
+      ],
+      [
+       "принести воду",
+       "Wasser bringen"
+      ],
+      [
+       "принести серветки",
+       "Servietten bringen"
+      ],
+      [
+       "більша порція",
+       "Größere Portion"
+      ]
+     ],
+     "why": "Це про напої й дрібниці."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Milchkaffee. Wasser bringen. Der Kaffee ist hier.",
+     "statement": "Це про стіл.",
+     "answer": true,
+     "why": "Wasser bringen — принести воду."
+    }
+   ]
+  },
+  {
+   "title": "Особливі потреби в меню",
+   "goal": "Сказати про дієту й вибір у меню.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Den Kellner rufen",
+    "Ich bringe es"
+   ],
+   "words": [
+    {
+     "cs": "Für Glutenallergiker",
+     "uk": "безглютенове",
+     "say": "фюр ґлютеналлерґікер",
+     "exCs": "Hallo, haben Sie Gebäck für Glutenallergiker?",
+     "exUk": "Привіт, у вас є безглютенова випічка?"
+    },
+    {
+     "cs": "Nussallergie",
+     "uk": "алергія на горіхи",
+     "say": "нуссаллерґі",
+     "exCs": "Achtung, das ist eine Nussallergie!",
+     "exUk": "Увага, алергія на горіхи!"
+    },
+    {
+     "cs": "Kinderspeisekarte",
+     "uk": "дитяче меню",
+     "say": "кіндершпайзекарте",
+     "exCs": "Haben Sie eine Kinderspeisekarte?",
+     "exUk": "У вас є дитяче меню?"
+    },
+    {
+     "cs": "Etwas Neues probieren",
+     "uk": "спробувати новинку",
+     "say": "еттвас нойес пробірен",
+     "exCs": "Guten Tag, ich will etwas Neues probieren.",
+     "exUk": "Добрий день, хочу спробувати новинку."
+    },
+    {
+     "cs": "Noch ein bisschen Brot",
+     "uk": "ще трохи хліба",
+     "say": "нох айн біссхен брот",
+     "exCs": "Entschuldigung, bitte noch ein bisschen Brot.",
+     "exUk": "Вибачте, будь ласка, ще трохи хліба."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про дитяче меню. Що кажеш?",
+     "right": "Haben Sie eine Kinderspeisekarte?",
+     "wrong": [
+      "Ich will etwas Neues probieren.",
+      "Haben Sie Gebäck für Glutenallergiker?"
+     ],
+     "why": "Kinderspeisekarte — дитяче меню."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «хліба» без діакритики.",
+     "sentence": "Entschuldigung, bitte noch ein bisschen ___.",
+     "answers": [
+      "Brot"
+     ],
+     "hint": "Починається на B, чотири літери.",
+     "why": "Noch ein bisschen Brot — ще трохи хліба."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Спробувати новинку.",
+     "sentence": "Guten Tag, ich will [etwas Neues probieren|den Kellner rufen].",
+     "why": "Etwas Neues probieren — спробувати новинку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Безглютенове.",
+     "right": "Hallo, für Glutenallergiker bitte.",
+     "wrong": [
+      "Hallo, das ist für Glutenallergiker.",
+      "Ist Hallo für Glutenallergiker."
+     ],
+     "why": "Für Glutenallergiker — безглютенове."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Увага, алергія на горіхи!». Почни зі слова «Achtung».",
+     "sentence": "Achtung, das ist eine Nussallergie!",
+     "why": "Nussallergie — алергія на горіхи."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "безглютенове",
+       "Für Glutenallergiker"
+      ],
+      [
+       "алергія на горіхи",
+       "Nussallergie"
+      ],
+      [
+       "дитяче меню",
+       "Kinderspeisekarte"
+      ],
+      [
+       "спробувати новинку",
+       "Etwas Neues probieren"
+      ],
+      [
+       "ще трохи хліба",
+       "Noch ein bisschen Brot"
+      ]
+     ],
+     "why": "Це про меню."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Für Glutenallergiker. Nussallergie. Der Kaffee ist hier.",
+     "statement": "Це про меню.",
+     "answer": true,
+     "why": "Nussallergie — алергія на горіхи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Офіціанту.",
+     "dialogue": [
+      [
+       "Ти",
+       "Bitte noch ein bisschen Brot."
+      ],
+      [
+       "Офіціант",
+       "Ich bringe es gleich."
+      ]
+     ],
+     "right": "Ти просиш ще трохи хліба.",
+     "wrong": [
+      "Ти просиш пиріг цілком.",
+      "Ти просиш менше хліба."
+     ],
+     "why": "Noch ein bisschen Brot — ще трохи хліба."
+    }
+   ]
+  },
+  {
+   "title": "Розмова з офіціантом",
+   "goal": "Замовити їжу й напій.",
+   "repeat": [
+    "Einen Tisch vorbestellen",
+    "Tisch für vier Personen",
+    "Draußen oder drinnen",
+    "Sich etwas aussuchen",
+    "Tagessuppe",
+    "Milchkaffee",
+    "Wasser bringen",
+    "Für Glutenallergiker"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Kellner: Draußen oder drinnen?",
+      "Du: Draußen. Einen Tisch vorbestellen wollte ich für vier.",
+      "Kellner: Gut. Sie können sich gleich etwas aussuchen.",
+      "Du: Tagessuppe und Milchkaffee. Und Wasser bringen."
+     ],
+     "why": "Спершу офіціант, потім ти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Дієта.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Etwas Besonderes?"
+      ],
+      [
+       "Ти",
+       "Haben Sie etwas für Glutenallergiker?"
+      ]
+     ],
+     "right": "Ти питаєш про безглютенове.",
+     "wrong": [
+      "Ти питаєш про мийку.",
+      "Ти питаєш про квитки."
+     ],
+     "why": "Für Glutenallergiker — безглютенове."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, можете принести воду?». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, können Sie Wasser bringen?",
+     "why": "Wasser bringen — принести воду."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що скажеш?",
+     "pairs": [
+      [
+       "Суп дня",
+       "Tagessuppe."
+      ],
+      [
+       "Кава з молоком",
+       "Milchkaffee."
+      ],
+      [
+       "Надворі чи всередині",
+       "Draußen oder drinnen."
+      ],
+      [
+       "Забронювати столик",
+       "Einen Tisch vorbestellen."
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Столик на чотирьох.",
+     "right": "Guten Tag, Tisch für vier Personen.",
+     "wrong": [
+      "Guten Tag, für vier Tisch ist.",
+      "Ist guten Tag Tisch für vier Personen."
+     ],
+     "why": "Tisch für vier Personen — столик на чотирьох."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, Tagessuppe. Milchkaffee.",
+     "statement": "Це про ресторан.",
+     "answer": true,
+     "why": "Tagessuppe — суп дня."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «принести воду»?",
+     "right": "Wasser bringen",
+     "wrong": [
+      "Tisch für vier Personen",
+      "Sich etwas aussuchen"
+     ],
+     "why": "Wasser bringen — принести воду."
+    }
+   ]
+  },
+  {
+   "title": "Щось не так",
+   "goal": "Скаржитися чемно в ресторані.",
+   "repeat": [
+    "Kaffee",
+    "Danke",
+    "Entschuldigung",
+    "Entschuldigung"
+   ],
+   "words": [
+    {
+     "cs": "Viel zu salzig",
+     "uk": "занадто солоне",
+     "say": "філь цу зальціх",
+     "exCs": "Entschuldigung, das Essen ist viel zu salzig.",
+     "exUk": "Вибачте, ця страва занадто солона."
+    },
+    {
+     "cs": "Kalte Suppe",
+     "uk": "холодний суп",
+     "say": "кальте зуппе",
+     "exCs": "Entschuldigung, das ist kalte Suppe.",
+     "exUk": "Вибачте, це холодний суп."
+    },
+    {
+     "cs": "Lange warten",
+     "uk": "довго чекати",
+     "say": "ланґе вартен",
+     "exCs": "Hallo, ich will nicht lange warten.",
+     "exUk": "Привіт, не хочу довго чекати."
+    },
+    {
+     "cs": "Das Essen kam kalt an",
+     "uk": "їжа прийшла холодна",
+     "say": "дас ессен кам кальт ан",
+     "exCs": "Guten Tag, das Essen kam kalt an.",
+     "exUk": "Добрий день, їжа прийшла холодна."
+    },
+    {
+     "cs": "Das Essen zurückgeben",
+     "uk": "повернути страву",
+     "say": "дас ессен цурюкґебен",
+     "exCs": "Danke, ich muss das Essen zurückgeben.",
+     "exUk": "Дякую, мушу повернути страву."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що страва занадто солона. Що кажеш?",
+     "right": "Das Essen ist viel zu salzig.",
+     "wrong": [
+      "Ich will nicht lange warten.",
+      "Das ist kalte Suppe."
+     ],
+     "why": "Viel zu salzig — занадто солоне."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Повернути страву.",
+     "sentence": "Danke, ich muss [das Essen zurückgeben|Suppe kochen].",
+     "why": "Das Essen zurückgeben — повернути страву."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Холодний суп.",
+     "right": "Entschuldigung, kalte Suppe.",
+     "wrong": [
+      "Entschuldigung, Suppe kalte ist.",
+      "Ist Entschuldigung kalte Suppe."
+     ],
+     "why": "Kalte Suppe — холодний суп."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Вибачте, ця страва занадто солона». Почни зі слова «Entschuldigung».",
+     "sentence": "Entschuldigung, das Essen ist viel zu salzig.",
+     "why": "Viel zu salzig — занадто солоне."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "занадто солоне",
+       "Viel zu salzig"
+      ],
+      [
+       "холодний суп",
+       "Kalte Suppe"
+      ],
+      [
+       "довго чекати",
+       "Lange warten"
+      ],
+      [
+       "їжа прийшла холодна",
+       "Das Essen kam kalt an"
+      ],
+      [
+       "повернути страву",
+       "Das Essen zurückgeben"
+      ]
+     ],
+     "why": "Це про скарги."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Viel zu salzig. Kalte Suppe. Der Kaffee ist hier.",
+     "statement": "Це про скаргу.",
+     "answer": true,
+     "why": "Kalte Suppe — холодний суп."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "У ресторані.",
+     "dialogue": [
+      [
+       "Ти",
+       "Das Essen kam kalt an."
+      ],
+      [
+       "Офіціант",
+       "Entschuldigung, ich tausche es gleich um."
+      ]
+     ],
+     "right": "Ти кажеш, що їжа прийшла холодна.",
+     "wrong": [
+      "Ти кажеш, що їжа гаряча.",
+      "Ти кажеш, що все чудово."
+     ],
+     "why": "Das Essen kam kalt an — їжа прийшла холодна."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «чекати» без діакритики.",
+     "sentence": "Hallo, ich will nicht ___ warten.",
+     "answers": [
+      "lange"
+     ],
+     "hint": "Починається на l, п’ять літер.",
+     "why": "Lange warten — довго чекати."
+    }
+   ]
+  },
+  {
+   "title": "Враження й рахунок",
+   "goal": "Сказати враження й заплатити.",
+   "repeat": [
+    "Kaffee",
+    "Guten Tag",
+    "Danke"
+   ],
+   "words": [
+    {
+     "cs": "Aufmerksame Bedienung",
+     "uk": "чудове обслуговування",
+     "say": "ауфмеркзаме бедінунґ",
+     "exCs": "Danke, hier war aufmerksame Bedienung.",
+     "exUk": "Дякую, тут було чудове обслуговування."
+    },
+    {
+     "cs": "Gemütliche Umgebung",
+     "uk": "приємна атмосфера",
+     "say": "ґемютліхе умґебунґ",
+     "exCs": "Hallo, hier ist eine gemütliche Umgebung.",
+     "exUk": "Привіт, тут приємна атмосфера."
+    },
+    {
+     "cs": "Den Koch loben",
+     "uk": "похвалити кухаря",
+     "say": "ден кох лобен",
+     "exCs": "Guten Tag, ich will den Koch loben.",
+     "exUk": "Добрий день, хочу похвалити кухаря."
+    },
+    {
+     "cs": "Mit Karte zahlen",
+     "uk": "платити карткою",
+     "say": "міт карте цален",
+     "exCs": "Entschuldigung, ich will mit Karte zahlen.",
+     "exUk": "Вибачте, хочу платити карткою."
+    },
+    {
+     "cs": "Getrennt oder zusammen",
+     "uk": "окремо чи разом",
+     "say": "ґетреннт одер цузаммен",
+     "exCs": "Zahlen Sie getrennt oder zusammen?",
+     "exUk": "Платите окремо чи разом?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш платити карткою. Що кажеш?",
+     "right": "Ich will mit Karte zahlen.",
+     "wrong": [
+      "Ich will den Koch loben.",
+      "Hier war aufmerksame Bedienung."
+     ],
+     "why": "Mit Karte zahlen — платити карткою."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Чудове обслуговування.",
+     "right": "Danke, aufmerksame Bedienung.",
+     "wrong": [
+      "Danke, Bedienung aufmerksame ist.",
+      "Ist danke aufmerksame Bedienung."
+     ],
+     "why": "Aufmerksame Bedienung — чудове обслуговування."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Привіт, тут приємна атмосфера». Почни зі слова «Hallo».",
+     "sentence": "Hallo, hier ist eine gemütliche Umgebung.",
+     "why": "Gemütliche Umgebung — приємна атмосфера."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай слово з перекладом.",
+     "pairs": [
+      [
+       "чудове обслуговування",
+       "Aufmerksame Bedienung"
+      ],
+      [
+       "приємна атмосфера",
+       "Gemütliche Umgebung"
+      ],
+      [
+       "похвалити кухаря",
+       "Den Koch loben"
+      ],
+      [
+       "платити карткою",
+       "Mit Karte zahlen"
+      ],
+      [
+       "окремо чи разом",
+       "Getrennt oder zusammen"
+      ]
+     ],
+     "why": "Це про враження й рахунок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Aufmerksame Bedienung. Gemütliche Umgebung. Der Kaffee ist hier.",
+     "statement": "Це про враження.",
+     "answer": true,
+     "why": "Gemütliche Umgebung — приємна атмосфера."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Біля каси.",
+     "dialogue": [
+      [
+       "Офіціант",
+       "Zahlen Sie getrennt oder zusammen?"
+      ],
+      [
+       "Ти",
+       "Zusammen, bitte."
+      ]
+     ],
+     "right": "Ти кажеш, що платиш разом.",
+     "wrong": [
+      "Ти кажеш, що не платиш.",
+      "Ти кажеш, що забув гаманець у лісі."
+     ],
+     "why": "Getrennt oder zusammen — окремо чи разом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «карткою» без діакритики.",
+     "sentence": "Entschuldigung, ich will mit ___ zahlen.",
+     "answers": [
+      "Karte"
+     ],
+     "hint": "Починається на K, п’ять літер.",
+     "why": "Mit Karte zahlen — платити карткою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Похвалити кухаря.",
+     "sentence": "Guten Tag, ich will [den Koch loben|mit Karte zahlen].",
+     "why": "Den Koch loben — похвалити кухаря."
+    }
+   ]
+  },
+  {
+   "title": "З життя: відгук про ресторан",
+   "goal": "Прочитати короткий відгук про ресторан.",
+   "repeat": [
+    "Einen Tisch vorbestellen",
+    "Tagessuppe",
+    "Wasser bringen",
+    "Lange warten",
+    "Aufmerksame Bedienung",
+    "Mit Karte zahlen",
+    "Getrennt oder zusammen",
+    "Hervorragender Geschmack"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай відгук.",
+     "title": "Bewertung des Restaurants",
+     "fields": [
+      [
+       "Reservierung",
+       "einen Tisch vorbestellen, Tisch für vier Personen"
+      ],
+      [
+       "Das Essen",
+       "Tagessuppe, hervorragender Geschmack"
+      ],
+      [
+       "Zahlung",
+       "mit Karte zahlen, getrennt oder zusammen"
+      ]
+     ],
+     "question": "Що це?",
+     "right": "відгук про ресторан",
+     "wrong": [
+      "розклад потягів",
+      "рецепт пирога"
+     ],
+     "why": "Tisch vorbestellen, Tagessuppe, mit Karte zahlen: відгук про ресторан."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Freund (Nachricht)",
+     "body": "Hallo! Am Samstag gehen wir zum Abendessen. Bitte einen Tisch für vier Personen vorbestellen. Ich will Tagessuppe und mit Karte zahlen.",
+     "question": "Що просить друг?",
+     "right": "щоб ти забронював столик на чотирьох",
+     "wrong": [
+      "щоб ти приготував вечерю вдома",
+      "щоб ти скасував усю зустріч"
+     ],
+     "why": "Einen Tisch für vier Personen vorbestellen: забронювати столик на чотирьох."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Getrennt oder zusammen»?",
+     "right": "окремо чи разом",
+     "wrong": [
+      "швидко чи повільно",
+      "вдома чи на роботі"
+     ],
+     "why": "Getrennt oder zusammen — окремо чи разом."
+    },
+    {
+     "type": "matching",
+     "instruction": "Знайди пару до кожної фрази.",
+     "pairs": [
+      [
+       "суп дня",
+       "Tagessuppe"
+      ],
+      [
+       "принести воду",
+       "Wasser bringen"
+      ],
+      [
+       "довго чекати",
+       "Lange warten"
+      ],
+      [
+       "чудове обслуговування",
+       "Aufmerksame Bedienung"
+      ]
+     ],
+     "why": "Це слова про ресторан."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Платити карткою.",
+     "right": "Entschuldigung, mit Karte zahlen.",
+     "wrong": [
+      "Entschuldigung, mit Karte zahlen ist.",
+      "Ist Entschuldigung mit Karte zahlen."
+     ],
+     "why": "Mit Karte zahlen — платити карткою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай відповідь.",
+     "sender": "Du (Nachricht)",
+     "body": "Hallo! Gut, ich rufe an und einen Tisch vorbestellen kann ich. Draußen oder drinnen? Ich mag gemütliche Umgebung.",
+     "question": "Що відповідаєш ти?",
+     "right": "що подзвониш і запитаєш, де сидіти",
+     "wrong": [
+      "що не підеш, бо не любиш їсти",
+      "що візьмеш столик на дванадцять людей"
+     ],
+     "why": "Draußen oder drinnen: запитаєш, де сидіти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Tisch für vier Personen. Bestellen. Der Kaffee ist hier.",
+     "statement": "Це про шкільний урок.",
+     "answer": false,
+     "why": "Tisch für vier Personen — столик на чотирьох."
+    }
+   ]
+  },
+  {
+   "title": "Гра: ресторан",
+   "goal": "Закріпити слова про ресторан у грі.",
+   "repeat": [
+    "Einen Tisch vorbestellen",
+    "Tagessuppe",
+    "Milchkaffee",
+    "Für Glutenallergiker",
+    "Kalte Suppe",
+    "Aufmerksame Bedienung",
+    "Mit Karte zahlen",
+    "Servietten bringen"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай, як у грі.",
+     "pairs": [
+      [
+       "забронювати столик",
+       "Einen Tisch vorbestellen"
+      ],
+      [
+       "суп дня",
+       "Tagessuppe"
+      ],
+      [
+       "кава з молоком",
+       "Milchkaffee"
+      ],
+      [
+       "холодний суп",
+       "Kalte Suppe"
+      ],
+      [
+       "платити карткою",
+       "Mit Karte zahlen"
+      ]
+     ],
+     "why": "Це слова про ресторан."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Freund: Wie war der Abend?",
+      "Du: Aufmerksame Bedienung.",
+      "Freund: Und das Essen?",
+      "Du: Tagessuppe und Milchkaffee."
+     ],
+     "why": "Спершу друг, потім ти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза означає «чудове обслуговування»?",
+     "right": "Aufmerksame Bedienung",
+     "wrong": [
+      "Für Glutenallergiker",
+      "Mit Karte zahlen"
+     ],
+     "why": "Aufmerksame Bedienung — чудове обслуговування."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Прочитай і виріши: правда чи неправда.",
+     "text": "Hallo, für Glutenallergiker. Kalte Suppe.",
+     "statement": "Це про ресторан.",
+     "answer": true,
+     "why": "Für Glutenallergiker — безглютенове."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Яка фраза найприродніша?",
+     "situation": "Кава з молоком.",
+     "right": "Guten Tag, Milchkaffee.",
+     "wrong": [
+      "Guten Tag, mit Milch Kaffee ist.",
+      "Ist guten Tag Milchkaffee."
+     ],
+     "why": "Milchkaffee — кава з молоком."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне слово зайве.",
+     "sentences": [
+      "{vorbestellen} Tisch.",
+      "{Bezahlen} Karte.",
+      "{bringen} Wasser."
+     ],
+     "extra": [
+      "zurückgeben"
+     ],
+     "why": "Це фрази про ресторан."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади речення.",
+     "context": "Скажи: «Дякую, можете принести серветки?». Почни зі слова «Danke».",
+     "sentence": "Danke, können Sie Servietten bringen?",
+     "why": "Servietten bringen — принести серветки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово «серветки» без діакритики.",
+     "sentence": "Können Sie ___ bringen.",
+     "answers": [
+      "Servietten"
+     ],
+     "hint": "Починається на S, 10 літер.",
+     "why": "Servietten bringen — принести серветки."
+    }
+   ]
+  }
+ ]
+}

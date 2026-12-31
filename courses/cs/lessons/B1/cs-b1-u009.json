@@ -1,0 +1,1339 @@
+{
+  "id": "cs-b1-u009",
+  "lessons": [
+    {
+      "title": "Любиш школу?",
+      "goal": "Сказати, що подобається в школі, а що ні.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Promiňte",
+        "Baví mě"
+      ],
+      "words": [
+        {
+          "cs": "Mám rád školu",
+          "uk": "я люблю школу",
+          "say": "мам рат школу",
+          "exCs": "Ahoj, já mám rád školu.",
+          "exUk": "Привіт, я люблю школу."
+        },
+        {
+          "cs": "Nemám rád školu",
+          "uk": "я не люблю школу",
+          "say": "немам рат школу",
+          "exCs": "Dobrý den, bohužel nemám rád školu.",
+          "exUk": "Добрий день, на жаль, я не люблю школу."
+        },
+        {
+          "cs": "Nudí mě to",
+          "uk": "мені це нудно",
+          "say": "нуді мне то",
+          "exCs": "Promiňte, nudí mě to.",
+          "exUk": "Вибачте, мені це нудно."
+        },
+        {
+          "cs": "Baví mě to",
+          "uk": "мені це подобається",
+          "say": "баві мне то",
+          "exCs": "Děkuju, baví mě to.",
+          "exUk": "Дякую, мені це подобається."
+        },
+        {
+          "cs": "Zajímá mě to",
+          "uk": "мене це цікавить",
+          "say": "зайіма мне то",
+          "exCs": "Ahoj, zajímá mě to hodně.",
+          "exUk": "Привіт, мене це дуже цікавить."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що тобі нудно. Що кажеш?",
+          "right": "Nudí mě to.",
+          "wrong": [
+            "Baví mě to.",
+            "Zajímá mě to."
+          ],
+          "why": "Nudí mě to — мені це нудно."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я люблю школу",
+              "Mám rád školu"
+            ],
+            [
+              "я не люблю школу",
+              "Nemám rád školu"
+            ],
+            [
+              "мені це нудно",
+              "Nudí mě to"
+            ],
+            [
+              "мені це подобається",
+              "Baví mě to"
+            ],
+            [
+              "мене це цікавить",
+              "Zajímá mě to"
+            ]
+          ],
+          "why": "Це про школу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Baví mě to. Zajímá mě to. Káva je tady.",
+          "statement": "Це про інтерес.",
+          "answer": true,
+          "why": "Zajímá mě to — мене це цікавить."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Про школу.",
+          "dialogue": [
+            [
+              "Друг",
+              "Máš rád školu?"
+            ],
+            [
+              "Ty",
+              "Ano. Baví mě to."
+            ]
+          ],
+          "right": "Ти кажеш, що любиш школу й тобі подобається.",
+          "wrong": [
+            "Ти кажеш, що ненавидиш школу.",
+            "Ти кажеш, що школа закрита."
+          ],
+          "why": "Baví mě to — мені це подобається."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «школу» без діакритики.",
+          "sentence": "Ahoj, já mám rád ___.",
+          "answers": [
+            "skolu"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Mám rád školu — я люблю школу."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Мені нудно.",
+          "sentence": "Dobrý den, [nudí mě to|baví mě to].",
+          "why": "Nudí mě to — мені це нудно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Я не люблю школу.",
+          "right": "Promiňte, nemám rád školu.",
+          "wrong": [
+            "Promiňte, školu rád nemám je.",
+            "Je promiňte nemám rád školu."
+          ],
+          "why": "Nemám rád školu — я не люблю школу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, я люблю школу». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, já mám rád školu, díky.",
+          "why": "Mám rád školu — я люблю школу."
+        }
+      ]
+    },
+    {
+      "title": "Нудно чи легко",
+      "goal": "Оцінити, легко чи нудно вчитися.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "zapomenout",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "Je to nudné",
+          "uk": "це нудно",
+          "say": "є то нудне",
+          "exCs": "Ahoj, je to nudné.",
+          "exUk": "Привіт, це нудно."
+        },
+        {
+          "cs": "Je to snadné",
+          "uk": "це легко",
+          "say": "є то снадне",
+          "exCs": "Dobrý den, je to snadné.",
+          "exUk": "Добрий день, це легко."
+        },
+        {
+          "cs": "Psát úkol",
+          "uk": "писати домашнє завдання",
+          "say": "псат укол",
+          "exCs": "Promiňte, musím psát úkol.",
+          "exUk": "Вибачте, мушу писати домашнє завдання."
+        },
+        {
+          "cs": "Zapomenout úkol",
+          "uk": "забути домашнє завдання",
+          "say": "запоменоут укол",
+          "exCs": "Děkuju, nechci zapomenout úkol.",
+          "exUk": "Дякую, не хочу забути домашнє завдання."
+        },
+        {
+          "cs": "Přijít pozdě",
+          "uk": "прийти пізно",
+          "say": "пржіїт позде",
+          "exCs": "Ahoj, nechci přijít pozdě.",
+          "exUk": "Привіт, не хочу запізнитися."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що це легко. Що кажеш?",
+          "right": "Je to snadné.",
+          "wrong": [
+            "Je to nudné.",
+            "Psát úkol."
+          ],
+          "why": "Je to snadné — це легко."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Psát úkol. Přijít pozdě. Káva je tady.",
+          "statement": "Це про школу.",
+          "answer": true,
+          "why": "Psát úkol — писати домашнє завдання."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Вдома.",
+          "dialogue": [
+            [
+              "Мама",
+              "Máš hotový úkol?"
+            ],
+            [
+              "Ty",
+              "Ne. Musím psát úkol."
+            ]
+          ],
+          "right": "Ти кажеш, що ще маєш писати завдання.",
+          "wrong": [
+            "Ти кажеш, що все давно зроблено.",
+            "Ти кажеш, що завдання не було."
+          ],
+          "why": "Psát úkol — писати домашнє завдання."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «завдання» без діакритики.",
+          "sentence": "Promiňte, musím psát ___.",
+          "answers": [
+            "ukol"
+          ],
+          "hint": "Чотири літери, починається на u.",
+          "why": "Psát úkol — писати домашнє завдання."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Це нудно.",
+          "sentence": "Ahoj, [je to nudné|je to snadné].",
+          "why": "Je to nudné — це нудно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Прийти пізно.",
+          "right": "Dobrý den, přijít pozdě.",
+          "wrong": [
+            "Dobrý den, pozdě přijít je.",
+            "Je dobrý den přijít pozdě."
+          ],
+          "why": "Přijít pozdě — прийти пізно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, не хочу запізнитися». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, nechci přijít pozdě.",
+          "why": "Přijít pozdě — прийти пізно."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "це нудно",
+              "Je to nudné"
+            ],
+            [
+              "це легко",
+              "Je to snadné"
+            ],
+            [
+              "писати домашнє завдання",
+              "Psát úkol"
+            ],
+            [
+              "забути домашнє завдання",
+              "Zapomenout úkol"
+            ],
+            [
+              "прийти пізно",
+              "Přijít pozdě"
+            ]
+          ],
+          "why": "Це про уроки."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: школа",
+      "goal": "Повторити слова про школу й уроки.",
+      "repeat": [
+        "Mám rád školu",
+        "Nudí mě to",
+        "Baví mě to",
+        "Je to snadné",
+        "Psát úkol",
+        "Zapomenout úkol",
+        "Přijít pozdě",
+        "Zajímá mě to"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "я люблю школу",
+              "Mám rád školu"
+            ],
+            [
+              "мені це нудно",
+              "Nudí mě to"
+            ],
+            [
+              "це легко",
+              "Je to snadné"
+            ],
+            [
+              "писати домашнє завдання",
+              "Psát úkol"
+            ],
+            [
+              "прийти пізно",
+              "Přijít pozdě"
+            ]
+          ],
+          "why": "Це слова про школу."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Baví tě škola?",
+            "Kamarád: Ano. Zajímá mě to.",
+            "Ty: A úkol?",
+            "Kamarád: Je to snadné. Musím psát úkol."
+          ],
+          "why": "Спершу ти, потім друг."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «мене це цікавить»?",
+          "right": "Zajímá mě to",
+          "wrong": [
+            "Nudí mě to",
+            "Je to snadné"
+          ],
+          "why": "Zajímá mě to — мене це цікавить."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, psát úkol. Baví mě to.",
+          "statement": "Це про школу.",
+          "answer": true,
+          "why": "Baví mě to — мені це подобається."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Promiňte, [zapomenout úkol|přijít pozdě].",
+          "why": "Zapomenout úkol — забути домашнє завдання."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «легко» без діакритики.",
+          "sentence": "Dobrý den, je to ___.",
+          "answers": [
+            "snadne"
+          ],
+          "hint": "Шість літер, починається на s.",
+          "why": "Je to snadné — це легко."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Мені це нудно.",
+          "right": "Dobrý den, nudí mě to.",
+          "wrong": [
+            "Dobrý den, to mě nudí je.",
+            "Je dobrý den nudí mě to."
+          ],
+          "why": "Nudí mě to — мені це нудно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, мені це подобається». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, baví mě to hodně.",
+          "why": "Baví mě to — мені це подобається."
+        }
+      ]
+    },
+    {
+      "title": "Тест і оцінки",
+      "goal": "Розповісти про тест і оцінки.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "Promiňte",
+        "Nechci"
+      ],
+      "words": [
+        {
+          "cs": "Napsat test",
+          "uk": "написати тест",
+          "say": "напсат тест",
+          "exCs": "Ahoj, musím napsat test.",
+          "exUk": "Привіт, мушу написати тест."
+        },
+        {
+          "cs": "Dostat jedničku",
+          "uk": "отримати п’ятірку",
+          "say": "достат єднічку",
+          "exCs": "Dobrý den, chci dostat jedničku.",
+          "exUk": "Добрий день, хочу отримати п’ятірку."
+        },
+        {
+          "cs": "Dostat pětku",
+          "uk": "отримати одиницю",
+          "say": "достат пєтку",
+          "exCs": "Promiňte, nechci dostat pětku.",
+          "exUk": "Вибачте, не хочу отримати одиницю."
+        },
+        {
+          "cs": "Propadnout",
+          "uk": "провалитися",
+          "say": "пропаднут",
+          "exCs": "Děkuju, nechci propadnout.",
+          "exUk": "Дякую, не хочу провалитися."
+        },
+        {
+          "cs": "Opakovat látku",
+          "uk": "повторювати матеріал",
+          "say": "опаковат латку",
+          "exCs": "Ahoj, musím opakovat látku.",
+          "exUk": "Привіт, мушу повторювати матеріал."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що пишеш тест. Що кажеш?",
+          "right": "Musím napsat test.",
+          "wrong": [
+            "Propadnout.",
+            "Dostat pětku."
+          ],
+          "why": "Napsat test — написати тест."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Перед тестом.",
+          "dialogue": [
+            [
+              "Друг",
+              "Jsi připravený?"
+            ],
+            [
+              "Ty",
+              "Ne. Musím opakovat látku."
+            ]
+          ],
+          "right": "Ти кажеш, що ще маєш повторити матеріал.",
+          "wrong": [
+            "Ти кажеш, що все знаєш.",
+            "Ти кажеш, що тесту не буде."
+          ],
+          "why": "Opakovat látku — повторювати матеріал."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «тест» без діакритики.",
+          "sentence": "Ahoj, musím napsat ___.",
+          "answers": [
+            "test"
+          ],
+          "hint": "Чотири літери, починається на t.",
+          "why": "Napsat test — написати тест."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Провалитися.",
+          "sentence": "Děkuju, nechci [propadnout|dostat jedničku].",
+          "why": "Propadnout — провалитися."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Отримати одиницю.",
+          "right": "Promiňte, dostat pětku.",
+          "wrong": [
+            "Promiňte, pětku dostat je.",
+            "Je promiňte dostat pětku."
+          ],
+          "why": "Dostat pětku — отримати одиницю."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хочу отримати п’ятірку». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chci dostat jedničku.",
+          "why": "Dostat jedničku — отримати п’ятірку."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "написати тест",
+              "Napsat test"
+            ],
+            [
+              "отримати п’ятірку",
+              "Dostat jedničku"
+            ],
+            [
+              "отримати одиницю",
+              "Dostat pětku"
+            ],
+            [
+              "провалитися",
+              "Propadnout"
+            ],
+            [
+              "повторювати матеріал",
+              "Opakovat látku"
+            ]
+          ],
+          "why": "Це про оцінки."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dostat jedničku. Napsat test. Káva je tady.",
+          "statement": "Це про оцінки.",
+          "answer": true,
+          "why": "Dostat jedničku — отримати п’ятірку."
+        }
+      ]
+    },
+    {
+      "title": "Учимо й питають",
+      "goal": "Розповісти, як вчаться й відповідають.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Učit se nazpaměť",
+          "uk": "вчити напам’ять",
+          "say": "учіт се назпамєть",
+          "exCs": "Ahoj, musím učit se nazpaměť.",
+          "exUk": "Привіт, мушу вчити напам’ять."
+        },
+        {
+          "cs": "Zkoušení",
+          "uk": "опитування",
+          "say": "зкоушені",
+          "exCs": "Dobrý den, dnes je zkoušení.",
+          "exUk": "Добрий день, сьогодні опитування."
+        },
+        {
+          "cs": "Opisovat",
+          "uk": "списувати",
+          "say": "опісоват",
+          "exCs": "Promiňte, nechci opisovat.",
+          "exUk": "Вибачте, не хочу списувати."
+        },
+        {
+          "cs": "Napovídat",
+          "uk": "підказувати",
+          "say": "наповідат",
+          "exCs": "Děkuju, nechci napovídat.",
+          "exUk": "Дякую, не хочу підказувати."
+        },
+        {
+          "cs": "Ptát se",
+          "uk": "питати",
+          "say": "птат се",
+          "exCs": "Ahoj, chci ptát se.",
+          "exUk": "Привіт, хочу запитати."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що сьогодні опитування. Що кажеш?",
+          "right": "Dnes je zkoušení.",
+          "wrong": [
+            "Opisovat.",
+            "Napovídat."
+          ],
+          "why": "Zkoušení — опитування."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «опитування» без діакритики.",
+          "sentence": "Dobrý den, dnes je ___.",
+          "answers": [
+            "zkouseni"
+          ],
+          "hint": "Вісім літер, починається на z.",
+          "why": "Zkoušení — опитування."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Підказувати.",
+          "sentence": "Děkuju, nechci [napovídat|opisovat].",
+          "why": "Napovídat — підказувати."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Вчити напам’ять.",
+          "right": "Promiňte, učit se nazpaměť.",
+          "wrong": [
+            "Promiňte, nazpaměť se učit je.",
+            "Je promiňte učit se nazpaměť."
+          ],
+          "why": "Učit se nazpaměť — вчити напам’ять."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хочу запитати». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chci ptát se učitele.",
+          "why": "Ptát se — питати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вчити напам’ять",
+              "Učit se nazpaměť"
+            ],
+            [
+              "опитування",
+              "Zkoušení"
+            ],
+            [
+              "списувати",
+              "Opisovat"
+            ],
+            [
+              "підказувати",
+              "Napovídat"
+            ],
+            [
+              "питати",
+              "Ptát se"
+            ]
+          ],
+          "why": "Це про урок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Opisovat. Napovídat. Káva je tady.",
+          "statement": "Це про урок.",
+          "answer": true,
+          "why": "Napovídat — підказувати."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На уроці.",
+          "dialogue": [
+            [
+              "Учитель",
+              "Kdo chce odpovídat?"
+            ],
+            [
+              "Ty",
+              "Dnes je zkoušení. Chci ptát se."
+            ]
+          ],
+          "right": "Ти кажеш, що сьогодні опитування й хочеш запитати.",
+          "wrong": [
+            "Ти кажеш, що урок скасовано.",
+            "Ти кажеш, що спиш."
+          ],
+          "why": "Ptát se — питати."
+        }
+      ]
+    },
+    {
+      "title": "Розмова про школу",
+      "goal": "Розповісти другові про школу.",
+      "repeat": [
+        "Mám rád školu",
+        "Nudí mě to",
+        "Je to snadné",
+        "Psát úkol",
+        "Napsat test",
+        "Dostat jedničku",
+        "Opakovat látku",
+        "Zkoušení"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Máš rád školu?",
+            "Ty: Ano. Je to snadné. Dnes je zkoušení.",
+            "Kamarád: A test?",
+            "Ty: Napsat test a dostat jedničku."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Про уроки.",
+          "dialogue": [
+            [
+              "Друг",
+              "Jak to jde?"
+            ],
+            [
+              "Ty",
+              "Nudí mě to."
+            ]
+          ],
+          "right": "Ти кажеш, що тобі нудно.",
+          "wrong": [
+            "Ти кажеш, що тобі дуже цікаво.",
+            "Ти кажеш, що все чудово."
+          ],
+          "why": "Nudí mě to — мені це нудно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, мені це нудно». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, nudí mě to dnes.",
+          "why": "Nudí mě to — мені це нудно."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Мені нудно",
+              "Nudí mě to."
+            ],
+            [
+              "Це легко",
+              "Je to snadné."
+            ],
+            [
+              "Написати тест",
+              "Napsat test."
+            ],
+            [
+              "Повторювати матеріал",
+              "Opakovat látku."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Писати домашнє завдання.",
+          "right": "Dobrý den, psát úkol.",
+          "wrong": [
+            "Dobrý den, úkol psát je.",
+            "Je dobrý den psát úkol."
+          ],
+          "why": "Psát úkol — писати домашнє завдання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, mám rád školu. Opakovat látku.",
+          "statement": "Це про школу.",
+          "answer": true,
+          "why": "Opakovat látku — повторювати матеріал."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «опитування»?",
+          "right": "Zkoušení",
+          "wrong": [
+            "Psát úkol",
+            "Napsat test"
+          ],
+          "why": "Zkoušení — опитування."
+        }
+      ]
+    },
+    {
+      "title": "На уроці",
+      "goal": "Розповісти, як поводитися на уроці.",
+      "repeat": [
+        "káva",
+        "Děkuju",
+        "Promiňte",
+        "Nechci"
+      ],
+      "words": [
+        {
+          "cs": "Odpovídat",
+          "uk": "відповідати",
+          "say": "одповідат",
+          "exCs": "Ahoj, chci odpovídat.",
+          "exUk": "Привіт, хочу відповідати."
+        },
+        {
+          "cs": "Hlásit se",
+          "uk": "піднімати руку",
+          "say": "гласіт се",
+          "exCs": "Dobrý den, musím hlásit se.",
+          "exUk": "Добрий день, мушу піднімати руку."
+        },
+        {
+          "cs": "Dávat pozor",
+          "uk": "уважно слухати",
+          "say": "давать позор",
+          "exCs": "Promiňte, musím dávat pozor.",
+          "exUk": "Вибачте, мушу уважно слухати."
+        },
+        {
+          "cs": "Poslouchat učitele",
+          "uk": "слухати вчителя",
+          "say": "послоухат учітеле",
+          "exCs": "Děkuju, rád poslouchat učitele.",
+          "exUk": "Дякую, люблю слухати вчителя."
+        },
+        {
+          "cs": "Rušit hodinu",
+          "uk": "заважати уроку",
+          "say": "рушіт годіну",
+          "exCs": "Ahoj, nechci rušit hodinu.",
+          "exUk": "Привіт, не хочу заважати уроку."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти кажеш, що слухаєш уважно. Що кажеш?",
+          "right": "Musím dávat pozor.",
+          "wrong": [
+            "Rušit hodinu.",
+            "Hlásit se."
+          ],
+          "why": "Dávat pozor — уважно слухати."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Заважати уроку.",
+          "sentence": "Ahoj, nechci [rušit hodinu|hlásit se].",
+          "why": "Rušit hodinu — заважати уроку."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Слухати вчителя.",
+          "right": "Děkuju, poslouchat učitele.",
+          "wrong": [
+            "Děkuju, učitele poslouchat je.",
+            "Je děkuju poslouchat učitele."
+          ],
+          "why": "Poslouchat učitele — слухати вчителя."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, хочу відповідати». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, chci odpovídat dnes.",
+          "why": "Odpovídat — відповідати."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "відповідати",
+              "Odpovídat"
+            ],
+            [
+              "піднімати руку",
+              "Hlásit se"
+            ],
+            [
+              "уважно слухати",
+              "Dávat pozor"
+            ],
+            [
+              "слухати вчителя",
+              "Poslouchat učitele"
+            ],
+            [
+              "заважати уроку",
+              "Rušit hodinu"
+            ]
+          ],
+          "why": "Це про урок."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Hlásit se. Odpovídat. Káva je tady.",
+          "statement": "Це про урок.",
+          "answer": true,
+          "why": "Hlásit se — піднімати руку."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "На уроці.",
+          "dialogue": [
+            [
+              "Учитель",
+              "Kdo odpoví?"
+            ],
+            [
+              "Ty",
+              "Já. Chci hlásit se."
+            ]
+          ],
+          "right": "Ти кажеш, що хочеш відповісти й піднімаєш руку.",
+          "wrong": [
+            "Ти кажеш, що не знаєш.",
+            "Ти кажеш, що хочеш піти."
+          ],
+          "why": "Hlásit se — піднімати руку."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «уважно» без діакритики.",
+          "sentence": "Promiňte, musím dávat ___.",
+          "answers": [
+            "pozor"
+          ],
+          "hint": "П’ять літер, починається на p.",
+          "why": "Dávat pozor — уважно слухати."
+        }
+      ]
+    },
+    {
+      "title": "Люди й місця",
+      "goal": "Назвати людей і місця у школі.",
+      "repeat": [
+        "káva",
+        "Dobrý den",
+        "Děkuju"
+      ],
+      "words": [
+        {
+          "cs": "Třídní učitel",
+          "uk": "класний керівник",
+          "say": "тржідні учітел",
+          "exCs": "Ahoj, to je náš třídní učitel.",
+          "exUk": "Привіт, це наш класний керівник."
+        },
+        {
+          "cs": "Ředitel školy",
+          "uk": "директор школи",
+          "say": "ржедітел школі",
+          "exCs": "Dobrý den, to je ředitel školy.",
+          "exUk": "Добрий день, це директор школи."
+        },
+        {
+          "cs": "Výlet třídy",
+          "uk": "екскурсія класу",
+          "say": "вілет тржіді",
+          "exCs": "Promiňte, výlet třídy je zítra.",
+          "exUk": "Вибачте, екскурсія класу завтра."
+        },
+        {
+          "cs": "Sedět vzadu",
+          "uk": "сидіти позаду",
+          "say": "седєт взаду",
+          "exCs": "Děkuju, rád sedím vzadu.",
+          "exUk": "Дякую, люблю сидіти позаду."
+        },
+        {
+          "cs": "Sedět v první lavici",
+          "uk": "сидіти за першою партою",
+          "say": "седєт в першні лавіціі",
+          "exCs": "Ahoj, musím sedět v první lavici.",
+          "exUk": "Привіт, мушу сидіти за першою партою."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти називаєш директора. Що кажеш?",
+          "right": "To je ředitel školy.",
+          "wrong": [
+            "Třídní učitel.",
+            "Výlet třídy."
+          ],
+          "why": "Ředitel školy — директор школи."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Директор школи.",
+          "right": "Dobrý den, ředitel školy.",
+          "wrong": [
+            "Dobrý den, školy ředitel je.",
+            "Je dobrý den ředitel školy."
+          ],
+          "why": "Ředitel školy — директор школи."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Привіт, це наш класний керівник». Почни зі слова «Ahoj».",
+          "sentence": "Ahoj, to je náš třídní učitel.",
+          "why": "Třídní učitel — класний керівник."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "класний керівник",
+              "Třídní učitel"
+            ],
+            [
+              "директор школи",
+              "Ředitel školy"
+            ],
+            [
+              "екскурсія класу",
+              "Výlet třídy"
+            ],
+            [
+              "сидіти позаду",
+              "Sedět vzadu"
+            ],
+            [
+              "сидіти за першою партою",
+              "Sedět v první lavici"
+            ]
+          ],
+          "why": "Це про школу."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Třídní učitel. Ředitel školy. Káva je tady.",
+          "statement": "Це про людей у школі.",
+          "answer": true,
+          "why": "Třídní učitel — класний керівник."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Про клас.",
+          "dialogue": [
+            [
+              "Друг",
+              "Kde sedíš?"
+            ],
+            [
+              "Ty",
+              "Rád sedím vzadu."
+            ]
+          ],
+          "right": "Ти кажеш, що любиш сидіти позаду.",
+          "wrong": [
+            "Ти кажеш, що сидиш у першій парті.",
+            "Ти кажеш, що стоїш."
+          ],
+          "why": "Sedět vzadu — сидіти позаду."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «позаду» без діакритики.",
+          "sentence": "Děkuju, rád sedím ___.",
+          "answers": [
+            "vzadu"
+          ],
+          "hint": "П’ять літер, починається на v.",
+          "why": "Sedět vzadu — сидіти позаду."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Екскурсія класу.",
+          "sentence": "Promiňte, [výlet třídy|třídní učitel] je zítra.",
+          "why": "Výlet třídy — екскурсія класу."
+        }
+      ]
+    },
+    {
+      "title": "З життя: повідомлення від школи",
+      "goal": "Прочитати повідомлення від школи.",
+      "repeat": [
+        "Výlet třídy",
+        "Třídní učitel",
+        "Napsat test",
+        "Opakovat látku",
+        "Psát úkol",
+        "Zkoušení",
+        "Přijít pozdě",
+        "Dávat pozor"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай оголошення.",
+          "title": "Školní zpráva",
+          "fields": [
+            [
+              "Co",
+              "výlet třídy"
+            ],
+            [
+              "Kdy",
+              "v pátek"
+            ],
+            [
+              "Kdo",
+              "třídní učitel"
+            ]
+          ],
+          "question": "Що це?",
+          "right": "шкільне оголошення про екскурсію",
+          "wrong": [
+            "рецепт пирога з яблуками",
+            "реклама нового телефону"
+          ],
+          "why": "Výlet třídy, třídní učitel: шкільне оголошення про екскурсію."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай повідомлення.",
+          "sender": "Třídní učitel (zpráva)",
+          "body": "Dobrý den! V pondělí bude zkoušení a v úterý test. Prosím, opakovat látku a nepřijít pozdě.",
+          "question": "Що пише вчитель?",
+          "right": "що буде опитування й тест, треба повторити матеріал",
+          "wrong": [
+            "що школа закрита на весь тиждень",
+            "що екскурсія класу буде вже завтра"
+          ],
+          "why": "Zkoušení a test: буде опитування й тест."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Що означає «Přijít pozdě»?",
+          "right": "прийти пізно",
+          "wrong": [
+            "прийти рано",
+            "не прийти зовсім"
+          ],
+          "why": "Přijít pozdě — прийти пізно."
+        },
+        {
+          "type": "matching",
+          "instruction": "Знайди пару до кожної фрази.",
+          "pairs": [
+            [
+              "написати тест",
+              "Napsat test"
+            ],
+            [
+              "опитування",
+              "Zkoušení"
+            ],
+            [
+              "уважно слухати",
+              "Dávat pozor"
+            ],
+            [
+              "писати домашнє завдання",
+              "Psát úkol"
+            ]
+          ],
+          "why": "Це слова про школу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Класний керівник.",
+          "right": "Promiňte, třídní učitel.",
+          "wrong": [
+            "Promiňte, učitel třídní je.",
+            "Je promiňte třídní učitel."
+          ],
+          "why": "Třídní učitel — класний керівник."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай відповідь.",
+          "sender": "Ty (zpráva)",
+          "body": "Dobrý den! Děkuju. Budu opakovat látku a psát úkol. Dnes chci dávat pozor.",
+          "question": "Що відповідаєш ти?",
+          "right": "що будеш повторювати й писати завдання",
+          "wrong": [
+            "що не прийдеш на жоден урок",
+            "що забув, де знаходиться школа"
+          ],
+          "why": "Budu opakovat látku: будеш повторювати матеріал."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Výlet třídy. Třídní učitel. Káva je tady.",
+          "statement": "Це про відпустку на морі.",
+          "answer": false,
+          "why": "Výlet třídy — екскурсія класу."
+        }
+      ]
+    },
+    {
+      "title": "Гра: школа",
+      "goal": "Закріпити слова про школу в грі.",
+      "repeat": [
+        "Mám rád školu",
+        "Baví mě to",
+        "Je to snadné",
+        "Opisovat",
+        "Hlásit se",
+        "Sedět vzadu",
+        "Třídní učitel"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай, як у грі.",
+          "pairs": [
+            [
+              "я люблю школу",
+              "Mám rád školu"
+            ],
+            [
+              "мені це подобається",
+              "Baví mě to"
+            ],
+            [
+              "списувати",
+              "Opisovat"
+            ],
+            [
+              "піднімати руку",
+              "Hlásit se"
+            ],
+            [
+              "сидіти позаду",
+              "Sedět vzadu"
+            ]
+          ],
+          "why": "Це слова про школу."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kamarád: Jak ti jde škola?",
+            "Ty: Baví mě to. Je to snadné.",
+            "Kamarád: A třída?",
+            "Ty: Rád sedím vzadu a hlásit se."
+          ],
+          "why": "Спершу друг, потім ти."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «класний керівник»?",
+          "right": "Třídní učitel",
+          "wrong": [
+            "Ředitel školy",
+            "Výlet třídy"
+          ],
+          "why": "Třídní učitel — класний керівник."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj, opisovat. Napovídat.",
+          "statement": "Це про школу.",
+          "answer": true,
+          "why": "Opisovat — списувати."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Піднімати руку.",
+          "right": "Dobrý den, hlásit se.",
+          "wrong": [
+            "Dobrý den, se hlásit je.",
+            "Je dobrý den hlásit se."
+          ],
+          "why": "Hlásit se — піднімати руку."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "{Baví} mě to.",
+            "{Dostat} jedničku.",
+            "{Hlásit} se na hodině."
+          ],
+          "extra": [
+            "nudí"
+          ],
+          "why": "Це фрази про школу."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, мені це подобається». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, baví mě to.",
+          "why": "Baví mě to — мені це подобається."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Допиши слово «одиницю» без діакритики.",
+          "sentence": "Ahoj, nechci dostat ___.",
+          "answers": [
+            "petku"
+          ],
+          "hint": "П’ять літер, починається на p.",
+          "why": "Dostat pětku — отримати одиницю."
+        }
+      ]
+    }
+  ]
+}
