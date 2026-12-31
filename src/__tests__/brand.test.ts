@@ -102,6 +102,7 @@ describe("language apps", () => {
       expect(info).not.toMatch(/FacebookClientToken|NSUserTracking|SlovakGO/);
       expect(readFileSync(join(root, "App/Release.entitlements"), "utf8")).toContain(`6TU82NKL53.${bundleId}<`);
       for (const id of APPS[app].apple.productIds) expect(readFileSync(join(root, "App/SlovakGO.storekit"), "utf8")).toContain(id);
+      expect(readFileSync(join(root, "App/SlovakGO.storekit"), "utf8")).toMatch(/"6\.99"[\s\S]*"49\.99"/);
       expect(existsSync(`apps/${app}/public/brand/mascot-wave.webp`)).toBe(true);
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });

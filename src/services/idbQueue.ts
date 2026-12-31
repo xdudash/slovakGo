@@ -1,6 +1,7 @@
 import type { SyncMutation } from '../types';
+import { CURRENT_APP } from './currentApp';
 
-const DB_NAME = 'slovakgo';
+const DB_NAME = CURRENT_APP === 'sk' ? 'slovakgo' : `slovakgo-${CURRENT_APP}`;
 const STORE_NAME = 'sync-queue';
 const DB_VERSION = 1;
 

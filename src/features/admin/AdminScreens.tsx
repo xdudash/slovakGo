@@ -466,9 +466,13 @@ function CourseDeployCard() {
   }, [app]);
   useEffect(() => { load(); }, [load]);
 
-  async function deploy() {
+  async function deploy(open = false) {
     setConfirming(false);
     try {
+      if (app !== "sk" && plan && !plan.prepared) {
+        setRun({ phase: "running", label: "Готуємо базу: зберігаємо копію користувачів…", done: 0, total: 0 });
+        await apiClient.courseStep(app, { step: "prepare" });
+      }
       setRun({ phase: "running", label: "Резервна копія поточних уроків…", done: 0, total: plan?.course ?? 0 });
       const backup = await apiClient.courseStep(app, { step: "backup" });
       let offset = 0;
@@ -480,6 +484,13 @@ function CourseDeployCard() {
       }
       setRun({ phase: "running", label: "Прибираємо старі уроки…", done: offset, total: offset });
       const cleanup = await apiClient.courseStep(app, { step: "cleanup" });
+      if (open) {
+        const levels = Object.keys(plan?.levels ?? {});
+        for (const [i, level] of levels.entries()) {
+          setRun({ phase: "running", label: "Відкриваємо рівні учням…", done: i, total: levels.length });
+          await apiClient.courseStep(app, { step: "publish", level, published: true });
+        }
+      }
       setRun({ phase: "done", deleted: cleanup.deleted ?? 0, lessons: cleanup.lessons ?? 0, backupId: backup.backupId ?? "" });
       await useAppStore.getState().refreshLessons().catch(() => undefined);
       load();
@@ -527,8 +538,9 @@ function CourseDeployCard() {
           <Card className="modal-card">
             <h2>Розгорнути курс «{APPS[app].name}»?</h2>
             <p>Буде завантажено {plan.course} уроків курсу. {plan.toDelete > 0 ? `${plan.toDelete} старих уроків буде видалено після резервної копії.` : ""}</p>
-            <p>{app !== "sk" && "Нові уроки завантажаться прихованими: відкрий потрібні рівні після завантаження. "}Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт.</p>
-            <Button onClick={deploy}>Так, розгорнути</Button>
+            <p>{app !== "sk" && !plan.prepared && "Спочатку збережемо копію користувачів і дозволимо одному email мати акаунт у кількох застосунках. "}{app !== "sk" && "Уроки можна одразу відкрити учням або завантажити прихованими. "}{app === "sk" && "Учні, які проходили старі уроки, почнуть новий курс з початку свого рівня. XP і серії залишаться, а старі уроки не забиратимуть безкоштовний ліміт."}</p>
+            {app !== "sk" && <Button onClick={() => void deploy(true)}>Завантажити й відкрити учням</Button>}
+            <Button variant={app === "sk" ? "primary" : "secondary"} onClick={() => void deploy()}>{app === "sk" ? "Так, розгорнути" : "Завантажити прихованими"}</Button>
             <Button variant="secondary" onClick={() => setConfirming(false)}>Скасувати</Button>
           </Card>
         </Modal>

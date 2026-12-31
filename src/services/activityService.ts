@@ -1,4 +1,6 @@
+import { APP_HEADER } from "../../shared/apps";
 import { API_BASE_URL } from "./apiClient";
+import { CURRENT_APP } from "./currentApp";
 export const ACTIVE_WINDOW_MS = 60_000;
 export const IDLE_SESSION_MS = 5 * 60_000;
 /** Pure interval calculation: no hidden-tab or suspended-computer time is counted. */
@@ -20,7 +22,7 @@ export function startActivityTracking(): () => void {
     const reportedId = id;
     void fetch(`${API_BASE_URL}/user/activity`, {
       method: "POST", credentials: "include", keepalive: true,
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", [APP_HEADER]: CURRENT_APP },
       body: JSON.stringify({ sessionId: id, activeSeconds: Math.floor(activeMs / 1000), visits, ended, idle }),
     }).then(r => r.ok ? r.json() : null).then(r => {
       if (r?.closed && id === reportedId) closed = true;
